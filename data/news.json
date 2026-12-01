@@ -1,770 +1,935 @@
 {
-  "generated": "2026-11-30T03:34:17.353134",
-  "count": 47,
+  "generated": "2026-12-01T10:44:46.648659",
+  "count": 57,
   "articles": [
     {
-      "title": "Who Might Be the Next Leader of the New York State Senate?",
-      "url": "https://www.nytimes.com/2026/11/29/nyregion/new-york-state-senate-majority-leader.html",
-      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29met-albany-power-vacuum-phfg/29met-albany-power-vacuum-phfg-mediumSquareAt3X.jpg",
+      "title": "My Favorite Novel About A.I. Isn’t Really About A.I.",
+      "url": "https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
+      "image": "https://static01.nyt.com/images/2026/12/01/opinion/01eks-ishiguro-image01/01eks-ishiguro-image01-mediumSquareAt3X.png",
       "source": "New York Times",
       "language": "en",
-      "que_paso": "Andrea Stewart-Cousins, who had just been unanimously re-elected as the New York State Senate leader, died suddenly on a Friday. Her death created an immediate vacancy, and multiple senators are now competing to become the next leader.",
+      "que_paso": "Kazuo Ishiguro, a Nobel laureate, released a novel that many assume centers on artificial intelligence, but the work actually examines what it means to be human amid broad historical and technological shifts.",
       "datos": [
-        "Andrea Stewart-Cousins was unanimously re-elected as Senate leader weeks before her death",
-        "She died suddenly on a Friday",
-        "Several lawmakers are jockeying to replace her",
-        "The position in question is the leader of the New York State Senate"
+        "Kazuo Ishiguro is a Nobel Prize-winning novelist",
+        "The novel is described as exploring the meaning of being human",
+        "It is set against sweeping historical changes",
+        "It is set against sweeping technological changes",
+        "The article notes the novel is often perceived as about AI but is not primarily about AI"
       ],
-      "conclusion": "The abrupt loss of the Senate’s top Democrat will likely delay or reshape the legislative agenda, making the upcoming leadership contest critical for policy direction."
+      "conclusion": "The piece highlights that AI-themed stories can serve to reflect on human values, a reminder for AI projects to prioritize human impact over technology hype."
     },
     {
-      "title": "A.I. Has Upended Math. Is Physics Next?",
-      "url": "https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html",
+      "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+      "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+      "image": "https://static01.nyt.com/images/2026/11/28/multimedia/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp-mediumSquareAt3X.jpg",
+      "source": "NYT Tech",
+      "language": "en",
+      "que_paso": "Nvidia continued its regular sales and development activities despite U.S. export‑control policies aimed at restricting AI chip shipments to China, as revealed by a recent investigation. The report highlights growing concerns that Chinese actors may be smuggling advanced chips, and that Nvidia chose to prioritize business continuity over policy compliance.",
+      "datos": [
+        "Nvidia is identified as the Silicon Valley AI chip maker under scrutiny.",
+        "U.S. policies are designed to limit China’s access to advanced semiconductor technology.",
+        "The New York Times conducted the examination that uncovered the behavior.",
+        "The investigation noted rising fears of Chinese chip smuggling.",
+        "Nvidia favored business‑as‑usual over adherence to those U.S. policies."
+      ],
+      "conclusion": "The finding warns operations leaders that ignoring export controls can expose companies to legal risk and supply‑chain disruptions, underscoring the need for strict compliance in AI hardware sales."
+    },
+    {
+      "title": "The Next Way to Talk to A.I. Might Be Not Talking at All",
+      "url": "https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/BIZ-TACIT-1-10-twkm/BIZ-TACIT-1-10-twkm-mediumSquareAt3X.jpg",
+      "source": "NYT Tech",
+      "language": "en",
+      "que_paso": "A San Francisco startup secured a major investment to develop a new type of headphone that captures silently mouthed speech and converts it to text. The move positions the company directly against Apple, which is also pursuing silent‑dictation technology.",
+      "datos": [
+        "$93.5 million raised in funding",
+        "The company is headquartered in San Francisco",
+        "The product is headphones that turn silently mouthed words into text",
+        "Apple is developing comparable silent dictation technology"
+      ],
+      "conclusion": "If the headphones work as intended, they could provide private, hands‑free AI interaction and give the startup a competitive edge in a market Apple is targeting."
+    },
+    {
+      "title": "El alma de Lisboa agoniza por la especulación inmobiliaria y la crisis de la vivienda en Portugal",
+      "url": "https://elpais.com/internacional/2026-12-01/el-alma-de-lisboa-agoniza-por-la-especulacion-inmobiliaria-y-la-crisis-de-la-vivienda-en-portugal.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/PUSAARHCBNAIHETKYM4B2F4ZX4.JPG?auth=6f201fccc572bad4c92301032a35b558f0e07af158e440436ea2054667076226&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Duarte de Almeida y su esposa Alda Beatriz, propietarios del restaurante Sardinha en Alfama, recibieron una notificación el 1 de octubre para desalojar el local que ocupan desde hace 45 años, tras la compra del edificio por un empresario francés del sector de criptomonedas. La comunidad local, representada por la Asociación por el Patrimonio y la Población de Alfama, denuncia la presión del turismo masivo y la especulación inmobiliaria que está transformando el barrio.",
+      "datos": [
+        "El 1 de octubre se les comunicó la obligación de abandonar el local",
+        "Se les ofreció 7 500 euros para desalojar sin resistencia",
+        "Según la APPA, el 60 % de las viviendas de Alfama están destinadas al turismo",
+        "En los años 90 Alfama contaba con 30 000 electores; hoy quedan alrededor de 2 000",
+        "El comprador del edificio es un empresario francés especializado en criptomonedas"
+      ],
+      "conclusion": "El caso ilustra cómo la especulación inmobiliaria y las políticas de incentivo a la inversión extranjera están desplazando a los residentes tradicionales y amenazando la identidad cultural de barrios históricos, un riesgo que los gestores operativos deben considerar al planificar proyectos urbanos."
+    },
+    {
+      "title": "PNV confirma contactos con CC para formar grupo propio y pide un \"esfuerzo\" a PP y PSOE para \"dejar de lado\" a Vox",
+      "url": "https://www.europapress.es/euskadi/noticia-pnv-confirma-contactos-cc-formar-grupo-propio-pide-esfuerzo-pp-psoe-dejar-lado-vox-20261201110014.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261201110014_120.jpg",
+      "source": "Europa Press Ciencia",
+      "language": "es",
+      "que_paso": "El portavoz del PNV en el Parlamento vasco, Joseba Díez Antxustegi, anunció que el partido está negociando con Coalición Canaria para crear un grupo propio en el Congreso y solicitó a PP y PSOE que lleguen a un acuerdo mínimo que excluya a Vox del vicepresidente del Gobierno.",
+      "datos": [
+        "Joseba Díez Antxustegi es el portavoz del PNV en el Parlamento vasco.",
+        "El PNV está en conversaciones con Coalición Canaria para formar un grupo propio en el Congreso.",
+        "El PNV pide a PP y PSOE un \"acuerdo de mínimos\" para impedir que Vox participe en la vicepresidencia.",
+        "Santiago Abascal es el líder de Vox y aspira a la vicepresidencia del Gobierno de España.",
+        "PP y PSOE son los dos partidos mayoritarios que podrían bloquear o permitir la presencia de Vox.",
+        "La solicitud se hizo en el contexto de la negociación de la formación del Gobierno tras las elecciones generales."
+      ],
+      "conclusion": "Si PP y PSOE aceptan el pacto, Vox quedará fuera del ejecutivo, lo que alterará la distribución de poder en la nueva coalición y facilitará la creación del grupo del PNV en el Congreso."
+    },
+    {
+      "title": "Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome",
+      "url": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ikea2.jpg?quality=90&strip=all&crop=0%2C10.740836125969%2C100%2C78.518327748063&w=1200",
+      "source": "The Verge",
+      "language": "en",
+      "que_paso": "Ikea has introduced the Kulturell, a curvy Bluetooth speaker designed to fit inside its Kallax storage cubes or on a Billy bookshelf, extending the company’s line of furniture‑integrated audio devices. The product, already available in some European markets, will see a broader launch that includes the United States next month, targeting design‑conscious consumers who want audio that blends with their interior décor.",
+      "datos": [
+        "The speaker is priced at $79.99 in the United States.",
+        "It contains a 15‑watt full‑range woofer with a bass‑reflex port and a tweeter.",
+        "Maximum sound output is rated at 81.4 decibels.",
+        "The Kulturell includes a dimmable 10‑lumen LED light.",
+        "A wider release, including the U.S., is scheduled for next month (January 2027).",
+        "It supports Spotify Tap and can be linked with other Ikea Bluetooth speakers in multispeaker mode."
+      ],
+      "conclusion": "The launch signals Ikea’s move toward higher‑priced, design‑focused audio that integrates with its furniture ecosystem, offering a practical, aesthetically aligned solution for workplaces and homes that value both function and style."
+    },
+    {
+      "title": "Garriga advierte al PP de que su única opción es pactar con Vox y aboga por \"pensar ideas\" primero y cargos después",
+      "url": "https://www.europapress.es/nacional/noticia-garriga-advierte-pp-unica-opcion-pactar-vox-aboga-pensar-ideas-primero-cargos-despues-20261201105955.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261201105955_120.jpg",
+      "source": "Europa Press Ciencia",
+      "language": "es",
+      "que_paso": "Ignacio Garriga, vicepresidente y secretario general de Vox, ha comunicado al Partido Popular que, tras los comicios del 29 de noviembre, su única vía es pactar con Vox. Además, ha sugerido que primero se definan propuestas de política antes de iniciar negociaciones y, una vez abiertas, se asignen cargos en un gobierno de coalición.",
+      "datos": [
+        "Ignacio Garriga es vicepresidente y secretario general de Vox",
+        "El mensaje está dirigido al Partido Popular (PP)",
+        "Las elecciones generales están previstas para el 29 de noviembre de 2026",
+        "Garriga afirmó que la única opción del PP es pactar con Vox",
+        "Propuso que se \"piensen ideas\" antes de iniciar cualquier negociación",
+        "Indicó que, tras abrir negociaciones, se propondrán cargos en el gobierno de coalición"
+      ],
+      "conclusion": "Este aviso sugiere que el PP podría verse obligado a incorporar la agenda de Vox en una futura coalición, lo que afectará la estabilidad y dirección de las políticas públicas; es clave vigilar los posibles acuerdos para anticipar cambios regulatorios y operacionales."
+    },
+    {
+      "title": "Detenidos 19 integrantes de una trama que eludió el pago de 153 millones en impuestos de hidrocarburos en cuatro años",
+      "url": "https://elpais.com/espana/2026-12-01/detenidos-19-integrantes-de-una-trama-que-eludio-el-pago-de-153-millones-en-impuestos-de-hidrocarburos-en-cuatro-anos.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/W7X7KEAONVAUPC2XPD6NOJSF2Y.jpg?auth=7ff037370a6729e04fe1997adc292ba82045f581d3267c1fb1e2cda2c1d1aba8",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "La Guardia Civil, en coordinación con la Agencia Tributaria, llevó a cabo una operación contra una red que utilizaba vacíos normativos para no ingresar el IVA de los carburantes, lo que culminó en la detención de varios de sus miembros. La acción forma parte de una campaña más amplia contra el fraude fiscal en el sector energético.",
+      "datos": [
+        "19 personas fueron detenidas",
+        "Se estima que la trama evitó el pago de 153 millones de euros en impuestos",
+        "El fraude se desarrolló durante un periodo de cuatro años",
+        "La investigación fue conducida conjuntamente por la Guardia Civil y la Agencia Tributaria",
+        "El delito consistió en el fraude al IVA de carburantes",
+        "Se identificaron lagunas legales que permitían la elusión fiscal"
+      ],
+      "conclusion": "El caso evidencia la vulnerabilidad del sistema tributario ante esquemas de elusión en el sector de hidrocarburos y subraya la necesidad de cerrar las brechas legales para proteger los ingresos públicos."
+    },
+    {
+      "title": "Un juzgado investiga bajo secreto la difusión de vídeos de abusos infantiles en TikTok",
+      "url": "https://www.eldiario.es/sociedad/juzgado-investiga-secreto-difusion-videos-abusos-infantiles-tiktok_1_13707253.html",
+      "image": "https://static.eldiario.es/clip/5fb57f1d-464c-491b-9393-37358c816f95_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "source": "elDiario.es",
+      "language": "es",
+      "que_paso": "Un juzgado de la Plaza de Castilla en Madrid abrió una investigación bajo secreto de sumario sobre la difusión masiva de material de abuso sexual infantil en TikTok, a petición de la fiscal Elvira Tejada. La medida se tomó tras la denuncia pública de Maldita.es que mostró la magnitud del problema.",
+      "datos": [
+        "El juzgado de Plaza de Castilla abrió diligencias secretas bajo secreto de sumario",
+        "La fiscal de Sala de Criminalidad Informática, Elvira Tejada, solicitó la apertura de causa y la retirada de los contenidos",
+        "Maldita.es reveló el 9 de noviembre que al menos 231 perfiles difundieron 1.183 contenidos de abuso sexual infantil explícito",
+        "Los vídeos acumulaban 48 millones de visualizaciones",
+        "TikTok cuenta con más de 23 millones de usuarios en España",
+        "La plataforma solo borró el 10% de los contenidos denunciados"
+      ],
+      "conclusion": "El caso evidencia la vulnerabilidad de plataformas de gran escala ante contenido ilícito y la necesidad de mecanismos de control más efectivos, lo que implica riesgos legales y de reputación para las empresas que operan en entornos digitales."
+    },
+    {
+      "title": "Kiev cierra el tráfico en puentes y otras vías ante ataques masivos rusos a infraestructuras",
+      "url": "https://www.europapress.es/internacional/noticia-kiev-cierra-trafico-puentes-otras-vias-ataques-masivos-rusos-infraestructuras-20261201105030.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261201105030_1200.jpg",
+      "source": "Europa Press Tecnología",
+      "language": "es",
+      "que_paso": "El presidente Volodimir Zelenski anunció el cierre temporal de puentes y vías principales en Kiev tras una oleada de misiles balísticos y de crucero lanzados por Rusia, que también golpearon infraestructuras en otras regiones del país. La medida busca proteger a la población y evitar daños colaterales mientras se evalúan los efectos de los ataques.",
+      "datos": [
+        "El anuncio se realizó el martes 30 de noviembre de 2026",
+        "Volodimir Zelenski es el presidente de Ucrania",
+        "Los ataques fueron ejecutados con misiles balísticos y de crucero rusos",
+        "Se ordenó el cierre de puentes y vías de tráfico en la capital, Kiev",
+        "Los ataques afectaron también a infraestructuras en otras regiones ucranianas"
+      ],
+      "conclusion": "La interrupción del tráfico en Kiev compromete la movilidad y la cadena de suministro, obligando a replantear rutas y planes de contingencia en operaciones críticas."
+    },
+    {
+      "title": "Why Is Kim Jong-un in China, and What’s in It for Xi?",
+      "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-nkorea-china-pbcz/30int-nkorea-china-pbcz-mediumSquareAt3X-v2.jpg",
+      "source": "New York Times",
+      "language": "en",
+      "que_paso": "North Korean leader Kim Jong‑un traveled to China for talks with President Xi Jinping, underscoring his reliance on Beijing for diplomatic support. The meeting positions Xi as an intermediary between Kim and U.S. President Donald Trump amid heightened tensions over North Korea’s nuclear program.",
+      "datos": [
+        "Kim Jong‑un is the Supreme Leader of North Korea.",
+        "Xi Jinping is the President of the People’s Republic of China.",
+        "The visit took place in China, likely Beijing, as the Chinese capital hosts such high‑level talks.",
+        "Kim’s foreign policy is described as heavily dependent on Chinese backing.",
+        "Xi is portrayed as a potential conduit between Kim and U.S. President Donald Trump.",
+        "The context involves ongoing U.S.–North Korea negotiations over nuclear weapons."
+      ],
+      "conclusion": "China’s role as a diplomatic bridge gives it strategic leverage over North Korea and the U.S., making any shift in this channel a key risk factor for regional stability and related business operations."
+    },
+    {
+      "title": "No, este vídeo de Yolanda Díaz reaccionando a la dimisión de Pedro Sánchez no es real: está manipulado",
+      "url": "https://maldita.es/desinfo/20261201/este-video-muestra-la-reaccion-de-yolanda-diaz-a-la-dimision-de-pedro-sanchez/",
+      "image": "https://maldita.es/system/articles/26064/image",
+      "source": "Maldita.es",
+      "language": "es",
+      "que_paso": "Un video que circula en redes muestra a la ministra de Trabajo Yolanda Díaz aparentemente reaccionando al anuncio de dimisión de Pedro Sánchez el 30 de noviembre de 2026, pero la grabación corresponde a un segmento televisivo del 21 de abril de 2021 en \"Al Rojo Vivo\", donde reaccionaba a una carta con amenazas contra la entonces ministra de Industria Reyes Maroto.",
+      "datos": [
+        "Pedro Sánchez anunció su dimisión como secretario general del PSOE el 30 de noviembre de 2026.",
+        "El video manipulado muestra a Yolanda Díaz cubriéndose la cara mientras Sánchez habla.",
+        "La reacción original de Díaz proviene del programa \"Al Rojo Vivo\" de LaSexta emitido el 21 de abril de 2021.",
+        "En ese segmento, Díaz respondía a una carta con amenazas y una navaja dirigida a la ministra de Industria Reyes Maroto.",
+        "Yolanda Díaz no estuvo presente en la transmisión del 30 de noviembre de 2026.",
+        "La manipulación consiste en cortar y reinsertar la imagen de 2021 en el contexto de 2026."
+      ],
+      "conclusion": "Esto evidencia la facilidad de crear desinformación visual en el ámbito político, por lo que los responsables operativos deben validar la procedencia de los contenidos antes de difundirlos."
+    },
+    {
+      "title": "Tiene pantalla IPS y alcanza hasta 200 Hz. Así es el monitor gaming de Samsung que ahora no cuesta ni 100 euros",
+      "url": "https://www.xataka.com/seleccion/tiene-pantalla-ips-alcanza-200-hz-asi-monitor-gaming-samsung-que-ahora-no-cuesta-100-euros",
+      "image": "https://i.blogs.es/3e8b96/samsung-odyssey-g3/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "Tras el Black Friday y Cyber Monday, PcComponentes lanzó una oferta del monitor gaming Samsung Odyssey G3 a 99 €, dirigido a jugadores que buscan alta frecuencia de actualización sin gastar mucho. La promoción se produce en diciembre y el modelo está pensado tanto para gaming como para uso general.",
+      "datos": [
+        "Precio de 99 € en la tienda PcComponentes.",
+        "Pantalla de 24 pulgadas con panel IPS.",
+        "Frecuencia de refresco de hasta 200 Hz y tiempo de respuesta de 1 ms.",
+        "Resolución Full HD y compatibilidad HDR10.",
+        "Tecnología FreeSync Premium y reducción de luz azul para protección ocular.",
+        "Puertos: DisplayPort, HDMI y entrada para auriculares; sin altavoces integrados."
+      ],
+      "conclusion": "Es una opción económica para juegos fluidos, aunque no cubre necesidades de 4K o de alta productividad."
+    },
+    {
+      "title": "Los escritores tienen un segundo problema con la IA, aparte de que plagien sus libros: las estafas de los clubs de lectura",
+      "url": "https://www.xataka.com/literatura-comics-y-juegos/escritores-tienen-segundo-problema-ia-aparte-que-plagien-sus-libros-estafas-clubs-lectura",
+      "image": "https://i.blogs.es/b1f91b/towfiqu-barbhuiya-em5w9_xj3uu-unsplash/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "El novelista británico Joe Dunthorne recibió correos de supuestos clubes de lectura que le ofrecían promocionar sus libros a cambio de varios cientos de dólares adelantados, pero la dirección postal facilitada correspondía a una zona rural de Filipinas y el estafador exigía pago en efectivo por correo. El caso se enmarca en un aumento de estafas impulsadas por IA que generan mensajes falsos de lectores y autores reconocidos, y ha sido señalado por el Authors Guild en una alerta de febrero.",
+      "datos": [
+        "Joe Dunthorne obtuvo una dirección postal en Filipinas para enviar un sobre con 500 dólares, según Google Maps mostraba una carretera rural con palmeras, una iglesia evangélica, una chatarrería y un edificio blanco.",
+        "El estafador rechazó pagos mediante CashApp y transferencia bancaria, exigiendo exclusivamente efectivo enviado por correo postal.",
+        "El 20 de julio Anthropic pagó 1.500 millones de dólares para resolver una demanda por entrenar su modelo Claude con obras protegidas, aproximadamente 3.000 dólares por obra.",
+        "En julio, Hachette, Cengage, Elsevier y el novelista Scott Turow presentaron una demanda colectiva contra Google por copiar millones de obras para desarrollar Gemini.",
+        "El Authors Guild publicó en febrero una alerta que clasifica los correos estafa en cinco grupos: clubes de lectura, servicios de promoción, suplantaciones, falsos contratos de edición o distribución y amenazas."
+      ],
+      "conclusion": "Estas estafas demuestran cómo la IA permite crear campañas de fraude literario a gran escala, obligando a los autores a verificar rigurosamente cualquier propuesta de promoción o contacto antes de realizar pagos."
+    },
+    {
+      "title": "Las medidas económicas que proyectan PP y Vox: rebajas de impuestos, más poder a la empresa y prórroga a las nucleares",
+      "url": "https://elpais.com/economia/2026-12-01/las-medidas-economicas-que-proyectan-pp-y-vox-rebajas-de-impuestos-mas-poder-a-la-empresa-y-prorroga-a-las-nucleares.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/7TXJKIII6FAYLJJ3VUD4NTZVPM.JPG?auth=3675c524200e8e3f7a7ae8ac395cd79568d1267568f4a0b1cd9aba636a3841eb",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "El Partido Popular y Vox presentaron un programa económico que incluye recortes de impuestos, mayor autonomía para las empresas y la extensión de la vida útil de las centrales nucleares. No detallan su política de pensiones, dejando esa cuestión sin definir.",
+      "datos": [
+        "PP y Vox son los partidos que proponen las medidas.",
+        "Los recortes de impuestos forman parte del programa económico propuesto.",
+        "Se propone otorgar más poder de decisión a las empresas.",
+        "Se plantea prorrogar la operación de las centrales nucleares en España.",
+        "Ambos partidos comparten la desregulación como principio básico.",
+        "No se ha especificado la estrategia para las pensiones."
+      ],
+      "conclusion": "Estas propuestas apuntan a una agenda de liberalización que podría reducir la recaudación fiscal y modificar la política energética, mientras la falta de claridad sobre pensiones genera incertidumbre para la seguridad social."
+    },
+    {
+      "title": "Un juez federal suspende el fusilamiento del autor de la matanza de 2009 en una base militar de Texas",
+      "url": "https://www.eldiario.es/internacional/juez-federal-suspende-fusilamiento-autor-matanza-2009-base-militar-texas_1_13707135.html",
+      "image": "https://static.eldiario.es/clip/555aa9ad-0cda-40e5-8249-31ec1d10a1ca_facebook-aspect-ratio-1200-675_default_0_x319y137.jpg",
+      "source": "elDiario.es",
+      "language": "es",
+      "que_paso": "El juez federal de Kansas, Anthony Mattivi, anuló temporalmente la ejecución por fusilamiento de Nidal Hasan, prevista para el jueves, para permitir que presente un recurso de habeas corpus. La medida responde a la solicitud de la ACLU de Kansas, que argumenta que el Ejército podría ejecutar a Hasan antes de que una corte revise sus alegaciones.",
+      "datos": [
+        "Anthony Mattivi, juez federal del Distrito de Kansas, emitió la orden de suspensión.",
+        "La ejecución de Nidal Hasan estaba programada para el 3 de diciembre de 2026.",
+        "Hasan fue condenado por matar a 13 personas y herir a 31 en el ataque del 5 de noviembre de 2009 en la base de Fort Hood.",
+        "La solicitud de suspensión fue presentada por la ACLU de Kansas ante un tribunal federal civil.",
+        "El fiscal general Todd Blanche informó que el Departamento de Justicia ya interpuso un recurso contra la suspensión."
+      ],
+      "conclusion": "La suspensión subraya la importancia de garantizar el derecho a la revisión judicial incluso en casos de pena capital, lo que puede retrasar la ejecución y generar debate sobre la aplicación de la justicia militar."
+    },
+    {
+      "title": "El barómetro preelectoral del CIS para el 29N es el que más ha sobreestimado desde el año 2000 el porcentaje de voto para el PSOE: 5,5 puntos más del resultado que ha obtenido",
+      "url": "https://maldita.es/control-del-poder/20261201/resultados-elecciones-29n-desviacion-cis-resultados-elecciones-generales-espana/",
+      "image": "https://files.maldita.es/uploads/images/2026/12/6b0e8b758fbe9cis-ha-sobreeestimado-el-psoe-en-la-encuestra-preelectoral-webp.webp",
+      "source": "Maldita.es",
+      "language": "es",
+      "que_paso": "El último barómetro preelectoral del CIS, publicado antes del 29 de noviembre de 2026, sobreestimó la intención de voto del PSOE en 5,53 puntos porcentuales y, al mismo tiempo, subestimó la del PP en 7,83 puntos. Este sesgo es el mayor registrado desde el año 2000 para el PSOE y el más pronunciado para el PP en estas elecciones.",
+      "datos": [
+        "El CIS pronosticó un 34,4 % de voto para el PSOE, mientras que los resultados provisionales del 30‑nov‑2026 mostraron un 28,87 %",
+        "El CIS subestimó al PP en 7,83 puntos, situando su estimación por debajo del 32,53 % real obtenido",
+        "El sobre‑cálculo del PSOE de 5,53 puntos es el mayor desde el año 2000 según el análisis de Maldita.es",
+        "José Félix Tezanos dirige el CIS desde junio de 2018 y también encabezó el sondeo de 2019 que sobreestimó al PSOE en 4,20 puntos",
+        "Kiko Llaneras señaló en Twitter que las encuestas privadas acertaron el equilibrio entre bloques, a diferencia del CIS"
+      ],
+      "conclusion": "El error del CIS pone en duda la fiabilidad de sus sondeos para la planificación estratégica, por lo que los responsables operativos deben contrastar sus decisiones con fuentes de datos más consistentes."
+    },
+    {
+      "title": "Detenido un hombre de 27 años en La Rioja por intentar matar a su expareja mientras se encontraba con su hijo de un año",
+      "url": "https://www.eldiario.es/la-rioja/detenido-hombre-27-anos-rioja-matar-expareja-encontraba-hijo-ano_1_13707186.html",
+      "image": "https://static.eldiario.es/clip/0f87e364-e89f-4465-bb24-4ce6b1d6cf8d_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "source": "elDiario.es",
+      "language": "es",
+      "que_paso": "La Guardia Civil detuvo a un hombre de 27 años que, armado con un cuchillo, intentó asesinar a su expareja mientras ella y su hijo de un año estaban encerrados en el baño de su domicilio en Villamediana de Iregua, La Rioja. La víctima alertó a los agentes, que, junto a bomberos, derribaron la puerta y lograron neutralizar al agresor antes de que pudiera herir a alguien más.",
+      "datos": [
+        "El agresor tenía 27 años",
+        "El incidente ocurrió en Villamediana de Iregua, La Rioja",
+        "La víctima estaba acompañada de su hijo de un año",
+        "El sospechoso llegó desde Madrid al domicilio",
+        "La víctima no estaba inscrita en el Sistema de Seguimiento Integral de Violencia de Género (VioGén)",
+        "El detenido fue puesto a disposición judicial y ingresado en prisión provisional"
+      ],
+      "conclusion": "El caso muestra la vulnerabilidad de víctimas fuera del sistema de seguimiento y la efectividad de la intervención conjunta de la Guardia Civil y los bomberos para prevenir una posible muerte."
+    },
+    {
+      "title": "Los romanos dejaron en Portugal esculturas a medio hacer y ahora los arqueólogos pueden estudiar cómo trabajaban el mármol",
+      "url": "https://www.eldiario.es/spin/romanos-dejaron-portugal-esculturas-medio-ahora-arqueologos-estudiar-trabajaban-marmol-pm_1_13705993.html",
+      "image": "https://static.eldiario.es/clip/815a7dea-b568-4562-9737-ec449e9af504_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "source": "elDiario.es",
+      "language": "es",
+      "que_paso": "Un equipo de la Universidad de Évora analizó los yacimientos de mármol romano del Triángulo del Mármol en Portugal y documentó restos inacabados que permiten reconstruir las etapas de extracción y tallado. El estudio combina registros históricos, trabajo de campo y modelado 3D para ofrecer la primera evaluación conjunta de esta industria regional.",
+      "datos": [
+        "El Triángulo del Mármol abarca los municipios de Estremoz, Borba y Vila Viçosa y se extiende unos 42 kilómetros por el Alentejo.",
+        "Los investigadores identificaron trece yacimientos arqueológicos vinculados a la extracción y transformación romana del mármol.",
+        "Una estatua de aproximadamente dos metros de longitud y 80 centímetros de anchura hallada en la cantera de Vigária fue abandonada por una fractura natural cerca de su base.",
+        "Tres columnas inacabadas del distrito de Lagoa miden entre tres y cinco metros de longitud y presentan marcas de cinceles y cuñas.",
+        "En la cantera Marmoz se observaron superficies escalonadas y hileras de agujeros para introducir cuñas, y a 180 metros al oeste se halló otra zona de explotación con perforaciones y surcos de corte.",
+        "El estudio fue publicado en el Boletín Geológico y Minero."
+      ],
+      "conclusion": "El hallazgo de piezas inacabadas muestra los retos técnicos y logísticos que enfrentaban los canteros romanos, ofreciendo datos concretos para entender mejor sus métodos y para orientar la conservación del patrimonio mármol en la región."
+    },
+    {
+      "title": "Sanidad aprueba financiar en toda España el primer fármaco para la Piel de Mariposa",
+      "url": "https://www.xataka.com/medicina-y-salud/sanidad-aprueba-financiar-toda-espana-primer-farmaco-para-piel-mariposa",
+      "image": "https://i.blogs.es/c01fe9/piel-mariposa/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "El Sistema Nacional de Salud financiará en toda España el fármaco Vyjuvek para tratar la epidermólisis bullosa distrófica, tras la aprobación de la Comisión Interministerial de Precios de los Medicamentos. La medida sigue a la inclusión puntual del medicamento en algunas comunidades autónomas y a la autorización europea de su comercialización.",
+      "datos": [
+        "Vyjuvek es el fármaco que trata las heridas graves de la epidermólisis bullosa distrófica.",
+        "La Comisión Interministerial de Precios de los Medicamentos aprobó su financiación en todo el territorio nacional.",
+        "Hasta la decisión, Andalucía, Aragón y Canarias habían incluido el fármaco para más de 30 pacientes.",
+        "La autorización de comercialización por la Comisión Europea se concedió 19 meses antes de la financiación nacional.",
+        "La asociación DEBRA Piel de Mariposa declaró que la medida es un “importante avance” y un “paso fundamental” para los pacientes.",
+        "Leo, un niño sevillano con la enfermedad, ha sido uno de los casos más mediáticos en redes sociales."
+      ],
+      "conclusion": "La cobertura nacional elimina la disparidad regional y permite que todos los pacientes accedan al tratamiento, lo que puede mejorar significativamente su calidad de vida y reducir costes de cuidados prolongados."
+    },
+    {
+      "title": "Los árboles de Navidad artificiales que triunfan en Amazon por su aspecto natural y fácil montaje",
+      "url": "https://elpais.com/escaparate/estilo-de-vida/mejores-arboles-de-navidad.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/QM65VRZ3PFCFZLBSRV7HP5FBFI.png?auth=25e0486e25aad2277c8a6d7fe26265fecb7bed8f001b78f69d480c7b0f3dde32&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "El portal El PAÍS Escaparate ha analizado los siete modelos de árboles de Navidad artificial más vendidos en Amazon, resaltando su aspecto natural y el montaje sin herramientas, justo antes de la temporada festiva. La reseña describe distintas opciones de altura y materiales, orientadas a consumidores que buscan decoración duradera y fácil de almacenar. El artículo también menciona criterios de sostenibilidad y seguridad para hogares con niños.",
+      "datos": [
+        "Los modelos analizados varían desde 120 cm hasta 210 cm de altura\",\"Un árbol de 180 cm incluye soporte de madera, materiales ignífugos y bolsa de almacenamiento, y su montaje dura unos 20 minutos\",\"El modelo Salcar de 2,10 m de altura y 116 cm de diámetro posee 868 ramas de PVC y un soporte metálico de 50 cm\",\"Más del 50 % del material del árbol Salcar está reciclado y cuenta con certificación estándar\",\"El árbol Yorbay de 180 cm incorpora 350 luces LED con 17 modos, temporizador y memoria\",\"Se recomienda dejar entre 25 cm y 30 cm de espacio libre entre la copa del árbol y el techo para colocar la estrella superior"
+      ],
+      "conclusion": "Este repunte de árboles artificiales combina demanda de decoración práctica con criterios de sostenibilidad, lo que sugiere oportunidades para optimizar la cadena de suministro y aplicar IA en la personalización de ofertas durante la temporada navideña."
+    },
+    {
+      "title": "Thomas Markle, padre de Meghan Markle, solicita la revisión de su detención tras ser acusado formalmente de posesión de pornografía infantil",
+      "url": "https://elpais.com/gente/2026-12-01/thomas-markle-padre-de-meghan-markle-solicita-la-revision-de-su-detencion-tras-ser-acusado-formalmente-de-posesion-de-pornografia-infantil.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/PFWH5B23TRJUHCPIJ7FEJ3FGHU.jpg?auth=68846aaae77d62596147a2c584af2d72c6fc0342f46050ac47183d9a1208bf34&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Thomas Markle, de 82 años y padre de Meghan Markle, ha visto a su defensa solicitar a un juez federal de Florida una audiencia para revisar su detención y valorar la posibilidad de libertad bajo fianza, mientras se prepara su traslado a Los Ángeles para enfrentar los cargos de posesión de pornografía infantil. La solicitud se produce tras varios arrestos y una determinación judicial de que el acusado posee capacidad mental para el proceso.",
+      "datos": [
+        "Thomas Markle fue arrestado el 6 de noviembre en Lakeland, Florida, y detenido de nuevo el 10 de noviembre tras cortarse la pulsera electrónica de vigilancia.",
+        "El 24 de noviembre fue acusado formalmente de posesión de pornografía infantil por un gran jurado en California.",
+        "En dos almacenes de Los Ángeles, alquilados desde 2008, el FBI incautó 78 objetos (diapositivas, negativos y libros) con material de abuso sexual infantil.",
+        "La pena máxima prevista es de 20 años de prisión federal por cada cargo, hasta 40 años en total.",
+        "El tribunal de Florida determinó el 19 de noviembre que Markle tiene capacidad mental para afrontar el proceso.",
+        "Markle tiene una pierna amputada y depende de una silla de ruedas."
+      ],
+      "conclusion": "El caso muestra cómo una figura pública puede enfrentar cargos graves con potenciales décadas de prisión, lo que subraya la seriedad de la legislación contra la pornografía infantil y la importancia de los procedimientos de detención y traslado interestatal."
+    },
+    {
+      "title": "He analizado los mejores móviles de gama media del momento y te cuento cuál es mi favorito",
+      "url": "https://elpais.com/escaparate/comparativas/mejores-moviles-de-gama-media.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/UWDSQA4FOJCNHPRFSWT7JWDGEA.jpg?auth=4a06dbe4a6db5af9ee394a8cf559c408394868147a902dd31e0da89e2bd97486&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "El autor probó seis smartphones de gama media durante al menos una semana cada uno, sometiéndolos a uso cotidiano, juegos como Genshin Impact y distintas condiciones fotográficas, y destaca un modelo con una matriz de iluminación trasera y funciones de IA para organizar la información personal.",
+      "datos": [
+        "Se evaluaron seis modelos de gama media durante un mínimo de una semana por dispositivo",
+        "El teléfono favorito incluye una \"Glyph Matrix\" de 137 microLEDs en la parte trasera",
+        "La activación de la \"Glyph Matrix\" se realiza mediante la opción \"Glyph Interface\" en el menú Ajustes",
+        "Se probó el rendimiento gráfico jugando Genshin Impact",
+        "Se realizaron pruebas fotográficas en interiores, exteriores, baja luz y retratos",
+        "El autor acumula dos décadas de experiencia en periodismo tecnológico"
+      ],
+      "conclusion": "Los smartphones de gama media ya incorporan características premium como notificaciones LED personalizables y IA de gestión de datos, ofreciendo a los profesionales una alternativa rentable sin sacrificar funcionalidad."
+    },
+    {
+      "title": "El PNV negocia con Coalición Canaria, su socio europeo, para salvar el grupo propio en el Congreso",
+      "url": "https://www.eldiario.es/euskadi/pnv-negocia-coalicion-canaria-socio-europeo-salvar-grupo-propio-congreso_1_13707006.html",
+      "image": "https://static.eldiario.es/clip/0c4b490b-3898-4c38-b3ce-4c082bf060d7_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "source": "elDiario.es",
+      "language": "es",
+      "que_paso": "El Partido Nacionalista Vasco (PNV) está negociando con Coalición Canaria (CC) para crear un grupo propio en el Congreso tras obtener solo tres y dos escaños respectivamente en las generales de 2026. Ambas formaciones buscan cumplir la nueva regla que permite el grupo con cinco diputados y un 10 % del voto total, y ya han iniciado contactos oficiales.",
+      "datos": [
+        "El PNV obtuvo tres escaños y Coalición Canaria dos en las elecciones generales de 2026.",
+        "La normativa del Congreso ahora exige al menos cinco diputados y un 10 % del voto total en las circunscripciones donde se presentaron, en lugar del 15 % anterior.",
+        "La media de voto del PNV es del 18 % a nivel nacional, aunque en Álava cae por debajo del 15 %.",
+        "Geroa Bai alcanzó solo el 1,5 % de los votos en Navarra.",
+        "Joseba Díez Antxustegi, número tres del PNV y portavoz en el Parlamento Vasco, confirmó el inicio de las negociaciones con CC.",
+        "En las elecciones europeas de 2019 y 2024, PNV y CC formaron la coalición CEUS."
+      ],
+      "conclusion": "Con un grupo propio, el PNV y CC dispondrán de más tiempo de intervención, recursos y capacidad de presentar iniciativas, lo que reforzará su influencia en la Mesa del Congreso y en la negociación de la investidura del Gobierno."
+    },
+    {
+      "title": "Borrell rechaza un nuevo \"hiperliderazgo\" en el PSOE y ve \"difícil\" acordar con el PP para evitar gobierno con Vox",
+      "url": "https://www.europapress.es/nacional/noticia-borrell-rechaza-nuevo-hiperliderazgo-psoe-ve-dificil-acordar-pp-evitar-gobierno-vox-20261201091936.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261201091936_1200.jpg",
+      "source": "Europa Press Ciencia",
+      "language": "es",
+      "que_paso": "Josep Borrell, exministro socialista, advirtió que no se repita un nuevo \"hiperliderazgo\" dentro del PSOE tras la dimisión de Pedro Sánchez como secretario general, y señaló que resulta \"difícil\" alcanzar un pacto con el Partido Popular para impedir que Vox participe en el gobierno. La declaración se produce en un momento de alta tensión interna del PSOE y de incertidumbre sobre la configuración de la futura coalición gubernamental.",
+      "datos": [
+        "Josep Borrell, exministro del Gobierno socialista, emitió la declaración.",
+        "Pedro Sánchez ha presentado su dimisión como secretario general del PSOE.",
+        "Borrell calificó de \"hiperliderazgo\" la posible sucesión interna del PSOE.",
+        "Consideró \"difícil\" lograr un acuerdo entre PSOE y PP para impedir que Vox participe en el gobierno.",
+        "El Partido Popular (PP) y Vox son los principales partidos de la derecha en el actual Congreso."
+      ],
+      "conclusion": "La falta de consenso interno en el PSOE y la dificultad de pactar con el PP aumentan la probabilidad de que Vox tenga mayor peso en la formación del próximo gobierno."
+    },
+    {
+      "title": "Christmas Comes Early for ‘Jimmy Kimmel Live’",
+      "url": "https://www.nytimes.com/2026/12/01/arts/television/late-night-jimmy-kimmel-fcc-trump.html",
       "image": "",
-      "source": "NYT Science",
-      "language": "en",
-      "que_paso": "Recent advances in artificial intelligence have dramatically altered the practice of mathematics, leading observers to wonder if a similar disruption could occur in physics. Physicists acknowledge the AI’s growing skill set but stress that the necessity of real‑world experimental validation will keep the technology from operating entirely autonomously.",
-      "datos": [
-        "AI has already \"upended\" mathematics, according to the article",
-        "Physicists are commenting on AI’s increasing skill and usefulness",
-        "The article states that the need to test theories in the world will limit AI’s independent capabilities",
-        "The discussion centers on whether AI’s impact on math will extend to physics"
-      ],
-      "conclusion": "The takeaway is that AI may become a powerful aid in physics research, yet practical deployment will still require empirical testing, so managers should focus on integrating AI tools that complement, not replace, experimental validation."
-    },
-    {
-      "title": "Los resultados del 29-N, en siete momentos: Del “hemos derribado el muro” de Feijóo tras ganar las elecciones al “no vamos a dejarles pasar ni una” de Sánchez",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/los-resultados-del-29-n-en-siete-momentos-del-hemos-derribado-el-muro-de-feijoo-tras-ganar-las-elecciones-al-no-vamos-a-dejarles-pasar-ni-una-de-sanchez.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/32FPXISKXVFRTCSETEWSL4HUF4.jpg?auth=40547cf0d3d528e3c51f2d246c34af52b4778c78dd019ceeb9558ce2c747532c",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Tras la jornada electoral del 29 de noviembre, los dirigentes de PP y Vox celebraron sus victorias en sus sedes, mientras que el PSOE y otras formaciones de izquierda aceptaron los resultados y anunciaron la intención de unirse para impedir la formación de un gobierno de derecha con apoyo ultraderechista.",
-      "datos": [
-        "Las elecciones se celebraron el 29 de noviembre de 2026.",
-        "Los partidos del Partido Popular (PP) y Vox organizaron actos de celebración en sus sedes tras anunciar su victoria.",
-        "El Partido Socialista Obrero Español (PSOE) y otras formaciones de izquierda declararon su intención de unir fuerzas.",
-        "Feijóo dijo \"hemos derribado el muro\" tras la victoria del PP‑Vox.",
-        "Sánchez afirmó \"no vamos a dejarles pasar ni una\" en respuesta a la posible coalición de derecha‑ultraderecha."
-      ],
-      "conclusion": "Para un gestor de operaciones, la posible coalición de derecha con ultraderecha genera incertidumbre normativa y obliga a revisar planes estratégicos y de cumplimiento."
-    },
-    {
-      "title": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
-      "url": "https://www.wired.com/story/cyber-monday-apple-deals-11-29-2026/",
-      "image": "https://media.wired.com/photos/6ac507aafaca1c452d82d6a4/191:100/w_1280,c_limit/Amazon%20Prime%20Day%20Top%20Art%20102026%20Standalone%20Apple%20AirPods%20Max%202%20ILLUSTRATION%20Isadora-Ayesa%20Lima%20SOURCE%20Amazon.jpg",
-      "source": "Wired",
-      "language": "en",
-      "que_paso": "WIRED’s Reviews team compiled and verified a set of Apple Cyber Monday 2026 discounts, adding new deals on the iPad Mini, Mac Mini and Studio Display on November 29. The roundup lists price cuts for MacBooks, iPads, AirPods and other Apple hardware, aiming to guide shoppers during the holiday sales period.",
-      "datos": [
-        "The base MacBook’s regular price of $1,299 was reduced by $250 for Cyber Monday, bringing it to $1,049.",
-        "The MacBook Neo’s price fell to $599, marking its largest discount to date.",
-        "AirPods Pro 3 were listed as on sale for the first time this Cyber Monday, though the exact price was not disclosed.",
-        "The iPad Mini features an OLED screen, an A20 Pro chip, 12 GB of RAM, and a rear‑facing camera relocated to the side bezel.",
-        "The article was updated on November 29, 2026 at 8:00 pm PT to include deals on the iPad Mini, Mac Mini and Studio Display."
-      ],
-      "conclusion": "These discounts provide a rare chance to acquire Apple hardware at significantly lower costs, which can improve productivity for business operations or personal tech setups without sacrificing performance."
-    },
-    {
-      "title": "España vira a la derecha y el PP podrá gobernar gracias a la subida de Vox",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/espana-entrega-el-poder-al-pp-y-vox-con-una-participacion-historica.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/CTNFAXY2FVBUZFA3BQUQNWDEMY.JPG?auth=0fefb086d8f0ccabc8d03b2686b58188f129c26851bd22129a8f7912c27583b4",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "En las elecciones generales de 2026 el Partido Popular quedó como la fuerza más numerosa, pero necesitó el apoyo de Vox para alcanzar la mayoría absoluta. Vox ganó 19 escaños, lo que le permitió sumar su bloque al del PP y superar los 176 escaños necesarios para gobernar. El PSOE sigue como principal oposición mientras el Frente Amplio pierde representación.",
-      "datos": [
-        "La derecha y la ultraderecha suman 186 escaños en el Congreso",
-        "Vox aumentó su número de escaños en 19 respecto a la legislatura anterior",
-        "El Partido Popular podrá formar gobierno gracias al apoyo de Vox",
-        "El PSOE mantiene su posición como principal fuerza opositora",
-        "El Frente Amplio se hunde en su número de escaños"
-      ],
-      "conclusion": "El PP gobernará con el respaldo de Vox, lo que implica una agenda más conservadora y la necesidad de negociar con la ultraderecha; el PSOE queda relegado a la oposición y el Frente Amplio pierde peso político."
-    },
-    {
-      "title": "Científicos desarrollan lentes increíblemente delgadas que podrían transformar el futuro de la óptica",
-      "url": "https://robotitus.com/cientificos-desarrollan-lentes-increiblemente-delgadas-que-podrian-transformar-el-futuro-de-la-optica/",
-      "image": "https://robotitus.com/wp-content/uploads/2026/11/Bilayer-Metasurface-Illustration-scaled-1.webp",
-      "source": "Robotitus",
-      "language": "es",
-      "que_paso": "Un equipo del grupo de Capasso en Harvard diseñó una lente plana de doble capa de pilares de dióxido de titanio que, al combinarse, disminuye la reflexión y aumenta la eficiencia de enfoque respecto a una lente de una sola capa, según pruebas realizadas con luz infrarroja.",
-      "datos": [
-        "El trabajo fue publicado en la revista Nature Nanotechnology.",
-        "En simulaciones la lente de una sola capa reflejaba el 5,1 % de la luz, mientras que la de doble capa la redujo al 1,2 %.",
-        "La lente de una capa concentró el 86 % de la luz en el foco; la de dos capas superó el 90 % de eficiencia de enfoque.",
-        "Las lentes fueron fabricadas con dos capas de pilares de dióxido de titanio diseñados punto a punto.",
-        "Las pruebas comparativas se realizaron con luz infrarroja bajo la misma apertura y distancia focal."
-      ],
-      "conclusion": "Esta mejora demuestra que la arquitectura de metasuperficies multicapa puede elevar la captura de luz sin ampliar la apertura, lo que abre posibilidades para cámaras móviles, realidad aumentada y microscopía biológica."
-    },
-    {
-      "title": "Alberto Núñez Feijóo conquista Moncloa haciendo valer su perfil de gestor tras 13 años de presidente de Galicia",
-      "url": "https://www.europapress.es/nacional/noticia-alberto-nunez-feijoo-conquista-moncloa-haciendo-valer-perfil-gestor-13-anos-presidente-galicia-20261130013526.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261130013526_1200.jpg",
-      "source": "Europa Press Ciencia",
-      "language": "es",
-      "que_paso": "Alberto Núñez Feijóo, líder del PP, obtuvo la victoria en las elecciones generales celebradas este domingo, lo que le permite iniciar la transición para asumir la Presidencia del Gobierno en Moncloa, apoyándose en su experiencia como gestor. Su candidatura se sustenta en casi 13 años al frente de la Xunta de Galicia y en cargos previos en Insalud y Correos.",
-      "datos": [
-        "Alberto Núñez Feijóo es presidente del Partido Popular (PP).",
-        "Ganó las elecciones generales el domingo.",
-        "Ha ejercido casi 13 años como presidente de la Xunta de Galicia.",
-        "Fue presidente de la empresa pública Insalud.",
-        "Fue presidente de Correos."
-      ],
-      "conclusion": "Su ascenso refuerza la tendencia de valorar la experiencia ejecutiva, indicando que la gestión pública será un eje central de su agenda en Moncloa."
-    },
-    {
-      "title": "Descubren que el Sol contiene un 55 % más de plata de lo que se pensaba",
-      "url": "https://robotitus.com/descubren-que-el-sol-contiene-un-55-mas-de-plata-de-lo-que-se-pensaba/",
-      "image": "https://robotitus.com/wp-content/uploads/2026/11/Captura-de-pantalla-2026-11-29-a-las-7.17.25-p.m.png",
-      "source": "Robotitus",
-      "language": "es",
-      "que_paso": "Un equipo de la Universidad de Uppsala revisó espectros solares y, con un modelo tridimensional más detallado, calculó que la cantidad de plata en el Sol es sustancialmente mayor a la estimada antes. La revisión se basó en líneas de absorción ultravioleta y en comparaciones con la composición de meteoritos primitivos.",
-      "datos": [
-        "El equipo de la Universidad de Uppsala (Suecia) publicó los resultados en la revista Astronomy & Astrophysics.",
-        "La nueva estimación muestra un 55 % más de plata que la cifra anterior.",
-        "La abundancia corresponde a unos catorce átomos de plata por cada billón de átomos de hidrógeno.",
-        "Los elementos pesados, incluido el carbono, el hierro y la plata, suman aproximadamente el 1,5 % de la masa solar.",
-        "La detección se realizó mediante dos líneas de absorción de plata en el ultravioleta, observadas con espectroscopía de alta resolución.",
-        "Los investigadores añadieron cálculos de interacciones atómicas y un modelo tridimensional del gas en las capas externas del Sol."
-      ],
-      "conclusion": "Este ajuste refina la referencia solar para la composición química de otras estrellas, mejorando los estudios de evolución galáctica. Para el lector, implica que los modelos de abundancia elemental deben revisarse con datos más precisos."
-    },
-    {
-      "title": "VIDEO: Así te contamos las elecciones en España en BBC Mundo",
-      "url": "https://www.bbc.com/mundo/watch/c60rkpwjxqxqo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/news/1200/branded_mundo/c6fa/live/74ae3d20-ec54-11f1-99b6-a35a62fa4264.png",
-      "source": "BBC Mundo",
-      "language": "es",
-      "que_paso": "BBC Mundo transmitió un programa en vivo para desglosar los resultados de las elecciones generales en España, con la participación de sus periodistas Ana María Roura, Alicia Hernández y Gonzalo Cañada, junto a otros expertos, y analizaron las posibles repercusiones para la próxima legislatura.",
-      "datos": [
-        "Ana María Roura, Alicia Hernández y Gonzalo Cañada fueron los presentadores del especial en vivo de BBC Mundo.",
-        "El programa se emitió en directo el 30 de noviembre de 2026 en la plataforma de BBC Mundo.",
-        "El contenido se centró en los resultados de las elecciones generales españolas y sus consecuencias políticas.",
-        "Se contó con la intervención de colegas y analistas externos para ampliar la discusión."
-      ],
-      "conclusion": "El análisis brinda una visión inmediata de la configuración política que influirá en la normativa y el entorno empresarial, información clave para la planificación operativa y estratégica."
-    },
-    {
-      "title": "El análisis del director de EL PAÍS: “Lo que le viene a Feijóo es bastante difícil, gobernar con Vox”",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/el-analisis-del-director-de-el-pais-lo-que-le-viene-a-feijoo-es-bastante-dificil-gobernar-con-vox.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/2X6R2GIUWZBQHC5Q6UBNAUM7IU.jpg?auth=bdd4b31d9fdf8cb6364cf87c04815af413b6ef7c8b134ad47d30de2b2f8c2fcc",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "El director de EL PAÍS, Jan Martínez Ahrens, advierte que la próxima coalición de gobierno de la derecha será complicada porque el crecimiento de Vox depende de la pérdida de apoyo al PP, lo que dificultará la gobernabilidad de Feijóo.",
-      "datos": [
-        "Jan Martínez Ahrens, director de EL PAÍS, emitió el análisis el 30 de noviembre de 2026",
-        "El partido Vox está liderado por Santiago Abascal",
-        "El Partido Popular está liderado por Alberto Núñez Feijóo",
-        "Cita del análisis: “solo puede crecer a costa del PP”",
-        "Se prevé una coalición de gobierno de la derecha tras las elecciones recientes",
-        "La dificultad señalada se refiere a la capacidad de Vox para influir en la agenda del PP"
-      ],
-      "conclusion": "Esto indica que Feijóo deberá negociar con un Vox que solo avanza debilitando al PP, lo que complica la estabilidad y la agenda del futuro gobierno de derecha."
-    },
-    {
-      "title": "¿Acertaron las encuestas? El promedio casi clavó el resultado",
-      "url": "https://elpais.com/espana/2026-12-01/acertaron-las-encuestas-el-promedio-casi-clavo-el-resultado.html",
-      "image": "",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Los últimos sondeos previos a las elecciones generales de 2026 predijeron una mayoría para el Partido Popular y Vox; la mayoría de esas encuestas coincidió con el resultado real, mientras que el CIS sobreestimó notablemente el apoyo a la izquierda.",
-      "datos": [
-        "EL PAÍS pronosticó que PP y Vox obtendrían la mayoría en el Congreso",
-        "El CIS publicó una encuesta que mostraba una ventaja sustancial para la izquierda",
-        "Los resultados oficiales confirmaron la mayoría de PP y Vox",
-        "La izquierda obtuvo menos votos de los previstos por el CIS",
-        "Las demás encuestas públicas coincidieron con la distribución final de escaños",
-        "El CIS ha sido criticado previamente por sobreestimar a la izquierda"
-      ],
-      "conclusion": "El caso indica que, salvo el CIS, los sondeos pueden ser una herramienta fiable para anticipar resultados electorales, pero es esencial revisar su metodología antes de basar decisiones operativas en ellos."
-    },
-    {
-      "title": "If You Want Better Men, Start With Your Sons",
-      "url": "https://www.nytimes.com/2026/11/29/opinion/mother-duty-sons-men.html",
-      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29reeves-bqpg/29reeves-bqpg-mediumSquareAt3X.jpg",
       "source": "New York Times",
       "language": "en",
-      "que_paso": "The author, a parent, is confronting their own sons about the dangers of toxic masculinity, arguing that teaching them respect is essential to improving conditions for women.",
+      "que_paso": "A federal judge issued an order preventing the Federal Communications Commission from pursuing actions against Disney’s local broadcast licenses, prompting Jimmy Kimmel to remark that the judge “agreed with us bigly.”",
       "datos": [
-        "The writer mentions having multiple sons",
-        "The writer admits the sons dislike being lectured about bad men",
-        "The writer describes the conversation as a duty to build a better world for women",
-        "The piece is titled “If You Want Better Men, Start With Your Sons”",
-        "The article was published on November 30, 2026"
+        "The order was issued by a U.S. federal judge (name not disclosed).",
+        "The Federal Communications Commission had sought to target Disney’s local broadcast licenses.",
+        "Disney’s local broadcast licenses were the specific subject of the FCC’s regulatory effort.",
+        "Jimmy Kimmel publicly commented on the ruling, saying “The judge agreed with us bigly.”",
+        "The ruling blocks the FCC’s intended action against Disney’s licenses."
       ],
-      "conclusion": "The note underscores that early parental guidance can shape future male behavior, suggesting that proactive discussions with sons are a practical step toward gender equity."
+      "conclusion": "The decision curtails the FCC’s enforcement reach over Disney’s broadcast assets, illustrating judicial resistance to regulatory overreach and offering a reference point for future challenges."
     },
     {
-      "title": "Cuándo es el puente de diciembre en 2026 y qué días es festivo",
-      "url": "https://www.eldiario.es/viajes/puente-constitucion-2026-dias-festivo_1_13704189.html",
-      "image": "https://static.eldiario.es/clip/11345007-5275-4a82-9b78-11bf69a37297_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
+      "title": "Kushner asegura que EEUU y Ucrania \"se acercan a una visión compartida\" en seguridad tras la guerra con Rusia",
+      "url": "https://www.europapress.es/internacional/noticia-kushner-asegura-eeuu-ucrania-acercan-vision-compartida-seguridad-guerra-rusia-20261201090624.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261201090624_120.jpg",
+      "source": "Europa Press Tecnología",
       "language": "es",
-      "que_paso": "En 2026 el Día de la Constitución cae en domingo, por lo que cada comunidad autónoma decide si traslada el descanso al lunes 7 de diciembre, creando o no un puente de cuatro días consecutivos. Esta decisión determina si los trabajadores tendrán solo el fin de semana y el martes festivo o también el lunes libre, según la normativa laboral vigente.",
+      "que_paso": "Jared Kushner, enviado especial de EE. UU., se reunió con el presidente ucraniano Volodímir Zelenski para discutir garantías de seguridad en un posible acuerdo de paz. La charla se produce mientras ambos buscan alinear sus estrategias de defensa tras la invasión rusa iniciada en febrero de 2022.",
       "datos": [
-        "El 6 de diciembre de 2026 (Día de la Constitución) cae en domingo.",
-        "El 8 de diciembre de 2026 (Día de la Inmaculada Concepción) es martes y es festivo en toda España.",
-        "Nueve comunidades autónomas y la ciudad autónoma de Melilla trasladan el festivo del 6 de diciembre al lunes 7 de diciembre, según el calendario oficial del Ministerio de Trabajo y Economía Social publicado en el BOE.",
-        "En esas diez regiones los trabajadores pueden disfrutar de cuatro días consecutivos de descanso (5, 6, 7 y 8 de diciembre) si no trabajan fines de semana.",
-        "En el resto de comunidades el lunes 7 de diciembre sigue siendo laborable, limitando el descanso al fin de semana y al martes 8.",
-        "La normativa permite a las comunidades sustituir festivos nacionales por celebraciones locales y trasladar al lunes los festivos que coinciden con domingo."
+        "Jared Kushner es el enviado especial de EE. UU. y yerno del presidente Donald Trump",
+        "Volodímir Zelenski es el presidente de Ucrania",
+        "Kushner afirmó que EE. UU. y Ucrania \"se acercan a una visión compartida\" del contexto de seguridad para la posguerra",
+        "La reunión abordó posibles garantías de seguridad dentro de un acuerdo de paz para terminar la invasión rusa",
+        "La invasión de Rusia en Ucrania comenzó en febrero de 2022"
       ],
-      "conclusion": "Conocer qué comunidades trasladan el festivo permite planificar adecuadamente la producción, la logística y los recursos humanos, evitando sorpresas en la disponibilidad del personal durante el puente de diciembre."
+      "conclusion": "El acercamiento indica que EE. UU. podría comprometerse con garantías de defensa más concretas, lo que influirá en la planificación operativa y la estabilidad estratégica de la región."
     },
     {
-      "title": "Perfil | Pedro Sánchez, ¿el último baile del jugador eterno?",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-penultimo-baile-del-jugador-eterno.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/FXDCIXG2LZFR7BBJ2E6HCSTWXY.JPG?auth=2cc32c74bc8d84b1571b3188cfd3e90d3ecf616c8e704e6ce7629856103fee25",
-      "source": "El País",
+      "title": "Samsung lleva la experiencia de sus móviles plegables a los robots: busca manos capaces de manipular objetos con precisión",
+      "url": "https://www.xataka.com/robotica-e-ia/samsung-tiene-listo-su-primer-robot-humanoide-no-viene-a-bailar-viene-a-trabajar-sus-fabricas",
+      "image": "https://i.blogs.es/0ee06c/katja-ano-_7cegxtatyq-unsplash/840_560.jpeg",
+      "source": "Xataka",
       "language": "es",
-      "que_paso": "Pedro Sánchez ha estado activo en la política durante doce años, iniciando su carrera al presentarse a unas primarias sin recibir apoyo financiero, y ahora se plantea si su actual proyecto será su última jugada.",
+      "que_paso": "Samsung presentó su primer prototipo de robot humanoide en el centro de investigación robótica del sur de Seúl, con la asistencia de su codirector ejecutivo TM Roh y del jefe del laboratorio de robótica Kris Hauser. La demostración se centró en la coordinación corporal y la capacidad de las manos para manipular objetos con alta precisión, y la compañía está considerando exhibirlo en el CES 2027 de Las Vegas.",
       "datos": [
-        "Sánchez lleva 12 años en la política",
-        "Se presentó a unas primarias en las que nadie le aportó dinero",
-        "El artículo lo califica de \"jugador eterno\"",
-        "El título del perfil es \"Perfil | Pedro Sánchez, ¿el último baile del jugador eterno?\"",
-        "El texto sugiere que esta podría ser su última aventura política"
-      ],
-      "conclusion": "Si Sánchez decide retirarse, el panorama político español podría experimentar un cambio de liderazgo que afectará la continuidad de sus políticas actuales."
-    },
-    {
-      "title": "El PSOE vuelve a ser segunda fuerza, pierde cinco escaños y se queda lejos de la remontada",
-      "url": "https://www.europapress.es/nacional/noticia-psoe-vuelve-ser-segunda-fuerza-pierde-cinco-escanos-queda-lejos-remontada-20261130002316.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261130002316_120.jpg",
-      "source": "Europa Press Ciencia",
-      "language": "es",
-      "que_paso": "En las recientes elecciones, el PSOE quedó como segunda fuerza nacional y perdió cinco escaños. Sólo mantuvo la victoria en Cataluña, Euskadi y Canarias. Además, el PP superó sus votos en Sevilla por primera vez.",
-      "datos": [
-        "El PSOE perdió cinco escaños en la votación.",
-        "Mantiene la victoria en Cataluña, Euskadi y Canarias.",
-        "El PP superó al PSOE en votos en Sevilla por primera vez.",
-        "El PSOE pasó a ser la segunda fuerza a nivel nacional."
-      ],
-      "conclusion": "El descenso del PSOE y el avance del PP indican un reordenamiento del panorama político español, obligando al PSOE a replantear su estrategia para recuperar terreno."
-    },
-    {
-      "title": "Colau critica la estrategia de Sánchez y pide a toda izquierda unirse para armar una alternativa ilusionante",
-      "url": "https://www.europapress.es/nacional/noticia-colau-critica-estrategia-sanchez-llama-toda-izquierda-unirse-armar-alternativa-ilusionante-20261129235935.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261129235935_1200.jpg",
-      "source": "Europa Press Ciencia",
-      "language": "es",
-      "que_paso": "Ada Colau, candidata del Frente Amplio, reconoció un resultado desfavorable en las elecciones del 29 de noviembre de 2026 y denunció que la estrategia del voto útil del PSOE no funcionó. Además, instó a todas las formaciones de izquierda a cooperar y a crear una alternativa conjunta para frenar la hegemonía de la derecha.",
-      "datos": [
-        "Ada Colau es la candidata del Frente Amplio en las elecciones del 29 de noviembre de 2026",
-        "Calificó el resultado electoral como \"mal resultado\"",
-        "Criticó la estrategia del \"voto útil\" promovida por el PSOE",
-        "Exhortó a las izquierdas a unirse y cooperar para una \"alternativa ilusionante\"",
-        "Objetivo declarado: revertir la hegemonía de la derecha lo antes posible"
-      ],
-      "conclusion": "Este llamado sugiere que la izquierda española podría buscar una mayor coordinación para contrarrestar al bloque de derecha, lo que implica que los gestores operativos deberán anticipar posibles alianzas y ajustes estratégicos."
-    },
-    {
-      "title": "Sánchez admite la derrota y avanza una oposición dura: \"No vamos a dejarles pasar ni una\"",
-      "url": "https://www.europapress.es/nacional/noticia-sanchez-admite-derrota-avanza-oposicion-dura-no-vamos-dejarles-pasar-20261129235421.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261129235421_1200.jpg",
-      "source": "Europa Press Ciencia",
-      "language": "es",
-      "que_paso": "Pedro Sánchez reconoció la derrota de su partido en las elecciones generales del 23 de noviembre y anunció que la oposición será dura, prometiendo que no permitirán que el bloque progresista avance sin resistencia.",
-      "datos": [
-        "Pedro Sánchez, presidente del Gobierno y líder del PSOE, hizo la declaración el 30 de noviembre de 2026.",
-        "La frase exacta fue: \"No vamos a dejarles pasar ni una\".",
-        "Instó a sus votantes a resistir con \"esperanza\".",
-        "Criticó que el bloque progresista no ha sido \"suficientemente fuerte\".",
-        "Las elecciones generales se celebraron el 23 de noviembre de 2026 y el PSOE quedó en segunda posición."
-      ],
-      "conclusion": "Esta postura sugiere que el PSOE pasará a una fase de confrontación parlamentaria, lo que podría frenar la agenda del gobierno y obligar a negociar con la oposición."
-    },
-    {
-      "title": "España gira a la derecha y acaba con el ciclo político de Sánchez",
-      "url": "https://www.eldiario.es/politica/espana-gira-derecha-acaba-ciclo-politico-sanchez_129_13702987.html",
-      "image": "https://static.eldiario.es/clip/05b41b68-e7c6-4dbd-a92f-3ab44c601039_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "En las elecciones generales, el Partido Popular obtuvo la mayoría de votos y escaños, pero necesitará el apoyo de Vox para formar gobierno. La coalición derecha alcanza una mayoría absoluta en el Congreso, mientras que el PSOE queda como segunda fuerza con una representación significativa. Este resultado marca un giro político hacia la derecha después de ocho años de gobierno socialista.",
-      "datos": [
-        "Con el 99 % del voto escrutado, el PP obtuvo el 32,5 % de los votos y 132 escaños, cinco menos que en 2023",
-        "Vox pasó de 33 a 52 diputados, sumando también los dos escaños de UPN para un total de 186 parlamentarios de derechas",
-        "El PSOE alcanzó el 28,9 % de los votos y 116 escaños, también cinco menos que en la legislatura anterior",
-        "La participación electoral fue de casi el 80 %",
-        "Feijóo necesitará el apoyo de Vox para gobernar, según los resultados",
-        "El artículo señala que será la primera vez desde la dictadura franquista que la ultraderecha ocupe un puesto en el Consejo de Ministros"
-      ],
-      "conclusion": "El nuevo bloque parlamentario permitirá al gobierno impulsar cambios legislativos en aborto, eutanasia y política exterior, lo que afectará el marco regulatorio y la previsibilidad para las empresas. Además, la estabilidad de una mayoría derecha reduce la incertidumbre política a corto plazo."
-    },
-    {
-      "title": "Irene Montero abandona la política institucional y su escaño en Europa tras sus malos resultados electorales",
-      "url": "https://www.europapress.es/nacional/noticia-irene-montero-deja-politica-institucional-escano-europarlamento-malos-resultados-29n-20261129233720.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261129233720_120_v2.jpg",
-      "source": "Europa Press Ciencia",
-      "language": "es",
-      "que_paso": "Irene Montero, candidata de Podemos a la Presidencia, anunció el domingo que dejará su escaño en el Parlamento Europeo y renunciará a sus cargos dentro del partido tras calificar el resultado de las elecciones generales como muy malo. La decisión implica que abandonará la política institucional, aunque mantendrá su militancia en el movimiento feminista.",
-      "datos": [
-        "Irene Montero es la candidata de Podemos a la Presidencia del Gobierno",
-        "El anuncio se realizó el domingo 30 de noviembre de 2026",
-        "Montero dejará su escaño en el Parlamento Europeo",
-        "Renunciará a los cargos que ocupa dentro de Podemos",
-        "Aseguró que seguirá militando, especialmente por un país feminista"
-      ],
-      "conclusion": "Su salida debilita la representación de Podemos en Europa y refleja la crisis interna del partido, lo que obligará a replantear su estrategia electoral y de liderazgo."
-    },
-    {
-      "title": "Mike Love, a Founding Beach Boy Who Turned Litigious, Dies at 85",
-      "url": "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html",
-      "image": "https://static01.nyt.com/images/2026/10/13/obituaries/00love_mike-group/00love_mike-group-mediumSquareAt3X.jpg",
-      "source": "New York Times",
-      "language": "en",
-      "que_paso": "Mike Love, one of the original members of the Beach Boys, died at age 85. He was known for shaping the group's vocal harmonies and writing lyrics for many of their hits, but his legacy is also marked by a series of lawsuits against fellow band members.",
-      "datos": [
-        "Mike Love was a founding member of the Beach Boys.",
-        "He died at age 85.",
-        "He contributed lyrics to classic Beach Boys songs.",
-        "He was essential to the group's tight vocal harmonies.",
-        "He repeatedly sued his bandmates, drawing criticism from fans."
-      ],
-      "conclusion": "His passing closes the era of the band's original lineup, and his litigious history underscores how internal legal disputes can affect a group's public image and cohesion."
-    },
-    {
-      "title": "El Frente Amplio y sus aliados se hunden y pierden más de la mitad de los escaños de Sumar: \"Nos ha faltado tiempo\"",
-      "url": "https://www.eldiario.es/politica/frente-amplio-aliados-pierden-mitad-diputados-sumar_1_13703390.html",
-      "image": "https://static.eldiario.es/clip/3c896e7e-cfbb-458e-8688-82e4612d6065_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "Con el 97 % del escrutinio, la coalición del Frente Amplio y sus socios obtuvo apenas 13 escaños, una caída de más de la mitad respecto a lo que logró Sumar en 2023, y quedó representada solo en seis circunscripciones. El resultado es el peor para la izquierda alternativa a la izquierda del PSOE desde 2011 y la primera vez desde 2014 que queda por debajo del mejor histórico de IU (21 escaños en 1996).",
-      "datos": [
-        "6,7 % de los votos a nivel nacional y 13 escaños obtenidos por el Frente Amplio y sus aliados\",\"Representación limitada a Madrid (5), Barcelona (3), Valencia (2), Baleares (1), Alicante (1) y Zaragoza (1)\",\"En Cataluña la coalición pasó de 7 a 3 diputados\",\"En Galicia perdió los 2 escaños que tenía\",\"En el País Vasco quedó sin representación\",\"En Andalucía, por primera vez desde 2008, la izquierda alternativa no obtuvo ningún escaño y Adelante ganó 4\"]",
-        "conclusion",
-        ":",
-        "El fuerte descenso evidencia la fragmentación del voto progresista y la necesidad de replantear alianzas para mantener influencia legislativa; los partidos deberán ajustar sus estrategias operativas para evitar futuros hundimientos."
+        "El prototipo se mostró el jueves en el centro de investigación robótica del sur de Seúl",
+        "TM Roh, codirector ejecutivo de Samsung, asistió a la presentación",
+        "La posible exhibición pública está prevista para el CES 2027, del 6 al 9 de enero en Las Vegas",
+        "La unidad Robotics eXperience (RX) se creó en julio de 2024 y está supervisada por TM Roh",
+        "En 2024 Samsung se convirtió en el mayor accionista de Rainbow Robotics",
+        "Kris Hauser indicó que la tasa de éxito requerida para la manipulación es del 99,99 %"
       ],
       "conclusion": ""
     },
     {
-      "title": "De Aznar a Abascal: la derecha que se nos viene encima",
-      "url": "https://www.eldiario.es/opinion/zona-critica/aznar-abascal-derecha-viene_129_13703792.html",
-      "image": "https://static.eldiario.es/clip/c8e6b6f9-9fab-4c10-8aa5-3a23ba617c40_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "En la jornada electoral de julio de 2023, el Partido Socialista liderado por Pedro Sánchez no logró renovar su gobierno pese a una mejora en sus indicadores electorales. Al mismo tiempo, la derecha, desde la época de Aznar hasta la de Abascal, consolidó una posición dominante en el panorama político.",
-      "datos": [
-        "La votación tuvo lugar en julio de 2023.",
-        "Pedro Sánchez buscó la continuidad del Gobierno con el apoyo parlamentario de Junts.",
-        "La legislatura de Sánchez duró tres años, igual que la de Felipe González (1993‑1996).",
-        "En 1993, Felipe González logró la reelección pese a pronósticos desfavorables.",
-        "El voto útil no fue suficiente para mantener un gobierno progresista en 2023.",
-        "El PSOE quedó en mejores condiciones electorales de lo esperado al final de la legislatura."
-      ],
-      "conclusion": "Este resultado indica que la derecha española está ganando fuerza, obligando al PSOE a revisar sus alianzas y estrategias electorales para futuras contiendas."
-    },
-    {
-      "title": "Pedro Sánchez pierde el Gobierno y evita aclarar si dimitirá: \"Este final también será un nuevo principio\"",
-      "url": "https://www.eldiario.es/politica/pedro-sanchez-pierde-ocho-anos-gobierno-queda-aire-liderazgo-psoe_1_13703562.html",
-      "image": "https://static.eldiario.es/clip/c045bcc8-f876-4f44-9db0-5a3f2f7575d3_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "Pedro Sánchez anunció que dejará la presidencia del Gobierno tras la derrota del PSOE en las elecciones generales del 29 de noviembre, poniendo fin a ocho años de ejecutivo progresista. El resultado favoreció rotundamente a la coalición de derechas y abre la incógnita sobre su dimisión y el futuro liderazgo del partido.",
-      "datos": [
-        "Las elecciones generales se celebraron el 29 de noviembre de 2026.",
-        "Pedro Sánchez deja la presidencia tras ocho años al frente del Gobierno.",
-        "El PSOE quedó lejos de ser la primera fuerza política en el escrutinio.",
-        "El recuento oficial del voto comenzó a las 21:00 horas del domingo.",
-        "Sánchez no confirmó si dimitiría y la Ejecutiva Federal socialista se reunirá el lunes siguiente.",
-        "Sánchez prometió ejercer la oposición con \"altura de Estado\" y usar todas las herramientas constitucionales."
-      ],
-      "conclusion": "El cambio de gobierno implica una reorientación de políticas que afectará la regulación y el entorno empresarial, por lo que las organizaciones deberán anticipar ajustes operativos y estratégicos."
-    },
-    {
-      "title": "Un PP eufórico celebra el triunfo de Feijóo en las elecciones",
-      "url": "https://www.eldiario.es/politica/pp-euforico-celebra-triunfo-feijoo-elecciones_1_13703568.html",
-      "image": "https://static.eldiario.es/clip/5f987aca-823d-48f8-b1ac-ee1194688470_facebook-aspect-ratio-1200-675_default_0_x1018y614.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "Alberto Núñez Feijóo anunció la victoria del PP en las elecciones del 29 de noviembre de 2026, acompañada de Isabel Díaz Ayuso y el alcalde de Madrid, José Luis Martínez Almeida, en la sede del partido en la calle Génova. El bloque de la derecha, formado por PP, Vox y UPN, alcanzó una mayoría que roza los 190 escaños, mientras que Feijóo pidió calma y gobernar para todos los españoles.",
-      "datos": [
-        "Feijóo ganó las elecciones celebradas el 29 de noviembre de 2026",
-        "PP y Vox sumaron una mayoría cercana a 190 diputados al combinarse con UPN",
-        "Vox obtuvo aproximadamente 50 diputados",
-        "El discurso de victoria se realizó en la sede del PP en la calle Génova, Madrid",
-        "Estuvieron presentes Isabel Díaz Ayuso, presidenta de la Comunidad de Madrid, y José Luis Martínez Almeida, alcalde de la capital",
-        "Miguel Tellado, secretario general y jefe de campaña del PP, realizó la primera valoración de la jornada"
-      ],
-      "conclusion": "La victoria consolida una derecha dominante que podrá definir la agenda legislativa y presupuestaria, lo que implica que las decisiones operativas y de negocio en España estarán influenciadas por políticas conservadoras y de libre mercado."
-    },
-    {
-      "title": "España cambia de ciclo: Feijóo gana y podrá ser presidente con Vox",
-      "url": "https://www.eldiario.es/politica/espana-cambia-ciclo-feijoo-gana-podra-presidente-vox_1_13703246.html",
-      "image": "https://static.eldiario.es/clip/978f0bfd-8949-405f-85d9-f0bc8de5dc83_facebook-aspect-ratio-1200-675_default_0_x1863y534.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "En las elecciones generales del 30 de noviembre de 2026 el Partido Popular, liderado por Alberto Núñez Feijóo, obtuvo la mayoría de votos y, con el apoyo de Vox, se perfila como próximo gobierno, poniendo fin a la era de coaliciones izquierdas. El resultado se dio en un contexto de participación histórica y tras la conmoción nacional provocada por el accidente ferroviario de Urda.",
-      "datos": [
-        "El Partido Popular recibió más de nueve millones de votos y obtuvo 134 escaños (más 2 de UPN) en el Congreso",
-        "Vox consiguió 52 escaños, lo que eleva la mayoría de la coalición a 186 escaños, diez por encima de la mayoría absoluta",
-        "La participación superó el 79% con 38.728.356 electores llamados a votar, de los cuales 35.958.711 residían en España",
-        "El PSOE quedó con 116 escaños, disminuyendo de los 121 que tenía en 2023",
-        "El accidente ferroviario de Urda el 28 de octubre mató a 69 personas y provocó la suspensión de campañas de todos los partidos excepto Vox",
-        "Irene Montero no obtuvo escaño en Madrid y Podemos quedó sin representación en el Congreso"
-      ],
-      "conclusion": "El cambio de ciclo hacia la derecha implica que la agenda política española dependerá de la influencia de Vox en el gobierno, lo que puede modificar prioridades legislativas y de política pública."
-    },
-    {
-      "title": "Réquiem por el pucherazo",
-      "url": "https://www.eldiario.es/opinion/zona-critica/requiem-pucherazo_129_13703746.html",
-      "image": "https://static.eldiario.es/clip/61d8b554-9caf-409e-b716-3dd4e679d2bb_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "En la jornada electoral reciente, la coalición de derecha, liderada por Feijóo y Abascal, obtuvo la victoria sin que ningún partido de derecha o ultraderecha presentara impugnaciones, disipando las sospechas de fraude que habían circulado. Se denunciaron supuestas irregularidades, como la entrega de tarjetas censales a afiliados de Vox para que votaran familiares fallecidos, y se registraron llamados de figuras del PP, como Miguel Tellado, a que los votantes socialistas se abstuvieran.",
-      "datos": [
-        "La derecha ganó las elecciones",
-        "Ningún partido de derecha o ultraderecha impugnó los resultados",
-        "Se acusó a afiliados de Vox de recibir tarjetas censales para votar por familiares fallecidos",
-        "Feijóo y Abascal convocaron la denuncia del supuesto pucherazo",
-        "Miguel Tellado, secretario general del PP, instó a los votantes socialistas a quedarse en casa",
-        "La participación electoral fue descrita como histórica"
-      ],
-      "conclusion": "La ausencia de impugnaciones refuerza la legitimidad del resultado y demuestra que una alta participación puede neutralizar narrativas de fraude, una lección operativa para la gestión de procesos críticos."
-    },
-    {
-      "title": "El PP gana las elecciones y suma mayoría absoluta con Vox, el PSOE retrocede y su izquierda se desploma",
-      "url": "https://www.europapress.es/nacional/noticia-pp-gana-elecciones-suma-mayoria-absoluta-vox-psoe-retrocede-izquierda-estatal-desploma-20261129225713.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261129225713_1200_v2.jpg",
+      "title": "Elecciones generales 2026, en directo: última hora tras el 29N, pactos de Gobierno y dimisión de Sánchez",
+      "url": "https://www.europapress.es/nacional/noticia-elecciones-generales-2026-directo-ultima-hora-29n-pactos-gobierno-dimision-sanchez-20261201083515.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261201083515_120.jpg",
       "source": "Europa Press Ciencia",
       "language": "es",
-      "que_paso": "El Partido Popular obtuvo la victoria electoral, logrando una mayoría absoluta al aliarse con Vox; el PSOE perdió escaños y la coalición de izquierdas sufrió una fuerte caída, mientras que partidos regionales como ERC, Bildu, BNG y CC aumentaron su representación y surgió Adelante Andalucía.",
+      "que_paso": "Alberto Núñez Feijóo, líder del Partido Popular, ha convocado a la Junta Directiva Nacional del PP para el martes con el objetivo de trazar la hoja de ruta de la \"reconstrucción nacional\" que prometió tras la victoria en las elecciones generales del domingo 29 de noviembre de 2026. La reunión marca el primer paso concreto del PP para organizar el nuevo Gobierno y definir sus prioridades de política interior y económica.",
       "datos": [
-        "PP ganó la elección y alcanzó mayoría absoluta con el apoyo de Vox",
-        "PSOE retrocedió en número de escaños",
-        "Frente Amplio perdió representación y no obtuvo escaños",
-        "Irene Montero no consiguió ningún escaño",
-        "ERC, Bildu, BNG y CC incrementaron su número de escaños",
-        "PNV y Junts disminuyeron su representación mientras Adelante Andalucía obtuvo representación por primera vez"
+        "Alberto Núñez Feijóo es el líder del Partido Popular y candidato a la Presidencia del Gobierno",
+        "El Partido Popular obtuvo la victoria en las elecciones generales celebradas el domingo 29 de noviembre de 2026",
+        "La Junta Directiva Nacional del PP se reunirá el martes 3 de diciembre de 2026",
+        "El objetivo de la reunión es diseñar la hoja de ruta de la \"reconstrucción nacional\" anunciada por Feijóo"
       ],
-      "conclusion": "El nuevo bloque de gobierno de PP‑Vox consolidará una agenda conservadora que afectará la normativa empresarial y operativa, mientras que la debilidad de la izquierda reducirá la presión para reformas sociales y laborales."
+      "conclusion": "La agenda de \"reconstrucción nacional\" definirá las políticas que afectarán a la operatividad empresarial y a la inversión en España, por lo que los directivos deben anticipar posibles cambios regulatorios y de gasto público."
     },
     {
-      "title": "Vox cumple su objetivo: aumenta 19 escaños, hasta los 52, y sumará con el PP para desalojar a Sánchez",
-      "url": "https://www.europapress.es/nacional/noticia-av-vox-cumple-objetivo-aumenta-19-escanos-52-sumara-pp-desalojar-sanchez-20261129225310.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261129225310_120_v2.jpg",
-      "source": "Europa Press Ciencia",
-      "language": "es",
-      "que_paso": "En las elecciones generales del domingo, el partido Vox incrementó su representación parlamentaria, alcanzando 52 diputados. Este salto le otorga la capacidad de negociar con el Partido Popular para intentar formar una mayoría que reemplace al gobierno de Pedro Sánchez.",
-      "datos": [
-        "Vox obtuvo 52 escaños en el Congreso",
-        "El partido ganó 19 escaños más que en 2023, pasando de 33 a 52",
-        "El resultado iguala el máximo histórico de Vox, conseguido en noviembre de 2019",
-        "Las elecciones se celebraron el domingo 30 de noviembre de 2026",
-        "Vox busca una coalición con el Partido Popular para desplazar a Pedro Sánchez",
-        "Con 52 escaños, Vox controla aproximadamente el 15 % de los 350 escaños del Congreso"
-      ],
-      "conclusion": "El aumento de Vox y su posible alianza con el PP podrían modificar la agenda legislativa, impactando la regulación y financiación de proyectos de transformación digital y de inteligencia artificial en España."
-    },
-    {
-      "title": "Alvise fracasa en sus primeras elecciones generales y se queda fuera del Congreso",
-      "url": "https://www.eldiario.es/politica/alvise-fracasa-primeras-elecciones-generales-queda-fuera-congreso_1_13688340.html",
-      "image": "https://static.eldiario.es/clip/995e435b-26f5-421f-9f1e-a7a2128783fb_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "Luis Alvise Pérez, eurodiputado del partido Se Acabó La Fiesta, no obtuvo ningún escaño en la legislatura tras las elecciones generales, pese a presentar listas en casi todas las circunscripciones y haber liderado la campaña con actos en todo el país.",
-      "datos": [
-        "Alvise y su partido alcanzaron aproximadamente 500.000 votos a nivel nacional, equivalentes al 1,62 % del total",
-        "En la lista de Madrid obtuvo poco más de 60.000 votos con más del 97 % del escrutinio completado",
-        "En Aragón recibió alrededor de 11.000 votos y en Andalucía más de 120.000 votos",
-        "En las elecciones europeas de 2024 consiguió más de 800.000 votos y tres escaños en el Parlamento Europeo",
-        "Alvise está imputado en cuatro causas penales en la Sala de lo Penal del Tribunal Supremo, incluida una por aceptar 100.000 € en efectivo de un gurú de criptomonedas para financiar la campaña de 2024"
-      ],
-      "conclusion": "El fracaso electoral evidencia que, pese a una campaña amplia y a un pasado de éxito en Europa, el apoyo popular del partido sigue siendo insuficiente para superar el umbral necesario en las generales, lo que limita su capacidad de influir en la política nacional."
-    },
-    {
-      "title": "El Gobierno israelí aprueba la entrada de una fuerza internacional en Gaza para desarmar a Hamás",
-      "url": "https://www.europapress.es/internacional/noticia-gobierno-israeli-aprueba-entrada-fuerza-internacional-gaza-desarmar-hamas-20261129224519.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261129224519_120.jpg",
+      "title": "Eisenkot aborda con Trump la \"amenaza iraní\" y el desarme de Hamás en plenas negociaciones para formar gobierno",
+      "url": "https://www.europapress.es/internacional/noticia-eisenkot-aborda-trump-amenaza-irani-desarme-hamas-plenas-negociaciones-formar-gobierno-20261201075201.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261201075201_120.jpg",
       "source": "Europa Press Tecnología",
       "language": "es",
-      "que_paso": "El Gabinete de Seguridad de Israel autorizó este domingo la entrada de una Fuerza Internacional de Estabilización en la Franja de Gaza, dentro del marco de un plan impulsado por Estados Unidos para neutralizar a Hamás.",
+      "que_paso": "Eisenkot, ministro de Asuntos Exteriores de España, sostuvo una conversación con el presidente estadounidense Donald Trump para tratar la amenaza que representa Irán y la necesidad de desarmar a Hamás, todo ello en medio de las negociaciones para formar un nuevo gobierno español. En la misma reunión, el líder del grupo Yashar agradeció a Trump su apoyo a Israel y afirmó que nunca había tenido un mejor aliado en la Casa Blanca.",
       "datos": [
-        "El Gabinete de Seguridad del Gobierno israelí aprobó la autorización el domingo.",
-        "La autorización permite la entrada de una Fuerza Internacional de Estabilización (FIE) en la Franja de Gaza.",
-        "El plan de intervención es propuesto por el gobierno de Estados Unidos.",
-        "El objetivo declarado es el desarme de las milicias del Movimiento de Resistencia Islámica (Hamás).",
-        "La decisión no incluye detalles sobre el número de tropas ni la fecha de despliegue."
+        "Eisenkot es el actual ministro de Asuntos Exteriores de España",
+        "Donald Trump es el presidente de los Estados Unidos",
+        "La charla se dio mientras los partidos españoles negociaban la formación de un nuevo gobierno",
+        "El líder de Yashar expresó gratitud al presidente estadounidense",
+        "Se mencionó explícitamente la amenaza iraní y la desmovilización de Hamás"
       ],
-      "conclusion": "Esta medida marca un giro hacia una solución multilateral que podría cambiar la dinámica del conflicto y requerirá coordinación operativa entre Israel, EE.UU. y actores internacionales."
+      "conclusion": "El intercambio subraya la coordinación entre EE. UU. e Israel en temas de seguridad regional y su posible influencia en la política exterior que el futuro gobierno español deberá adoptar."
     },
     {
-      "title": "El naufragio del PNV: el peor resultado desde tiempos de Alfonso XIII en el Congreso y cero escaños en el Senado",
-      "url": "https://www.eldiario.es/euskadi/naufragio-pnv-peor-resultado-tiempos-alfonso-xiii-congreso-cero-escanos-senado_1_13703090.html",
-      "image": "https://static.eldiario.es/clip/1956c6ed-c27b-4c86-be10-afcd38b83ec7_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "title": "Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258218_Sony_Bravia_8_II_TV_JHiggins_0015.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "source": "The Verge",
+      "language": "en",
+      "que_paso": "Cyber Monday sales are still offering steep price cuts on premium televisions from brands like Sony, LG, and TCL, with discounts exceeding half of the original price. The article highlights several specific models—including TCL's X11L, Vizio's Quantum 4K Mini‑LED, Sony's Bravia 7 II, Hisense's CanvasTV, and Roku's Pro Series LX—available for a limited time before the deals expire.",
+      "datos": [
+        "Discounts exceed 50% on select Sony, LG, and TCL TV models during Cyber Monday",
+        "TCL X11L flagship price reduced by several thousand dollars from its launch price",
+        "Vizio re‑entered the market with its Quantum 4K Mini‑LED TV at a “great price” after a prolonged quiet period",
+        "Sony Bravia 7 II is Sony’s first RGB LED TV",
+        "Hisense CanvasTV 2026 is a 4K QLED TV with a 144 Hz variable refresh rate and two HDMI 2.1 ports",
+        "Roku Pro Series LX 4K OLED starts at $200 more than the base model"
+      ],
+      "conclusion": "These deep discounts make high‑end display technology affordable for business and personal use, enabling upgrades to brighter, higher‑refresh‑rate screens without large capital outlays."
+    },
+    {
+      "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+      "url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-canada-hacked-qclh/01int-canada-hacked-qclh-mediumSquareAt3X-v2.jpg",
+      "source": "New York Times",
+      "language": "en",
+      "que_paso": "The Canadian government disclosed that cyber attackers have been leveraging artificial‑intelligence tools to breach a variety of its digital platforms, and warned that it may need to shut down some online services as a defensive measure. The intrusion has been ongoing for an extended period, affecting multiple government websites and portals.",
+      "datos": [
+        "Hackers used AI‑enabled tools to compromise the services",
+        "The compromised assets were online government services and websites",
+        "The activity has persisted for several weeks",
+        "The government warned it could suspend some online services",
+        "The statement was issued by Canadian officials"
+      ],
+      "conclusion": "The warning signals a tangible risk of service disruption for citizens and highlights the urgent need for stronger AI‑driven cyber defenses in government operations."
+    },
+    {
+      "title": "Cuándo se cobra el paro en diciembre 2026: las fechas de abono en cada banco",
+      "url": "https://www.eldiario.es/economia/tu-economia/cobra-paro-diciembre-2026-fechas-abono-banco_1_13698301.html",
+      "image": "https://static.eldiario.es/clip/b1e96a75-8db1-48c4-adff-fc09e011dc23_facebook-aspect-ratio-1200-675_default_0.jpg",
       "source": "elDiario.es",
       "language": "es",
-      "que_paso": "El Partido Nacionalista Vasco sufrió una histórica derrota en las elecciones generales de 2026, quedando en tercera posición en Euskadi y perdiendo el derecho a grupo propio en el Congreso. Además, el nuevo presidente Aitor Esteban vio cómo el partido quedó sin escaños electos en el Senado y con apenas tres diputados en la Cámara baja.",
+      "que_paso": "En diciembre de 2026 el subsidio por desempleo será ingresado en distintas fechas según el banco donde el beneficiario tenga domiciliada la ayuda, porque el SEPE transfiere el importe entre el día 10 y 15 y cada entidad bancaria lo procesa con sus propios plazos o adelantos. Además, la disponibilidad final del dinero depende del calendario interno del banco y del estado administrativo del beneficiario.",
       "datos": [
-        "El PNV obtuvo el 18 % de los votos a nivel nacional en las elecciones generales de 2026",
-        "Conseguyó solo 3 escaños en el Congreso: dos por Bizkaia y uno por Gipuzkoa",
-        "No obtuvo ningún senador electo, perdiendo todos los escaños en la Cámara alta",
-        "Es la peor cifra histórica del PNV en las 63 elecciones celebradas desde 1977",
-        "Representa una caída de dos diputados y cuatro senadores respecto a los resultados de 2023"
+        "El SEPE efectúa el ingreso del subsidio cada 30 días dentro del mes siguiente al devengo, normalmente entre el 10 y el 15 de cada mes.",
+        "Ni el subsidio por desempleo ni el Ingreso Mínimo Vital (IMV) incluyen paga extra de Navidad; ambos se perciben en 12 pagas anuales.",
+        "Algunos bancos adelantan el abono antes de recibir la transferencia del SEPE, mientras que otros esperan a la llegada del mismo para procesarlo.",
+        "Los plazos de disponibilidad dependen de si el banco opera solo en días hábiles y de sus horarios de procesamiento interno.",
+        "Si el beneficiario está modificando sus datos bancarios, tiene una revisión pendiente o una obligación con otra prestación, la fecha de cobro puede modificarse.",
+        "El calendario de diciembre 2026 indica fechas específicas de abono que varían entre los bancos, aunque el artículo no enumera cada una."
       ],
-      "conclusion": "La pérdida de representación limita la capacidad del PNV para influir en la legislación nacional y evidencia un cambio significativo en el electorado vasco, obligando al partido a replantear su estrategia electoral."
+      "conclusion": "Para evitar retrasos de liquidez en diciembre, la gestión operativa debe confirmar el calendario de abono del banco y el estado administrativo del beneficiario con antelación."
     },
     {
-      "title": "Astrónomos hallan indicios de un segundo mundo similar a la Tierra en el espacio más allá de Neptuno",
-      "url": "https://robotitus.com/astronomos-hallan-indicios-de-un-segundo-mundo-similar-a-la-tierra-en-el-espacio-mas-alla-de-neptuno/",
-      "image": "https://robotitus.com/wp-content/uploads/2026/11/planet-x2-1536x864-1.png",
-      "source": "Robotitus",
-      "language": "es",
-      "que_paso": "Un equipo de astrónomos ha propuesto la existencia de un planeta desconocido, llamado Planeta X2, más allá de Neptuno para explicar dos grupos de objetos helados con órbitas muy inclinadas y extremadamente lejanas, basándose en simulaciones de la evolución del sistema solar.",
-      "datos": [
-        "La hipótesis se publicó en la revista Monthly Notices of the Royal Astronomical Society.",
-        "El Planeta X2 tendría hasta dos masas terrestras.",
-        "Las simulaciones abarcaron aproximadamente 4.500 millones de años de historia del sistema solar.",
-        "En su punto más cercano al Sol, el planeta estaría unas 200 veces más lejos que la Tierra, mientras que Neptuno está unas 30 veces más lejos en promedio.",
-        "El Observatorio Vera C. Rubin, en Chile, será utilizado para buscar más objetos en esa región y potencialmente detectar al planeta directamente."
-      ],
-      "conclusion": "Si se confirma, el Planeta X2 redefiniría los modelos de formación y dinámica del sistema solar exterior, y guiará futuras campañas de observación con telescopios como Rubin."
-    },
-    {
-      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
-      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/a0908375874_10.jpg?quality=90&strip=all&crop=0,23.9092495637,100,52.1815008726",
-      "source": "The Verge",
-      "language": "en",
-      "que_paso": "Lip Critic, a New York‑based act, released the album Theft World in May 2024, following their chaotic 2024 debut Hex Dealer. The new record blends club beats, hardcore punk, and hip‑hop elements into a tighter, more melodic structure, and the reviewer highlights several tracks and vocal improvements.",
-      "datos": [
-        "The album is titled Theft World and was released in May 2024",
-        "It follows Lip Critic’s earlier 2024 album Hex Dealer",
-        "Brett Kaser is credited as the primary vocalist on the record",
-        "Tracks mentioned include the single “Jackpot”, “200 Bottles On Eviction”, and “Talon”",
-        "The album is available on Bandcamp, Qobuz, Deezer, YouTube Music, Spotify, and Apple Music"
-      ],
-      "conclusion": "The release shows Lip Critic refining a chaotic style into a more accessible electro‑punk sound, suggesting the band may reach a wider audience while retaining its edge."
-    },
-    {
-      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
-      "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B7018.jpeg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "source": "The Verge",
-      "language": "en",
-      "que_paso": "A five‑year‑old Samsung Frame TV stopped working on Black Friday while the author was preparing for a college‑football weekend, and after determining the external One Connect box was likely dead, they chose to replace the set with a different brand rather than wait for a repair.",
-      "datos": [
-        "The Samsung Frame TV was bought in 2021, making it five years old at the time of failure.",
-        "The failure occurred at 4 PM on Black Friday (November 27, 2026).",
-        "The One Connect box, an external cable hub for the Frame, was identified as the faulty component and replacement units are no longer available.",
-        "The Hisense CanvasTV was purchased for $1,299.99 during the Black Friday sale.",
-        "Alternative options considered were a 75‑inch Samsung Frame and a 77‑inch LG B6E OLED priced at $1,499.99 each.",
-        "The LG B6E OLED includes four HDMI 2.1 ports and a 120 Hz refresh rate but has lower brightness than higher‑end OLED models."
-      ],
-      "conclusion": "The incident highlights the vulnerability of proprietary accessories like the One Connect box and shows that Black Friday deals can enable a cost‑effective upgrade to a comparable TV without waiting for repairs."
-    },
-    {
-      "title": "Compromís-Front Valenciá pierde un diputado, que gana a Vox, y se queda sin grupo propio en el Congreso",
-      "url": "https://www.eldiario.es/comunitat-valenciana/politica/compromis-front-valencia-acaricia-grupo-propio-congreso-primeros-sondeos_1_13703195.html",
-      "image": "https://static.eldiario.es/clip/5eef0d7b-b9cd-4bc9-adcd-76d982d9dc4e_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "En la noche electoral Compromís‑Front Valencià quedó a dos diputados de alcanzar el número necesario para constituir un grupo propio en el Congreso, perdiendo un escaño respecto a 2023 y cediendo un diputado a Vox en la provincia de Valencia. La coalición quedó con tres diputados en total, sin representación en el Senado.",
-      "datos": [
-        "Obtuvo 13,2 % de los votos en la Comunitat Valenciana, dos puntos menos que el 15,2 % de 2023",
-        "Conseguió tres escaños: Àgueda Micó y Alberto Ibáñez por Valencia y Maria Teresa Pérez (Podemos) por Alicante",
-        "En el conjunto del Estado alcanzó 1,51 % del voto, pese a presentarse solo en tres circunscripciones",
-        "En la provincia de Valencia obtuvo 15 % de los votos, en Alicante 9,94 % y en Castellón 11,58 % (sin diputado)",
-        "Vox ganó un diputado a expensas de Compromís en la provincia de Valencia"
-      ],
-      "conclusion": "La pérdida del grupo propio debilita la capacidad de la izquierda valenciana para influir en la agenda parlamentaria y la obliga a buscar alianzas con otras formaciones para mantener su peso político."
-    },
-    {
-      "title": "These are some of our favorite Cyber Monday deals under $100",
-      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268654_Nothing_Ear_3A_JHiggins_0010.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "source": "The Verge",
-      "language": "en",
-      "que_paso": "The Verge assembled a roundup of Cyber Monday discounts on consumer tech and entertainment services priced at $100 or less, targeting shoppers looking to stretch holiday budgets amid rising costs.",
-      "datos": [
-        "Disney Plus + Hulu ad‑supported bundle: $4.99/month (about $8 off) for a full year",
-        "HBO Max Basic ad‑supported plan: $5.49/month (≈$6 off) until Dec 1",
-        "Anker travel adapter supplies up to 100 W and works in over 200 countries with three USB‑C ports and an LCD display",
-        "Noco Boost GB40 jump starter can start six‑liter gasoline or three‑liter diesel engines and includes USB charging ports",
-        "Apple AirTags now feature an ultra‑wideband chip, louder speaker and longer Bluetooth range"
-      ],
-      "conclusion": "These low‑price offers let tech‑focused professionals upgrade tools and services without denting cash flow, turning holiday spending into practical productivity gains."
-    },
-    {
-      "title": "En 1913, Argentina tuvo una idea de negocio: repartir semillas de gusanos de seda. Hoy sabemos por qué la industria nunca despegó",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/1913-argentina-tuvo-idea-negocio-repartir-semillas-gusanos-seda-hoy-sabemos-que-industria-nunca-despego",
-      "image": "https://i.blogs.es/224968/jackie-best-xlvcgaxh9nk-unsplash/840_560.jpeg",
+      "title": "El 4 de diciembre llegan a Lidl estos calefactores sin aspas tipo Dyson (desde 69,99 euros) que también sirven como ventilador",
+      "url": "https://www.xataka.com/seleccion/4-diciembre-llegan-a-lidl-estos-calefactores-aspas-tipo-dyson-69-99-euros-que-tambien-sirven-como-ventilador",
+      "image": "https://i.blogs.es/84337f/calefactor-sin-aspas-tronic-lidl/840_560.jpeg",
       "source": "Xataka",
       "language": "es",
-      "que_paso": "En 1913 la Dirección General de Enseñanza Agrícola envió huevos de gusano de seda a la provincia de San Luis para que los agricultores locales iniciaran una industria serícola, pero la escasez de hojas de morera impidió que la actividad prosperara y el proyecto quedó limitado a pequeños productores aislados.",
+      "que_paso": "Lidl incorporará a su catálogo del 4 de diciembre dos calefactores sin aspas con diseño inspirado en Dyson, disponibles en versiones compacta y de mayor potencia y que pueden usarse tanto como calefactores como ventiladores.",
       "datos": [
-        "1913, provincia de San Luis, Argentina",
-        "Dos onzas (≈57 g) de huevos de gusano fueron enviadas desde Córdoba",
-        "El agrónomo Emilio Ferreira promovió la iniciativa",
-        "El Diario La Reforma publicó un artículo sobre el proyecto en 1914",
-        "Los capullos alcanzaron alrededor de tres gramos de peso",
-        "La falta de hojas de morera, alimento esencial, fue la causa principal del fracaso"
+        "Los precios en Lidl son 69,99 € para el modelo pequeño y 89,99 € para el modelo grande.",
+        "En Amazon el modelo Cecotec Ready Warm 8200 Bladeless está rebajado a 57 €.",
+        "El modelo pequeño tiene una potencia de 1 200 W y ofrece 10 niveles de velocidad con luz LED ambiental de cinco colores.",
+        "El modelo grande alcanza 2 000 W, dispone de 20 niveles de velocidad, tres modos de funcionamiento (natural, nocturno y power) y un temporizador de hasta 12 horas.",
+        "El modelo vendido en Amazon funciona con 1 500 W y incluye mando a distancia."
       ],
-      "conclusion": "El caso muestra que, sin una cadena de suministro segura para insumos críticos, incluso proyectos bien intencionados pueden colapsar; la planificación operativa debe garantizar la disponibilidad del recurso básico antes de escalar la producción."
+      "conclusion": "Estos dispositivos proporcionan una alternativa segura y estética para calefacción puntual, pero su capacidad está limitada a espacios reducidos y no sustituyen sistemas de calefacción central o purificación de aire."
     },
     {
-      "title": "El mapa de la España de cada partido en las elecciones de 2026",
-      "url": "https://www.eldiario.es/politica/mapa-espana-partido-elecciones-2026_1_13695867.html",
-      "image": "https://static.eldiario.es/clip/01bd3896-3732-4c6d-be57-023cc2dc125a_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "title": "Médicos falsos, apps de \"bienestar\" y un negocio millonario: así es como una multinacional lituana ha puesto más de 22.600 anuncios fraudulentos en Meta para España",
+      "url": "https://maldita.es/investigaciones/20261201/falsos-medicos-anuncios-meta-apps/",
+      "image": "https://files.maldita.es/uploads/images/2026/11/6b0daad56083fgeneral-kilo-lituania-anuncios-medicos-falsos-ia-webp.webp",
+      "source": "Maldita.es",
+      "language": "es",
+      "que_paso": "Kilo, una multinacional lituana de salud y bienestar, lanzó una campaña en Meta que utilizó imágenes generadas por IA y perfiles falsos de médicos para promocionar apps de pérdida de peso, sueño y ansiedad en España. Los anuncios, que imitaban revistas especializadas, se difundieron en Instagram, Facebook y Threads sin que los profesionales citados existieran. La investigación revela la magnitud y la falta de respuesta de la plataforma ante la ilegalidad de suplantar a profesionales sanitarios.",
+      "datos": [
+        "Más de 22.600 anuncios fraudulentos se mostraron en Meta en España, representando el 69 % del total de la campaña global.",
+        "Los anuncios fueron vistos unas 68 millones de veces en España, pero solo el 30 % estaba en español.",
+        "Entre octubre 2024 y junio 2026 se analizaron 32 000 anuncios que alcanzaron 443 millones de impresiones en la UE.",
+        "Kilo destinó 221,5 millones de euros a marketing en 2025, más de la mitad de sus ingresos de 404,3 millones de euros.",
+        "El 10 de abril de 2026 Kilo abrió su sede creativa principal en Barcelona.",
+        "Se reportaron 100 anuncios a Meta y solo el 22 % fue moderado."
+      ],
+      "conclusion": "La práctica demuestra la vulnerabilidad de los usuarios ante publicidad de salud engañosa y la insuficiente actuación de Meta, lo que obliga a reforzar la vigilancia y la regulación de contenidos médicos en plataformas digitales."
+    },
+    {
+      "title": "Canadá detecta intrusiones no autorizadas en sus redes mediante herramientas de inteligencia artificial",
+      "url": "https://www.europapress.es/internacional/noticia-canada-detecta-intrusiones-no-autorizadas-redes-herramientas-inteligencia-artificial-20261201065040.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261201065040_120.jpg",
+      "source": "Europa Press Tecnología",
+      "language": "es",
+      "que_paso": "El gobierno canadiense descubrió que en las últimas semanas se habían producido accesos no autorizados a sus sistemas informáticos, atribuidos a grupos que utilizan inteligencia artificial para automatizar ataques, según informó la Oficina del Director de Información del Ejecutivo.",
+      "datos": [
+        "Gobierno de Canadá detectó la actividad",
+        "Los incidentes ocurrieron durante las últimas semanas",
+        "Se trata de actividad no autorizada en redes informáticas",
+        "Los actores son considerados maliciosos y usan herramientas basadas en IA",
+        "El informe proviene de la Oficina del Director de Información del Ejecutivo canadiense"
+      ],
+      "conclusion": "El hecho evidencia que la IA ya se emplea para facilitar ciberataques, lo que obliga a reforzar la seguridad y a implementar controles específicos para tecnologías de IA."
+    },
+    {
+      "title": "15 regalos originales de Amazon con los que sorprender esta Navidad por menos de 50 euros",
+      "url": "https://elpais.com/escaparate/estilo-de-vida/regalos-de-navidad-originales.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/K33BKVZL7FHTRGZA6A7WSRJ6HE.png?auth=06aba133da29acde8cfb15acb83caecee765a5caa13a0cb84f7d40ba593d559b&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Amazon ha publicado una selección de quince productos originales para regalar en Navidad, todos con un precio inferior a 50 euros, dirigida a los lectores de EL PAÍS Escaparate que no completaron sus compras durante Black Friday y Cyber Monday. La lista incluye artículos de cocina, tecnología y decoración que buscan sorprender sin sobrepasar el presupuesto de diciembre.",
+      "datos": [
+        "Los quince regalos propuestos no superan los 50 euros cada uno",
+        "El cortador de pizza utiliza sus ruedas como cuchillas para cortar masas finas y gruesas",
+        "El rompecabezas magnético permite más de 100 configuraciones diferentes",
+        "El gorro de punto incluye auriculares Bluetooth y una linterna LED frontal extraíble y recargable",
+        "La taza de café tiene una capacidad de 350 ml y un diseño temático de gatos",
+        "El cuadro de pared inspirado en el Paseo de la Fama está fabricado en metacrilato, enmarcado y se personaliza con el nombre del destinatario"
+      ],
+      "conclusion": "Esta oferta permite al lector adquirir regalos creativos y funcionales sin exceder el límite presupuestario, optimizando la planificación de compras navideñas y mejorando la experiencia de obsequio."
+    },
+    {
+      "title": "El plan de la UE contra el abuso infantil amenaza con enviar fotos íntimas de millones de inocentes a Palantir",
+      "url": "https://www.eldiario.es/tecnologia/plan-ue-abuso-infantil-amenaza-enviar-fotos-intimas-millones-inocentes-palantir_1_13706340.html",
+      "image": "https://static.eldiario.es/clip/60f01262-582b-45fd-8502-d45cfe05db80_facebook-aspect-ratio-1200-675_default_0.jpg",
       "source": "elDiario.es",
       "language": "es",
-      "que_paso": "Los mapas interactivos de elDiario.es muestran en tiempo real los resultados municipales de las elecciones generales del 29 de noviembre de 2026, indicando el porcentaje de voto de cada candidatura y la variación respecto a 2023.",
+      "que_paso": "473 científicos y especialistas en ciberseguridad enviaron una carta abierta a las instituciones de la UE advirtiendo que el proyecto de escaneo automático de todos los chats privados para detectar abuso infantil vulneraría la privacidad y produciría numerosos falsos positivos, por lo que solicitan que se detenga o modifique la iniciativa antes de su trámite legislativo.",
       "datos": [
-        "La elección se celebra el 29 de noviembre de 2026",
-        "Los escaños se asignan por el método D'Hondt y solo pueden obtenerlos partidos que superen el 3 % de los votos válidos",
-        "En 2023 el PP obtuvo 137 diputados, el PSOE 121, Vox 33 y Sumar 31",
-        "Frente Amplio y Podemos se presentan por separado tras la ruptura de la coalición Sumar",
-        "Los resultados preliminares no incluyen el voto de los residentes en el extranjero (CERA), que se incorporará días después y podría modificar escaños en provincias ajustadas"
+        "473 firmantes, entre ellos la investigadora española Carmela Troncoso del Centro para la Seguridad y la Privacidad del Instituto Max Planck",
+        "La carta fue remitida este martes a las instituciones comunitarias",
+        "El proyecto pretende convertir en permanente una excepción temporal al marco ePrivacy aprobada sin mayoría en julio de 2026",
+        "La medida permitiría a plataformas analizar en sus servidores comunicaciones sin cifrado de extremo a extremo",
+        "Los críticos citan a la empresa estadounidense Palantir como posible receptora de los datos filtrados"
       ],
-      "conclusion": "El seguimiento en directo permite anticipar la composición final del Congreso y planificar decisiones operativas antes de que se contabilicen los votos del extranjero, que pueden ser decisivos en distritos reñidos."
+      "conclusion": "Si se aprueba, el sistema podría exponer millones de usuarios inocentes a vigilancia masiva y a la entrega de datos sensibles a contratistas, lo que obliga a replantear la viabilidad tecnológica y los riesgos de derechos fundamentales."
     },
     {
-      "title": "La demografía del 29N: así vota cada grupo social en las elecciones de 2026",
-      "url": "https://www.eldiario.es/politica/demografia-29n-vota-grupo-social-elecciones-2026_1_13695852.html",
-      "image": "https://static.eldiario.es/clip/bf0df5a5-5236-4439-a5c8-b5ea7155aba5_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "El artículo ofrece un análisis en tiempo real de los resultados de las elecciones generales del 29 de noviembre de 2026, desglosando el voto según ingresos, nivel educativo, lugar de nacimiento y tamaño del municipio en los 8.131 municipios de España. Presenta el desempeño de los principales partidos (PP, PSOE, Vox, Frente Amplio, Podemos, SALF y los nacionalistas/regionalistas) entre los distintos grupos demográficos, señalando la ruptura de Sumar que separó a Frente Amplio y Podemos.",
-      "datos": [
-        "La jornada electoral se celebró el 29 de noviembre de 2026.",
-        "El estudio cubre 8.131 municipios españoles.",
-        "Los grupos demográficos se clasifican por renta, estudios, origen y tamaño municipal.",
-        "Los partidos analizados incluyen PP, PSOE, Vox, Frente Amplio, Podemos, SALF, ERC, Junts, EH Bildu, PNV, BNG y Coalición Canaria.",
-        "Frente Amplio y Podemos se presentan por separado tras la ruptura de la coalición Sumar, por lo que sus resultados no se comparan con los de 2023.",
-        "Los municipios con una renta inferior a 35.000 euros tienen menor peso en el gráfico, representado por barras más estrechas."
-      ],
-      "conclusion": "Este desglose permite a los responsables de operaciones y a los constructores de IA identificar patrones de voto concretos y ajustar sus estrategias de campaña o de análisis de datos; la escisión de la izquierda sugiere una reconfiguración del panorama de alianzas para futuras decisiones políticas."
-    },
-    {
-      "title": "Así quedaría el Congreso en 2026 con una ley electoral de circunscripción única",
-      "url": "https://www.eldiario.es/politica/congreso-2026-ley-electoral-circunscripcion-unica_1_13696235.html",
-      "image": "https://static.eldiario.es/clip/d6351138-609f-4b73-b984-500cdc12b8b4_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "El proyecto de ley electoral simula la distribución de los 350 escaños del Congreso en una única circunscripción nacional para las elecciones del 29 de noviembre de 2026, aplicando los métodos d'Hondt y Sainte‑Laguë y comparando los resultados con los sistemas provincial y autonómico.",
-      "datos": [
-        "Las elecciones generales se celebraron el 29 de noviembre de 2026.",
-        "El Congreso está compuesto por 350 escaños.",
-        "El simulador consideró a todos los partidos que superaron el 3 % de los votos.",
-        "El método d'Hondt favorece a los partidos más votados, mientras que Sainte‑Laguë usa divisores impares (1, 3, 5…) y tiende a ser más proporcional.",
-        "Según la simulación, los partidos de cuartas y quintas posiciones ganarían más escaños bajo una circunscripción única que bajo el sistema provincial actual.",
-        "Los partidos tradicionales PP y PSOE siguen siendo los más beneficiados en el modelo provincial, pero pierden ventaja relativa en la propuesta de circunscripción única."
-      ],
-      "conclusion": "Una circunscripción única podría reducir la sobrerrepresentación de provincias pequeñas y mejorar la proporcionalidad, lo que implicaría que partidos medianos y pequeños ganarían más presencia parlamentaria, un factor a considerar en cualquier reforma electoral."
-    },
-    {
-      "title": "La calculadora de pactos: qué apoyos necesitan Sánchez y Feijóo para lograr la investidura tras las elecciones de 2026",
-      "url": "https://www.eldiario.es/politica/calculadora-pactos-apoyos-necesitan-sanchez-feijoo-lograr-investidura-elecciones-2026_1_13695793.html",
-      "image": "https://static.eldiario.es/clip/1588a641-7ae6-468d-af83-c79945d2e4fb_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "Se lanzó una calculadora interactiva que permite simular cuántos apoyos necesitan Pedro Sánchez y Alberto Núñez Feijóo para obtener la investidura tras las elecciones generales de 2026. La herramienta muestra, municipio a municipio y por comunidad autónoma, los escaños de cada fuerza parlamentaria y permite añadir o restar apoyos para explorar posibles coaliciones. Así, los usuarios pueden visualizar rápidamente qué combinaciones de partidos podrían garantizar la mayoría requerida.",
-      "datos": [
-        "Las elecciones generales se celebraron el 29 de noviembre de 2026.",
-        "Los principales candidatos a la investidura son Pedro Sánchez y Alberto Núñez Feijóo.",
-        "El sitio ofrece un \"Pactómetro\" que permite añadir o restar apoyos de los partidos con representación.",
-        "Se incluyen datos por comunidad autónoma, como Andalucía, Cataluña, Madrid, entre otras.",
-        "Se presentan resultados municipio a municipio y desgloses por bloque ideológico (izquierda‑derecha) y por cámara (Congreso y Senado).",
-        "La herramienta muestra la demografía del voto y los escaños en disputa."
-      ],
-      "conclusion": "La calculadora facilita la evaluación rápida de escenarios de gobierno, lo que es clave para la planificación estratégica de alianzas y la toma de decisiones operativas en el ámbito político."
-    },
-    {
-      "title": "Los resultados del Senado en las elecciones de 2026: quién tiene la mayoría en la Cámara Alta",
-      "url": "https://www.eldiario.es/politica/resultados-senado-elecciones-2026-mayoria-camara-alta_1_13696232.html",
-      "image": "https://static.eldiario.es/clip/01ca5ea4-0ca5-4b75-9873-3e0495920aa1_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "El 29 de noviembre de 2026 se cerraron los colegios y el Ministerio del Interior empezó a publicar los escrutinios del Senado, que elDiario.es muestra en tiempo real con mapas y gráficos. Los resultados indican la distribución de los 209 escaños elegidos directamente y los 58 designados por comunidades autónomas, revelando la nueva configuración de mayorías en la Cámara Alta.",
-      "datos": [
-        "El Senado está compuesto por 267 senadores (209 elegidos por voto directo y 58 designados por comunidades autónomas).",
-        "Las elecciones al Senado se celebraron el 29 de noviembre de 2026.",
-        "Antes de la votación, el PP tenía 143 senadores, el PSOE 91 y los demás partidos 32.",
-        "Las principales candidaturas fueron PP, Vox, Podemos y la coalición Senado de Progreso (PSOE + Frente Amplio).",
-        "Los senadores designados por comunidades autónomas no cambiarán hasta las próximas elecciones autonómicas."
-      ],
-      "conclusion": "La posible pérdida de la mayoría absoluta del PP obliga a negociar alianzas para aprobar leyes, lo que afectará la agenda legislativa y la estabilidad del gobierno."
-    },
-    {
-      "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
-      "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
-      "image": "https://static01.nyt.com/images/2026/11/18/multimedia/29int-gold-disease-promo1/29int-gold-disease-promo1-mediumSquareAt3X-v2.jpg",
+      "title": "U.N. Releases ‘Nature Relationship Index’ to Compare Countries",
+      "url": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
+      "image": "https://static01.nyt.com/images/2026/12/01/climate/01cli-UN-nature/01cli-UN-nature-mediumSquareAt3X.jpg",
       "source": "New York Times",
       "language": "en",
-      "que_paso": "Illegal mining activity surged as gold prices hit record levels, and the resulting unregulated sites are now breeding grounds for some of the world’s most lethal diseases. The boom is driven by heightened demand for the precious metal, and the lack of oversight has turned the mines into disease incubators.",
+      "que_paso": "The United Nations unveiled a new metric that evaluates how societies relate to the natural world, placing a small group of affluent countries at the top while other prosperous nations fall near the bottom. The release highlights a surprising split among wealthy states regarding environmental connection.",
       "datos": [
-        "Gold prices have reached a record high, spurring increased demand.",
-        "Illegal mining operations have expanded significantly.",
-        "The unregulated mines are identified as incubators of some of the world’s deadliest diseases.",
-        "The article links the surge in mining directly to the emergence of disease outbreaks."
+        "The index is named the Nature Relationship Index",
+        "It is a United Nations‑developed assessment",
+        "It gauges human bonds with the environment",
+        "A handful of rich nations rank as top performers",
+        "Other wealthy countries rank near the bottom of the index"
       ],
-      "conclusion": "The link between record gold prices and health crises highlights supply‑chain and operational risks for businesses relying on gold, underscoring the need for stricter monitoring and mitigation strategies."
+      "conclusion": "The disparity shows that economic wealth does not guarantee strong environmental ties, suggesting that policy and corporate strategies should focus on improving societal engagement with nature regardless of GDP."
     },
     {
-      "title": "Here’s This Week’s Top Ten Stories On Theprp.com (November 29th, 2026)",
-      "url": "https://www.theprp.com/2026/11/29/news/heres-this-weeks-top-ten-stories-on-theprp-com-november-29th-2026/",
-      "image": "https://www.theprp.com/app/uploads/2025/09/theprptopstories-500x300.webp",
-      "source": "The PRP",
-      "language": "en",
-      "que_paso": "Theprp.com published its weekly roundup of the ten most‑viewed stories for the week ending November 29, 2026. The post notes that weekdays generate rapid traffic while weekends are slower, and it invites readers to discuss the listed items. This is a routine content‑performance update from the site’s editorial team.",
+      "title": "El desarrollo humano se estanca hasta alcanzar su nivel más bajo de la historia, si se excluyen los años de la pandemia",
+      "url": "https://elpais.com/planeta-futuro/2026-12-01/el-desarrollo-humano-se-estanca-hasta-alcanzar-su-nivel-mas-bajo-de-la-historia-si-se-excluyen-los-anos-de-la-pandemia.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/ZKJA5FIBVBFJHGEKVOJCA5JPSQ.jpg?auth=50780454e5d5ce5ed6c75a3451a3794360ffc6d789d3e7f6604ad42b417e28e2&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "El informe anual del Programa de Naciones Unidas para el Desarrollo, presentado por Alexander De Croo, muestra que el Índice de Desarrollo Humano apenas creció en 2025, indicando un estancamiento histórico fuera de los años de pandemia. Las causas señaladas incluyen conflictos, inseguridad alimentaria, volatilidad climática y económica, y dificultades de deuda que limitan la inversión pública en salud y educación.",
       "datos": [
-        "The article was posted on November 29, 2026",
-        "It references the ten most‑viewed stories on Theprp.com for the preceding seven days",
-        "Theprp.com describes weekdays as moving \"quite rapidly\" and weekends as \"characteristically slower\"",
-        "The post explicitly encourages readers to engage in discussion on the comment section",
-        "The roundup is part of a regular weekly series that tracks site traffic trends"
+        "El IDH aumentó solo 0,001 puntos en 2025, una quinta parte del crecimiento medio anual registrado entre 1999 y 2019",
+        "Según la proyección, el mundo alcanzará un IDH de 0,8 alrededor de 2060, tres décadas después de la meta prevista para 2030",
+        "Nueve de los diez países menos desarrollados se encuentran en África",
+        "Los últimos puestos de la clasificación son Sudán del Sur (193), Somalia (192) y Malí (191)",
+        "El déficit proyectado de IDH de los países menos adelantados es casi 2,5 veces mayor que el de los países de la OCDE",
+        "Por primera vez desde 2010, el número de personas en pobreza multidimensional ha aumentado"
       ],
-      "conclusion": "The briefing highlights audience interest patterns on Theprp.com, offering a quick gauge of which topics are resonating and a prompt for operational teams to align content strategy with observed traffic cycles."
+      "conclusion": ""
     },
     {
-      "title": "Far-Less Have Been In The Studio Demoing New Material",
-      "url": "https://www.theprp.com/2026/11/29/news/far-less-have-been-in-the-studio-demoing-new-material/",
-      "image": "https://www.theprp.com/app/uploads/2026/11/farlesslarge-1200x675.webp",
-      "source": "The PRP",
-      "language": "en",
-      "que_paso": "Far-Less have entered the studio to write material for their fourth album, their first full‑length release since 2007’s A Toast To Bad Taste. The band reported having twelve vocal demos and six instrumental tracks in progress and plan to resume recording around Christmas. They also issued a holiday‑season cover of “I’ll Be Home for Christmas” for fans to stream.",
+      "title": "La noche en que Viena burló la prohibición de bailar en la Ópera",
+      "url": "https://www.eldiario.es/viajes/noche-viena-burlo-prohibicion-bailar-opera-pm_1_13695019.html",
+      "image": "https://static.eldiario.es/clip/75ca6a10-1098-4a41-95b8-7de47464e806_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "source": "elDiario.es",
+      "language": "es",
+      "que_paso": "En la noche del 11 al 12 de diciembre de 1877, los asistentes a la velada autorizada por el emperador Francisco José I en la Ópera Estatal de Viena desobedecieron la prohibición imperial y bailaron, marcando el primer baile propiamente dicho en el salón ceremonial. Este episodio se documentó en la edición del 12 de diciembre del Wiener Fremdenblatt y se convirtió en el origen de la tradición del Baile de la Ópera de Viena.",
       "datos": [
-        "Fourth studio album will be the first since 2007’s A Toast To Bad Taste",
-        "Band has produced 12 demos with vocals and 6 instrumentals in the works",
-        "Recording sessions are taking place at the studio known as @the68sound",
-        "The group intends to return to the studio around Christmas to record additional songs",
-        "A cover of “I’ll Be Home for Christmas” has been released for streaming"
+        "El emperador Francisco José I autorizó la celebración el 11‑12 de diciembre de 1877, aunque el baile estaba prohibido.",
+        "El Wiener Fremdenblatt informó el 12 de diciembre de 1877 que el primer baile propiamente dicho tuvo lugar después de la medianoche.",
+        "La oposición del emperador al baile se debía al traslado de la Ópera de la Corte a su nueva sede en la Ringstrasse.",
+        "El primer evento llamado Baile de la Ópera de la Corte se organizó en el edificio de la Sociedad de Amigos de la Música de Viena.",
+        "El 21 de enero de 1921 se celebró el primer baile de la República de Austria y en enero 1935 adoptó el nombre de Baile de la Ópera de Viena.",
+        "El 1 de septiembre de 2015 entró en vigor una modificación de la ley austriaca que reconoce oficialmente la importancia histórica del Opernball."
       ],
-      "conclusion": "The update signals a concrete timeline for new releases, giving fans and industry watchers a clear expectation of fresh content from Far-Less in the coming year."
+      "conclusion": "El episodio de 1877 muestra cómo una prohibición oficial fue desafiada, dando origen a una de las celebraciones culturales más emblemáticas de Viena, cuya continuidad ha sido respaldada legalmente y refleja la resiliencia de la tradición operística a lo largo de la historia austríaca."
     },
     {
-      "title": "Romero (Converge, Ex-Mutoid Man, Etc.) Welcome Finch’s Nate Barcalow On New Track “Days Are Roses”",
-      "url": "https://www.theprp.com/2026/11/29/news/romero-converge-ex-mutoid-man-etc-welcome-finchs-nate-barcalow-on-new-track-days-are-roses/",
-      "image": "https://www.theprp.com/app/uploads/2026/11/romerolarge-1200x675.webp",
-      "source": "The PRP",
-      "language": "en",
-      "que_paso": "Romero released the single “Days Are Roses” online on Friday, November 27, 2026, bringing together a long-distance lineup of musicians. The track features core members Bob Melvin, Nathan Bussiere, Nick Cageao, Ben Koller, and guest vocalist Nate Barcalow of Finch.",
+      "title": "Acabar con la privacidad para luchar contra la pedofilia: la controvertida propuesta de la UE vuelve a estar sobre la mesa",
+      "url": "https://elpais.com/tecnologia/2026-12-01/acabar-con-la-privacidad-para-luchar-contra-la-pedofilia-la-controvertida-propuesta-de-la-ue-vuelve-a-estar-sobre-la-mesa.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/TURV7YJYPXHCVC4IUN6VWIS3P4.jpg?auth=732779901005c254cfb9efe58d020c24684f00c7bae57ebf0f284a54318d8ef8",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "La presidencia irlandesa del Consejo de la UE está intentando reactivar una iniciativa que permitiría la vigilancia masiva de comunicaciones para combatir la pedofilia, una medida que ya había sido suspendida en ocasiones anteriores y que cuenta con el respaldo de España, aunque no se ha aclarado si implicará el escaneo de todas las comunicaciones de los ciudadanos.",
       "datos": [
-        "The single premiered online on Friday, November 27, 2026.",
-        "Bob Melvin provides vocals and is known from the band Sombra Fatal.",
-        "Nathan Bussiere plays guitar and is associated with Myeverest and ATPR.",
-        "Nick Cageao handles bass and is a former member of Mutoid Man.",
-        "Ben Koller performs drums and has played with Converge, High On Fire, and Mutoid Man.",
-        "Finch vocalist Nate Barcalow appears as a guest vocalist on the track."
+        "La presidencia irlandesa del Consejo de la UE lidera la recuperación del proyecto.",
+        "España ha manifestado su apoyo a la propuesta.",
+        "El proyecto había sido frenado en al menos dos ocasiones anteriores.",
+        "La iniciativa contempla la posible inspección de comunicaciones de los ciudadanos, aunque no se ha especificado el alcance técnico.",
+        "La propuesta se enmarca en la lucha contra la pedofilia a nivel europeo.",
+        "No se ha publicado una fecha concreta para su implementación."
       ],
-      "conclusion": "The release illustrates how established metal artists can coordinate remotely to produce new material, a model that can inform distributed team workflows and AI‑enabled collaboration tools."
+      "conclusion": "Si se aprueba, la medida podría transformar la vigilancia digital en la UE, obligando a los operadores a escanear comunicaciones y generando un debate sobre la privacidad frente a la seguridad."
     },
     {
-      "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
-      "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
-      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-israel-coalition-ktpq/20int-israel-coalition-ktpq-mediumSquareAt3X.jpg",
-      "source": "New York Times",
-      "language": "en",
-      "que_paso": "Prime Minister Benjamin Netanyahu and Defense Minister Gadi Eisenkot, his principal rival, met to discuss a possible power‑sharing arrangement, but the talks concluded without any further meetings being scheduled. Netanyahu had publicly indicated willingness to share authority, yet no agreement was reached.",
+      "title": "El Banco Europeo de Inversiones destinará por primera vez créditos de vivienda asequible para la compra de edificios",
+      "url": "https://elpais.com/economia/vivienda/2026-12-01/el-banco-europeo-de-inversiones-destinara-por-primera-vez-creditos-de-vivienda-asequible-para-la-compra-de-edificios.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/WUK3B4SJ2JH5PNFCMTO2C7SMHE.jpg?auth=53b67f866f9acfe6de62a8e29099254e866bd7756ccd8280d62df0c6f495a4eb",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "El Banco Europeo de Inversiones, bajo la dirección de Nadia Calviño, asignará al menos 6.000 millones de euros en 2027 para financiar proyectos de vivienda asequible, respondiendo a una petición histórica de los ayuntamientos europeos. La medida incluye créditos para la compra de edificios residenciales.",
       "datos": [
-        "Benjamin Netanyahu is the Prime Minister of Israel.",
-        "Gadi Eisenkot is the Israeli Defense Minister and Netanyahu's main rival.",
-        "Netanyahu publicly said he was open to sharing power with Eisenkot.",
-        "No additional talks between the two leaders have been announced.",
-        "The discussions ended without a unity deal."
+        "El Banco Europeo de Inversiones (BEI) destinará al menos 6.000 millones de euros en 2027.",
+        "La iniciativa responde a una petición histórica de los ayuntamientos de ciudades europeas.",
+        "El BEI está dirigido por la ministra española de Economía, Nadia Calviño.",
+        "Los fondos se destinarán a proyectos residenciales de vivienda asequible, incluyendo la compra de edificios.",
+        "Es la primera vez que el BEI asigna créditos específicamente para la adquisición de inmuebles destinados a vivienda asequible."
       ],
-      "conclusion": "The failure to secure a unity government leaves Israel's political landscape fragmented, complicating policy implementation and coalition stability."
+      "conclusion": "Este nuevo flujo de financiación brinda a los promotores y gestores operativos una fuente de capital respaldada por la UE para adquirir edificios de vivienda asequible, lo que puede reducir costos de financiación y acelerar la ejecución de proyectos."
+    },
+    {
+      "title": "El PSOE encaja la dimisión de Pedro Sánchez y negocia una gestora que evite la explosión interna antes de las municipales",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-psoe-encaja-la-dimision-de-pedro-sanchez-y-negocia-una-gestora-que-evite-la-explosion-interna-antes-de-las-municipales.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/EFR7UOVLVVGK5O3TUBONPJTDXA.jpg?auth=2ac4762f8c71df4da002eff08717606ab060f9afb6cd07b0d8afc66c243a23e3",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Pedro Sánchez anunció su dimisión como secretario general del PSOE, lo que ha generado una carrera interna para definir quién dirigirá la transición del partido. Los dirigentes principales están evaluando a Patxi López como candidato principal y a Rebeca Torró como alternativa, mientras intentan evitar una fractura interna antes de las próximas elecciones municipales.",
+      "datos": [
+        "Pedro Sánchez presentó su dimisión del cargo de secretario general del PSOE",
+        "Patxi López es mencionado por los dirigentes como la opción preferida para pilotar la transición",
+        "Rebeca Torró es la segunda opción considerada por el partido",
+        "El PSOE se encuentra desarticulado en lo orgánico según los propios dirigentes",
+        "Sánchez deja el partido con indicadores de apoyo electoral superiores a los de su llegada"
+      ],
+      "conclusion": "La designación de un nuevo gestor interno es crucial para mantener la cohesión del PSOE y competir eficazmente en las municipales próximas."
+    },
+    {
+      "title": "Salió mal, pero era la mejor jugada posible: el PSOE cree que Sánchez acertó adelantando las elecciones",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/salio-mal-pero-era-la-mejor-jugada-posible-el-psoe-cree-que-sanchez-acerto-adelantando-las-elecciones.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/K47OFVOQ4BDJNHWBGDTOS6UFSU.jpg?auth=2ea162d952c529d2e6cbdc950edfafac8e5201ed027c06a24fef240164ab9e67",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "El PSOE ha comunicado que considera que la decisión de Pedro Sánchez de adelantar las elecciones generales fue la mejor jugada posible, ya que brinda a los dirigentes territoriales mayor margen para distanciarse del líder caído y organizarse de cara a las próximas elecciones autonómicas decisivas.",
+      "datos": [
+        "Pedro Sánchez adelantó la convocatoria de elecciones generales, según el propio PSOE.",
+        "El partido afirma que la medida es la \"mejor jugada posible\" en el contexto actual.",
+        "Los dirigentes territoriales del PSOE disponen ahora de más espacio para separarse del líder caído.",
+        "Se preparan para enfrentar unas elecciones autonómicas que se consideran decisivas.",
+        "Fuentes internas del partido confirmaron la estrategia y sus objetivos."
+      ],
+      "conclusion": "Esta maniobra permite al PSOE reconfigurar su posición regional antes de las autonómicas, lo que podría influir en los resultados locales y en la percepción pública del liderazgo nacional."
+    },
+    {
+      "title": "El 29-N avala la ‘tesis Rufián’: a la izquierda del PSOE lo potente era el soberanismo",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-29-n-avala-la-tesis-rufian-a-la-izquierda-del-psoe-lo-potente-era-el-soberanismo.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/YRFJGPVHIBLO5E5FDAN22NEOOM.jpg?auth=18410b0c5e9c1c56ecb3ff106fbd6783083a84087801251a6191675f0795b142&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "En las elecciones del 29‑N los partidos soberanistas de izquierda aumentaron notablemente su representación en el Congreso, mientras que el PSOE y la coalición Sumar perdieron escaños. Este resultado confirma la hipótesis de Gabriel Rufián de que la fuerza más potente a la izquierda del PSOE es el soberanismo. La tendencia se refleja tanto en Cataluña como en el País Vasco y Galicia.",
+      "datos": [
+        "El PSOE pasó de 121 a 116 diputados.",
+        "Los partidos soberanistas subieron de 14 a 25 escaños, un aumento del 78,6 %.",
+        "ERC incrementó sus diputados de 7 a 11 y su voto del 13,15 % a casi el 20 % en Cataluña.",
+        "Bildu pasó de 6 a 7 diputados y obtuvo el 31,3 % del voto en el País Vasco, siete puntos y medio más que en 2023.",
+        "Sumar, que en 2023 obtuvo el 11,1 % de los votos y un escaño, cayó al 2,5 % sin representación.",
+        "El BNG aumentó su voto del 9,4 % al 16,4 % y sus diputados de 1 a 3 en Galicia."
+      ],
+      "conclusion": "El auge de la izquierda soberanista reconfigura el equilibrio de poder en la izquierda española, lo que implicará nuevas negociaciones territoriales y posibles cambios en políticas regionales que pueden afectar a la operativa y estrategia empresarial."
+    },
+    {
+      "title": "¿Y el pucherazo?",
+      "url": "https://elpais.com/opinion/2026-12-01/y-el-pucherazo.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/CLQFWDXMQZCD3OU3EBH4LUEWLM.jpg?auth=eac2ccd50ba795cb0ad2925aae1616b7b3900d2a37f1e84dd56e44d787e9c4af&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Tras las elecciones generales del domingo en España, surgieron acusaciones de fraude electoral conocidas como \"pucherazo\", impulsadas principalmente por sectores de la derecha que intentaron deslegitimar la victoria del gobierno de Pedro Sánchez. El debate se intensificó durante las tres semanas previas a la proclamación oficial, con referencias a tácticas usadas por líderes como Trump, Milei y Bolsonaro. La polémica también involucró críticas al poder judicial y a la gestión del CGPJ, reflejando una profunda tensión institucional.",
+      "datos": [
+        "Pedro Sánchez recuperó la dirección del PSOE antes de las elecciones de noviembre de 2026.",
+        "El Partido Popular lleva una escisión radical que afecta su cohesión interna desde hace varios años.",
+        "La teoría del pucherazo se difundió durante las tres últimas semanas antes de la proclamación de resultados.",
+        "El gobierno de Sánchez controla la llave de 12 de los 17 territorios autónomos de España.",
+        "El juez Peinado emitió autos descritos como \"corta y pega de saldo\" en varios procedimientos.",
+        "El CGPJ recibió la valoración más baja de la magistratura en encuestas recientes."
+      ],
+      "conclusion": "El episodio evidencia la vulnerabilidad del equilibrio parlamentario y el riesgo de que la polarización política socave la confianza en las instituciones, lo que obliga a los gestores a reforzar la transparencia y la legitimidad de los procesos electorales."
+    },
+    {
+      "title": "“Una película blasfema que deshonra a las religiosas”: cuando la censura francesa convirtió a ‘La religiosa’ en un exitoso escándalo",
+      "url": "https://elpais.com/icon/2026-12-01/una-pelicula-blasfema-que-deshonra-a-las-religiosas-cuando-la-censura-francesa-convirtio-a-la-religiosa-en-un-exitoso-escandalo.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/X7HAAMV555EEVPMVAD4NT363NI.jpg?auth=5b5051b394a40e202c9d1964df094967a37b112c090ae47da3b920cc96d222b8&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "En 1966 el Gobierno francés intentó prohibir la proyección de “La religiosa”, película de Jacques Rivette basada en la novela de Denis Diderot, y desencadenó una fuerte oposición de intelectuales como Jean‑Luc Godard que llevó a una batalla judicial. La censura, que mantuvo la película fuera de los cines durante más de un año, generó una polémica nacional que le dio una publicidad inesperada antes de su estreno oficial.",
+      "datos": [
+        "La película fue censurada en 1966 por considerarse inmoral por el Estado francés",
+        "El director Jacques Rivette adaptó la novela de Diderot, publicada originalmente en 1792 tras una carta de 1780 al barón Von Grimm",
+        "El montaje teatral de 1963 fue producido por Jean‑Luc Godard y protagonizado por Anna Karina",
+        "El elenco cinematográfico incluyó a Micheline Presle, Francine Bergé, Liselotte Pulver y al actor español Francisco Rabal",
+        "La prohibición duró más de un año, manteniendo la obra fuera de los cines hasta su estreno posterior"
+      ],
+      "conclusion": "El caso muestra que la censura puede revertir su objetivo, convirtiendo una obra de nicho en un escándalo mediático; para los gestores de operaciones y de contenido, anticipar y gestionar riesgos regulatorios puede transformar una amenaza en una oportunidad de visibilidad."
+    },
+    {
+      "title": "¡Que nos quiten lo ‘bailao’!",
+      "url": "https://elpais.com/opinion/2026-12-01/que-nos-quiten-lo-bailao.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/XHPN7XYUR5BEPOTXCP2VNDNZTE.jpg?auth=7131dea939636e65adbda77cb44041bce8cb30bdeec568ef0a2d1df1437d5b4d",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "El artículo señala que, ante el avance de la derecha y un nacionalismo español cada vez más excluyente, los partidos y movimientos de izquierda en España deben buscar una reinvención para seguir siendo relevantes. Esta reflexión surge en un contexto de creciente polarización política y de percepciones de que el espacio público está dominado por discursos conservadores.",
+      "datos": [
+        "El texto menciona que España está \"derechizada\"",
+        "Se habla de un \"nacionalismo español excluyente\"",
+        "Se dirige a las izquierdas para que se reinventen",
+        "El título del artículo es \"¡Que nos quiten lo ‘bailao’!\""
+      ],
+      "conclusion": "Para los gestores, esto indica que el entorno regulatorio y de mercado en España puede volverse más restrictivo, por lo que es clave anticipar cambios políticos al planificar proyectos de IA y operaciones. Adaptar la estrategia a una posible agenda nacionalista evitará sorpresas y permitirá una mejor alineación con políticas emergentes."
+    },
+    {
+      "title": "Gobernar para todos, no para muchos",
+      "url": "https://elpais.com/opinion/2026-12-01/gobernar-para-todos-no-para-muchos.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/U4YAGJ7XVRDXRGTV33HP6GELS4.jpg?auth=aa5114102a3c85f5da448932d92a278ba05ef5ca6193724348c227b2f16980c2&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Alberto Núñez Feijóo pronunció la frase “Gobernar para todos” en su primera intervención pública tras los resultados de las elecciones del 29‑N, comprometiéndose a orientar su programa de gobierno hacia la cohesión y la restauración institucional. El texto señala que la victoria del PP se basó en el apoyo de votantes moderados, una parte de la izquierda socialdemócrata y jóvenes que salieron de la abstención, en un contexto de tres años sin presupuestos y creciente polarización.",
+      "datos": [
+        "La frase se dijo el 29 de noviembre de 2026, día de la segunda vuelta electoral en España",
+        "Feijóo recibió el apoyo de una mayoría moderada que también atrajo votos de una izquierda socialdemócrata",
+        "El artículo menciona que España lleva tres años sin aprobar presupuestos nacionales",
+        "Se indica que la participación de jóvenes votantes fue significativa, muchos de ellos por primera vez",
+        "El texto critica la polarización como factor que ha deteriorado la autoridad de las instituciones españolas"
+      ],
+      "conclusion": "El compromiso de Feijóo implica que su gobierno deberá buscar consensos amplios para superar la falta de presupuestos y la desconfianza institucional, lo que será clave para la estabilidad económica y social del país."
+    },
+    {
+      "title": "Sir Lawrence dijo: nada está escrito",
+      "url": "https://elpais.com/opinion/2026-12-01/sir-lawrence-dijo-nada-esta-escrito.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/B57YD56UWNEDRNBXHE5CPMB46E.jpg?auth=ee8ec92d3e90df74a01af947887fcd0b8e823a889a16d4d19401a9b8a368a56a",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Durante el confinamiento prolongado y al final de la última campaña, un mono fue obligado a recibir leña sin interrupción, según declaró Sir Lawrence, quien señaló que nada está predeterminado.",
+      "datos": [
+        "Sir Lawrence es la persona que emitió la declaración.",
+        "El sujeto mencionado es un mono.",
+        "El periodo incluye las horas repetitivas del confinamiento.",
+        "Se menciona la fase final de una campaña reciente.",
+        "El mono debía recibir leña de forma continua, sin tregua."
+      ],
+      "conclusion": "El relato subraya la presión constante sobre recursos críticos y la necesidad de establecer pausas operativas para evitar el agotamiento."
+    },
+    {
+      "title": "“No hay que esperar a contar cadáveres”: cinco señales de que la lucha contra el VIH está en peligro pese al progreso científico",
+      "url": "https://elpais.com/planeta-futuro/2026-12-01/no-hay-que-esperar-a-contar-cadaveres-cinco-senales-de-que-la-lucha-contra-el-vih-esta-en-peligro-pese-al-progreso-cientifico.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/OYZYAXVP3JHRNKBJZI3P7GQCD4.jpg?auth=6ba8f623eef5d30e83ca6bdfa8387c5b9a276e4b2538f28882262a1cb9e609a3",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Los recortes de fondos internacionales y la caída del uso de la profilaxis preexposición (PrEP) están dificultando el acceso a los nuevos tratamientos contra el VIH, lo que pone en riesgo los avances acumulados en las últimas décadas.",
+      "datos": [
+        "Financiación internacional para la lucha contra el VIH ha sido recortada en varios países",
+        "El uso de la PrEP ha disminuido recientemente",
+        "Se reportan dificultades para acceder a los nuevos tratamientos antirretrovirales",
+        "Décadas de avances en la respuesta al sida están amenazados",
+        "El informe identifica cinco señales de peligro para la lucha contra el VIH"
+      ],
+      "conclusion": "Los responsables deben restaurar los recursos y garantizar el acceso a la PrEP y a los tratamientos modernos para evitar un retroceso en la epidemia de VIH."
+    },
+    {
+      "title": "Cuarenta años de avances contra el VIH: “Mucha gente ha dejado de tomar la medicación que necesitaba por los recortes”",
+      "url": "https://elpais.com/podcasts/2026-12-01/cuarenta-anos-de-avances-contra-el-vih-mucha-gente-ha-dejado-de-tomar-la-medicacion-que-necesitaba-por-los-recortes.html",
+      "image": "",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Tras cuatro décadas de avances en el tratamiento del VIH, los recortes presupuestarios están obligando a un número creciente de pacientes a suspender la medicación que necesitaban, lo que amenaza el progreso conseguido, sobre todo entre las mujeres que habían empezado a beneficiarse de terapias antes impensables.",
+      "datos": [
+        "40 años de avances contra el VIH",
+        "Los tratamientos actuales eran impensables hace una década",
+        "Miles de mujeres se han beneficiado de los nuevos fármacos",
+        "Los recortes presupuestarios han provocado que muchas personas dejen de tomar su medicación",
+        "La interrupción del tratamiento pone en riesgo los logros alcanzados"
+      ],
+      "conclusion": "La sostenibilidad del financiamiento es esencial para mantener los avances y evitar retrocesos en la lucha contra el VIH, especialmente para las mujeres que dependen de estos tratamientos."
+    },
+    {
+      "title": "La batalla por el silencio en Bilbao amenaza con sacar la música de las ciudades",
+      "url": "https://elpais.com/espana/pais-vasco/2026-12-01/la-batalla-por-el-silencio-en-bilbao-amenaza-con-sacar-la-musica-de-las-ciudades.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/X4KFTSAWANB3LIK7EX67K7FJQU.jpg?auth=6a44b409e9b6d7f55024ee0bda4b67c8d609fe66000e4f09fd7885c17a051c49",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "En Bilbao, los músicos y promotores se enfrentan a nuevas restricciones de ruido y a un aumento de quejas vecinales, lo que los lleva a exigir medidas que permitan conciliar el descanso residencial con la actividad cultural.",
+      "datos": [
+        "Bilbao es la ciudad donde se están aplicando restricciones al ruido.",
+        "Los músicos y promotores son los principales afectados por dichas restricciones.",
+        "Los vecinos han presentado quejas relacionadas con el nivel de ruido.",
+        "Se solicita al ayuntamiento de Bilbao la implementación de medidas que compatibilicen el descanso con la actividad cultural."
+      ],
+      "conclusion": "Si no se logran acuerdos, la escena musical local podría verse reducida, afectando tanto la oferta cultural como la economía de los eventos en la ciudad."
+    },
+    {
+      "title": "¿Está la red en las últimas? La teoría del internet muerto",
+      "url": "https://elpais.com/videos/2026-12-01/esta-la-red-en-las-ultimas-la-teoria-del-internet-muerto.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/ID6MGWEH7JDJVBUCBY6UE523LI.jpg?auth=c13dae682a41321fdb4b5e289dc23c327a08008f43b258bfa64c8740797dcafb",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Se ha difundido una teoría que afirma que gran parte de la actividad digital proviene de algoritmos automatizados en vez de usuarios humanos, generando debate entre analistas de tecnología y medios sobre la autenticidad del tráfico en línea.",
+      "datos": [
+        "Máquinas que publican contenido",
+        "Máquinas que comentan contenido",
+        "Máquinas que dan \"like\" a publicaciones",
+        "La teoría sugiere que una buena parte de la actividad digital es una representación"
+      ],
+      "conclusion": "Si la mayoría del tráfico es generado por bots, las métricas de audiencia y la efectividad publicitaria pueden estar sobreestimadas, obligando a los gestores a revisar sus métodos de medición y estrategia de engagement."
+    },
+    {
+      "title": "Juan Carlos Rodríguez Ibarra “saca pecho” por Extremadura y el PSOE de Alfonso y Felipe",
+      "url": "https://elpais.com/babelia/2026-12-01/juan-carlos-rodriguez-ibarra-saca-pecho-por-extremadura-y-el-psoe-de-alfonso-y-felipe.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/TTTNAEU7WNBHTOQ7HZGWUDL3IY.jpg?auth=2ed2bafbcf49457c1dcfaa2271ee0089747d5afa2123782f42846fe01edf42b4&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Juan Carlos Rodríguez Ibarra, expresidente de la Junta de Extremadura, anunció la publicación de sus memorias tituladas “Sacando pecho”. En el libro reflexiona sobre el modelo autonómico, critica la falta de debate interno del PSOE actual y la dirección de Pedro Sánchez, y hace un llamado a los jóvenes extremeños para que valoren su tierra. La obra se lanza después de la pandemia y de los recientes malos resultados electorales del PSOE.",
+      "datos": [
+        "Rodríguez Ibarra nació en Mérida y tiene 78 años.",
+        "Gobernó Extremadura durante 24 años, de 1983 a 2007.",
+        "El libro se publica bajo la editorial Almuzara con el título “Sacando pecho”.",
+        "Vive en Santo Domingo de Olivenza, una aldea de aproximadamente una docena de habitantes sin bares ni tiendas pero con internet.",
+        "Se describe a sí mismo como uno de los tres barones más poderosos del PSOE a nivel autonómico.",
+        "El texto incluye críticas al presidente Pedro Sánchez y al ex secretario general del PSOE."
+      ],
+      "conclusion": "La publicación marca una ruptura simbólica dentro del PSOE, recordando el modelo autonómico que, según Ibarra, impulsó el desarrollo de regiones desfavorecidas; invita a reflexionar sobre la necesidad de debate interno y de políticas que retengan talento en áreas como Extremadura."
+    },
+    {
+      "title": "Joaquín Rocamora, un exprofesor de Religión para reconstruir las Guerreras: “Estamos en el tercer escalón mundial”",
+      "url": "https://elpais.com/deportes/2026-12-01/joaquin-rocamora-un-exprofesor-de-religion-para-reconstruir-las-guerreras-estamos-en-el-tercer-escalon-mundial.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/Q7IJATR7DFHBZFOENXRLRMT7ZU.JPG?auth=387d363f2a642fabb8e1581ba1a376d87f0d6af8c918a5ae3f87124617b5e808",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Joaquín Rocamora, exprofesor de Religión, ha sido nombrado nuevo entrenador de la selección española femenina de balonmano y dirigirá su primer partido este jueves en el Campeonato Europeo, continuando una fase de inestabilidad que ha visto tres técnicos en los últimos cinco años.",
+      "datos": [
+        "Joaquín Rocamora es exprofesor de Religión y ahora técnico de la selección femenina de balonmano de España",
+        "Es el tercer entrenador que dirige a las Guerreras en un período de cinco años",
+        "Su debut oficial será el jueves en el Campeonato Europeo de balonmano",
+        "Rocamora declaró: “Estamos en el tercer escalón mundial”",
+        "La selección femenina de balonmano de España se conoce popularmente como “las Guerreras”"
+      ],
+      "conclusion": "La llegada de Rocamora marca un intento de estabilizar y reconstruir al equipo, aprovechando su posición actual como tercera potencia mundial para buscar mejores resultados en competiciones internacionales."
     }
   ]
 }
