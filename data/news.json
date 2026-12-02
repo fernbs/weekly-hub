@@ -1,935 +1,780 @@
 {
-  "generated": "2026-12-01T10:44:46.648659",
-  "count": 57,
+  "generated": "2026-12-02T17:33:59.784233",
+  "count": 48,
   "articles": [
     {
-      "title": "My Favorite Novel About A.I. Isn’t Really About A.I.",
-      "url": "https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
-      "image": "https://static01.nyt.com/images/2026/12/01/opinion/01eks-ishiguro-image01/01eks-ishiguro-image01-mediumSquareAt3X.png",
+      "title": "Why a Toothless U.S. Agency Could Offer an ‘Open Invitation to Corruption’",
+      "url": "https://www.nytimes.com/2026/12/02/us/politics/federal-election-commission-paralysis.html",
+      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02pol-fec-01-zpfv/02pol-fec-01-zpfv-mediumSquareAt3X-v2.jpg",
       "source": "New York Times",
       "language": "en",
-      "que_paso": "Kazuo Ishiguro, a Nobel laureate, released a novel that many assume centers on artificial intelligence, but the work actually examines what it means to be human amid broad historical and technological shifts.",
+      "que_paso": "The Federal Election Commission (FEC) has gone 19 months without holding a meeting, leaving it unable to process its workload. This inactivity has created a backlog of over 300 pending cases, and officials expect that dozens of those cases will be dismissed without resolution.",
       "datos": [
-        "Kazuo Ishiguro is a Nobel Prize-winning novelist",
-        "The novel is described as exploring the meaning of being human",
-        "It is set against sweeping historical changes",
-        "It is set against sweeping technological changes",
-        "The article notes the novel is often perceived as about AI but is not primarily about AI"
+        "The FEC has not met for 19 months.",
+        "The agency’s case backlog exceeds 300 filings.",
+        "Dozens of pending cases are projected to be dismissed outright.",
+        "The agency is responsible for enforcing U.S. campaign‑finance law."
       ],
-      "conclusion": "The piece highlights that AI-themed stories can serve to reflect on human values, a reminder for AI projects to prioritize human impact over technology hype."
+      "conclusion": "The prolonged paralysis of the FEC weakens enforcement of campaign‑finance rules, raising the risk of unchecked political spending and corruption that can affect regulatory stability for businesses."
     },
     {
-      "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
-      "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
-      "image": "https://static01.nyt.com/images/2026/11/28/multimedia/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp-mediumSquareAt3X.jpg",
-      "source": "NYT Tech",
+      "title": "Building nanowires that conduct better as they get thinner",
+      "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-164502072-1152x648.jpg",
+      "source": "Ars Technica",
       "language": "en",
-      "que_paso": "Nvidia continued its regular sales and development activities despite U.S. export‑control policies aimed at restricting AI chip shipments to China, as revealed by a recent investigation. The report highlights growing concerns that Chinese actors may be smuggling advanced chips, and that Nvidia chose to prioritize business continuity over policy compliance.",
+      "que_paso": "Stanford electrical engineer Haotian Su and his team demonstrated that nanowires made from niobium phosphide become less resistive as they shrink, directly addressing the growing resistance bottleneck of copper interconnects in advanced semiconductor nodes. Their approach differs from earlier bottom‑up growth of topological nanowires and is aimed at large‑scale CMOS manufacturing.",
       "datos": [
-        "Nvidia is identified as the Silicon Valley AI chip maker under scrutiny.",
-        "U.S. policies are designed to limit China’s access to advanced semiconductor technology.",
-        "The New York Times conducted the examination that uncovered the behavior.",
-        "The investigation noted rising fears of Chinese chip smuggling.",
-        "Nvidia favored business‑as‑usual over adherence to those U.S. policies."
+        "Copper’s electron mean free path at room temperature is about 40 nm, causing resistance to rise sharply when wire thickness falls below ~20 nm.",
+        "By the 180‑nm technology node, delay from copper wiring already exceeded transistor speed in circuits.",
+        "Topological semimetals such as niobium arsenide, molybdenum phosphide and cobalt silicide have shown resistivity decreasing as wire dimensions shrink.",
+        "Industry has introduced cobalt and ruthenium for the finest wiring layers, but these metals still become more resistive when made thinner.",
+        "Su’s team selected niobium phosphide because Stanford prohibits work with toxic arsenide compounds."
       ],
-      "conclusion": "The finding warns operations leaders that ignoring export controls can expose companies to legal risk and supply‑chain disruptions, underscoring the need for strict compliance in AI hardware sales."
+      "conclusion": "If scalable, these semimetal nanowires could keep chip performance improving without the power and latency penalties of thinner copper interconnects, a practical benefit for AI and high‑performance computing hardware."
     },
     {
-      "title": "The Next Way to Talk to A.I. Might Be Not Talking at All",
-      "url": "https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html",
-      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/BIZ-TACIT-1-10-twkm/BIZ-TACIT-1-10-twkm-mediumSquareAt3X.jpg",
-      "source": "NYT Tech",
+      "title": "How renewables can work together for cheaper power",
+      "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2248716402.jpg?resize=1200,600",
+      "source": "MIT Tech Review",
       "language": "en",
-      "que_paso": "A San Francisco startup secured a major investment to develop a new type of headphone that captures silently mouthed speech and converts it to text. The move positions the company directly against Apple, which is also pursuing silent‑dictation technology.",
+      "que_paso": "Ember, an energy think‑tank, analyzed a decade of hourly global weather data to model how wind, solar and battery storage could meet a constant electricity demand, and found that a large share of the world could be powered cheaply with that mix. Lead author Daan Walter explained the methodology and limitations, noting that real‑world demand timing still matters. The study highlights the economic potential of pairing wind and solar despite their intermittency.",
       "datos": [
-        "$93.5 million raised in funding",
-        "The company is headquartered in San Francisco",
-        "The product is headphones that turn silently mouthed words into text",
-        "Apple is developing comparable silent dictation technology"
+        "Utility‑scale solar LCOE in the US ranges from $40 to $90 per megawatt‑hour",
+        "Onshore wind LCOE in the US ranges from $37 to $99 per megawatt‑hour",
+        "Combined‑cycle natural‑gas plants have an LCOE of $51 to $129 per megawatt‑hour",
+        "Peaker gas plants have an LCOE of $144 to $276 per megawatt‑hour",
+        "Ember’s analysis shows roughly 75% of the global population could meet demand with renewables and storage for under $100 per megawatt‑hour",
+        "The study used 10 years of global hourly weather data to simulate wind and solar output"
       ],
-      "conclusion": "If the headphones work as intended, they could provide private, hands‑free AI interaction and give the startup a competitive edge in a market Apple is targeting."
+      "conclusion": "The findings demonstrate that renewable‑plus‑storage systems can deliver cost‑competitive, reliable power for most of the world, supporting aggressive clean‑energy investments while emphasizing the need to address demand‑side timing and backup requirements."
     },
     {
-      "title": "El alma de Lisboa agoniza por la especulación inmobiliaria y la crisis de la vivienda en Portugal",
-      "url": "https://elpais.com/internacional/2026-12-01/el-alma-de-lisboa-agoniza-por-la-especulacion-inmobiliaria-y-la-crisis-de-la-vivienda-en-portugal.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/PUSAARHCBNAIHETKYM4B2F4ZX4.JPG?auth=6f201fccc572bad4c92301032a35b558f0e07af158e440436ea2054667076226&width=1200",
+      "title": "Antonio Filosa, presidente de los fabricantes de vehículos europeos: \"Mi prioridad es fortalecer la competitividad, la innovación y la resiliencia\"",
+      "url": "https://www.eldiario.es/motor/protagonistas/antonio-filosa-presidente-fabricantes-vehiculos-europeos-prioridad-fortalecer-competitividad-innovacion-resiliencia_1_13712136.html",
+      "image": "https://static.eldiario.es/clip/1ad578d0-b608-4ae0-9fb9-ddea0b955232_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "source": "elDiario.es",
+      "language": "es",
+      "que_paso": "Antonio Filosa, CEO de Stellantis, ha sido elegido para presidir la Asociación Europea de Fabricantes de Automóviles a partir del 1 de enero de 2027, sustituyendo a Ola Källenius. La designación ocurre mientras la industria europea se enfrenta a la electrificación, la competencia de fabricantes chinos y exigencias regulatorias de la UE.",
+      "datos": [
+        "Antonio Filosa, de 57 años, es el consejero delegado de Stellantis.",
+        "Asumirá la presidencia de la ACEA el 1 de enero de 2027.",
+        "Sustituye a Ola Källenius, presidente de Mercedes‑Benz, quien ocupó el cargo durante los dos últimos años.",
+        "Filosa ha señalado que la industria europea necesita medidas rápidas y decididas para la transición al vehículo eléctrico.",
+        "Källenius destacó que la ACEA ha puesto en la agenda europea la compatibilidad entre objetivos climáticos y competitividad industrial."
+      ],
+      "conclusion": "Su nombramiento refuerza la apuesta de la ACEA por una estrategia coordinada que combine innovación y políticas climáticas, lo que puede acelerar la adaptación de los fabricantes europeos frente a la competencia china y a la normativa de la UE."
+    },
+    {
+      "title": "Tim Teter, Nvidia’s Top Lawyer, to Testify to Congress Behind Closed Doors",
+      "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-nvidia-sub-pczk/02biz-nvidia-sub-pczk-mediumSquareAt3X.jpg",
+      "source": "New York Times",
+      "language": "en",
+      "que_paso": "Tim Teter, who has served as Nvidia's general counsel for almost ten years, is scheduled to appear before a congressional committee in a closed‑door session. The testimony is part of a broader investigation into Nvidia's business practices and market behavior, which has drawn increasing scrutiny from lawmakers.",
+      "datos": [
+        "Tim Teter is Nvidia's general counsel.",
+        "He has held the position for nearly a decade.",
+        "He will testify before Congress.",
+        "The congressional hearing will be conducted behind closed doors."
+      ],
+      "conclusion": "The closed‑door testimony signals heightened regulatory attention on Nvidia, suggesting the company may face tighter oversight or policy changes that could affect its operations and market strategy."
+    },
+    {
+      "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
+      "url": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-672963356-1152x648.jpg",
+      "source": "Ars Technica",
+      "language": "en",
+      "que_paso": "Amazon has agreed to pay $20 million to settle California’s long‑running claims that the company illegally disposed of hazardous, medical, and confidential waste at its facilities. The settlement follows a state investigation that started in 2017 and uncovered widespread violations across dozens of sites, prompting new waste‑handling protocols and oversight for the retailer.",
+      "datos": [
+        "$20 million fine to California",
+        "California investigation into Amazon's waste practices began in 2017",
+        "State inspectors conducted more than 50 waste inspections at 25 Amazon facilities across six counties",
+        "Seven California district attorneys, including Sacramento County DA Thien Ho and San Joaquin County DA Ron Freitas, joined the complaint",
+        "The settlement requires a third‑party waste audit program for five years and weekly visual inspections of a central hazardous‑waste area",
+        "At least 10% of Amazon’s California facilities must perform annual audits of the entire contents of their trash compactors"
+      ],
+      "conclusion": "The deal forces Amazon to tighten environmental and data‑privacy controls, raising operational costs but reducing community and regulatory risk, and signals stricter enforcement of waste regulations for large logistics operators."
+    },
+    {
+      "title": "La denuncia de abusos sexuales de la escritora Ximena Santaolalla contra su poderoso padrastro que genera indignación en México",
+      "url": "https://www.bbc.com/mundo/articles/ckzd9g23m053o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/news/1200/branded_mundo/14a7/live/5067f3d0-ee6a-11f1-b90e-97940d1d4fba.png",
+      "source": "BBC Mundo",
+      "language": "es",
+      "que_paso": "Ximena Santaolalla, escritora y abogada mexicana, denunció públicamente que su padrastro, el empresario de medios Francisco Aguirre Gómez, la violó repetidamente durante su infancia. La revelación, hecha en una entrevista con El País, desencadenó una investigación de oficio por parte de la fiscalía y una declaración de apoyo del presidente Claudia Sheinbaum.",
+      "datos": [
+        "Santaolalla afirma haber sido violada 2.500 veces por Aguirre Gómez",
+        "Los abusos habrían ocurrido entre 1988 y 1997, cuando ella tenía entre 5 y 14 años",
+        "La denuncia se publicó tras su entrevista con el diario español El País",
+        "La fiscalía mexicana anunció el inicio de una investigación de oficio",
+        "Claudia Sheinbaum prometió \"todo el apoyo\" del gobierno a la escritora"
+      ],
+      "conclusion": "El caso pone de relieve la gravedad del abuso infantil en entornos de poder y podría impulsar cambios legales y de protección en México."
+    },
+    {
+      "title": "Una granada explota en el edificio de Caracol Radio en Cali",
+      "url": "https://elpais.com/america-colombia/2026-12-02/una-granada-explota-en-el-edificio-de-caracol-radio-en-cali.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/KMKWD6JTXZPF3CRVNSKVLYPYLI.jpg?auth=4cb515195ec32e73dbfe231a59fc726d766aa076f0cc2e00236add92b0731aed",
       "source": "El País",
       "language": "es",
-      "que_paso": "Duarte de Almeida y su esposa Alda Beatriz, propietarios del restaurante Sardinha en Alfama, recibieron una notificación el 1 de octubre para desalojar el local que ocupan desde hace 45 años, tras la compra del edificio por un empresario francés del sector de criptomonedas. La comunidad local, representada por la Asociación por el Patrimonio y la Población de Alfama, denuncia la presión del turismo masivo y la especulación inmobiliaria que está transformando el barrio.",
+      "que_paso": "Una granada explotó dentro del edificio que alberga a Caracol Radio en Cali, detonándose en el local de la Librería Nacional que comparte la misma construcción. La directora De la Espriella rechazó el atentado, calificándolo como un ataque a la libertad de prensa.",
       "datos": [
-        "El 1 de octubre se les comunicó la obligación de abandonar el local",
-        "Se les ofreció 7 500 euros para desalojar sin resistencia",
-        "Según la APPA, el 60 % de las viviendas de Alfama están destinadas al turismo",
-        "En los años 90 Alfama contaba con 30 000 electores; hoy quedan alrededor de 2 000",
-        "El comprador del edificio es un empresario francés especializado en criptomonedas"
+        "La explosión tuvo lugar en el edificio de Caracol Radio en la ciudad de Cali.",
+        "El artefacto detonó en el local de la Librería Nacional, ubicado en el mismo inmueble.",
+        "No se reportaron daños a las instalaciones de la emisora tras la detonación.",
+        "De la Espriella, directora de Caracol Radio, condenó el ataque con la frase: “Atacar a un medio de comunicación es atacar la libertad de prensa y amenazar a toda Colombia”.",
+        "Hasta el momento de la publicación, no se ha identificado al autor del atentado ni se han presentado cargos."
       ],
-      "conclusion": "El caso ilustra cómo la especulación inmobiliaria y las políticas de incentivo a la inversión extranjera están desplazando a los residentes tradicionales y amenazando la identidad cultural de barrios históricos, un riesgo que los gestores operativos deben considerar al planificar proyectos urbanos."
+      "conclusion": "El incidente evidencia la exposición de los medios a actos violentos y la necesidad de reforzar la seguridad en las instalaciones periodísticas."
     },
     {
-      "title": "PNV confirma contactos con CC para formar grupo propio y pide un \"esfuerzo\" a PP y PSOE para \"dejar de lado\" a Vox",
-      "url": "https://www.europapress.es/euskadi/noticia-pnv-confirma-contactos-cc-formar-grupo-propio-pide-esfuerzo-pp-psoe-dejar-lado-vox-20261201110014.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261201110014_120.jpg",
-      "source": "Europa Press Ciencia",
+      "title": "Rusia causa 14 muertos en bombardeos contra Kiev y la estación de autobuses de Járkov",
+      "url": "https://elpais.com/internacional/2026-12-02/rusia-causa-14-muertos-en-bombardeos-contra-kiev-y-la-estacion-de-autobuses-de-jarkov.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/YBE7DU5RKNECJETDSRIVFDWCEI.JPG?auth=ce09099da87fa98b0697a5b1209636e189285ee027c679af2602652d5297ce33&width=1200",
+      "source": "El País",
       "language": "es",
-      "que_paso": "El portavoz del PNV en el Parlamento vasco, Joseba Díez Antxustegi, anunció que el partido está negociando con Coalición Canaria para crear un grupo propio en el Congreso y solicitó a PP y PSOE que lleguen a un acuerdo mínimo que excluya a Vox del vicepresidente del Gobierno.",
+      "que_paso": "Rusia lanzó ataques a plena luz del día contra Kiev y Járkov, con un dron que impactó cerca del edificio de la Ópera en la capital y una bomba que destruyó la estación de autobuses de Járkov. Los bombardeos provocaron muertos y heridos civiles y dejaron sin electricidad a varias regiones ucranianas.",
       "datos": [
-        "Joseba Díez Antxustegi es el portavoz del PNV en el Parlamento vasco.",
-        "El PNV está en conversaciones con Coalición Canaria para formar un grupo propio en el Congreso.",
-        "El PNV pide a PP y PSOE un \"acuerdo de mínimos\" para impedir que Vox participe en la vicepresidencia.",
-        "Santiago Abascal es el líder de Vox y aspira a la vicepresidencia del Gobierno de España.",
-        "PP y PSOE son los dos partidos mayoritarios que podrían bloquear o permitir la presencia de Vox.",
-        "La solicitud se hizo en el contexto de la negociación de la formación del Gobierno tras las elecciones generales."
+        "Los ataques se produjeron el miércoles 2 de diciembre de 2026.",
+        "En la estación de autobuses de Járkov murieron 6 personas y al menos 13 resultaron heridas, según el presidente Zelenski.",
+        "En Kiev el número de víctimas mortales asciende a 8 tras los ataques del mismo día.",
+        "La explosión dejó sin suministro eléctrico durante la noche a ocho regiones de Ucrania.",
+        "El dron ruso impactó a escasos metros de la sede de la Embajada de Alemania, sin que se reportaran muertos en ese sitio.",
+        "La embajadora de la UE, Katarina Mathernova, denunció en redes sociales que el centro de Kiev estaba en llamas."
       ],
-      "conclusion": "Si PP y PSOE aceptan el pacto, Vox quedará fuera del ejecutivo, lo que alterará la distribución de poder en la nueva coalición y facilitará la creación del grupo del PNV en el Congreso."
+      "conclusion": "Los ataques demuestran la capacidad de Rusia para golpear objetivos civiles críticos en plena luz del día, lo que obliga a reforzar la protección de infraestructuras y a reconsiderar la preparación operativa ante amenazas de drones y bombas."
     },
     {
-      "title": "Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome",
-      "url": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ikea2.jpg?quality=90&strip=all&crop=0%2C10.740836125969%2C100%2C78.518327748063&w=1200",
+      "title": "El periodista de EL PAÍS Pablo Ordaz obtiene el premio Andalucía de Periodismo",
+      "url": "https://elpais.com/comunicacion/2026-12-02/el-periodista-de-el-pais-pablo-ordaz-obtiene-el-premio-andalucia-de-periodismo.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/2XGWAWAE3BBT7IKMZMIQ2LQ3RA.jpg?auth=394f75257be9d9d3f5bf4fe4c7aae83635bff526016516f87bbfb5f09fc63bac",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "El periodista Pablo Ordaz recibió el premio Andalucía de Periodismo por un reportaje publicado en El País Semanal que abordó la figura de Alejandro Rojas‑Marcos, exdirigente del Partido Andalucista. El galardón, concedido por la Junta de Andalucía, reconoce la excelencia en la prensa escrita.",
+      "datos": [
+        "Pablo Ordaz, periodista de EL PAÍS, ganó el premio Andalucía de Periodismo",
+        "El reportaje trató sobre Alejandro Rojas‑Marcos, exdirigente del Partido Andalucista",
+        "El reportaje se publicó en la sección El País Semanal",
+        "El premio se otorgó en la categoría de prensa escrita",
+        "La entrega corresponde a los galardones de la Junta de Andalucía"
+      ],
+      "conclusion": "Este reconocimiento subraya la relevancia de la investigación periodística sobre la historia política andaluza y refuerza la credibilidad de El País como medio de análisis profundo."
+    },
+    {
+      "title": "El Niño Is Reaching Its Peak, So Exactly How Record-Breaking Will It Be? That's A Complicated Question",
+      "url": "https://www.iflscience.com/el-nino-is-reaching-its-peak-so-exactly-how-record-breaking-will-it-be-thats-a-complicated-question-85325",
+      "image": "https://assets.iflscience.com/assets/articleNo/85325/aImg/93865/flooding-l.jpg",
+      "source": "IFLScience",
+      "language": "en",
+      "que_paso": "The current year's super El Niño has already surpassed previous measurements, and NOAA is monitoring it as it approaches its peak, though the agency says it cannot yet confirm it will be the strongest on record. This follows a pattern of unusually intense El Niño events in recent decades.",
+      "datos": [
+        "The climate event is identified as this year's \"super\" El Niño.",
+        "It has already broken existing temperature and sea‑surface‑height records.",
+        "The National Oceanic and Atmospheric Administration (NOAA) is the agency evaluating its intensity.",
+        "NOAA has stated that it is still too early to determine if it will be the strongest El Niño ever recorded.",
+        "The system is currently reaching its peak phase."
+      ],
+      "conclusion": "Assessing the likely strength of this El Niño is essential for operational and business planning, because extreme weather can significantly affect supply chains, energy demand, and infrastructure reliability."
+    },
+    {
+      "title": "The World’s Largest Wildlife Crossing Is Opening Near Los Angeles",
+      "url": "https://www.nytimes.com/2026/12/02/us/wildlife-crossing-los-angeles.html",
+      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02nat-wildlife-crossing-ztpj/02nat-wildlife-crossing-ztpj-mediumSquareAt3X.jpg",
+      "source": "New York Times",
+      "language": "en",
+      "que_paso": "A new wildlife overpass has been inaugurated on Highway 101 just outside Los Angeles, creating a dedicated corridor for several native species and aiming to lower animal‑vehicle collisions.",
+      "datos": [
+        "The structure is billed as the world’s largest wildlife crossing.",
+        "It spans Highway 101 near Los Angeles.",
+        "Targeted species include mountain lions, coyotes, badgers, deer, lizards and butterflies.",
+        "The project’s goal is to provide safe passage for wildlife across the highway.",
+        "It is part of a regional effort to reduce vehicle‑wildlife collisions."
+      ],
+      "conclusion": "The crossing should cut roadkill rates and improve habitat connectivity, offering a practical model for similar high‑traffic corridors."
+    },
+    {
+      "title": "Pedir las cosas antes de dormir y encontrarlas hechas al despertar: así ha sido mi semana con un Dot de ChatGPT",
+      "url": "https://www.xataka.com/robotica-e-ia/pedir-cosas-antes-dormir-encontrarlas-hechas-al-despertar-asi-ha-sido-mi-semana-dot-chatgpt",
+      "image": "https://i.blogs.es/a7b49a/portada-dots-chatgpt/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "El escritor evaluó la funcionalidad del nuevo asistente Dot de OpenAI, probándolo durante varios días y comparándolo con otros agentes de IA como Grok Bot y Hermes para ver cómo gestiona peticiones a través de ChatGPT.",
+      "datos": [
+        "Dot fue presentado por OpenAI a finales de septiembre de 2024",
+        "El autor lo utilizó durante casi una semana",
+        "Solo se puede tener un Dot activo a la vez",
+        "El agente se accede desde el menú superior de ChatGPT en la web, la app móvil y el escritorio",
+        "No es posible crear un acceso directo al escritorio ni usar herramientas activas en el móvil",
+        "El autor conectó el Dot a sus bandejas de correo y a sus aplicaciones de notas"
+      ],
+      "conclusion": "Dot demuestra que un asistente integrado puede automatizar tareas operativas, pero su restricción a un solo agente y la ausencia de funciones móviles hacen necesario evaluar su adopción según la infraestructura y los flujos de trabajo existentes."
+    },
+    {
+      "title": "Los secretos del huevo, al descubierto: así logra ser duro por fuera y frágil por dentro",
+      "url": "https://elpais.com/ciencia/2026-12-02/los-secretos-del-huevo-al-descubierto-asi-logra-ser-duro-por-fuera-y-fragil-por-dentro.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/NFL2RWWVGRHV3ISYU5YSRAHSMQ.png?auth=54d65b5ced2eb4d33fc47255ec1c637bc05790eb304337c2963c400348a8a0b0",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Un estudio científico analizó la interacción entre la cáscara exterior y la membrana interna del huevo, demostrando que su geometría le otorga gran resistencia externa pero permite que el polluelo la rompa al nacer.",
+      "datos": [
+        "El estudio examinó la conexión entre la cáscara exterior y la membrana interior del huevo.",
+        "Identificó que la geometría de esa unión es la causa principal de la resistencia mecánica.",
+        "Concluyó que, pese a la resistencia, la estructura permite que el polluelo rompa la cáscara al eclosionar.",
+        "El análisis se centró en la interacción estructural de ambas capas para explicar la dualidad de dureza y fragilidad."
+      ],
+      "conclusion": "Comprender este mecanismo puede inspirar diseños de materiales que requieran alta resistencia externa y facilidad de apertura interna, ofreciendo aplicaciones en embalaje y biotecnología."
+    },
+    {
+      "title": "Rusia convoca a los embajadores de Libia y Albania por el ataque de Ucrania en el puerto de Benghazi",
+      "url": "https://www.europapress.es/internacional/noticia-rusia-convoca-embajadores-libia-albania-ataque-ucrania-puerto-benghazi-20261202164723.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261202164723_120.jpg",
+      "source": "Europa Press Tecnología",
+      "language": "es",
+      "que_paso": "Rusia protestó formalmente ante Libia y Albania tras un bombardeo ucraniano contra sus buques en el puerto de Benghazi. El gobierno ruso acusó a ambos países de haber permitido que sus territorios sirvieran de base para el ataque y exigió explicaciones mediante la convocatoria de sus embajadores.",
+      "datos": [
+        "El ataque se produjo el 22 de noviembre de 2024 contra buques rusos en el puerto de Benghazi, en el este de Libia.",
+        "Rusia convocó a los embajadores de Libia (Trípoli) y Albania (Tirana) para protestar.",
+        "El Ministerio de Relaciones Exteriores de Rusia acusó a Trípoli y Tirana de permitir el uso de su territorio para el bombardeo.",
+        "Ucrania fue señalada como responsable del ataque."
+      ],
+      "conclusion": "El incidente incrementa la inestabilidad en una zona estratégica para el comercio marítimo, lo que obliga a reforzar la vigilancia y los planes de contingencia en operaciones logísticas que dependen de esas rutas."
+    },
+    {
+      "title": "Las lecciones que el santo laico del mercado deja a la generación ‘criptobro’",
+      "url": "https://elpais.com/economia/2026-12-02/las-lecciones-que-el-santo-laico-del-mercado-deja-a-la-generacion-criptobro.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/7TA7ADTXGJMZJLFG5JVDJC4W2I.jpg?auth=a15a80e66719384e042e40c92bb9f852b2927eb6368ee16cf685e337a78d439e",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Warren Buffett, conocido por su enfoque de inversión a largo plazo, ha sido citado recientemente señalando que su filosofía sigue siendo contracultural y se distancia de la tendencia actual de ganancias rápidas, como la que impulsa el mercado de criptomonedas. El comentario se produce en un contexto donde la especulación en cripto domina gran parte del discurso financiero.",
+      "datos": [
+        "Warren Buffett es el presidente y CEO de Berkshire Hathaway.",
+        "Buffett nació el 30 de agosto de 1930.",
+        "Su patrimonio neto se estima en alrededor de 100 mil millones de dólares (2023).",
+        "Ha declarado que evita invertir en criptomonedas por considerarlas especulativas.",
+        "La frase del artículo: “Su estrategia se aleja de la era del pelotazo rápido que impera ahora en el mercado”."
+      ],
+      "conclusion": "Para los gestores operativos, la postura de Buffett subraya la necesidad de priorizar inversiones basadas en valor y sostenibilidad, evitando la volatilidad y el hype de los criptoactivos."
+    },
+    {
+      "title": "Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing",
+      "url": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2-Hero-with-background.png?quality=90&strip=all&crop=0%2C8.1151832460733%2C100%2C83.769633507853&w=1200",
       "source": "The Verge",
       "language": "en",
-      "que_paso": "Ikea has introduced the Kulturell, a curvy Bluetooth speaker designed to fit inside its Kallax storage cubes or on a Billy bookshelf, extending the company’s line of furniture‑integrated audio devices. The product, already available in some European markets, will see a broader launch that includes the United States next month, targeting design‑conscious consumers who want audio that blends with their interior décor.",
+      "que_paso": "Algoriddim released djay Pro 6, adding AI-driven TrackSense that analyzes tracks to detect musical sections and automates cue points, syncing, and mixing functions. The analysis runs locally on the user's device and works with both local libraries and streams from Apple Music or Spotify.",
       "datos": [
-        "The speaker is priced at $79.99 in the United States.",
-        "It contains a 15‑watt full‑range woofer with a bass‑reflex port and a tweeter.",
-        "Maximum sound output is rated at 81.4 decibels.",
-        "The Kulturell includes a dimmable 10‑lumen LED light.",
-        "A wider release, including the U.S., is scheduled for next month (January 2027).",
-        "It supports Spotify Tap and can be linked with other Ikea Bluetooth speakers in multispeaker mode."
+        "TrackSense can identify verses, choruses, drops, and other musical phrases in songs.",
+        "Magic Cue Points automatically place cue points at key moments, and users can adjust them with custom rules.",
+        "Phrase Sync aligns specific musical phrases, not just beats, for automatic transitions.",
+        "Automix 2.0 can fully select and mix the next batch of songs without user intervention.",
+        "The software is available for macOS and Windows, with a free limited version and a Pro subscription priced at $6.99 per month or $49.99 per year.",
+        "All TrackSense analysis is performed locally, not in the cloud."
       ],
-      "conclusion": "The launch signals Ikea’s move toward higher‑priced, design‑focused audio that integrates with its furniture ecosystem, offering a practical, aesthetically aligned solution for workplaces and homes that value both function and style."
+      "conclusion": "Local AI analysis eliminates cloud dependency while automating mix timing, helping reduce preparation effort and improve live performance efficiency for operational workflows."
     },
     {
-      "title": "Garriga advierte al PP de que su única opción es pactar con Vox y aboga por \"pensar ideas\" primero y cargos después",
-      "url": "https://www.europapress.es/nacional/noticia-garriga-advierte-pp-unica-opcion-pactar-vox-aboga-pensar-ideas-primero-cargos-despues-20261201105955.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261201105955_120.jpg",
-      "source": "Europa Press Ciencia",
-      "language": "es",
-      "que_paso": "Ignacio Garriga, vicepresidente y secretario general de Vox, ha comunicado al Partido Popular que, tras los comicios del 29 de noviembre, su única vía es pactar con Vox. Además, ha sugerido que primero se definan propuestas de política antes de iniciar negociaciones y, una vez abiertas, se asignen cargos en un gobierno de coalición.",
-      "datos": [
-        "Ignacio Garriga es vicepresidente y secretario general de Vox",
-        "El mensaje está dirigido al Partido Popular (PP)",
-        "Las elecciones generales están previstas para el 29 de noviembre de 2026",
-        "Garriga afirmó que la única opción del PP es pactar con Vox",
-        "Propuso que se \"piensen ideas\" antes de iniciar cualquier negociación",
-        "Indicó que, tras abrir negociaciones, se propondrán cargos en el gobierno de coalición"
-      ],
-      "conclusion": "Este aviso sugiere que el PP podría verse obligado a incorporar la agenda de Vox en una futura coalición, lo que afectará la estabilidad y dirección de las políticas públicas; es clave vigilar los posibles acuerdos para anticipar cambios regulatorios y operacionales."
-    },
-    {
-      "title": "Detenidos 19 integrantes de una trama que eludió el pago de 153 millones en impuestos de hidrocarburos en cuatro años",
-      "url": "https://elpais.com/espana/2026-12-01/detenidos-19-integrantes-de-una-trama-que-eludio-el-pago-de-153-millones-en-impuestos-de-hidrocarburos-en-cuatro-anos.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/W7X7KEAONVAUPC2XPD6NOJSF2Y.jpg?auth=7ff037370a6729e04fe1997adc292ba82045f581d3267c1fb1e2cda2c1d1aba8",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "La Guardia Civil, en coordinación con la Agencia Tributaria, llevó a cabo una operación contra una red que utilizaba vacíos normativos para no ingresar el IVA de los carburantes, lo que culminó en la detención de varios de sus miembros. La acción forma parte de una campaña más amplia contra el fraude fiscal en el sector energético.",
-      "datos": [
-        "19 personas fueron detenidas",
-        "Se estima que la trama evitó el pago de 153 millones de euros en impuestos",
-        "El fraude se desarrolló durante un periodo de cuatro años",
-        "La investigación fue conducida conjuntamente por la Guardia Civil y la Agencia Tributaria",
-        "El delito consistió en el fraude al IVA de carburantes",
-        "Se identificaron lagunas legales que permitían la elusión fiscal"
-      ],
-      "conclusion": "El caso evidencia la vulnerabilidad del sistema tributario ante esquemas de elusión en el sector de hidrocarburos y subraya la necesidad de cerrar las brechas legales para proteger los ingresos públicos."
-    },
-    {
-      "title": "Un juzgado investiga bajo secreto la difusión de vídeos de abusos infantiles en TikTok",
-      "url": "https://www.eldiario.es/sociedad/juzgado-investiga-secreto-difusion-videos-abusos-infantiles-tiktok_1_13707253.html",
-      "image": "https://static.eldiario.es/clip/5fb57f1d-464c-491b-9393-37358c816f95_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "Un juzgado de la Plaza de Castilla en Madrid abrió una investigación bajo secreto de sumario sobre la difusión masiva de material de abuso sexual infantil en TikTok, a petición de la fiscal Elvira Tejada. La medida se tomó tras la denuncia pública de Maldita.es que mostró la magnitud del problema.",
-      "datos": [
-        "El juzgado de Plaza de Castilla abrió diligencias secretas bajo secreto de sumario",
-        "La fiscal de Sala de Criminalidad Informática, Elvira Tejada, solicitó la apertura de causa y la retirada de los contenidos",
-        "Maldita.es reveló el 9 de noviembre que al menos 231 perfiles difundieron 1.183 contenidos de abuso sexual infantil explícito",
-        "Los vídeos acumulaban 48 millones de visualizaciones",
-        "TikTok cuenta con más de 23 millones de usuarios en España",
-        "La plataforma solo borró el 10% de los contenidos denunciados"
-      ],
-      "conclusion": "El caso evidencia la vulnerabilidad de plataformas de gran escala ante contenido ilícito y la necesidad de mecanismos de control más efectivos, lo que implica riesgos legales y de reputación para las empresas que operan en entornos digitales."
-    },
-    {
-      "title": "Kiev cierra el tráfico en puentes y otras vías ante ataques masivos rusos a infraestructuras",
-      "url": "https://www.europapress.es/internacional/noticia-kiev-cierra-trafico-puentes-otras-vias-ataques-masivos-rusos-infraestructuras-20261201105030.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261201105030_1200.jpg",
-      "source": "Europa Press Tecnología",
-      "language": "es",
-      "que_paso": "El presidente Volodimir Zelenski anunció el cierre temporal de puentes y vías principales en Kiev tras una oleada de misiles balísticos y de crucero lanzados por Rusia, que también golpearon infraestructuras en otras regiones del país. La medida busca proteger a la población y evitar daños colaterales mientras se evalúan los efectos de los ataques.",
-      "datos": [
-        "El anuncio se realizó el martes 30 de noviembre de 2026",
-        "Volodimir Zelenski es el presidente de Ucrania",
-        "Los ataques fueron ejecutados con misiles balísticos y de crucero rusos",
-        "Se ordenó el cierre de puentes y vías de tráfico en la capital, Kiev",
-        "Los ataques afectaron también a infraestructuras en otras regiones ucranianas"
-      ],
-      "conclusion": "La interrupción del tráfico en Kiev compromete la movilidad y la cadena de suministro, obligando a replantear rutas y planes de contingencia en operaciones críticas."
-    },
-    {
-      "title": "Why Is Kim Jong-un in China, and What’s in It for Xi?",
-      "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
-      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-nkorea-china-pbcz/30int-nkorea-china-pbcz-mediumSquareAt3X-v2.jpg",
+      "title": "Maceo Parker, Saxophonist for James Brown, P-Funk and Prince, Has Died",
+      "url": "https://www.nytimes.com/2026/12/02/arts/music/maceo-parker-dead.html",
+      "image": "https://static01.nyt.com/images/2026/12/02/obituaries/02obit-parker-maceo-top/02obit-parker-maceo-top-mediumSquareAt3X.jpg",
       "source": "New York Times",
       "language": "en",
-      "que_paso": "North Korean leader Kim Jong‑un traveled to China for talks with President Xi Jinping, underscoring his reliance on Beijing for diplomatic support. The meeting positions Xi as an intermediary between Kim and U.S. President Donald Trump amid heightened tensions over North Korea’s nuclear program.",
+      "que_paso": "Maceo Parker, the legendary saxophonist known for his work with James Brown, Parliament‑Funkadelic and Prince, passed away at age 83, ending a career that helped define funk and soul music.",
       "datos": [
-        "Kim Jong‑un is the Supreme Leader of North Korea.",
-        "Xi Jinping is the President of the People’s Republic of China.",
-        "The visit took place in China, likely Beijing, as the Chinese capital hosts such high‑level talks.",
-        "Kim’s foreign policy is described as heavily dependent on Chinese backing.",
-        "Xi is portrayed as a potential conduit between Kim and U.S. President Donald Trump.",
-        "The context involves ongoing U.S.–North Korea negotiations over nuclear weapons."
+        "Maceo Parker was 83 years old at the time of his death",
+        "He performed as a saxophonist for James Brown",
+        "He contributed to recordings by Parliament‑Funkadelic",
+        "He also played on Prince’s recordings",
+        "The article quotes James Brown saying, \"Maceo! Blow your horn!\""
       ],
-      "conclusion": "China’s role as a diplomatic bridge gives it strategic leverage over North Korea and the U.S., making any shift in this channel a key risk factor for regional stability and related business operations."
+      "conclusion": "His death closes a chapter on a musician who shaped modern funk, reminding industry leaders of the lasting impact of pioneering talent."
     },
     {
-      "title": "No, este vídeo de Yolanda Díaz reaccionando a la dimisión de Pedro Sánchez no es real: está manipulado",
-      "url": "https://maldita.es/desinfo/20261201/este-video-muestra-la-reaccion-de-yolanda-diaz-a-la-dimision-de-pedro-sanchez/",
-      "image": "https://maldita.es/system/articles/26064/image",
-      "source": "Maldita.es",
-      "language": "es",
-      "que_paso": "Un video que circula en redes muestra a la ministra de Trabajo Yolanda Díaz aparentemente reaccionando al anuncio de dimisión de Pedro Sánchez el 30 de noviembre de 2026, pero la grabación corresponde a un segmento televisivo del 21 de abril de 2021 en \"Al Rojo Vivo\", donde reaccionaba a una carta con amenazas contra la entonces ministra de Industria Reyes Maroto.",
-      "datos": [
-        "Pedro Sánchez anunció su dimisión como secretario general del PSOE el 30 de noviembre de 2026.",
-        "El video manipulado muestra a Yolanda Díaz cubriéndose la cara mientras Sánchez habla.",
-        "La reacción original de Díaz proviene del programa \"Al Rojo Vivo\" de LaSexta emitido el 21 de abril de 2021.",
-        "En ese segmento, Díaz respondía a una carta con amenazas y una navaja dirigida a la ministra de Industria Reyes Maroto.",
-        "Yolanda Díaz no estuvo presente en la transmisión del 30 de noviembre de 2026.",
-        "La manipulación consiste en cortar y reinsertar la imagen de 2021 en el contexto de 2026."
-      ],
-      "conclusion": "Esto evidencia la facilidad de crear desinformación visual en el ámbito político, por lo que los responsables operativos deben validar la procedencia de los contenidos antes de difundirlos."
-    },
-    {
-      "title": "Tiene pantalla IPS y alcanza hasta 200 Hz. Así es el monitor gaming de Samsung que ahora no cuesta ni 100 euros",
-      "url": "https://www.xataka.com/seleccion/tiene-pantalla-ips-alcanza-200-hz-asi-monitor-gaming-samsung-que-ahora-no-cuesta-100-euros",
-      "image": "https://i.blogs.es/3e8b96/samsung-odyssey-g3/840_560.jpeg",
-      "source": "Xataka",
-      "language": "es",
-      "que_paso": "Tras el Black Friday y Cyber Monday, PcComponentes lanzó una oferta del monitor gaming Samsung Odyssey G3 a 99 €, dirigido a jugadores que buscan alta frecuencia de actualización sin gastar mucho. La promoción se produce en diciembre y el modelo está pensado tanto para gaming como para uso general.",
-      "datos": [
-        "Precio de 99 € en la tienda PcComponentes.",
-        "Pantalla de 24 pulgadas con panel IPS.",
-        "Frecuencia de refresco de hasta 200 Hz y tiempo de respuesta de 1 ms.",
-        "Resolución Full HD y compatibilidad HDR10.",
-        "Tecnología FreeSync Premium y reducción de luz azul para protección ocular.",
-        "Puertos: DisplayPort, HDMI y entrada para auriculares; sin altavoces integrados."
-      ],
-      "conclusion": "Es una opción económica para juegos fluidos, aunque no cubre necesidades de 4K o de alta productividad."
-    },
-    {
-      "title": "Los escritores tienen un segundo problema con la IA, aparte de que plagien sus libros: las estafas de los clubs de lectura",
-      "url": "https://www.xataka.com/literatura-comics-y-juegos/escritores-tienen-segundo-problema-ia-aparte-que-plagien-sus-libros-estafas-clubs-lectura",
-      "image": "https://i.blogs.es/b1f91b/towfiqu-barbhuiya-em5w9_xj3uu-unsplash/840_560.jpeg",
-      "source": "Xataka",
-      "language": "es",
-      "que_paso": "El novelista británico Joe Dunthorne recibió correos de supuestos clubes de lectura que le ofrecían promocionar sus libros a cambio de varios cientos de dólares adelantados, pero la dirección postal facilitada correspondía a una zona rural de Filipinas y el estafador exigía pago en efectivo por correo. El caso se enmarca en un aumento de estafas impulsadas por IA que generan mensajes falsos de lectores y autores reconocidos, y ha sido señalado por el Authors Guild en una alerta de febrero.",
-      "datos": [
-        "Joe Dunthorne obtuvo una dirección postal en Filipinas para enviar un sobre con 500 dólares, según Google Maps mostraba una carretera rural con palmeras, una iglesia evangélica, una chatarrería y un edificio blanco.",
-        "El estafador rechazó pagos mediante CashApp y transferencia bancaria, exigiendo exclusivamente efectivo enviado por correo postal.",
-        "El 20 de julio Anthropic pagó 1.500 millones de dólares para resolver una demanda por entrenar su modelo Claude con obras protegidas, aproximadamente 3.000 dólares por obra.",
-        "En julio, Hachette, Cengage, Elsevier y el novelista Scott Turow presentaron una demanda colectiva contra Google por copiar millones de obras para desarrollar Gemini.",
-        "El Authors Guild publicó en febrero una alerta que clasifica los correos estafa en cinco grupos: clubes de lectura, servicios de promoción, suplantaciones, falsos contratos de edición o distribución y amenazas."
-      ],
-      "conclusion": "Estas estafas demuestran cómo la IA permite crear campañas de fraude literario a gran escala, obligando a los autores a verificar rigurosamente cualquier propuesta de promoción o contacto antes de realizar pagos."
-    },
-    {
-      "title": "Las medidas económicas que proyectan PP y Vox: rebajas de impuestos, más poder a la empresa y prórroga a las nucleares",
-      "url": "https://elpais.com/economia/2026-12-01/las-medidas-economicas-que-proyectan-pp-y-vox-rebajas-de-impuestos-mas-poder-a-la-empresa-y-prorroga-a-las-nucleares.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/7TXJKIII6FAYLJJ3VUD4NTZVPM.JPG?auth=3675c524200e8e3f7a7ae8ac395cd79568d1267568f4a0b1cd9aba636a3841eb",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "El Partido Popular y Vox presentaron un programa económico que incluye recortes de impuestos, mayor autonomía para las empresas y la extensión de la vida útil de las centrales nucleares. No detallan su política de pensiones, dejando esa cuestión sin definir.",
-      "datos": [
-        "PP y Vox son los partidos que proponen las medidas.",
-        "Los recortes de impuestos forman parte del programa económico propuesto.",
-        "Se propone otorgar más poder de decisión a las empresas.",
-        "Se plantea prorrogar la operación de las centrales nucleares en España.",
-        "Ambos partidos comparten la desregulación como principio básico.",
-        "No se ha especificado la estrategia para las pensiones."
-      ],
-      "conclusion": "Estas propuestas apuntan a una agenda de liberalización que podría reducir la recaudación fiscal y modificar la política energética, mientras la falta de claridad sobre pensiones genera incertidumbre para la seguridad social."
-    },
-    {
-      "title": "Un juez federal suspende el fusilamiento del autor de la matanza de 2009 en una base militar de Texas",
-      "url": "https://www.eldiario.es/internacional/juez-federal-suspende-fusilamiento-autor-matanza-2009-base-militar-texas_1_13707135.html",
-      "image": "https://static.eldiario.es/clip/555aa9ad-0cda-40e5-8249-31ec1d10a1ca_facebook-aspect-ratio-1200-675_default_0_x319y137.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "El juez federal de Kansas, Anthony Mattivi, anuló temporalmente la ejecución por fusilamiento de Nidal Hasan, prevista para el jueves, para permitir que presente un recurso de habeas corpus. La medida responde a la solicitud de la ACLU de Kansas, que argumenta que el Ejército podría ejecutar a Hasan antes de que una corte revise sus alegaciones.",
-      "datos": [
-        "Anthony Mattivi, juez federal del Distrito de Kansas, emitió la orden de suspensión.",
-        "La ejecución de Nidal Hasan estaba programada para el 3 de diciembre de 2026.",
-        "Hasan fue condenado por matar a 13 personas y herir a 31 en el ataque del 5 de noviembre de 2009 en la base de Fort Hood.",
-        "La solicitud de suspensión fue presentada por la ACLU de Kansas ante un tribunal federal civil.",
-        "El fiscal general Todd Blanche informó que el Departamento de Justicia ya interpuso un recurso contra la suspensión."
-      ],
-      "conclusion": "La suspensión subraya la importancia de garantizar el derecho a la revisión judicial incluso en casos de pena capital, lo que puede retrasar la ejecución y generar debate sobre la aplicación de la justicia militar."
-    },
-    {
-      "title": "El barómetro preelectoral del CIS para el 29N es el que más ha sobreestimado desde el año 2000 el porcentaje de voto para el PSOE: 5,5 puntos más del resultado que ha obtenido",
-      "url": "https://maldita.es/control-del-poder/20261201/resultados-elecciones-29n-desviacion-cis-resultados-elecciones-generales-espana/",
-      "image": "https://files.maldita.es/uploads/images/2026/12/6b0e8b758fbe9cis-ha-sobreeestimado-el-psoe-en-la-encuestra-preelectoral-webp.webp",
-      "source": "Maldita.es",
-      "language": "es",
-      "que_paso": "El último barómetro preelectoral del CIS, publicado antes del 29 de noviembre de 2026, sobreestimó la intención de voto del PSOE en 5,53 puntos porcentuales y, al mismo tiempo, subestimó la del PP en 7,83 puntos. Este sesgo es el mayor registrado desde el año 2000 para el PSOE y el más pronunciado para el PP en estas elecciones.",
-      "datos": [
-        "El CIS pronosticó un 34,4 % de voto para el PSOE, mientras que los resultados provisionales del 30‑nov‑2026 mostraron un 28,87 %",
-        "El CIS subestimó al PP en 7,83 puntos, situando su estimación por debajo del 32,53 % real obtenido",
-        "El sobre‑cálculo del PSOE de 5,53 puntos es el mayor desde el año 2000 según el análisis de Maldita.es",
-        "José Félix Tezanos dirige el CIS desde junio de 2018 y también encabezó el sondeo de 2019 que sobreestimó al PSOE en 4,20 puntos",
-        "Kiko Llaneras señaló en Twitter que las encuestas privadas acertaron el equilibrio entre bloques, a diferencia del CIS"
-      ],
-      "conclusion": "El error del CIS pone en duda la fiabilidad de sus sondeos para la planificación estratégica, por lo que los responsables operativos deben contrastar sus decisiones con fuentes de datos más consistentes."
-    },
-    {
-      "title": "Detenido un hombre de 27 años en La Rioja por intentar matar a su expareja mientras se encontraba con su hijo de un año",
-      "url": "https://www.eldiario.es/la-rioja/detenido-hombre-27-anos-rioja-matar-expareja-encontraba-hijo-ano_1_13707186.html",
-      "image": "https://static.eldiario.es/clip/0f87e364-e89f-4465-bb24-4ce6b1d6cf8d_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "La Guardia Civil detuvo a un hombre de 27 años que, armado con un cuchillo, intentó asesinar a su expareja mientras ella y su hijo de un año estaban encerrados en el baño de su domicilio en Villamediana de Iregua, La Rioja. La víctima alertó a los agentes, que, junto a bomberos, derribaron la puerta y lograron neutralizar al agresor antes de que pudiera herir a alguien más.",
-      "datos": [
-        "El agresor tenía 27 años",
-        "El incidente ocurrió en Villamediana de Iregua, La Rioja",
-        "La víctima estaba acompañada de su hijo de un año",
-        "El sospechoso llegó desde Madrid al domicilio",
-        "La víctima no estaba inscrita en el Sistema de Seguimiento Integral de Violencia de Género (VioGén)",
-        "El detenido fue puesto a disposición judicial y ingresado en prisión provisional"
-      ],
-      "conclusion": "El caso muestra la vulnerabilidad de víctimas fuera del sistema de seguimiento y la efectividad de la intervención conjunta de la Guardia Civil y los bomberos para prevenir una posible muerte."
-    },
-    {
-      "title": "Los romanos dejaron en Portugal esculturas a medio hacer y ahora los arqueólogos pueden estudiar cómo trabajaban el mármol",
-      "url": "https://www.eldiario.es/spin/romanos-dejaron-portugal-esculturas-medio-ahora-arqueologos-estudiar-trabajaban-marmol-pm_1_13705993.html",
-      "image": "https://static.eldiario.es/clip/815a7dea-b568-4562-9737-ec449e9af504_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "Un equipo de la Universidad de Évora analizó los yacimientos de mármol romano del Triángulo del Mármol en Portugal y documentó restos inacabados que permiten reconstruir las etapas de extracción y tallado. El estudio combina registros históricos, trabajo de campo y modelado 3D para ofrecer la primera evaluación conjunta de esta industria regional.",
-      "datos": [
-        "El Triángulo del Mármol abarca los municipios de Estremoz, Borba y Vila Viçosa y se extiende unos 42 kilómetros por el Alentejo.",
-        "Los investigadores identificaron trece yacimientos arqueológicos vinculados a la extracción y transformación romana del mármol.",
-        "Una estatua de aproximadamente dos metros de longitud y 80 centímetros de anchura hallada en la cantera de Vigária fue abandonada por una fractura natural cerca de su base.",
-        "Tres columnas inacabadas del distrito de Lagoa miden entre tres y cinco metros de longitud y presentan marcas de cinceles y cuñas.",
-        "En la cantera Marmoz se observaron superficies escalonadas y hileras de agujeros para introducir cuñas, y a 180 metros al oeste se halló otra zona de explotación con perforaciones y surcos de corte.",
-        "El estudio fue publicado en el Boletín Geológico y Minero."
-      ],
-      "conclusion": "El hallazgo de piezas inacabadas muestra los retos técnicos y logísticos que enfrentaban los canteros romanos, ofreciendo datos concretos para entender mejor sus métodos y para orientar la conservación del patrimonio mármol en la región."
-    },
-    {
-      "title": "Sanidad aprueba financiar en toda España el primer fármaco para la Piel de Mariposa",
-      "url": "https://www.xataka.com/medicina-y-salud/sanidad-aprueba-financiar-toda-espana-primer-farmaco-para-piel-mariposa",
-      "image": "https://i.blogs.es/c01fe9/piel-mariposa/840_560.jpeg",
-      "source": "Xataka",
-      "language": "es",
-      "que_paso": "El Sistema Nacional de Salud financiará en toda España el fármaco Vyjuvek para tratar la epidermólisis bullosa distrófica, tras la aprobación de la Comisión Interministerial de Precios de los Medicamentos. La medida sigue a la inclusión puntual del medicamento en algunas comunidades autónomas y a la autorización europea de su comercialización.",
-      "datos": [
-        "Vyjuvek es el fármaco que trata las heridas graves de la epidermólisis bullosa distrófica.",
-        "La Comisión Interministerial de Precios de los Medicamentos aprobó su financiación en todo el territorio nacional.",
-        "Hasta la decisión, Andalucía, Aragón y Canarias habían incluido el fármaco para más de 30 pacientes.",
-        "La autorización de comercialización por la Comisión Europea se concedió 19 meses antes de la financiación nacional.",
-        "La asociación DEBRA Piel de Mariposa declaró que la medida es un “importante avance” y un “paso fundamental” para los pacientes.",
-        "Leo, un niño sevillano con la enfermedad, ha sido uno de los casos más mediáticos en redes sociales."
-      ],
-      "conclusion": "La cobertura nacional elimina la disparidad regional y permite que todos los pacientes accedan al tratamiento, lo que puede mejorar significativamente su calidad de vida y reducir costes de cuidados prolongados."
-    },
-    {
-      "title": "Los árboles de Navidad artificiales que triunfan en Amazon por su aspecto natural y fácil montaje",
-      "url": "https://elpais.com/escaparate/estilo-de-vida/mejores-arboles-de-navidad.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/QM65VRZ3PFCFZLBSRV7HP5FBFI.png?auth=25e0486e25aad2277c8a6d7fe26265fecb7bed8f001b78f69d480c7b0f3dde32&width=1200",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "El portal El PAÍS Escaparate ha analizado los siete modelos de árboles de Navidad artificial más vendidos en Amazon, resaltando su aspecto natural y el montaje sin herramientas, justo antes de la temporada festiva. La reseña describe distintas opciones de altura y materiales, orientadas a consumidores que buscan decoración duradera y fácil de almacenar. El artículo también menciona criterios de sostenibilidad y seguridad para hogares con niños.",
-      "datos": [
-        "Los modelos analizados varían desde 120 cm hasta 210 cm de altura\",\"Un árbol de 180 cm incluye soporte de madera, materiales ignífugos y bolsa de almacenamiento, y su montaje dura unos 20 minutos\",\"El modelo Salcar de 2,10 m de altura y 116 cm de diámetro posee 868 ramas de PVC y un soporte metálico de 50 cm\",\"Más del 50 % del material del árbol Salcar está reciclado y cuenta con certificación estándar\",\"El árbol Yorbay de 180 cm incorpora 350 luces LED con 17 modos, temporizador y memoria\",\"Se recomienda dejar entre 25 cm y 30 cm de espacio libre entre la copa del árbol y el techo para colocar la estrella superior"
-      ],
-      "conclusion": "Este repunte de árboles artificiales combina demanda de decoración práctica con criterios de sostenibilidad, lo que sugiere oportunidades para optimizar la cadena de suministro y aplicar IA en la personalización de ofertas durante la temporada navideña."
-    },
-    {
-      "title": "Thomas Markle, padre de Meghan Markle, solicita la revisión de su detención tras ser acusado formalmente de posesión de pornografía infantil",
-      "url": "https://elpais.com/gente/2026-12-01/thomas-markle-padre-de-meghan-markle-solicita-la-revision-de-su-detencion-tras-ser-acusado-formalmente-de-posesion-de-pornografia-infantil.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/PFWH5B23TRJUHCPIJ7FEJ3FGHU.jpg?auth=68846aaae77d62596147a2c584af2d72c6fc0342f46050ac47183d9a1208bf34&width=1200",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Thomas Markle, de 82 años y padre de Meghan Markle, ha visto a su defensa solicitar a un juez federal de Florida una audiencia para revisar su detención y valorar la posibilidad de libertad bajo fianza, mientras se prepara su traslado a Los Ángeles para enfrentar los cargos de posesión de pornografía infantil. La solicitud se produce tras varios arrestos y una determinación judicial de que el acusado posee capacidad mental para el proceso.",
-      "datos": [
-        "Thomas Markle fue arrestado el 6 de noviembre en Lakeland, Florida, y detenido de nuevo el 10 de noviembre tras cortarse la pulsera electrónica de vigilancia.",
-        "El 24 de noviembre fue acusado formalmente de posesión de pornografía infantil por un gran jurado en California.",
-        "En dos almacenes de Los Ángeles, alquilados desde 2008, el FBI incautó 78 objetos (diapositivas, negativos y libros) con material de abuso sexual infantil.",
-        "La pena máxima prevista es de 20 años de prisión federal por cada cargo, hasta 40 años en total.",
-        "El tribunal de Florida determinó el 19 de noviembre que Markle tiene capacidad mental para afrontar el proceso.",
-        "Markle tiene una pierna amputada y depende de una silla de ruedas."
-      ],
-      "conclusion": "El caso muestra cómo una figura pública puede enfrentar cargos graves con potenciales décadas de prisión, lo que subraya la seriedad de la legislación contra la pornografía infantil y la importancia de los procedimientos de detención y traslado interestatal."
-    },
-    {
-      "title": "He analizado los mejores móviles de gama media del momento y te cuento cuál es mi favorito",
-      "url": "https://elpais.com/escaparate/comparativas/mejores-moviles-de-gama-media.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/UWDSQA4FOJCNHPRFSWT7JWDGEA.jpg?auth=4a06dbe4a6db5af9ee394a8cf559c408394868147a902dd31e0da89e2bd97486&width=1200",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "El autor probó seis smartphones de gama media durante al menos una semana cada uno, sometiéndolos a uso cotidiano, juegos como Genshin Impact y distintas condiciones fotográficas, y destaca un modelo con una matriz de iluminación trasera y funciones de IA para organizar la información personal.",
-      "datos": [
-        "Se evaluaron seis modelos de gama media durante un mínimo de una semana por dispositivo",
-        "El teléfono favorito incluye una \"Glyph Matrix\" de 137 microLEDs en la parte trasera",
-        "La activación de la \"Glyph Matrix\" se realiza mediante la opción \"Glyph Interface\" en el menú Ajustes",
-        "Se probó el rendimiento gráfico jugando Genshin Impact",
-        "Se realizaron pruebas fotográficas en interiores, exteriores, baja luz y retratos",
-        "El autor acumula dos décadas de experiencia en periodismo tecnológico"
-      ],
-      "conclusion": "Los smartphones de gama media ya incorporan características premium como notificaciones LED personalizables y IA de gestión de datos, ofreciendo a los profesionales una alternativa rentable sin sacrificar funcionalidad."
-    },
-    {
-      "title": "El PNV negocia con Coalición Canaria, su socio europeo, para salvar el grupo propio en el Congreso",
-      "url": "https://www.eldiario.es/euskadi/pnv-negocia-coalicion-canaria-socio-europeo-salvar-grupo-propio-congreso_1_13707006.html",
-      "image": "https://static.eldiario.es/clip/0c4b490b-3898-4c38-b3ce-4c082bf060d7_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "El Partido Nacionalista Vasco (PNV) está negociando con Coalición Canaria (CC) para crear un grupo propio en el Congreso tras obtener solo tres y dos escaños respectivamente en las generales de 2026. Ambas formaciones buscan cumplir la nueva regla que permite el grupo con cinco diputados y un 10 % del voto total, y ya han iniciado contactos oficiales.",
-      "datos": [
-        "El PNV obtuvo tres escaños y Coalición Canaria dos en las elecciones generales de 2026.",
-        "La normativa del Congreso ahora exige al menos cinco diputados y un 10 % del voto total en las circunscripciones donde se presentaron, en lugar del 15 % anterior.",
-        "La media de voto del PNV es del 18 % a nivel nacional, aunque en Álava cae por debajo del 15 %.",
-        "Geroa Bai alcanzó solo el 1,5 % de los votos en Navarra.",
-        "Joseba Díez Antxustegi, número tres del PNV y portavoz en el Parlamento Vasco, confirmó el inicio de las negociaciones con CC.",
-        "En las elecciones europeas de 2019 y 2024, PNV y CC formaron la coalición CEUS."
-      ],
-      "conclusion": "Con un grupo propio, el PNV y CC dispondrán de más tiempo de intervención, recursos y capacidad de presentar iniciativas, lo que reforzará su influencia en la Mesa del Congreso y en la negociación de la investidura del Gobierno."
-    },
-    {
-      "title": "Borrell rechaza un nuevo \"hiperliderazgo\" en el PSOE y ve \"difícil\" acordar con el PP para evitar gobierno con Vox",
-      "url": "https://www.europapress.es/nacional/noticia-borrell-rechaza-nuevo-hiperliderazgo-psoe-ve-dificil-acordar-pp-evitar-gobierno-vox-20261201091936.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261201091936_1200.jpg",
-      "source": "Europa Press Ciencia",
-      "language": "es",
-      "que_paso": "Josep Borrell, exministro socialista, advirtió que no se repita un nuevo \"hiperliderazgo\" dentro del PSOE tras la dimisión de Pedro Sánchez como secretario general, y señaló que resulta \"difícil\" alcanzar un pacto con el Partido Popular para impedir que Vox participe en el gobierno. La declaración se produce en un momento de alta tensión interna del PSOE y de incertidumbre sobre la configuración de la futura coalición gubernamental.",
-      "datos": [
-        "Josep Borrell, exministro del Gobierno socialista, emitió la declaración.",
-        "Pedro Sánchez ha presentado su dimisión como secretario general del PSOE.",
-        "Borrell calificó de \"hiperliderazgo\" la posible sucesión interna del PSOE.",
-        "Consideró \"difícil\" lograr un acuerdo entre PSOE y PP para impedir que Vox participe en el gobierno.",
-        "El Partido Popular (PP) y Vox son los principales partidos de la derecha en el actual Congreso."
-      ],
-      "conclusion": "La falta de consenso interno en el PSOE y la dificultad de pactar con el PP aumentan la probabilidad de que Vox tenga mayor peso en la formación del próximo gobierno."
-    },
-    {
-      "title": "Christmas Comes Early for ‘Jimmy Kimmel Live’",
-      "url": "https://www.nytimes.com/2026/12/01/arts/television/late-night-jimmy-kimmel-fcc-trump.html",
-      "image": "",
-      "source": "New York Times",
+      "title": "The tech that defined 2026, according to Verge Staff",
+      "url": "https://www.theverge.com/video/1048541/the-tech-that-defined-2026-according-to-verge-staff",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VRG_TEC_ranking_defining_tech.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "source": "The Verge",
       "language": "en",
-      "que_paso": "A federal judge issued an order preventing the Federal Communications Commission from pursuing actions against Disney’s local broadcast licenses, prompting Jimmy Kimmel to remark that the judge “agreed with us bigly.”",
+      "que_paso": "The Verge staff conducted an internal poll in which its reporters debated and ranked the technologies they believed most defined 2026, presented in a video hosted by Hayden Field. The discussion covered RAMageddon, agentic coding, AI agents, self‑driving cars, and alleged AI chip espionage to decide which tech would be remembered most.",
       "datos": [
-        "The order was issued by a U.S. federal judge (name not disclosed).",
-        "The Federal Communications Commission had sought to target Disney’s local broadcast licenses.",
-        "Disney’s local broadcast licenses were the specific subject of the FCC’s regulatory effort.",
-        "Jimmy Kimmel publicly commented on the ruling, saying “The judge agreed with us bigly.”",
-        "The ruling blocks the FCC’s intended action against Disney’s licenses."
+        "The article was authored by The Verge staff and includes a video narrated by Hayden Field.",
+        "It references the term “RAMageddon” as a notable 2026 tech event.",
+        "It cites “agentic coding” and AI agents as key technologies discussed.",
+        "It mentions concerns about “possible AI chip espionage” in 2026.",
+        "It lists “self‑driving cars” among the technologies considered.",
+        "The article’s headline is “The tech that defined 2026, according to Verge Staff” and was published on December 2, 2026."
       ],
-      "conclusion": "The decision curtails the FCC’s enforcement reach over Disney’s broadcast assets, illustrating judicial resistance to regulatory overreach and offering a reference point for future challenges."
+      "conclusion": "The staff’s consensus underscores that AI agents and hardware constraints are reshaping enterprise operations, so managers should focus on integrating agentic tools while staying vigilant about supply‑chain security risks."
     },
     {
-      "title": "Kushner asegura que EEUU y Ucrania \"se acercan a una visión compartida\" en seguridad tras la guerra con Rusia",
-      "url": "https://www.europapress.es/internacional/noticia-kushner-asegura-eeuu-ucrania-acercan-vision-compartida-seguridad-guerra-rusia-20261201090624.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261201090624_120.jpg",
+      "title": "Grecia prevé enviar migrantes a Ruanda a partir del mes de abril",
+      "url": "https://www.europapress.es/internacional/noticia-grecia-preve-enviar-migrantes-ruanda-partir-mes-abril-20261202162858.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261202162858_1200.jpg",
       "source": "Europa Press Tecnología",
       "language": "es",
-      "que_paso": "Jared Kushner, enviado especial de EE. UU., se reunió con el presidente ucraniano Volodímir Zelenski para discutir garantías de seguridad en un posible acuerdo de paz. La charla se produce mientras ambos buscan alinear sus estrategias de defensa tras la invasión rusa iniciada en febrero de 2022.",
+      "que_paso": "El gobierno griego anunció que, a partir de abril de 2027, comenzará a trasladar a Ruanda a los solicitantes de asilo cuya petición haya sido rechazada. La medida se enmarca en un pacto de reubicación firmado con Alemania, Austria, Dinamarca y los Países Bajos, y responde a la presión migratoria que enfrenta Grecia. La decisión se comunicó en una rueda de prensa el miércoles 2 de diciembre de 2026.",
       "datos": [
-        "Jared Kushner es el enviado especial de EE. UU. y yerno del presidente Donald Trump",
-        "Volodímir Zelenski es el presidente de Ucrania",
-        "Kushner afirmó que EE. UU. y Ucrania \"se acercan a una visión compartida\" del contexto de seguridad para la posguerra",
-        "La reunión abordó posibles garantías de seguridad dentro de un acuerdo de paz para terminar la invasión rusa",
-        "La invasión de Rusia en Ucrania comenzó en febrero de 2022"
+        "Grecia informó el miércoles 2 de diciembre de 2026 que iniciará en abril 2027 el envío de migrantes a Ruanda.",
+        "Los destinatarios serán exclusivamente los solicitantes de asilo cuya solicitud haya sido denegada.",
+        "El acuerdo de reubicación incluye a Alemania, Austria, Dinamarca y los Países Bajos además de Grecia.",
+        "El plan forma parte de la política de la UE para gestionar flujos migratorios y reducir la carga en los países de primera llegada."
       ],
-      "conclusion": "El acercamiento indica que EE. UU. podría comprometerse con garantías de defensa más concretas, lo que influirá en la planificación operativa y la estabilidad estratégica de la región."
+      "conclusion": "Esta iniciativa altera la operativa migratoria de Grecia y podría generar desafíos logísticos y legales, mientras que evidencia la creciente coordinación de la UE para redistribuir la carga de los flujos migratorios."
     },
     {
-      "title": "Samsung lleva la experiencia de sus móviles plegables a los robots: busca manos capaces de manipular objetos con precisión",
-      "url": "https://www.xataka.com/robotica-e-ia/samsung-tiene-listo-su-primer-robot-humanoide-no-viene-a-bailar-viene-a-trabajar-sus-fabricas",
-      "image": "https://i.blogs.es/0ee06c/katja-ano-_7cegxtatyq-unsplash/840_560.jpeg",
+      "title": "La UCO cree que Bolaños pudo participar en \"acciones\" del 'caso Leire' porque un imputado dijo que Sánchez se lo ordenó",
+      "url": "https://www.europapress.es/nacional/noticia-uco-cree-bolanos-pudo-participar-acciones-caso-leire-porque-imputado-dijo-sanchez-ordeno-20261202162701.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261202162701_120.jpg",
+      "source": "Europa Press Ciencia",
+      "language": "es",
+      "que_paso": "La UCO ha señalado que el ministro en funciones Félix Bolaños habría colaborado en una supuesta trama para desestabilizar procesos judiciales vinculados al PSOE y a la familia del presidente interino Pedro Sánchez, basándose en la declaración de un imputado que afirma haber recibido la orden directamente de Sánchez. La investigación se enmarca dentro del llamado \"caso Leire\".",
+      "datos": [
+        "La Unidad Central Operativa (UCO) de la Guardia Civil emitió la acusación.",
+        "Félix Bolaños ocupa el cargo de ministro de la Presidencia, Justicia y Relaciones con las Cortes en funciones.",
+        "El imputado declaró que Pedro Sánchez le ordenó participar en la trama.",
+        "La supuesta trama busca desestabilizar causas judiciales que afectan al PSOE, al Gobierno y a familiares de Sánchez.",
+        "El caso se conoce como \"caso Leire\"."
+      ],
+      "conclusion": "Este indicio de posible intervención política en procesos judiciales aumenta la incertidumbre legal para el PSOE y el Gobierno, lo que obliga a los directivos a vigilar riesgos regulatorios y de reputación."
+    },
+    {
+      "title": "La sudadera Tommy Hilfiger que triunfa como regalo de Navidad está rebajada y se puede devolver hasta febrero",
+      "url": "https://elpais.com/escaparate/ofertas-y-descuentos/sudadera-tommy-hilfiger.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/IKPAZQG5BBGYLEIQMPS2UPVO24.png?auth=4366ad7bc45099083bde393dd83fbef288a6c961025772abafc605a78f6bdbfe",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Una cadena de tiendas de moda ha lanzado una campaña de descuento para una sudadera de Tommy Hilfiger, posicionándola como opción principal para regalos navideños. La promoción incluye una política de devolución extendida hasta febrero, facilitando a los compradores la posibilidad de cambiar o devolver el producto después de las fiestas.",
+      "datos": [
+        "La sudadera es de la marca Tommy Hilfiger.",
+        "Está rebajada para la temporada navideña.",
+        "Se permite la devolución hasta febrero de 2027.",
+        "El artículo se promociona como regalo de Navidad.",
+        "Se destaca por su diseño atemporal y versatilidad."
+      ],
+      "conclusion": "Esto permite a los consumidores aprovechar una oferta de una marca premium sin riesgo de quedar con un artículo no deseado, optimizando la gestión de inventario de la tienda en temporada alta."
+    },
+    {
+      "title": "Un pequeño mando que convierte tu móvil en (casi) una Game Boy original: es un accesorio perfecto para jugar a videojuegos retro",
+      "url": "https://www.xataka.com/seleccion/pequeno-mando-que-convierte-tu-movil-casi-game-boy-original-accesorio-perfecto-para-jugar-a-videojuegos-retro",
+      "image": "https://i.blogs.es/d880ce/8bitdo-flipad-portada/840_560.jpeg",
       "source": "Xataka",
       "language": "es",
-      "que_paso": "Samsung presentó su primer prototipo de robot humanoide en el centro de investigación robótica del sur de Seúl, con la asistencia de su codirector ejecutivo TM Roh y del jefe del laboratorio de robótica Kris Hauser. La demostración se centró en la coordinación corporal y la capacidad de las manos para manipular objetos con alta precisión, y la compañía está considerando exhibirlo en el CES 2027 de Las Vegas.",
+      "que_paso": "El fabricante 8BitDo lanzó el controlador FlipPad Mobile Gaming, un mando con forma de Game Boy que se conecta por USB‑C y permite jugar en posición vertical con smartphones Android e iOS. El dispositivo incluye una bisagra que permite abrirlo sin desconectarlo y cuenta con una cruceta clásica, cuatro botones principales y cuatro botones adicionales situados arriba. Su diseño compacto lo hace apto para llevarlo en el bolsillo o la mochila.",
       "datos": [
-        "El prototipo se mostró el jueves en el centro de investigación robótica del sur de Seúl",
-        "TM Roh, codirector ejecutivo de Samsung, asistió a la presentación",
-        "La posible exhibición pública está prevista para el CES 2027, del 6 al 9 de enero en Las Vegas",
-        "La unidad Robotics eXperience (RX) se creó en julio de 2024 y está supervisada por TM Roh",
-        "En 2024 Samsung se convirtió en el mayor accionista de Rainbow Robotics",
-        "Kris Hauser indicó que la tasa de éxito requerida para la manipulación es del 99,99 %"
+        "Precio de 29,99 € en Amazon y PcComponentes",
+        "Conexión mediante puerto USB‑C",
+        "Compatible con Android e iOS",
+        "Incluye bisagra para abrir el mando sin desconexión",
+        "Diseño vertical inspirado en la Game Boy original",
+        "Algunos enlaces del artículo son afiliados y pueden generar beneficios para Xataka"
+      ],
+      "conclusion": "Es una opción económica y portátil para jugadores retro que prefieren controles físicos, facilitando sesiones de juego vertical sin sacrificar movilidad."
+    },
+    {
+      "title": "OM System Pen, análisis: vine por la estética, me quedé por su facilidad de uso y sus resultados inmediatos",
+      "url": "https://www.xataka.com/analisis/om-system-pen-analisis-caracteristicas-precio-especificaciones",
+      "image": "https://i.blogs.es/aaf90a/om-pen/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "OM System envió su nueva cámara mirrorless Pen a Xataka para que la probara; el autor la evaluó en uso, describiendo su estética, ergonomía, precio y características técnicas, y concluyó que está pensada para usuarios generales y viajes ligeros.",
+      "datos": [
+        "OM System contactó a Xataka para que probara la nueva Pen",
+        "El cuerpo de la OM System Pen se vende a 999 €",
+        "El kit con cámara y objetivo 12‑42 mm sellado al agua tiene un precio de 1 100 €",
+        "La cámara incluye ocho filtros de color personalizables",
+        "El visor electrónico está desplazado a la izquierda para usar el ojo derecho",
+        "El autor tiene 34 años de experiencia fotográfica y ha usado cámaras como la Canonet QL‑17 y la Mamiya 645"
+      ],
+      "conclusion": "Este modelo demuestra que OM System está apostando por una cámara compacta, resistente al agua y de bajo coste que facilita la fotografía de calidad sin la complejidad de equipos profesionales, lo que la hace atractiva para profesionales que requieren movilidad y fiabilidad."
+    },
+    {
+      "title": "France’s Last Orcas Are Still Waiting to Be Rescued",
+      "url": "https://www.wired.com/story/frances-last-orcas-are-still-waiting-to-be-rescued/",
+      "image": "https://media.wired.com/photos/6b0fd7c8ced60132103f5657/191:100/w_1280,c_limit/GettyImages-2199095375.jpg",
+      "source": "Wired",
+      "language": "en",
+      "que_paso": "After Marineland Antibes shut its doors in January 2025, the mother‑son orca pair Wikie and Keijo were left in the empty park. Although French officials announced in summer 2026 that the whales would be moved to Loro Parque in Tenerife, they remain in the abandoned tanks, with illegal drone flights providing the only recent visual evidence of their condition.",
+      "datos": [
+        "Marineland Antibes ceased public operations in January 2025 after France enacted a 2021 law banning cetacean shows.",
+        "Wikie (mother) and Keijo (son) are the only surviving members of their family not rehomed before the closure.",
+        "A petition led by photographer Seph Lawless gathered 191,000 signatures and was presented to France’s National Assembly.",
+        "France’s new cetacean protection regulations took effect on 2 December 2026.",
+        "Approximately 20 staff and veterinarians have remained on site to care for the orcas, and four dolphins are also awaiting relocation.",
+        "Drone flights over the abandoned tanks are illegal, but operators have recorded the orcas spending hours alone, beaching, and repeatedly trying to retrieve toys."
+      ],
+      "conclusion": "The stalled relocation underscores gaps between policy announcements and enforceable action, warning operators and regulators that without concrete implementation plans, captive cetaceans remain at risk."
+    },
+    {
+      "title": "How The New York Times Covers Supreme Court Arguments",
+      "url": "https://www.nytimes.com/2026/12/02/insider/how-reporters-cover-supreme-court-arguments.html",
+      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/00backstory-scotus-vqlb/00backstory-scotues-vqlb-mediumSquareAt3X.jpg",
+      "source": "New York Times",
+      "language": "en",
+      "que_paso": "The New York Times explained its process for reporting Supreme Court oral arguments, noting that only a small pool of reporters can sit inside the courtroom while electronic devices are prohibited, so the paper relies on note‑taking and other non‑visual methods to convey the justices’ remarks and pivotal exchanges to its audience.",
+      "datos": [
+        "Only a limited number of journalists are permitted inside the Supreme Court courtroom",
+        "Cameras are prohibited in the courtroom",
+        "Cellphones are prohibited in the courtroom",
+        "The New York Times produces a written account of the arguments for readers"
+      ],
+      "conclusion": "Understanding these reporting constraints highlights the need for robust, non‑visual data collection strategies when direct observation is restricted, a lesson applicable to operational intelligence and AI system design."
+    },
+    {
+      "title": "¿Manos Limpias admitió tras el 29N que su denuncia contra Begoña Gómez se basa en \"noticias falsas\"? El titular es de noviembre de 2024",
+      "url": "https://maldita.es/desinfo/20261202/manos-limpias-admite-la-posibilidad-de-que-su-denuncia-contra-begona-gomez-se-base-en-noticias-falsas-un-dia-despues-de-que-sanchez-pierda-las-elecciones/",
+      "image": "https://maldita.es/system/articles/26084/image",
+      "source": "Maldita.es",
+      "language": "es",
+      "que_paso": "Manos Limpias, a través de su secretario Miguel Bernad, confirmó el 24 de abril de 2024 que la querella contra la diputada Begoña Gómez se fundamentaba en informaciones periodísticas que podrían resultar falsas, y dejó la decisión al juez instructor. Tras las elecciones del 29N, la noticia se difundió con un titular engañoso y una foto descontextualizada que empezó a circular en redes a partir del 1 de diciembre de 2026.",
+      "datos": [
+        "El comunicado de Manos Limpias fue firmado por Miguel Bernad el 24‑04‑2024.",
+        "La imagen utilizada en la desinformación fue tomada en febrero de 2024 y mostraba solo a Begoña Gómez.",
+        "La versión archivada del 26‑04‑2026 en Wayback Machine muestra la foto sin Pedro Sánchez.",
+        "El titular original de Cadena SER del 25‑04‑2024 no incluía esa imagen.",
+        "RTVE, El País y El Mundo replicaron el contenido del comunicado de abril de 2024."
+      ],
+      "conclusion": "El caso evidencia cómo la reutilización de material visual fuera de contexto puede generar falsas narrativas, subrayando la necesidad de validar la procedencia de la información antes de tomar decisiones operativas o estratégicas."
+    },
+    {
+      "title": "Storm Pummels Southern California With Heavy Rain, Flooding and Mudflows: What to Know",
+      "url": "https://www.nytimes.com/2026/12/02/us/la-rain-floods-california-storm.html",
+      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02xp-ca-storm-wtk-ptql/02xp-ca-storm-wtk-ptql-mediumSquareAt3X.jpg",
+      "source": "New York Times",
+      "language": "en",
+      "que_paso": "A severe storm brought intense rain, flooding and mudflows to Southern California, triggering fast‑moving currents that swept through multiple communities. Local officials are coordinating response and anticipate that damage assessments will require several days.",
+      "datos": [
+        "The storm affected the Southern California region.",
+        "Weather included heavy rain, flooding, and mudflows.",
+        "Raging currents swept across communities.",
+        "Damage assessments in the worst‑hit areas could take days.",
+        "Officials confirmed the need for multi‑day evaluation."
+      ],
+      "conclusion": "The event highlights the need for robust emergency and continuity plans for operations in flood‑prone areas, as infrastructure damage may disrupt business activities for days."
+    },
+    {
+      "title": "Cinco calefactores que llegan a Lidl el viernes para solucionar el frío en casa este invierno sin gastar mucho",
+      "url": "https://www.xataka.com/seleccion/cinco-calefactores-que-llegan-a-lidl-viernes-para-solucionar-frio-casa-este-invierno-gastar-mucho",
+      "image": "https://i.blogs.es/1dc4cf/calefactores-lidl/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "Este viernes 4 de diciembre de 2026 Lidl amplió su catálogo con varios modelos de calefactores, entre ellos la marca Tronic, para atender la demanda de calefacción doméstica durante el invierno. La oferta incluye desde unidades de 9,99 € hasta opciones de mayor gama, con distintas potencias y funcionalidades como termostato digital o control remoto.",
+      "datos": [
+        "El modelo más económico de Tronic llega a Lidl por 9,99 € y ofrece hasta 2.000 W de potencia con protección antivuelco y contra sobrecalentamiento",
+        "El calefactor Amazon Basics cuesta 17,03 € y dispone de 1.800 W y termostato ajustable",
+        "El radiador de aceite de Lidl tiene un precio de 34,99 € y una potencia de 1.500 W",
+        "El calefactor de pared con pantalla LED y mando a distancia se vende por 27,99 € y cuenta con temporizador digital",
+        "El Cecotec Ready Warm 5200 Box Ceramic está rebajado a 37,99 € y entrega 2.000 W con pantalla digital",
+        "El calefactor anti‑moho de Lidl cuesta 29,99 € y se puede instalar de pie o en la pared sin usar productos químicos"
+      ],
+      "conclusion": "Esta variedad de calefactores de bajo costo permite a los consumidores afrontar el frío invernal reduciendo el gasto energético, mientras que la inclusión de funciones avanzadas brinda mayor comodidad y seguridad en el hogar."
+    },
+    {
+      "title": "Llega la era de los agentes de IA: “Es como un secretario personal superinteligente que me pone a huevo tomar una decisión”",
+      "url": "https://elpais.com/tecnologia/2026-12-02/llega-la-era-de-los-agentes-de-ia-es-como-un-secretario-personal-superinteligente-que-me-pone-a-huevo-tomar-una-decision.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/LP4R577QUFAL3GALU74WGBKYUM.jpg?auth=59eec71dd99c192f224c81d0c0bd3adf7ea0e2df6335ec03ef80def9f999d700&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Victoriano Izquierdo, empresario tecnológico, mostró cómo su agente de IA convierte enlaces de recetas de Instagram en listas de ingredientes y programas para Thermomix, y explicó que ha desarrollado alrededor de sesenta tareas automatizadas para sus agentes. En la presentación europea de dots, OpenAI presentó usos cotidianos y anunció colaboraciones con Carrefour y Tesco para integrar esos agentes en sus servicios.",
+      "datos": [
+        "Victoriano Izquierdo ha creado 60 labores automatizadas para sus agentes de IA",
+        "En la presentación europea de dots, OpenAI mostró ejemplos como extraer fechas de correos escolares y programar eventos en calendarios familiares",
+        "OpenAI anunció acuerdos con Carrefour y Tesco para integrar los agentes dots en sus plataformas",
+        "Gustavo Pérez Tempranillo, especialista en IA aplicada, declaró que los agentes son útiles para eliminar tareas repetitivas",
+        "Fermín Sánchez, empresario jubilado, desarrolló su propio agente con Claude y advierte que nunca debe decidir por el usuario"
+      ],
+      "conclusion": "Los agentes de IA pueden reducir la carga operativa al automatizar tareas rutinarias, permitiendo a los gerentes centrarse en decisiones estratégicas y mejorar la eficiencia."
+    },
+    {
+      "title": "Silicon Valley’s Spying Problem Goes Beyond Nvidia",
+      "url": "https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html",
+      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-valley-spying-10-kpgl/02biz-valley-spying-10-kpgl-mediumSquareAt3X.jpg",
+      "source": "New York Times",
+      "language": "en",
+      "que_paso": "Intelligence officers and leading technology companies have been warning that foreign adversaries are increasingly targeting Silicon Valley, a concern that resurfaced after the scandal involving Nvidia CEO Jensen Huang. Despite these warnings, the Trump administration largely ignored the threat.",
+      "datos": [
+        "Nvidia CEO Jensen Huang was at the center of a scandal linked to foreign espionage concerns.",
+        "U.S. intelligence officers publicly expressed worry about a growing threat from foreign adversaries to the tech sector.",
+        "Major technology firms in Silicon Valley reported similar concerns about espionage.",
+        "The Trump administration showed little interest in addressing these intelligence warnings.",
+        "The warnings existed before the Jensen Huang scandal."
+      ],
+      "conclusion": "The continued lack of governmental response leaves the tech industry vulnerable to foreign intelligence operations, underscoring the need for stronger policy and security measures."
+    },
+    {
+      "title": "Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.",
+      "url": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
+      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/2026-el-nino-tracker-globalairanom-dec2026/2026-el-nino-tracker-globalairanom-dec2026-mediumSquareAt3X-v3.png",
+      "source": "NYT Science",
+      "language": "en",
+      "que_paso": "Global average temperatures have risen above the 2 °C threshold relative to pre‑industrial levels and have remained there for almost two weeks, marking a period unprecedented in modern instrumental records.",
+      "datos": [
+        "Average global temperature exceeded 2 °C above pre‑industrial levels.",
+        "The exceedance lasted roughly 14 days.",
+        "No comparable streak exists in the modern temperature record.",
+        "The pre‑industrial baseline refers to the average temperature before widespread industrialization."
+      ],
+      "conclusion": "Crossing the 2 °C mark signals heightened climate risk and underscores the urgency for immediate mitigation actions in business and operational planning."
+    },
+    {
+      "title": "Vox espera culminar las negociaciones para formar gobierno con el PP en diciembre",
+      "url": "https://www.europapress.es/nacional/noticia-vox-espera-culminar-negociaciones-formar-gobierno-pp-diciembre-20261202151116.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261202151116_1200.jpg",
+      "source": "Europa Press Ciencia",
+      "language": "es",
+      "que_paso": "Vox ha dedicado todo diciembre a negociar con el PP la formación de un nuevo gobierno tras los comicios de noviembre, con la intención de desplazar a Pedro Sánchez de la Moncloa. Las conversaciones se presentan como urgentes para cerrar el proceso antes de que termine el mes. El posible pacto buscaría sustituir al ejecutivo actual y consolidar una coalición de derechas.",
+      "datos": [
+        "Elecciones celebradas el 29 de noviembre de 2026",
+        "Vox ha destinado todo el mes de diciembre de 2026 a las negociaciones",
+        "Partidos involucrados: Vox y el Partido Popular",
+        "Objetivo declarado: culminar el desalojo de Pedro Sánchez de La Moncloa",
+        "Vox ha calificado las conversaciones como \"rápidas\""
+      ],
+      "conclusion": "Si se concreta, la alianza cambiará la dirección política y administrativa del país, lo que afectará la planificación operativa y regulatoria para los sectores empresariales."
+    },
+    {
+      "title": "Jack Smith to Write Book About His Investigations of Trump as Special Counsel",
+      "url": "https://www.nytimes.com/2026/12/02/us/politics/jack-smith-book-trump-investigation.html",
+      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-smith-kfpv/02dc-smith-kfpv-mediumSquareAt3X.jpg",
+      "source": "New York Times",
+      "language": "en",
+      "que_paso": "Jack Smith, the Justice Department's special counsel, announced that he will author a book describing his investigations into former President Donald Trump and the department's later efforts to discipline the investigators involved. The work will recount the two criminal indictments he secured and analyze the internal push within the DOJ to punish those who pursued the case. This announcement adds a new primary source to the public record of the high‑profile investigations.",
+      "datos": [
+        "Jack Smith is the Justice Department's special counsel who secured two indictments against former President Donald Trump",
+        "The book will examine the Justice Department's subsequent push to punish investigators who pursued Trump",
+        "Smith announced the book project in a public statement on December 2, 2026",
+        "The investigation led by Smith resulted in criminal charges in two separate cases against Trump",
+        "The planned book will provide a first‑hand account of the investigative process and internal DOJ actions"
+      ],
+      "conclusion": "The book will give policymakers and legal professionals direct insight into how high‑level investigations are managed and how internal DOJ pressures can affect prosecutorial independence, informing future operational safeguards."
+    },
+    {
+      "title": "El béisbol en Estados Unidos apaga las luces: los dueños decretan un cierre patronal",
+      "url": "https://elpais.com/us/2026-12-02/el-beisbol-en-estados-unidos-apaga-las-luces-los-duenos-decretan-un-cierre-patronal.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/V2SU7R56UJH3JCJQIIRFBR55CY.jpg?auth=5f6affe08c6c47ffee6956fc441124c752a4f91bed675761db196df91013c31f",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Los dueños de los equipos de la MLB anunciaron un cierre patronal después de que la MLB Players Association rechazó la propuesta de un tope salarial y no se alcanzó un nuevo convenio colectivo.",
+      "datos": [
+        "Los jugadores declararon su oposición al tope salarial propuesto por los dueños.",
+        "No se logró un acuerdo para renovar el convenio colectivo de trabajo.",
+        "Los dueños decretaron un cierre patronal como respuesta al estancamiento negociado.",
+        "El conflicto involucra a la MLB Players Association y a la junta de propietarios de la MLB."
+      ],
+      "conclusion": "El cierre patronal retrasa la temporada y afecta los ingresos operativos, obligando a los gestores a planificar contingencias financieras y de recursos humanos."
+    },
+    {
+      "title": "Esta tele Samsung OLED gigantesca es ideal para montarte un cine en casa: tiene 83 pulgadas, 144 Hz y un descuento de casi 800 euros",
+      "url": "https://www.xataka.com/seleccion/esta-tele-samsung-oled-gigantesca-ideal-para-montarte-cine-casa-tiene-83-pulgadas-144-hz-descuento-casi-800-euros",
+      "image": "https://i.blogs.es/033ab1/s91f-samsung-portada/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "Samsung ha puesto a la venta su televisor OLED de 83 pulgadas en MediaMarkt, ofreciendo un descuento significativo respecto al precio de venta recomendado. El modelo, perteneciente a la serie S91F del año 2025, está dirigido a usuarios que buscan una experiencia de cine en casa y gaming de alta calidad.",
+      "datos": [
+        "Precio de venta en MediaMarkt: 1.699 euros.",
+        "Descuento aproximado de 800 euros respecto al PVP oficial.",
+        "Tamaño de pantalla: 83 pulgadas (diagonal).",
+        "Frecuencia de refresco: 144 Hz.",
+        "Distancia de visión recomendada: unos 3,2 metros.",
+        "Año de lanzamiento del modelo: 2025."
+      ],
+      "conclusion": "Esta oferta permite equipar un salón con una pantalla OLED de gran formato a un coste mucho más bajo, lo que amplía la viabilidad de montar un cine doméstico o una estación de juego premium. Sin embargo, al tratarse de un modelo de 2025, el comprador debe considerar la posible falta de características de los televisores más recientes."
+    },
+    {
+      "title": "Artificial Intelligence Is Ruining The Noble Art Of The Stock Image. As A Journalist, I Will Not Stand For It",
+      "url": "https://www.iflscience.com/artificial-intelligence-is-ruining-the-noble-art-of-the-stock-image-as-a-journalist-i-will-not-stand-for-it-85310",
+      "image": "https://assets.iflscience.com/assets/articleNo/85310/aImg/93867/knee-pain-l.png",
+      "source": "IFLScience",
+      "language": "en",
+      "que_paso": "A journalist published an opinion piece condemning AI‑generated stock photographs, claiming they are soulless and lack the quirky, human‑made creativity he prefers. The article joins a wider discussion about AI’s impact on visual content creation.",
+      "datos": [
+        "The article is titled \"Artificial Intelligence Is Ruining The Noble Art Of The Stock Image. As A Journalist, I Will Not Stand For It\".",
+        "The author explicitly states a desire for stock photos that are \"weird, confusing as hell\" and captured by human photographers.",
+        "The piece contains no quantitative data, dates, or statistical evidence.",
+        "The article is presented as an opinion editorial rather than a news report."
+      ],
+      "conclusion": "The stance highlights ongoing resistance to AI in creative workflows, implying that content providers may need to address authenticity concerns to retain audiences."
+    },
+    {
+      "title": "Emails Describe Closing of Corruption Investigation Into Tom Homan, Trump’s Border Czar",
+      "url": "https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html",
+      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-homan-emails-kfjz/02dc-homan-emails-kfjz-mediumSquareAt3X.jpg",
+      "source": "New York Times",
+      "language": "en",
+      "que_paso": "Internal emails reveal that the Department of Justice ended a corruption probe into Tom Homan, a senior adviser to former President Trump on border policy, after an internal memo said the agency lacked the resources to continue. The investigation had focused on allegations that Homan accepted $50,000 in cash from undercover FBI agents.",
+      "datos": [
+        "Tom Homan served as a senior adviser to former President Donald Trump on border issues",
+        "Allegations stated Homan received $50,000 in cash from undercover FBI agents",
+        "The DOJ closed the corruption investigation into Homan",
+        "An internal email cited \"resource limitations\" as the reason for stopping the probe"
+      ],
+      "conclusion": "The closure underscores how resource constraints can halt high‑profile investigations, limiting accountability and highlighting the need for dedicated oversight in similar operations."
+    },
+    {
+      "title": "Israel desmantela varios asentamientos de colonos en medio de críticas del Papa por el ataque a iglesias en Cisjordania",
+      "url": "https://elpais.com/internacional/2026-12-02/israel-desmantela-varios-asentamientos-de-colonos-en-medio-de-criticas-del-papa-por-el-ataque-a-iglesias-en-cisjordania.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/4F7KHC2AQJIR5M2D2KEAYKVZRI.jpg?auth=5f44870a2c9ed5e7da8a1b3cd7f1745d1279160648746b0b2bfeb12dd6271629&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Israel demolió seis pequeños asentamientos cerca de Ramala y detuvo a trece colonos después de que radicales incendiaran una iglesia greco‑católica en Taybeh, otra en Abud y un monasterio ortodoxo ruso en Cisjordania. El Papa León XIV calificó los ataques de “racistas” y exigió garantías de libertad religiosa para los palestinos, lo que presionó al gobierno israelí a actuar.",
+      "datos": [
+        "Se desmantelaron seis miniasentamientos en una zona bajo autoridad administrativa de la Autoridad Nacional Palestina",
+        "Trece colonos fueron arrestados y se confiscaron seis de sus vehículos",
+        "El ministro de Exteriores Gideon Saar anunció un millón de séquels (aprox. 283 000 euros) para reparar los daños",
+        "Yesh Din registró 1 268 incidentes de violencia de colonos en los últimos dos meses, cinco de los cuales causaron la muerte de un palestino",
+        "El embajador de EE. UU. en Israel, Mike Huckabee, pidió la captura de los culpables",
+        "El ejército israelí describió los asentamientos como “focos de violencia” y afirmó que la operación llevaba semanas planificada"
+      ],
+      "conclusion": "La medida muestra una respuesta puntual del gobierno israelí ante la presión internacional y religiosa, pero no implica un cambio estructural en la política de asentamientos; sin embargo, la reparación de los daños y la condena papal pueden moderar la escalada de tensiones en la región."
+    },
+    {
+      "title": "El Constitucional declara ilegal que Hacienda cobre intereses de demora cuando el error es de la Administración",
+      "url": "https://elpais.com/economia/2026-12-02/el-constitucional-declara-ilegal-que-hacienda-cobre-intereses-de-demora-cuando-el-error-es-de-la-administracion.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/C2VVQKHSPJDPDKELTVAWUSMDIM.jpg?auth=ad4346e61a10365c7412a2376af3a1ae8afd3c0af757f57f13e3d934f1a9a653&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "El Tribunal Constitucional, por unanimidad, anuló la posibilidad de que la Agencia Tributaria exija intereses de demora cuando el retraso en la resolución se deba a errores formales de la propia Administración. La decisión responde a una cuestión de inconstitucionalidad planteada por el Tribunal Superior de Justicia de Andalucía y afecta a los contribuyentes que recurren liquidaciones tributarias.",
+      "datos": [
+        "El 2 de diciembre de 2026 el Tribunal Constitucional declaró inconstitucional la exigencia de intereses de demora.",
+        "La sentencia fue ponente de la magistrada María Luisa Balaguer Callejón.",
+        "La cuestión de inconstitucionalidad fue presentada por el Tribunal Superior de Justicia de Andalucía.",
+        "La norma impugnada era un artículo de la Ley General Tributaria que permitía seguir calculando intereses hasta la nueva liquidación.",
+        "La inspección dispone del tiempo que le quedaba del plazo inicial o, como máximo, de seis meses para corregir defectos formales.",
+        "El experto citado es Esaú Alarcón, socio de litigación tributaria en el despacho Gibernau."
+      ],
+      "conclusion": "La medida elimina un coste económico adicional para los contribuyentes que ejercen su derecho a recurrir, lo que puede aumentar la confianza en el proceso tributario y presionar a la administración a corregir sus errores con mayor diligencia."
+    },
+    {
+      "title": "Con este altavoz es difícil aburrirse. Tiene pantalla personalizable y es un regalazo para Navidad",
+      "url": "https://www.xataka.com/seleccion/este-altavoz-dificil-aburrirse-tiene-pantalla-personalizable-regalazo-para-navidad",
+      "image": "https://i.blogs.es/7bfc20/divoom-ditoo/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "Amazon ha puesto a la venta el altavoz Bluetooth Divoom Ditoo a 66,49 €, un dispositivo con pantalla pixelada y teclado mecánico RGB que permite reproducir dibujos, recibir notificaciones y usar funciones de DJ, alarmas y temporizadores, orientado a regalos navideños para usuarios tecnológicos.",
+      "datos": [
+        "Precio de venta: 66,49 €",
+        "Nombre del producto: Divoom Ditoo",
+        "Incluye pantalla personalizable mediante app móvil",
+        "Teclado mecánico con retroalimentación RGB y cambio de escenas",
+        "Conectividad Bluetooth para audio y notificaciones de móvil",
+        "Funciones adicionales: mezclador DJ, notas de voz, alarmas, cronómetros y temporizadores"
+      ],
+      "conclusion": "Es una solución todo‑en‑uno que combina audio, visuales y gestión de notificaciones, útil para profesionales que buscan centralizar herramientas, aunque su precio lo sitúa fuera del rango de presupuestos muy ajustados."
+    },
+    {
+      "title": "El sepelio de Matar Gueye, el muerto del cayuco 203 llegado a El Hierro",
+      "url": "https://elpais.com/espana/2026-12-02/el-sepelio-de-matar-gueye-el-muerto-del-cayuco-203-llegado-a-el-hierro.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/H7JORNG2NBPJ3HMPNI4P55JZBU.jpg?auth=ac7d9ba5cd09674ca389bdd9ff07ace0a27705857831025e88d32bde37a1777a",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "El pasado fin de semana se llevó a cabo el entierro de Matar Gueye, una de las víctimas del naufragio del cayuco 203 que arribó a la isla de El Hierro. La ceremonia se realizó en medio de una oleada de llegadas migratorias que ha superado los 15 000 en un mes, lo que ha generado dificultades para identificar y registrar a los fallecidos.",
+      "datos": [
+        "Más de 15.000 migrantes llegaron a la isla de El Hierro en el último mes.",
+        "Se contabilizan 17 fallecidos entre los migrantes arribados.",
+        "El fallecido identificado es Matar Gueye, proveniente del cayuco número 203.",
+        "El cuerpo de Matar Gueye fue enterrado en El Hierro sin nombre visible en la lápida."
+      ],
+      "conclusion": "El aumento masivo de arribos y los fallecidos subrayan la necesidad de reforzar los protocolos de gestión de crisis migratorias y de registro de víctimas para evitar pérdidas de identidad."
+    },
+    {
+      "title": "La UCO pide investigar la relación de Pedro Sánchez con la trama Leire Díez y le otorga un \"papel relevante y de responsabilidad\"",
+      "url": "https://www.eldiario.es/politica/uco-pide-investigar-pedro-sanchez-supuesta-relacion-trama-leire-diez_1_13711256.html",
+      "image": "https://static.eldiario.es/clip/76bdbbd3-7512-4113-9d5a-f86a427e5d36_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "source": "elDiario.es",
+      "language": "es",
+      "que_paso": "La Unidad Central Operativa solicitó al instructor del caso Leire Díez, Santiago Pedraz, que investigue la posible implicación del presidente en funciones, Pedro Sánchez, en la trama que habría sido orquestada por la exmilitante y exsecretario del PSOE, Santos Cerdán, para torpedear procesos judiciales de familiares del líder socialista. La petición incluye la necesidad de autorización judicial porque Sánchez está aforado ante el Tribunal Supremo.",
+      "datos": [
+        "El informe de la UCO está fechado el miércoles 2 de diciembre de 2026.",
+        "Los agentes afirman que Sánchez tuvo \"conocimiento\" y participó en la \"toma de decisiones\" de la trama, siendo uno de los \"destinatarios y beneficiarios últimos\".",
+        "Se indica que Sánchez se habría reunido en el Palacio de la Moncloa con Javier Pérez Dolset el 25 de abril de 2024.",
+        "Se señala otra supuesta reunión en la sede federal de Ferraz el 14 de mayo de 2024 con Leire Díez y Pérez Dolset.",
+        "Santos Cerdán está imputado en el caso desde mayo de 2024.",
+        "La UCO requiere autorización para continuar las indagaciones porque, como presidente, Sánchez goza de aforamiento ante el Tribunal Supremo."
+      ],
+      "conclusion": "Si se confirma la participación de Sánchez, el caso podría desencadenar una crisis política y judicial que afecte la estabilidad del gobierno y la imagen del PSOE."
+    },
+    {
+      "title": "Taiwán vota a favor de recuperar la energía nuclear en plena fiebre de la IA",
+      "url": "https://www.xataka.com/energia/taiwan-vota-volver-a-energia-nuclear-justo-cuando-ia-dispara-consumo-electrico-sus-fabricas-chips",
+      "image": "https://i.blogs.es/8f34cf/pexels-md-jamal-uddin-797061-40649342/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "El 28 de noviembre de 2026 los ciudadanos de Taiwán votaron en un referéndum para revertir la política de eliminar la energía nuclear, aprobando la propuesta con una mayoría clara. La iniciativa, impulsada por el Kuomintang y el Partido Popular de Taiwán, obliga al gobierno a abrir negociaciones sobre la posible reincorporación de la energía nuclear, aunque la legislación actual sigue prohibiéndola.",
+      "datos": [
+        "El referéndum obtuvo 7.434.677 votos a favor, lo que representa el 62 % del total emitido",
+        "La participación fue superior al 62 % de los más de 20 millones de electores habilitados",
+        "Para aprobar la medida se requerían al menos 5.000.959 votos a favor, equivalente a una cuarta parte del electorado",
+        "Desde el cierre del último reactor en Maanshan, hace un año y medio, Taiwán importa más del 97 % de su energía de fuentes fósiles (gas natural y carbón) transportadas por barco",
+        "La Ley Básica de Medio Ambiente de 2002 protege la condición de “país libre de energía nuclear”",
+        "El Partido Democrático Progresista, en el poder desde 2016, ha manifestado su disposición a debatir el tema de forma racional"
       ],
       "conclusion": ""
     },
     {
-      "title": "Elecciones generales 2026, en directo: última hora tras el 29N, pactos de Gobierno y dimisión de Sánchez",
-      "url": "https://www.europapress.es/nacional/noticia-elecciones-generales-2026-directo-ultima-hora-29n-pactos-gobierno-dimision-sanchez-20261201083515.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261201083515_120.jpg",
-      "source": "Europa Press Ciencia",
-      "language": "es",
-      "que_paso": "Alberto Núñez Feijóo, líder del Partido Popular, ha convocado a la Junta Directiva Nacional del PP para el martes con el objetivo de trazar la hoja de ruta de la \"reconstrucción nacional\" que prometió tras la victoria en las elecciones generales del domingo 29 de noviembre de 2026. La reunión marca el primer paso concreto del PP para organizar el nuevo Gobierno y definir sus prioridades de política interior y económica.",
-      "datos": [
-        "Alberto Núñez Feijóo es el líder del Partido Popular y candidato a la Presidencia del Gobierno",
-        "El Partido Popular obtuvo la victoria en las elecciones generales celebradas el domingo 29 de noviembre de 2026",
-        "La Junta Directiva Nacional del PP se reunirá el martes 3 de diciembre de 2026",
-        "El objetivo de la reunión es diseñar la hoja de ruta de la \"reconstrucción nacional\" anunciada por Feijóo"
-      ],
-      "conclusion": "La agenda de \"reconstrucción nacional\" definirá las políticas que afectarán a la operatividad empresarial y a la inversión en España, por lo que los directivos deben anticipar posibles cambios regulatorios y de gasto público."
-    },
-    {
-      "title": "Eisenkot aborda con Trump la \"amenaza iraní\" y el desarme de Hamás en plenas negociaciones para formar gobierno",
-      "url": "https://www.europapress.es/internacional/noticia-eisenkot-aborda-trump-amenaza-irani-desarme-hamas-plenas-negociaciones-formar-gobierno-20261201075201.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261201075201_120.jpg",
-      "source": "Europa Press Tecnología",
-      "language": "es",
-      "que_paso": "Eisenkot, ministro de Asuntos Exteriores de España, sostuvo una conversación con el presidente estadounidense Donald Trump para tratar la amenaza que representa Irán y la necesidad de desarmar a Hamás, todo ello en medio de las negociaciones para formar un nuevo gobierno español. En la misma reunión, el líder del grupo Yashar agradeció a Trump su apoyo a Israel y afirmó que nunca había tenido un mejor aliado en la Casa Blanca.",
-      "datos": [
-        "Eisenkot es el actual ministro de Asuntos Exteriores de España",
-        "Donald Trump es el presidente de los Estados Unidos",
-        "La charla se dio mientras los partidos españoles negociaban la formación de un nuevo gobierno",
-        "El líder de Yashar expresó gratitud al presidente estadounidense",
-        "Se mencionó explícitamente la amenaza iraní y la desmovilización de Hamás"
-      ],
-      "conclusion": "El intercambio subraya la coordinación entre EE. UU. e Israel en temas de seguridad regional y su posible influencia en la política exterior que el futuro gobierno español deberá adoptar."
-    },
-    {
-      "title": "Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258218_Sony_Bravia_8_II_TV_JHiggins_0015.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "source": "The Verge",
-      "language": "en",
-      "que_paso": "Cyber Monday sales are still offering steep price cuts on premium televisions from brands like Sony, LG, and TCL, with discounts exceeding half of the original price. The article highlights several specific models—including TCL's X11L, Vizio's Quantum 4K Mini‑LED, Sony's Bravia 7 II, Hisense's CanvasTV, and Roku's Pro Series LX—available for a limited time before the deals expire.",
-      "datos": [
-        "Discounts exceed 50% on select Sony, LG, and TCL TV models during Cyber Monday",
-        "TCL X11L flagship price reduced by several thousand dollars from its launch price",
-        "Vizio re‑entered the market with its Quantum 4K Mini‑LED TV at a “great price” after a prolonged quiet period",
-        "Sony Bravia 7 II is Sony’s first RGB LED TV",
-        "Hisense CanvasTV 2026 is a 4K QLED TV with a 144 Hz variable refresh rate and two HDMI 2.1 ports",
-        "Roku Pro Series LX 4K OLED starts at $200 more than the base model"
-      ],
-      "conclusion": "These deep discounts make high‑end display technology affordable for business and personal use, enabling upgrades to brighter, higher‑refresh‑rate screens without large capital outlays."
-    },
-    {
-      "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
-      "url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-canada-hacked-qclh/01int-canada-hacked-qclh-mediumSquareAt3X-v2.jpg",
-      "source": "New York Times",
-      "language": "en",
-      "que_paso": "The Canadian government disclosed that cyber attackers have been leveraging artificial‑intelligence tools to breach a variety of its digital platforms, and warned that it may need to shut down some online services as a defensive measure. The intrusion has been ongoing for an extended period, affecting multiple government websites and portals.",
-      "datos": [
-        "Hackers used AI‑enabled tools to compromise the services",
-        "The compromised assets were online government services and websites",
-        "The activity has persisted for several weeks",
-        "The government warned it could suspend some online services",
-        "The statement was issued by Canadian officials"
-      ],
-      "conclusion": "The warning signals a tangible risk of service disruption for citizens and highlights the urgent need for stronger AI‑driven cyber defenses in government operations."
-    },
-    {
-      "title": "Cuándo se cobra el paro en diciembre 2026: las fechas de abono en cada banco",
-      "url": "https://www.eldiario.es/economia/tu-economia/cobra-paro-diciembre-2026-fechas-abono-banco_1_13698301.html",
-      "image": "https://static.eldiario.es/clip/b1e96a75-8db1-48c4-adff-fc09e011dc23_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "En diciembre de 2026 el subsidio por desempleo será ingresado en distintas fechas según el banco donde el beneficiario tenga domiciliada la ayuda, porque el SEPE transfiere el importe entre el día 10 y 15 y cada entidad bancaria lo procesa con sus propios plazos o adelantos. Además, la disponibilidad final del dinero depende del calendario interno del banco y del estado administrativo del beneficiario.",
-      "datos": [
-        "El SEPE efectúa el ingreso del subsidio cada 30 días dentro del mes siguiente al devengo, normalmente entre el 10 y el 15 de cada mes.",
-        "Ni el subsidio por desempleo ni el Ingreso Mínimo Vital (IMV) incluyen paga extra de Navidad; ambos se perciben en 12 pagas anuales.",
-        "Algunos bancos adelantan el abono antes de recibir la transferencia del SEPE, mientras que otros esperan a la llegada del mismo para procesarlo.",
-        "Los plazos de disponibilidad dependen de si el banco opera solo en días hábiles y de sus horarios de procesamiento interno.",
-        "Si el beneficiario está modificando sus datos bancarios, tiene una revisión pendiente o una obligación con otra prestación, la fecha de cobro puede modificarse.",
-        "El calendario de diciembre 2026 indica fechas específicas de abono que varían entre los bancos, aunque el artículo no enumera cada una."
-      ],
-      "conclusion": "Para evitar retrasos de liquidez en diciembre, la gestión operativa debe confirmar el calendario de abono del banco y el estado administrativo del beneficiario con antelación."
-    },
-    {
-      "title": "El 4 de diciembre llegan a Lidl estos calefactores sin aspas tipo Dyson (desde 69,99 euros) que también sirven como ventilador",
-      "url": "https://www.xataka.com/seleccion/4-diciembre-llegan-a-lidl-estos-calefactores-aspas-tipo-dyson-69-99-euros-que-tambien-sirven-como-ventilador",
-      "image": "https://i.blogs.es/84337f/calefactor-sin-aspas-tronic-lidl/840_560.jpeg",
-      "source": "Xataka",
-      "language": "es",
-      "que_paso": "Lidl incorporará a su catálogo del 4 de diciembre dos calefactores sin aspas con diseño inspirado en Dyson, disponibles en versiones compacta y de mayor potencia y que pueden usarse tanto como calefactores como ventiladores.",
-      "datos": [
-        "Los precios en Lidl son 69,99 € para el modelo pequeño y 89,99 € para el modelo grande.",
-        "En Amazon el modelo Cecotec Ready Warm 8200 Bladeless está rebajado a 57 €.",
-        "El modelo pequeño tiene una potencia de 1 200 W y ofrece 10 niveles de velocidad con luz LED ambiental de cinco colores.",
-        "El modelo grande alcanza 2 000 W, dispone de 20 niveles de velocidad, tres modos de funcionamiento (natural, nocturno y power) y un temporizador de hasta 12 horas.",
-        "El modelo vendido en Amazon funciona con 1 500 W y incluye mando a distancia."
-      ],
-      "conclusion": "Estos dispositivos proporcionan una alternativa segura y estética para calefacción puntual, pero su capacidad está limitada a espacios reducidos y no sustituyen sistemas de calefacción central o purificación de aire."
-    },
-    {
-      "title": "Médicos falsos, apps de \"bienestar\" y un negocio millonario: así es como una multinacional lituana ha puesto más de 22.600 anuncios fraudulentos en Meta para España",
-      "url": "https://maldita.es/investigaciones/20261201/falsos-medicos-anuncios-meta-apps/",
-      "image": "https://files.maldita.es/uploads/images/2026/11/6b0daad56083fgeneral-kilo-lituania-anuncios-medicos-falsos-ia-webp.webp",
+      "title": "El voto de Melilla en las elecciones generales del 29N: preguntas y respuestas",
+      "url": "https://maldita.es/desinfo/20261202/voto-melilla-29n-preguntas-respuestas/",
+      "image": "https://files.maldita.es/uploads/images/2026/12/6b1008a54d52ddiseno-sin-titulo-2026-12-01t181555-292-webp.webp",
       "source": "Maldita.es",
       "language": "es",
-      "que_paso": "Kilo, una multinacional lituana de salud y bienestar, lanzó una campaña en Meta que utilizó imágenes generadas por IA y perfiles falsos de médicos para promocionar apps de pérdida de peso, sueño y ansiedad en España. Los anuncios, que imitaban revistas especializadas, se difundieron en Instagram, Facebook y Threads sin que los profesionales citados existieran. La investigación revela la magnitud y la falta de respuesta de la plataforma ante la ilegalidad de suplantar a profesionales sanitarios.",
+      "que_paso": "El PSOE obtuvo la victoria en Melilla en las elecciones generales de 2026, superando al PP y logrando los dos escaños del Senado, en un contexto de mayor participación y menos partidos presentados que en 2023. La agencia Colpisa informó que el CNI y los servicios de seguridad investigan una posible injerencia marroquí, aunque el Ministerio del Interior negó abrir una investigación.",
       "datos": [
-        "Más de 22.600 anuncios fraudulentos se mostraron en Meta en España, representando el 69 % del total de la campaña global.",
-        "Los anuncios fueron vistos unas 68 millones de veces en España, pero solo el 30 % estaba en español.",
-        "Entre octubre 2024 y junio 2026 se analizaron 32 000 anuncios que alcanzaron 443 millones de impresiones en la UE.",
-        "Kilo destinó 221,5 millones de euros a marketing en 2025, más de la mitad de sus ingresos de 404,3 millones de euros.",
-        "El 10 de abril de 2026 Kilo abrió su sede creativa principal en Barcelona.",
-        "Se reportaron 100 anuncios a Meta y solo el 22 % fue moderado."
+        "El PSOE recibió 19.990 votos, equivalentes al 50,01% del total válido en Melilla",
+        "El número de votos del PSOE aumentó en 13.047 personas, un crecimiento del 187,92% respecto a 2023",
+        "El PP obtuvo 15.308 votos, representando el 38,29% del total",
+        "La participación electoral en Melilla fue del 70,61%, un incremento de 25,38 puntos respecto a 2023",
+        "La última victoria del PSOE en Melilla fue en 1993, con 12.885 votos (48,79%)",
+        "Los partidos presentados pasaron de ocho en 2023 a seis en 2026"
       ],
-      "conclusion": "La práctica demuestra la vulnerabilidad de los usuarios ante publicidad de salud engañosa y la insuficiente actuación de Meta, lo que obliga a reforzar la vigilancia y la regulación de contenidos médicos en plataformas digitales."
+      "conclusion": "El triunfo del PSOE en Melilla rompe una racha de tres décadas y sugiere un cambio de preferencias electorales que podría influir en la estrategia nacional del partido, mientras que la sospecha de interferencia extranjera subraya la necesidad de reforzar la seguridad electoral."
     },
     {
-      "title": "Canadá detecta intrusiones no autorizadas en sus redes mediante herramientas de inteligencia artificial",
-      "url": "https://www.europapress.es/internacional/noticia-canada-detecta-intrusiones-no-autorizadas-redes-herramientas-inteligencia-artificial-20261201065040.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261201065040_120.jpg",
-      "source": "Europa Press Tecnología",
-      "language": "es",
-      "que_paso": "El gobierno canadiense descubrió que en las últimas semanas se habían producido accesos no autorizados a sus sistemas informáticos, atribuidos a grupos que utilizan inteligencia artificial para automatizar ataques, según informó la Oficina del Director de Información del Ejecutivo.",
-      "datos": [
-        "Gobierno de Canadá detectó la actividad",
-        "Los incidentes ocurrieron durante las últimas semanas",
-        "Se trata de actividad no autorizada en redes informáticas",
-        "Los actores son considerados maliciosos y usan herramientas basadas en IA",
-        "El informe proviene de la Oficina del Director de Información del Ejecutivo canadiense"
-      ],
-      "conclusion": "El hecho evidencia que la IA ya se emplea para facilitar ciberataques, lo que obliga a reforzar la seguridad y a implementar controles específicos para tecnologías de IA."
-    },
-    {
-      "title": "15 regalos originales de Amazon con los que sorprender esta Navidad por menos de 50 euros",
-      "url": "https://elpais.com/escaparate/estilo-de-vida/regalos-de-navidad-originales.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/K33BKVZL7FHTRGZA6A7WSRJ6HE.png?auth=06aba133da29acde8cfb15acb83caecee765a5caa13a0cb84f7d40ba593d559b&width=1200",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Amazon ha publicado una selección de quince productos originales para regalar en Navidad, todos con un precio inferior a 50 euros, dirigida a los lectores de EL PAÍS Escaparate que no completaron sus compras durante Black Friday y Cyber Monday. La lista incluye artículos de cocina, tecnología y decoración que buscan sorprender sin sobrepasar el presupuesto de diciembre.",
-      "datos": [
-        "Los quince regalos propuestos no superan los 50 euros cada uno",
-        "El cortador de pizza utiliza sus ruedas como cuchillas para cortar masas finas y gruesas",
-        "El rompecabezas magnético permite más de 100 configuraciones diferentes",
-        "El gorro de punto incluye auriculares Bluetooth y una linterna LED frontal extraíble y recargable",
-        "La taza de café tiene una capacidad de 350 ml y un diseño temático de gatos",
-        "El cuadro de pared inspirado en el Paseo de la Fama está fabricado en metacrilato, enmarcado y se personaliza con el nombre del destinatario"
-      ],
-      "conclusion": "Esta oferta permite al lector adquirir regalos creativos y funcionales sin exceder el límite presupuestario, optimizando la planificación de compras navideñas y mejorando la experiencia de obsequio."
-    },
-    {
-      "title": "El plan de la UE contra el abuso infantil amenaza con enviar fotos íntimas de millones de inocentes a Palantir",
-      "url": "https://www.eldiario.es/tecnologia/plan-ue-abuso-infantil-amenaza-enviar-fotos-intimas-millones-inocentes-palantir_1_13706340.html",
-      "image": "https://static.eldiario.es/clip/60f01262-582b-45fd-8502-d45cfe05db80_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "title": "La guarnición dulce que es perfecta para acompañar tus platos en días de frío",
+      "url": "https://www.eldiario.es/consumoclaro/guarnicion-dulce-perfecta-acompanar-platos-dias-frio_1_13710092.html",
+      "image": "https://static.eldiario.es/clip/f6be1f48-47a1-4020-a2ae-6e834c9738f2_facebook-aspect-ratio-1200-675_default_0.jpg",
       "source": "elDiario.es",
       "language": "es",
-      "que_paso": "473 científicos y especialistas en ciberseguridad enviaron una carta abierta a las instituciones de la UE advirtiendo que el proyecto de escaneo automático de todos los chats privados para detectar abuso infantil vulneraría la privacidad y produciría numerosos falsos positivos, por lo que solicitan que se detenga o modifique la iniciativa antes de su trámite legislativo.",
+      "que_paso": "Un cocinero propone preparar batatas caramelizadas al horno como guarnición para platos de invierno, explicando el proceso paso a paso y resaltando su versatilidad frente a la patata tradicional.",
       "datos": [
-        "473 firmantes, entre ellos la investigadora española Carmela Troncoso del Centro para la Seguridad y la Privacidad del Instituto Max Planck",
-        "La carta fue remitida este martes a las instituciones comunitarias",
-        "El proyecto pretende convertir en permanente una excepción temporal al marco ePrivacy aprobada sin mayoría en julio de 2026",
-        "La medida permitiría a plataformas analizar en sus servidores comunicaciones sin cifrado de extremo a extremo",
-        "Los críticos citan a la empresa estadounidense Palantir como posible receptora de los datos filtrados"
+        "Se corta la batata en cubos de aproximadamente tres centímetros.",
+        "Se hornea a 200 °C durante 20‑25 minutos, volteando a mitad de tiempo.",
+        "Se añaden azúcar moreno y canela en los últimos ocho‑diez minutos de cocción.",
+        "La batata, originaria de América, se ha adoptado en la cocina española como ingrediente de temporada.",
+        "La mantequilla y una pizca de sal se funden y se mezclan con los cubos antes de hornear.",
+        "El objetivo es lograr una capa dorada y crujiente sin que el caramelo se queme."
       ],
-      "conclusion": "Si se aprueba, el sistema podría exponer millones de usuarios inocentes a vigilancia masiva y a la entrega de datos sensibles a contratistas, lo que obliga a replantear la viabilidad tecnológica y los riesgos de derechos fundamentales."
+      "conclusion": "Esta técnica permite obtener una guarnición dulce‑salada sin requerir habilidades de repostería, lo que facilita su incorporación en menús de hostelería o en la cocina doméstica durante el invierno."
     },
     {
-      "title": "U.N. Releases ‘Nature Relationship Index’ to Compare Countries",
-      "url": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
-      "image": "https://static01.nyt.com/images/2026/12/01/climate/01cli-UN-nature/01cli-UN-nature-mediumSquareAt3X.jpg",
-      "source": "New York Times",
-      "language": "en",
-      "que_paso": "The United Nations unveiled a new metric that evaluates how societies relate to the natural world, placing a small group of affluent countries at the top while other prosperous nations fall near the bottom. The release highlights a surprising split among wealthy states regarding environmental connection.",
-      "datos": [
-        "The index is named the Nature Relationship Index",
-        "It is a United Nations‑developed assessment",
-        "It gauges human bonds with the environment",
-        "A handful of rich nations rank as top performers",
-        "Other wealthy countries rank near the bottom of the index"
-      ],
-      "conclusion": "The disparity shows that economic wealth does not guarantee strong environmental ties, suggesting that policy and corporate strategies should focus on improving societal engagement with nature regardless of GDP."
-    },
-    {
-      "title": "El desarrollo humano se estanca hasta alcanzar su nivel más bajo de la historia, si se excluyen los años de la pandemia",
-      "url": "https://elpais.com/planeta-futuro/2026-12-01/el-desarrollo-humano-se-estanca-hasta-alcanzar-su-nivel-mas-bajo-de-la-historia-si-se-excluyen-los-anos-de-la-pandemia.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/ZKJA5FIBVBFJHGEKVOJCA5JPSQ.jpg?auth=50780454e5d5ce5ed6c75a3451a3794360ffc6d789d3e7f6604ad42b417e28e2&width=1200",
+      "title": "Las zapatillas impermeables de Skechers que necesitas para caminar durante horas este invierno, ahora un 32% rebajadas",
+      "url": "https://elpais.com/escaparate/ofertas-y-descuentos/zapatillas-skechers-impermeables-para-mujer.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/N6BH5YSACBFMVKFHWKID5M4QLM.png?auth=728373f9d957b1a7a50d3888031a9eb1ebe19e134e27dc4228ab4fcea1c826a9",
       "source": "El País",
       "language": "es",
-      "que_paso": "El informe anual del Programa de Naciones Unidas para el Desarrollo, presentado por Alexander De Croo, muestra que el Índice de Desarrollo Humano apenas creció en 2025, indicando un estancamiento histórico fuera de los años de pandemia. Las causas señaladas incluyen conflictos, inseguridad alimentaria, volatilidad climática y económica, y dificultades de deuda que limitan la inversión pública en salud y educación.",
+      "que_paso": "Skechers lanzó una oferta limitada de sus zapatillas impermeables diseñadas para caminar largas distancias en invierno, dirigida a consumidores que buscan calzado seco y cómodo. La promoción incluye un descuento significativo y está disponible solo por tiempo restringido.",
       "datos": [
-        "El IDH aumentó solo 0,001 puntos en 2025, una quinta parte del crecimiento medio anual registrado entre 1999 y 2019",
-        "Según la proyección, el mundo alcanzará un IDH de 0,8 alrededor de 2060, tres décadas después de la meta prevista para 2030",
-        "Nueve de los diez países menos desarrollados se encuentran en África",
-        "Los últimos puestos de la clasificación son Sudán del Sur (193), Somalia (192) y Malí (191)",
-        "El déficit proyectado de IDH de los países menos adelantados es casi 2,5 veces mayor que el de los países de la OCDE",
-        "Por primera vez desde 2010, el número de personas en pobreza multidimensional ha aumentado"
+        "Descuento del 32% sobre el precio de venta",
+        "Ahorro superior a 25 euros por unidad",
+        "Producto: zapatillas impermeables de la marca Skechers",
+        "Enfoque en caminatas prolongadas durante la temporada invernal",
+        "Oferta válida por tiempo limitado"
       ],
-      "conclusion": ""
+      "conclusion": "Esta rebaja permite equipar al personal con calzado resistente al agua a menor coste, lo que puede reducir ausencias por clima y mejorar la eficiencia operativa."
     },
     {
-      "title": "La noche en que Viena burló la prohibición de bailar en la Ópera",
-      "url": "https://www.eldiario.es/viajes/noche-viena-burlo-prohibicion-bailar-opera-pm_1_13695019.html",
-      "image": "https://static.eldiario.es/clip/75ca6a10-1098-4a41-95b8-7de47464e806_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
+      "title": "La UCO apunta que Sánchez tuvo un \"papel relevante y de responsabilidad\" en el 'caso Leire Díez'",
+      "url": "https://www.europapress.es/nacional/noticia-uco-apunta-sanchez-tuvo-papel-relevante-responsabilidad-caso-leire-diez-20261202140142.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261202140142_1200.jpg",
+      "source": "Europa Press Ciencia",
       "language": "es",
-      "que_paso": "En la noche del 11 al 12 de diciembre de 1877, los asistentes a la velada autorizada por el emperador Francisco José I en la Ópera Estatal de Viena desobedecieron la prohibición imperial y bailaron, marcando el primer baile propiamente dicho en el salón ceremonial. Este episodio se documentó en la edición del 12 de diciembre del Wiener Fremdenblatt y se convirtió en el origen de la tradición del Baile de la Ópera de Viena.",
+      "que_paso": "La Unidad Central Operativa de la Guardia Civil ha comunicado que el presidente del Gobierno en funciones, Pedro Sánchez, habría intervenido en una supuesta conspiración para entorpecer procesos judiciales vinculados al PSOE. La declaración se produce mientras la Audiencia Nacional investiga el caso conocido como \"Leire Díez\", que ha generado una fuerte polémica política.",
       "datos": [
-        "El emperador Francisco José I autorizó la celebración el 11‑12 de diciembre de 1877, aunque el baile estaba prohibido.",
-        "El Wiener Fremdenblatt informó el 12 de diciembre de 1877 que el primer baile propiamente dicho tuvo lugar después de la medianoche.",
-        "La oposición del emperador al baile se debía al traslado de la Ópera de la Corte a su nueva sede en la Ringstrasse.",
-        "El primer evento llamado Baile de la Ópera de la Corte se organizó en el edificio de la Sociedad de Amigos de la Música de Viena.",
-        "El 21 de enero de 1921 se celebró el primer baile de la República de Austria y en enero 1935 adoptó el nombre de Baile de la Ópera de Viena.",
-        "El 1 de septiembre de 2015 entró en vigor una modificación de la ley austriaca que reconoce oficialmente la importancia histórica del Opernball."
+        "La UCO (Unidad Central Operativa) de la Guardia Civil emitió la afirmación.",
+        "Pedro Sánchez, presidente del Gobierno en funciones, tuvo un \"papel relevante y de responsabilidad\" según la UCO.",
+        "La supuesta trama pretendía desestabilizar causas judiciales que afectan al PSOE.",
+        "La Audiencia Nacional está investigando el llamado \"caso Leire Díez\"."
       ],
-      "conclusion": "El episodio de 1877 muestra cómo una prohibición oficial fue desafiada, dando origen a una de las celebraciones culturales más emblemáticas de Viena, cuya continuidad ha sido respaldada legalmente y refleja la resiliencia de la tradición operística a lo largo de la historia austríaca."
-    },
-    {
-      "title": "Acabar con la privacidad para luchar contra la pedofilia: la controvertida propuesta de la UE vuelve a estar sobre la mesa",
-      "url": "https://elpais.com/tecnologia/2026-12-01/acabar-con-la-privacidad-para-luchar-contra-la-pedofilia-la-controvertida-propuesta-de-la-ue-vuelve-a-estar-sobre-la-mesa.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/TURV7YJYPXHCVC4IUN6VWIS3P4.jpg?auth=732779901005c254cfb9efe58d020c24684f00c7bae57ebf0f284a54318d8ef8",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "La presidencia irlandesa del Consejo de la UE está intentando reactivar una iniciativa que permitiría la vigilancia masiva de comunicaciones para combatir la pedofilia, una medida que ya había sido suspendida en ocasiones anteriores y que cuenta con el respaldo de España, aunque no se ha aclarado si implicará el escaneo de todas las comunicaciones de los ciudadanos.",
-      "datos": [
-        "La presidencia irlandesa del Consejo de la UE lidera la recuperación del proyecto.",
-        "España ha manifestado su apoyo a la propuesta.",
-        "El proyecto había sido frenado en al menos dos ocasiones anteriores.",
-        "La iniciativa contempla la posible inspección de comunicaciones de los ciudadanos, aunque no se ha especificado el alcance técnico.",
-        "La propuesta se enmarca en la lucha contra la pedofilia a nivel europeo.",
-        "No se ha publicado una fecha concreta para su implementación."
-      ],
-      "conclusion": "Si se aprueba, la medida podría transformar la vigilancia digital en la UE, obligando a los operadores a escanear comunicaciones y generando un debate sobre la privacidad frente a la seguridad."
-    },
-    {
-      "title": "El Banco Europeo de Inversiones destinará por primera vez créditos de vivienda asequible para la compra de edificios",
-      "url": "https://elpais.com/economia/vivienda/2026-12-01/el-banco-europeo-de-inversiones-destinara-por-primera-vez-creditos-de-vivienda-asequible-para-la-compra-de-edificios.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/WUK3B4SJ2JH5PNFCMTO2C7SMHE.jpg?auth=53b67f866f9acfe6de62a8e29099254e866bd7756ccd8280d62df0c6f495a4eb",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "El Banco Europeo de Inversiones, bajo la dirección de Nadia Calviño, asignará al menos 6.000 millones de euros en 2027 para financiar proyectos de vivienda asequible, respondiendo a una petición histórica de los ayuntamientos europeos. La medida incluye créditos para la compra de edificios residenciales.",
-      "datos": [
-        "El Banco Europeo de Inversiones (BEI) destinará al menos 6.000 millones de euros en 2027.",
-        "La iniciativa responde a una petición histórica de los ayuntamientos de ciudades europeas.",
-        "El BEI está dirigido por la ministra española de Economía, Nadia Calviño.",
-        "Los fondos se destinarán a proyectos residenciales de vivienda asequible, incluyendo la compra de edificios.",
-        "Es la primera vez que el BEI asigna créditos específicamente para la adquisición de inmuebles destinados a vivienda asequible."
-      ],
-      "conclusion": "Este nuevo flujo de financiación brinda a los promotores y gestores operativos una fuente de capital respaldada por la UE para adquirir edificios de vivienda asequible, lo que puede reducir costos de financiación y acelerar la ejecución de proyectos."
-    },
-    {
-      "title": "El PSOE encaja la dimisión de Pedro Sánchez y negocia una gestora que evite la explosión interna antes de las municipales",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-psoe-encaja-la-dimision-de-pedro-sanchez-y-negocia-una-gestora-que-evite-la-explosion-interna-antes-de-las-municipales.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/EFR7UOVLVVGK5O3TUBONPJTDXA.jpg?auth=2ac4762f8c71df4da002eff08717606ab060f9afb6cd07b0d8afc66c243a23e3",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Pedro Sánchez anunció su dimisión como secretario general del PSOE, lo que ha generado una carrera interna para definir quién dirigirá la transición del partido. Los dirigentes principales están evaluando a Patxi López como candidato principal y a Rebeca Torró como alternativa, mientras intentan evitar una fractura interna antes de las próximas elecciones municipales.",
-      "datos": [
-        "Pedro Sánchez presentó su dimisión del cargo de secretario general del PSOE",
-        "Patxi López es mencionado por los dirigentes como la opción preferida para pilotar la transición",
-        "Rebeca Torró es la segunda opción considerada por el partido",
-        "El PSOE se encuentra desarticulado en lo orgánico según los propios dirigentes",
-        "Sánchez deja el partido con indicadores de apoyo electoral superiores a los de su llegada"
-      ],
-      "conclusion": "La designación de un nuevo gestor interno es crucial para mantener la cohesión del PSOE y competir eficazmente en las municipales próximas."
-    },
-    {
-      "title": "Salió mal, pero era la mejor jugada posible: el PSOE cree que Sánchez acertó adelantando las elecciones",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/salio-mal-pero-era-la-mejor-jugada-posible-el-psoe-cree-que-sanchez-acerto-adelantando-las-elecciones.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/K47OFVOQ4BDJNHWBGDTOS6UFSU.jpg?auth=2ea162d952c529d2e6cbdc950edfafac8e5201ed027c06a24fef240164ab9e67",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "El PSOE ha comunicado que considera que la decisión de Pedro Sánchez de adelantar las elecciones generales fue la mejor jugada posible, ya que brinda a los dirigentes territoriales mayor margen para distanciarse del líder caído y organizarse de cara a las próximas elecciones autonómicas decisivas.",
-      "datos": [
-        "Pedro Sánchez adelantó la convocatoria de elecciones generales, según el propio PSOE.",
-        "El partido afirma que la medida es la \"mejor jugada posible\" en el contexto actual.",
-        "Los dirigentes territoriales del PSOE disponen ahora de más espacio para separarse del líder caído.",
-        "Se preparan para enfrentar unas elecciones autonómicas que se consideran decisivas.",
-        "Fuentes internas del partido confirmaron la estrategia y sus objetivos."
-      ],
-      "conclusion": "Esta maniobra permite al PSOE reconfigurar su posición regional antes de las autonómicas, lo que podría influir en los resultados locales y en la percepción pública del liderazgo nacional."
-    },
-    {
-      "title": "El 29-N avala la ‘tesis Rufián’: a la izquierda del PSOE lo potente era el soberanismo",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-29-n-avala-la-tesis-rufian-a-la-izquierda-del-psoe-lo-potente-era-el-soberanismo.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/YRFJGPVHIBLO5E5FDAN22NEOOM.jpg?auth=18410b0c5e9c1c56ecb3ff106fbd6783083a84087801251a6191675f0795b142&width=1200",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "En las elecciones del 29‑N los partidos soberanistas de izquierda aumentaron notablemente su representación en el Congreso, mientras que el PSOE y la coalición Sumar perdieron escaños. Este resultado confirma la hipótesis de Gabriel Rufián de que la fuerza más potente a la izquierda del PSOE es el soberanismo. La tendencia se refleja tanto en Cataluña como en el País Vasco y Galicia.",
-      "datos": [
-        "El PSOE pasó de 121 a 116 diputados.",
-        "Los partidos soberanistas subieron de 14 a 25 escaños, un aumento del 78,6 %.",
-        "ERC incrementó sus diputados de 7 a 11 y su voto del 13,15 % a casi el 20 % en Cataluña.",
-        "Bildu pasó de 6 a 7 diputados y obtuvo el 31,3 % del voto en el País Vasco, siete puntos y medio más que en 2023.",
-        "Sumar, que en 2023 obtuvo el 11,1 % de los votos y un escaño, cayó al 2,5 % sin representación.",
-        "El BNG aumentó su voto del 9,4 % al 16,4 % y sus diputados de 1 a 3 en Galicia."
-      ],
-      "conclusion": "El auge de la izquierda soberanista reconfigura el equilibrio de poder en la izquierda española, lo que implicará nuevas negociaciones territoriales y posibles cambios en políticas regionales que pueden afectar a la operativa y estrategia empresarial."
-    },
-    {
-      "title": "¿Y el pucherazo?",
-      "url": "https://elpais.com/opinion/2026-12-01/y-el-pucherazo.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/CLQFWDXMQZCD3OU3EBH4LUEWLM.jpg?auth=eac2ccd50ba795cb0ad2925aae1616b7b3900d2a37f1e84dd56e44d787e9c4af&width=1200",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Tras las elecciones generales del domingo en España, surgieron acusaciones de fraude electoral conocidas como \"pucherazo\", impulsadas principalmente por sectores de la derecha que intentaron deslegitimar la victoria del gobierno de Pedro Sánchez. El debate se intensificó durante las tres semanas previas a la proclamación oficial, con referencias a tácticas usadas por líderes como Trump, Milei y Bolsonaro. La polémica también involucró críticas al poder judicial y a la gestión del CGPJ, reflejando una profunda tensión institucional.",
-      "datos": [
-        "Pedro Sánchez recuperó la dirección del PSOE antes de las elecciones de noviembre de 2026.",
-        "El Partido Popular lleva una escisión radical que afecta su cohesión interna desde hace varios años.",
-        "La teoría del pucherazo se difundió durante las tres últimas semanas antes de la proclamación de resultados.",
-        "El gobierno de Sánchez controla la llave de 12 de los 17 territorios autónomos de España.",
-        "El juez Peinado emitió autos descritos como \"corta y pega de saldo\" en varios procedimientos.",
-        "El CGPJ recibió la valoración más baja de la magistratura en encuestas recientes."
-      ],
-      "conclusion": "El episodio evidencia la vulnerabilidad del equilibrio parlamentario y el riesgo de que la polarización política socave la confianza en las instituciones, lo que obliga a los gestores a reforzar la transparencia y la legitimidad de los procesos electorales."
-    },
-    {
-      "title": "“Una película blasfema que deshonra a las religiosas”: cuando la censura francesa convirtió a ‘La religiosa’ en un exitoso escándalo",
-      "url": "https://elpais.com/icon/2026-12-01/una-pelicula-blasfema-que-deshonra-a-las-religiosas-cuando-la-censura-francesa-convirtio-a-la-religiosa-en-un-exitoso-escandalo.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/X7HAAMV555EEVPMVAD4NT363NI.jpg?auth=5b5051b394a40e202c9d1964df094967a37b112c090ae47da3b920cc96d222b8&width=1200",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "En 1966 el Gobierno francés intentó prohibir la proyección de “La religiosa”, película de Jacques Rivette basada en la novela de Denis Diderot, y desencadenó una fuerte oposición de intelectuales como Jean‑Luc Godard que llevó a una batalla judicial. La censura, que mantuvo la película fuera de los cines durante más de un año, generó una polémica nacional que le dio una publicidad inesperada antes de su estreno oficial.",
-      "datos": [
-        "La película fue censurada en 1966 por considerarse inmoral por el Estado francés",
-        "El director Jacques Rivette adaptó la novela de Diderot, publicada originalmente en 1792 tras una carta de 1780 al barón Von Grimm",
-        "El montaje teatral de 1963 fue producido por Jean‑Luc Godard y protagonizado por Anna Karina",
-        "El elenco cinematográfico incluyó a Micheline Presle, Francine Bergé, Liselotte Pulver y al actor español Francisco Rabal",
-        "La prohibición duró más de un año, manteniendo la obra fuera de los cines hasta su estreno posterior"
-      ],
-      "conclusion": "El caso muestra que la censura puede revertir su objetivo, convirtiendo una obra de nicho en un escándalo mediático; para los gestores de operaciones y de contenido, anticipar y gestionar riesgos regulatorios puede transformar una amenaza en una oportunidad de visibilidad."
-    },
-    {
-      "title": "¡Que nos quiten lo ‘bailao’!",
-      "url": "https://elpais.com/opinion/2026-12-01/que-nos-quiten-lo-bailao.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/XHPN7XYUR5BEPOTXCP2VNDNZTE.jpg?auth=7131dea939636e65adbda77cb44041bce8cb30bdeec568ef0a2d1df1437d5b4d",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "El artículo señala que, ante el avance de la derecha y un nacionalismo español cada vez más excluyente, los partidos y movimientos de izquierda en España deben buscar una reinvención para seguir siendo relevantes. Esta reflexión surge en un contexto de creciente polarización política y de percepciones de que el espacio público está dominado por discursos conservadores.",
-      "datos": [
-        "El texto menciona que España está \"derechizada\"",
-        "Se habla de un \"nacionalismo español excluyente\"",
-        "Se dirige a las izquierdas para que se reinventen",
-        "El título del artículo es \"¡Que nos quiten lo ‘bailao’!\""
-      ],
-      "conclusion": "Para los gestores, esto indica que el entorno regulatorio y de mercado en España puede volverse más restrictivo, por lo que es clave anticipar cambios políticos al planificar proyectos de IA y operaciones. Adaptar la estrategia a una posible agenda nacionalista evitará sorpresas y permitirá una mejor alineación con políticas emergentes."
-    },
-    {
-      "title": "Gobernar para todos, no para muchos",
-      "url": "https://elpais.com/opinion/2026-12-01/gobernar-para-todos-no-para-muchos.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/U4YAGJ7XVRDXRGTV33HP6GELS4.jpg?auth=aa5114102a3c85f5da448932d92a278ba05ef5ca6193724348c227b2f16980c2&width=1200",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Alberto Núñez Feijóo pronunció la frase “Gobernar para todos” en su primera intervención pública tras los resultados de las elecciones del 29‑N, comprometiéndose a orientar su programa de gobierno hacia la cohesión y la restauración institucional. El texto señala que la victoria del PP se basó en el apoyo de votantes moderados, una parte de la izquierda socialdemócrata y jóvenes que salieron de la abstención, en un contexto de tres años sin presupuestos y creciente polarización.",
-      "datos": [
-        "La frase se dijo el 29 de noviembre de 2026, día de la segunda vuelta electoral en España",
-        "Feijóo recibió el apoyo de una mayoría moderada que también atrajo votos de una izquierda socialdemócrata",
-        "El artículo menciona que España lleva tres años sin aprobar presupuestos nacionales",
-        "Se indica que la participación de jóvenes votantes fue significativa, muchos de ellos por primera vez",
-        "El texto critica la polarización como factor que ha deteriorado la autoridad de las instituciones españolas"
-      ],
-      "conclusion": "El compromiso de Feijóo implica que su gobierno deberá buscar consensos amplios para superar la falta de presupuestos y la desconfianza institucional, lo que será clave para la estabilidad económica y social del país."
-    },
-    {
-      "title": "Sir Lawrence dijo: nada está escrito",
-      "url": "https://elpais.com/opinion/2026-12-01/sir-lawrence-dijo-nada-esta-escrito.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/B57YD56UWNEDRNBXHE5CPMB46E.jpg?auth=ee8ec92d3e90df74a01af947887fcd0b8e823a889a16d4d19401a9b8a368a56a",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Durante el confinamiento prolongado y al final de la última campaña, un mono fue obligado a recibir leña sin interrupción, según declaró Sir Lawrence, quien señaló que nada está predeterminado.",
-      "datos": [
-        "Sir Lawrence es la persona que emitió la declaración.",
-        "El sujeto mencionado es un mono.",
-        "El periodo incluye las horas repetitivas del confinamiento.",
-        "Se menciona la fase final de una campaña reciente.",
-        "El mono debía recibir leña de forma continua, sin tregua."
-      ],
-      "conclusion": "El relato subraya la presión constante sobre recursos críticos y la necesidad de establecer pausas operativas para evitar el agotamiento."
-    },
-    {
-      "title": "“No hay que esperar a contar cadáveres”: cinco señales de que la lucha contra el VIH está en peligro pese al progreso científico",
-      "url": "https://elpais.com/planeta-futuro/2026-12-01/no-hay-que-esperar-a-contar-cadaveres-cinco-senales-de-que-la-lucha-contra-el-vih-esta-en-peligro-pese-al-progreso-cientifico.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/OYZYAXVP3JHRNKBJZI3P7GQCD4.jpg?auth=6ba8f623eef5d30e83ca6bdfa8387c5b9a276e4b2538f28882262a1cb9e609a3",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Los recortes de fondos internacionales y la caída del uso de la profilaxis preexposición (PrEP) están dificultando el acceso a los nuevos tratamientos contra el VIH, lo que pone en riesgo los avances acumulados en las últimas décadas.",
-      "datos": [
-        "Financiación internacional para la lucha contra el VIH ha sido recortada en varios países",
-        "El uso de la PrEP ha disminuido recientemente",
-        "Se reportan dificultades para acceder a los nuevos tratamientos antirretrovirales",
-        "Décadas de avances en la respuesta al sida están amenazados",
-        "El informe identifica cinco señales de peligro para la lucha contra el VIH"
-      ],
-      "conclusion": "Los responsables deben restaurar los recursos y garantizar el acceso a la PrEP y a los tratamientos modernos para evitar un retroceso en la epidemia de VIH."
-    },
-    {
-      "title": "Cuarenta años de avances contra el VIH: “Mucha gente ha dejado de tomar la medicación que necesitaba por los recortes”",
-      "url": "https://elpais.com/podcasts/2026-12-01/cuarenta-anos-de-avances-contra-el-vih-mucha-gente-ha-dejado-de-tomar-la-medicacion-que-necesitaba-por-los-recortes.html",
-      "image": "",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Tras cuatro décadas de avances en el tratamiento del VIH, los recortes presupuestarios están obligando a un número creciente de pacientes a suspender la medicación que necesitaban, lo que amenaza el progreso conseguido, sobre todo entre las mujeres que habían empezado a beneficiarse de terapias antes impensables.",
-      "datos": [
-        "40 años de avances contra el VIH",
-        "Los tratamientos actuales eran impensables hace una década",
-        "Miles de mujeres se han beneficiado de los nuevos fármacos",
-        "Los recortes presupuestarios han provocado que muchas personas dejen de tomar su medicación",
-        "La interrupción del tratamiento pone en riesgo los logros alcanzados"
-      ],
-      "conclusion": "La sostenibilidad del financiamiento es esencial para mantener los avances y evitar retrocesos en la lucha contra el VIH, especialmente para las mujeres que dependen de estos tratamientos."
-    },
-    {
-      "title": "La batalla por el silencio en Bilbao amenaza con sacar la música de las ciudades",
-      "url": "https://elpais.com/espana/pais-vasco/2026-12-01/la-batalla-por-el-silencio-en-bilbao-amenaza-con-sacar-la-musica-de-las-ciudades.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/X4KFTSAWANB3LIK7EX67K7FJQU.jpg?auth=6a44b409e9b6d7f55024ee0bda4b67c8d609fe66000e4f09fd7885c17a051c49",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "En Bilbao, los músicos y promotores se enfrentan a nuevas restricciones de ruido y a un aumento de quejas vecinales, lo que los lleva a exigir medidas que permitan conciliar el descanso residencial con la actividad cultural.",
-      "datos": [
-        "Bilbao es la ciudad donde se están aplicando restricciones al ruido.",
-        "Los músicos y promotores son los principales afectados por dichas restricciones.",
-        "Los vecinos han presentado quejas relacionadas con el nivel de ruido.",
-        "Se solicita al ayuntamiento de Bilbao la implementación de medidas que compatibilicen el descanso con la actividad cultural."
-      ],
-      "conclusion": "Si no se logran acuerdos, la escena musical local podría verse reducida, afectando tanto la oferta cultural como la economía de los eventos en la ciudad."
-    },
-    {
-      "title": "¿Está la red en las últimas? La teoría del internet muerto",
-      "url": "https://elpais.com/videos/2026-12-01/esta-la-red-en-las-ultimas-la-teoria-del-internet-muerto.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/ID6MGWEH7JDJVBUCBY6UE523LI.jpg?auth=c13dae682a41321fdb4b5e289dc23c327a08008f43b258bfa64c8740797dcafb",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Se ha difundido una teoría que afirma que gran parte de la actividad digital proviene de algoritmos automatizados en vez de usuarios humanos, generando debate entre analistas de tecnología y medios sobre la autenticidad del tráfico en línea.",
-      "datos": [
-        "Máquinas que publican contenido",
-        "Máquinas que comentan contenido",
-        "Máquinas que dan \"like\" a publicaciones",
-        "La teoría sugiere que una buena parte de la actividad digital es una representación"
-      ],
-      "conclusion": "Si la mayoría del tráfico es generado por bots, las métricas de audiencia y la efectividad publicitaria pueden estar sobreestimadas, obligando a los gestores a revisar sus métodos de medición y estrategia de engagement."
-    },
-    {
-      "title": "Juan Carlos Rodríguez Ibarra “saca pecho” por Extremadura y el PSOE de Alfonso y Felipe",
-      "url": "https://elpais.com/babelia/2026-12-01/juan-carlos-rodriguez-ibarra-saca-pecho-por-extremadura-y-el-psoe-de-alfonso-y-felipe.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/TTTNAEU7WNBHTOQ7HZGWUDL3IY.jpg?auth=2ed2bafbcf49457c1dcfaa2271ee0089747d5afa2123782f42846fe01edf42b4&width=1200",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Juan Carlos Rodríguez Ibarra, expresidente de la Junta de Extremadura, anunció la publicación de sus memorias tituladas “Sacando pecho”. En el libro reflexiona sobre el modelo autonómico, critica la falta de debate interno del PSOE actual y la dirección de Pedro Sánchez, y hace un llamado a los jóvenes extremeños para que valoren su tierra. La obra se lanza después de la pandemia y de los recientes malos resultados electorales del PSOE.",
-      "datos": [
-        "Rodríguez Ibarra nació en Mérida y tiene 78 años.",
-        "Gobernó Extremadura durante 24 años, de 1983 a 2007.",
-        "El libro se publica bajo la editorial Almuzara con el título “Sacando pecho”.",
-        "Vive en Santo Domingo de Olivenza, una aldea de aproximadamente una docena de habitantes sin bares ni tiendas pero con internet.",
-        "Se describe a sí mismo como uno de los tres barones más poderosos del PSOE a nivel autonómico.",
-        "El texto incluye críticas al presidente Pedro Sánchez y al ex secretario general del PSOE."
-      ],
-      "conclusion": "La publicación marca una ruptura simbólica dentro del PSOE, recordando el modelo autonómico que, según Ibarra, impulsó el desarrollo de regiones desfavorecidas; invita a reflexionar sobre la necesidad de debate interno y de políticas que retengan talento en áreas como Extremadura."
-    },
-    {
-      "title": "Joaquín Rocamora, un exprofesor de Religión para reconstruir las Guerreras: “Estamos en el tercer escalón mundial”",
-      "url": "https://elpais.com/deportes/2026-12-01/joaquin-rocamora-un-exprofesor-de-religion-para-reconstruir-las-guerreras-estamos-en-el-tercer-escalon-mundial.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/Q7IJATR7DFHBZFOENXRLRMT7ZU.JPG?auth=387d363f2a642fabb8e1581ba1a376d87f0d6af8c918a5ae3f87124617b5e808",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Joaquín Rocamora, exprofesor de Religión, ha sido nombrado nuevo entrenador de la selección española femenina de balonmano y dirigirá su primer partido este jueves en el Campeonato Europeo, continuando una fase de inestabilidad que ha visto tres técnicos en los últimos cinco años.",
-      "datos": [
-        "Joaquín Rocamora es exprofesor de Religión y ahora técnico de la selección femenina de balonmano de España",
-        "Es el tercer entrenador que dirige a las Guerreras en un período de cinco años",
-        "Su debut oficial será el jueves en el Campeonato Europeo de balonmano",
-        "Rocamora declaró: “Estamos en el tercer escalón mundial”",
-        "La selección femenina de balonmano de España se conoce popularmente como “las Guerreras”"
-      ],
-      "conclusion": "La llegada de Rocamora marca un intento de estabilizar y reconstruir al equipo, aprovechando su posición actual como tercera potencia mundial para buscar mejores resultados en competiciones internacionales."
+      "conclusion": "Si se confirma la implicación del presidente, podría afectar la credibilidad del Gobierno en funciones y la posición del PSOE ante la opinión pública y los procesos judiciales."
     }
   ]
 }
