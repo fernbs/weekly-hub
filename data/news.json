@@ -1,763 +1,1048 @@
 {
-  "generated": "2026-12-05T03:33:31.834235",
-  "count": 47,
+  "generated": "2026-12-06T03:20:55.257220",
+  "count": 64,
   "articles": [
     {
       "title": "Man Dies A Week After Subway Attack, Family Says",
       "url": "https://www.nytimes.com/2026/12/04/nyregion/subway-attack-death.html",
-      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/04met-subway-attack/01met-subway-attack-2-mediumSquareAt3X.jpg",
+      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/04met-subway-attack/04met-subway-attack-mediumSquareAt3X-v2.jpg",
       "source": "New York Times",
       "language": "en",
-      "que_paso": "Liang Jiecai, a 42‑year‑old man, was assaulted by three youths—including a 12‑year‑old—on a subway, fell into a coma and died a week later, according to his family and prosecutors. The attack occurred in an urban subway system and the case is now under investigation by authorities.",
+      "que_paso": "Liang Jiecai, a 42‑year‑old man, was assaulted in a subway in November 2026 by three youths, one of whom was 12 years old. He remained in a coma for a week before dying, according to his family.",
       "datos": [
-        "Victim: Liang Jiecai, age 42",
-        "Assailants: three youths, one identified as a 12‑year‑old",
-        "Prosecutors confirmed the number and ages of the attackers",
-        "Liang remained in a coma for one week before dying",
-        "The incident took place on a subway train",
-        "Family reported his death a week after the attack"
+        "Liang Jiecai, age 42, was the victim",
+        "The assault involved three youths, including a 12‑year‑old",
+        "The attack occurred in November 2026",
+        "Liang remained in a coma for one week before his death",
+        "Prosecutors confirmed the identities of the attackers",
+        "The family publicly announced his death"
       ],
-      "conclusion": "The incident underscores safety vulnerabilities in public transit and raises questions about how the justice system will handle juvenile involvement in violent crimes. Operators may need to review security measures to prevent similar attacks."
+      "conclusion": "The incident underscores safety vulnerabilities on public transit and the serious legal implications of juvenile involvement in violent crimes, suggesting a need for stricter security and accountability measures."
     },
     {
-      "title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
-      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-pilot-lwcp/04dc-pilot-lwcp-mediumSquareAt3X.jpg",
+      "title": "Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood",
+      "url": "https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html",
+      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05nat-fthood-scene-jvtq/05nat-fthood-scene-jvtq-mediumSquareAt3X.jpg",
       "source": "New York Times",
       "language": "en",
-      "que_paso": "An U.S. Air Force F‑16 fighter jet went down in the Strait of Hormuz, forcing the pilot into the water, and he was retrieved by rescue forces within an hour. The incident happened amid heightened regional tensions, but the exact cause of the crash has not been confirmed.",
+      "que_paso": "Former Maj. Nidal Malik Hasan was executed by firing squad at Fort Hood, observed by survivors and families of the victims. The execution sparked a protest outside the base by individuals opposed to the death penalty, highlighting a split reaction among the community.",
       "datos": [
-        "The aircraft involved was a U.S. Air Force F‑16 fighter jet.",
-        "The crash occurred in the Strait of Hormuz.",
-        "The pilot was in the water for less than one hour before rescue.",
-        "U.S. officials said the cause of the crash was unclear.",
-        "Iranian missile involvement was mentioned as a possible factor."
+        "Maj. Nidal Malik Hasan was the individual executed",
+        "The execution method was a firing squad",
+        "The event took place at Fort Hood military base",
+        "Survivors and victims' family members watched the execution",
+        "Anti‑death‑penalty protesters gathered outside the base"
       ],
-      "conclusion": "The event underscores the vulnerability of U.S. air assets in a contested maritime corridor and highlights the need for rapid search‑and‑rescue capabilities."
+      "conclusion": "The execution provides closure for some affected families while simultaneously reviving debate over capital punishment within the military context."
     },
     {
-      "title": "El Tribunal Supremo autoriza la ejecución por fusilamiento de Nidal Hasan, autor de la matanza de Fort Hood",
-      "url": "https://elpais.com/us/2026-12-04/el-tribunal-supremo-autoriza-la-ejecucion-por-fusilamiento-de-nidal-hasan-autor-de-la-matanza-de-fort-hood.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/AHSHJGPUJBGQLMQKQC4W5J4JHY.jpg?auth=cf0684ea763ca809bc39b329a8dde54438752397ddaa704101762629ab082321",
+      "title": "Las tensiones entre chavistas y opositores marcan la primera convocatoria popular de María Corina Machado y Edmundo González",
+      "url": "https://elpais.com/america/2026-12-05/la-caravana-de-maria-corina-machado-atacada-durante-su-peregrinacion-catolica-en-venezuela.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/SWXNNJXYGRBIVLOXNQEMBR6LUU.JPG?auth=3bd464420f45c3192246021c7bea60dd09406c39c3eda0e03c4bb103a98ab47f",
       "source": "El País",
       "language": "es",
-      "que_paso": "El Tribunal Supremo aprobó la ejecución de Nidal Hasan mediante fusilamiento, marcando la primera pena capital militar en EE.UU. desde 1961. La fecha está fijada para el sábado en una prisión de Texas.",
+      "que_paso": "Durante la primera convocatoria popular organizada por María Corina Machado y Edmundo González, manifestantes chavistas arrojaron piedras a los vehículos de la caravana y se produjeron enfrentamientos en la misa que cerró el recorrido. El incidente tuvo lugar al final del trayecto, cuando la multitud se congregó para la ceremonia religiosa.",
       "datos": [
-        "Nidal Hasan, responsable de la masacre de Fort Hood",
-        "Decisión emitida por el Tribunal Supremo de EE.UU.",
-        "Primera ejecución militar por fusilamiento desde 1961",
-        "Ejecutado bajo la pena de muerte por fusilamiento",
-        "La ejecución está programada para este sábado",
-        "El lugar de la ejecución es una instalación penitenciaria en Texas"
+        "María Corina Machado y Edmundo González encabezaron la convocatoria popular.",
+        "Un grupo de simpatizantes del chavismo lanzó piedras contra los vehículos de la caravana.",
+        "Se registraron escaramuzas durante la misa que marcó el cierre del recorrido.",
+        "La misa coincidió con el final del itinerario de la caravana.",
+        "Los incidentes ocurrieron en el contexto de tensas relaciones entre chavistas y opositores en Venezuela."
       ],
-      "conclusion": "Reanuda la práctica de fusilamientos militares, lo que indica un endurecimiento de la política de pena de muerte y plantea desafíos operativos y legales para el sistema militar."
+      "conclusion": "El episodio evidencia la profunda polarización política en Venezuela y alerta sobre los riesgos de seguridad para futuras movilizaciones de la oposición."
     },
     {
-      "title": "Trump Administration Vows to Save John Wayne’s Name in Airport Standoff",
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
-      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-wayne-fmkg/04dc-wayne-fmkg-mediumSquareAt3X.jpg",
+      "title": "Wisconsin G.O.P. Votes Out Chairman After Dismal Midterm Election",
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/wisconsin-republican-party-chairman-midterms.html",
+      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05pol-wisconsin-gop-kzhc/05pol-wisconsin-gop-kzhc-mediumSquareAt3X.jpg",
       "source": "New York Times",
       "language": "en",
-      "que_paso": "The Orange County Board of Supervisors voted to strip John Wayne’s name from the county’s main airport, prompting President Donald Trump to denounce the decision as “cancel culture” and announce that his administration will fight the change.",
+      "que_paso": "The Wisconsin Republican Party voted to replace its chairman, installing a former state legislator who lost his seat in the November 2026 midterm elections as the new party leader.",
       "datos": [
-        "President Donald Trump called the vote “cancel culture.”",
-        "The decision was made by Orange County leaders (Board of Supervisors).",
-        "The name in question is John Wayne Airport in California.",
-        "Trump’s administration pledged to intervene to keep the name.",
-        "The vote took place in Orange County, California."
+        "The Wisconsin GOP voted to replace its chairman after the 2026 midterm elections.",
+        "The new chairman is a former state lawmaker who was defeated in the November 2026 midterms.",
+        "The midterm results were described as dismal for Wisconsin Republicans.",
+        "Wisconsin is identified as a key battleground state in national elections.",
+        "The former legislator leveraged party frustration from the losses to win the chairmanship."
       ],
-      "conclusion": "The clash shows how local naming decisions can become flashpoints in national culture wars, and it signals that federal actors may intervene in municipal matters when symbolic branding is contested."
+      "conclusion": "The leadership swap reflects the party’s effort to reset after a poor electoral performance, and the new chair’s recent defeat may influence its strategy in future contests."
     },
     {
-      "title": "El Niño Drives Peru’s Anchovies Out of Reach",
-      "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
-      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/00CLI-ANCHOVIES-GONE-01-hckf/00CLI-ANCHOVIES-GONE-01-hckf-mediumSquareAt3X.jpg",
-      "source": "NYT Science",
-      "language": "en",
-      "que_paso": "A strong El Niño event has warmed coastal waters off Peru, drastically reducing anchovy catches. Fishermen in the region are unable to harvest enough anchovies, which are a primary protein source for farmed‑fish feed. This disruption is rippling through the global seafood supply chain.",
-      "datos": [
-        "El Niño is a climate pattern that raises sea surface temperatures in the eastern Pacific",
-        "Peru is one of the world’s largest producers of anchovies used in aquaculture feed",
-        "Anchovies serve as the main protein ingredient in feed for farmed fish",
-        "Fishermen report that anchovy stocks are now out of reach due to the El Niño‑driven conditions"
-      ],
-      "conclusion": "The anchovy shortage threatens to increase feed costs for fish farms, potentially raising prices and limiting supply of farmed seafood worldwide."
-    },
-    {
-      "title": "ICE Agent Shoots a Man in San Antonio, the Police Say",
-      "url": "https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html",
-      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04nat-ICE-sanantonio-sub-glbj/04nat-ICE-sanantonio-sub-glbj-mediumSquareAt3X.jpg",
+      "title": "Casino Executive and Seller of Military Arms Among Trump’s Recent Pardon Recipients",
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/trump-pardon-recipients-casino-executive-arms-seller.html",
+      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-pardons-topart-01-tzlf/05dc-pardons-topart-01-tzlf-mediumSquareAt3X.jpg",
       "source": "New York Times",
       "language": "en",
-      "que_paso": "An ICE enforcement officer shot a man in San Antonio while the man was fleeing, according to a witness and the city mayor. The victim was taken to a hospital and is reported to be in stable condition, and the incident adds to a recent pattern of violent confrontations involving federal agents in Texas.",
+      "que_paso": "President Donald Trump, now in his second term, issued pardons that included a casino executive and a seller of military arms, extending clemency to individuals convicted of white‑collar offenses. The moves continue his pattern of using broad clemency powers for non‑violent crime cases.",
       "datos": [
-        "The shooting occurred in San Antonio, Texas.",
-        "The shooter was an Immigration and Customs Enforcement (ICE) agent.",
-        "The victim was a male civilian who was shot in the back while fleeing.",
-        "Medical personnel reported the victim’s condition as stable.",
-        "A city witness and the San Antonio mayor both stated the victim was shot from behind.",
-        "The event is described as the latest in a series of violent encounters involving federal agents in Texas."
+        "President Donald Trump granted pardons during his second term",
+        "One recent recipient was a casino executive",
+        "Another recent recipient was a seller of military arms",
+        "The pardons covered people convicted of white‑collar crimes"
       ],
-      "conclusion": "The incident highlights growing scrutiny of federal law‑enforcement use‑of‑force practices in Texas and suggests a need for clearer operational guidelines for ICE agents."
+      "conclusion": "The pardons illustrate Trump’s willingness to use executive clemency to reshape outcomes for business‑related offenses, signaling a potentially lenient stance toward white‑collar crime that could affect future legal and operational risk assessments."
     },
     {
-      "title": "Ericka Lomick Barred From Texas House Over Felony Conviction",
-      "url": "https://www.nytimes.com/2026/12/04/us/ericka-lomick-texas-house-felony-conviction.html",
-      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04nat-texas-felony-rep-1-gbmz/04nat-texas-felony-rep-1-gbmz-mediumSquareAt3X.jpg",
-      "source": "New York Times",
-      "language": "en",
-      "que_paso": "Democrat Ericka Lomick, who won a Texas State House seat, was told by the Texas secretary of state that she cannot take office because of a felony conviction. The decision underscores the state's enforcement of eligibility rules for legislators.",
-      "datos": [
-        "Ericka Lomick is a Democrat who won a Texas State House seat.",
-        "The Texas secretary of state issued a ruling that she cannot serve.",
-        "The ruling is based on her having a felony conviction.",
-        "Texas law bars individuals with felony convictions from holding state legislative office."
-      ],
-      "conclusion": "The ruling removes a newly elected member, affecting the partisan balance and highlighting the practical impact of eligibility statutes on election outcomes."
-    },
-    {
-      "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/dc-bolton-mjhp/dc-bolton-mjhp-mediumSquareAt3X.jpg",
-      "source": "New York Times",
-      "language": "en",
-      "que_paso": "John Bolton received a six‑month prison term after a court found him guilty of mishandling classified material. The ruling follows his tenure as national security adviser in the Trump administration, during which he was known for confrontational relations with the president.",
-      "datos": [
-        "Sentence: six months in federal prison.",
-        "Charge: mishandling classified information.",
-        "Former position: National Security Adviser to President Donald Trump (2018‑2019).",
-        "Described as a hawkish foreign‑policy expert.",
-        "Bolton publicly clashed with President Trump during his advisory tenure."
-      ],
-      "conclusion": "The case underscores the legal risk for senior officials who improperly handle classified data, signaling stricter enforcement that operations managers must factor into compliance protocols."
-    },
-    {
-      "title": "Nvidia Lays Out Internal Failures in Communications and Controls",
-      "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
-      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04jensen-huang-nvidia-live-missed-results1-gjpk/04jensen-huang-nvidia-live-missed-results1-gjpk-mediumSquareAt3X.jpg",
-      "source": "New York Times",
-      "language": "en",
-      "que_paso": "Nvidia disclosed that it will not meet the filing deadline for its upcoming quarterly report after uncovering material weaknesses in its internal communications and control systems. The admission was made in a regulatory filing, indicating the company’s internal oversight issues.",
-      "datos": [
-        "Nvidia is a leading semiconductor manufacturer.",
-        "The company identified material weaknesses in its communications and internal controls.",
-        "It announced it will miss the deadline for filing its quarterly report (Form 10‑Q).",
-        "The disclosure was made through a corporate filing with regulators."
-      ],
-      "conclusion": "The missed filing highlights governance risks that could affect investor confidence and may delay the release of financial results, prompting stakeholders to monitor Nvidia’s remediation efforts."
-    },
-    {
-      "title": "Looming Execution of Fort Hood Shooter Reverberates in U.S.S. Cole Terror Trial",
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/uss-cole-bombing-fort-hood-shooter.html",
-      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-coletrial-jkgh/04dc-coletrial-jkgh-mediumSquareAt3X.jpg",
-      "source": "New York Times",
-      "language": "en",
-      "que_paso": "A Navy officer was removed from a Guantanamo Bay jury after stating that a previously approved Pentagon plan to livestream an execution had intensified his opposition to the death penalty. The jury is convened to try the U.S.S. Cole terror case, and the execution in question is the pending death of the Fort Hood shooter. The officer's remarks led officials to excuse him from service on the panel.",
-      "datos": [
-        "A Navy officer was excused from a Guantanamo Bay jury",
-        "The officer cited a canceled Pentagon plan to livestream an execution",
-        "The execution slated is that of the Fort Hood shooter",
-        "The jury is for the U.S.S. Cole terror trial",
-        "The officer said the livestream plan hardened his opposition to capital punishment"
-      ],
-      "conclusion": "The incident highlights how policy proposals can affect juror impartiality and underscores the sensitivity of capital‑punishment issues within military justice proceedings."
-    },
-    {
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,23.821989528796,100,52.356020942408",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0%2C10.782006784713%2C100%2C78.435986430574&w=1200",
       "source": "The Verge",
       "language": "en",
-      "que_paso": "Chamberlain Group, the maker of LiftMaster and MyQ garage‑door openers, revised its Terms of Service effective January 6, 2027, granting itself a permanent, transferable license to any data—including video—captured by its smart‑home devices. The updated clause also permits the company to use that video to train artificial‑intelligence models, while offering a limited opt‑out that does not revoke the underlying data‑use rights.",
+      "que_paso": "Pioneer Works, a nonprofit arts space in Red Hook, Brooklyn, hosted a private holiday party for Palantir, a government‑contracting tech firm, and subsequently faced intense backlash from its artist community. The venue apologized, cancelled its Press Play literary arts festival, and saw a security guard arrested during protests outside the event.",
       "datos": [
-        "On January 6, 2027, Chamberlain Group updated its Terms of Service for MyQ offerings.",
-        "The new terms grant a non‑exclusive, worldwide, royalty‑free, perpetual, irrevocable, freely sublicensable license to store, process, reproduce, and distribute all content captured by MyQ devices, including video.",
-        "Chamberlain may use video content to train AI models, with an optional opt‑out subject to additional terms.",
-        "Users can disable AI processing features in the MyQ app, but the data‑use license remains in effect.",
-        "Chamberlain has not responded to requests for comment about the policy change."
+        "Pioneer Works is located in Red Hook, Brooklyn.",
+        "Palantir is a government and military contractor that has worked with ICE for many years.",
+        "Dozens of artists, including resident DJ Haram, publicly condemned the booking.",
+        "The Press Play literary arts festival was cancelled following the controversy.",
+        "A security guard was arrested for assaulting a Hell Gate reporter covering the protests.",
+        "Artists Finnegan Shannon and LaJuné McMillian ended their interactive installations two weeks early."
       ],
-      "conclusion": "The policy gives Chamberlain broad rights to consumer data, creating privacy and intellectual‑property risks for users and indicating that smart‑home providers may monetize data through AI, so operators should closely review vendor contracts and enforce strong data‑governance controls."
+      "conclusion": "The incident underscores the reputational risk for cultural institutions that partner with controversial technology companies, highlighting the need for rigorous sponsor vetting to preserve community trust and mission alignment."
     },
     {
-      "title": "Drugs aren’t good for everyone",
-      "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/gettyimages-2200924488.jpg?quality=90&strip=all&crop=0%2C10.736168191329%2C100%2C78.527663617341&w=1200",
-      "source": "The Verge",
-      "language": "en",
-      "que_paso": "The author argues that certain personality types can develop extreme authoritarian or narcissistic traits after using psychedelic or dissociative drugs, labeling the phenomenon “Turbo Hitler Syndrome.” The piece draws on observations from the Bay Area and frames the risk in the broader discussion of set and setting for hallucinogen experiences.",
-      "datos": [
-        "The article introduces the term “Turbo Hitler Syndrome” to describe a post‑psychedelic personality shift.",
-        "It lists ten risk factors, including prior bigotry, wealth or power, Burning Man attendance, grandiosity, romanticizing mental illness, stimulant use, first psychedelic use after age 25, and an unsustainably stressful lifestyle.",
-        "The piece cites “set and setting” as a known determinant of psychedelic experience outcomes.",
-        "The author notes that the phenomenon is observed among people in the Bay Area.",
-        "The article is published on The Verge, which discloses that it may earn commissions from affiliate links."
-      ],
-      "conclusion": "Operators should screen for the identified risk factors before endorsing psychedelic use, as the potential for authoritarian or narcissistic fallout could impact team dynamics and safety."
-    },
-    {
-      "title": "El Partido Socialista arrebata a BNG su último escaño en A Coruña tras el recuento del voto en el extranjero",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/el-voto-de-los-residentes-en-el-extranjero-no-mueve-el-resultado-electoral-de-vox-del-29-n.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/Q4M5JBING5ID7FR4O42SXYVYGQ.jpg?auth=b3ccb383cf97d36aa9cdd00e89320811d85d5ef5353786a7a5029c619d8f4143",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "El recuento del voto de los residentes en el extranjero, realizado tras las elecciones del 29‑N, modificó la distribución de escaños en la circunscripción de A Coruña, otorgando el último escaño al Partido Socialista y quitándolo al BNG. Al mismo tiempo, el mismo recuento confirmó que Vox mantuvo sus escaños en Almería y Cuenca, sin que el voto en el extranjero alterara su resultado.",
-      "datos": [
-        "El recuento se efectuó después de las elecciones generales del 29 de noviembre",
-        "El Partido Socialista (PSOE) ganó el último escaño en A Coruña, arrebatándolo al BNG",
-        "El BNG perdió su último escaño en la circunscripción de A Coruña",
-        "Vox mantuvo sus escaños en las provincias de Almería y Cuenca",
-        "El voto de los residentes en el extranjero no modificó el resultado electoral de Vox"
-      ],
-      "conclusion": "El cambio favorece al PSOE en Galicia, reduciendo la representación del BNG y manteniendo la posición de Vox, lo que puede influir en la configuración de mayorías y alianzas en el Congreso."
-    },
-    {
-      "title": "Zelenski anuncia una subida del salario mínimo a las Fuerzas de Defensa de Ucrania",
-      "url": "https://www.europapress.es/internacional/noticia-zelenski-anuncia-subida-salario-minimo-fuerzas-defensa-ucrania-20261204221519.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261204221519_1200.jpg",
+      "title": "Hezbolá anuncia una campaña pacífica contra el Gobierno libanés \"sometido\" a EEUU e Israel",
+      "url": "https://www.europapress.es/internacional/noticia-hezbola-anuncia-campana-pacifica-contra-gobierno-libanes-sometido-eeuu-israel-20261205224436.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261205224436_1200.jpg",
       "source": "Europa Press Tecnología",
       "language": "es",
-      "que_paso": "El presidente Volodimir Zelenski ha decretado que, a partir del 1 de enero, el salario mínimo neto de los miembros de las Fuerzas de Defensa de Ucrania se incrementará. La medida forma parte de una política para ajustar la remuneración del personal militar en el contexto de la actual defensa del país.",
+      "que_paso": "El secretario general de Hezbolá, Naim Qasem, anunció este sábado el inicio de una campaña que empleará exclusivamente medios pacíficos para confrontar al Gobierno libanés, al que calificó de sometido a EE. UU. e Israel. El anuncio surge como respuesta al intento del gobierno de prohibir las acciones armadas del partido.",
       "datos": [
-        "Volodimir Zelenski anunció la subida del salario mínimo",
-        "La nueva remuneración entrará en vigor el 1 de enero de 2027",
-        "El sueldo mínimo neto será de 40.000 grivnas",
-        "Equivalente aproximado a 820 euros",
-        "La medida afecta a todas las Fuerzas de Defensa de Ucrania",
-        "El anuncio se realizó el 5 de diciembre de 2026"
+        "Naim Qasem, secretario general de Hezbolá, hizo el anuncio el sábado.",
+        "La campaña se propone usar \"todos los medios pacíficos\" contra el Gobierno libanés.",
+        "Hezbolá acusa al Gobierno libanés de estar \"sometido\" a Estados Unidos e Israel.",
+        "El anuncio responde al intento del Gobierno de prohibir las acciones armadas de Hezbolá.",
+        "Hezbolá es un partido‑milicia chií libanés."
       ],
-      "conclusion": "El aumento busca mejorar la motivación y la retención del personal militar, lo que puede traducirse en una mayor efectividad operativa y estabilidad interna."
+      "conclusion": "La estrategia pacífica busca ejercer presión política sin recurrir a la violencia, lo que podría aumentar la tensión interna y alterar la influencia de EE. UU. e Israel en el Líbano."
     },
     {
-      "title": "Moha Quach, la nueva estrella Michelin que ha sufrido ataques racistas: \"La hostelería se sostiene por quienes han venido a buscarse la vida\"",
-      "url": "https://www.eldiario.es/viajes/moha-quach-nueva-estrella-michelin-sufrido-ataques-racistas-hosteleria-sostiene-han-venido-buscarse-vida_1_13717720.html",
-      "image": "https://static.eldiario.es/clip/4241a381-e759-47b2-8eef-f79c3f1e7e2f_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "Moha Quach, chef marroquí radicado en Tarragona, ha recibido su primera estrella Michelin, convirtiéndose en el primer restaurante de la ciudad en obtenerla. El reconocimiento llega mientras él celebra el logro con mensajes de una escuela local y destaca la diversidad de su equipo culinario.",
-      "datos": [
-        "Moha Quach nació en 1990 en Lassana, Nador, Marruecos.",
-        "El restaurante El Terrat, de su propiedad, está ubicado en Tarragona.",
-        "El Terrat recibió su primera estrella Michelin, la primera para la ciudad de Tarragona.",
-        "El equipo de cocina incluye cocineros de Bolivia, Colombia, Marruecos, India y Grecia.",
-        "Recibió un mensaje de felicitación del grupo de niños y niñas de la Escuela Sant Pere y Sant Pau de Tarragona.",
-        "En la entrevista con elDiario.es, Quach dijo: \"¡Felicidades, Moha!\""
-      ],
-      "conclusion": "Este logro sitúa a Tarragona en el mapa gastronómico internacional y demuestra cómo la integración cultural puede traducirse en excelencia operativa y competitiva en la hostelería."
-    },
-    {
-      "title": "Trump Visits TSMC Chip-Making Plant in Phoenix",
-      "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/TSMC-jensen-fkgv/TSMC-jensen-fkgv-mediumSquareAt3X.jpg",
-      "source": "NYT Tech",
-      "language": "en",
-      "que_paso": "President Donald Trump visited Taiwan Semiconductor Manufacturing Company's Arizona manufacturing complex in Phoenix on Friday, underscoring a high‑level engagement with the U.S. chip‑making sector. The trip came as the United States continues to push for greater domestic semiconductor capacity.",
-      "datos": [
-        "Visitor: President Donald Trump",
-        "Facility: Taiwan Semiconductor Manufacturing Company (TSMC) Arizona manufacturing complex in Phoenix",
-        "Date of visit: Friday, December 4, 2026",
-        "TSMC is described as the world’s leading producer of advanced chips",
-        "Article published on December 5, 2026"
-      ],
-      "conclusion": "The visit signals political backing for expanding U.S. semiconductor production, which could accelerate supply‑chain diversification and attract additional investment."
-    },
-    {
-      "title": "Al menos un muerto, dos heridos y daños en la sede de la radio pública en un nuevo bombardeo ruso sobre Kiev",
-      "url": "https://www.europapress.es/internacional/noticia-menos-muerto-dos-heridos-danos-sede-radio-publica-nuevo-bombardeo-ruso-kiev-20261204212637.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261204212637_1200.jpg",
+      "title": "Trump destaca la \"justa\" ejecución del \"despiadado terrorista\" Nidal Hasan",
+      "url": "https://www.europapress.es/internacional/noticia-trump-destaca-justa-ejecucion-despiadado-terrorista-nidal-hasan-20261205222354.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261205222354_120.jpg",
       "source": "Europa Press Tecnología",
       "language": "es",
-      "que_paso": "Una bomba lanzada por Rusia impactó en la capital ucraniana, provocando la muerte de al menos una persona y dejando dos heridos, según informó el alcalde de Kiev, Vitali Klitschko, en el contexto de una nueva oleada de ataques.",
+      "que_paso": "Donald Trump respaldó públicamente a través de redes sociales la aplicación de la pena de muerte militar contra Nidal Hasan. El condenado enfrentó la sentencia capital tras ser declarado culpable de perpetrar un ataque masivo armado en instalaciones castrenses estadounidenses. La declaración reaviva el debate sobre el cierre de procesos judiciales por terrorismo doméstico dentro del ámbito de la justicia militar.",
       "datos": [
-        "Al menos una persona falleció",
-        "Dos personas resultaron heridas",
-        "El ataque tuvo lugar en Kiev, Ucrania",
-        "Fue comunicado por el alcalde Vitali Klitschko"
+        "Método de ejecución aplicado: pelotón de fusilamiento militar.",
+        "Víctimas mortales causadas por el ataque: trece personas.",
+        "Ubicación del atentado juzgado: base militar de Fort Hood, Texas.",
+        "Año de comisión de los crímenes: 2009.",
+        "Calificación oficial emitida por Donald Trump: 'justa' ejecución de un 'despiadado asesino terrorista'."
       ],
-      "conclusion": "El incidente muestra la escalada de la violencia en la capital, lo que obliga a reforzar protocolos de seguridad y a considerar riesgos operacionales en zonas de conflicto."
+      "conclusion": "El evento marca el cumplimiento efectivo de las penas de muerte dictadas bajo el Código Uniforme de Justicia Militar de Estados Unidos para delitos de terrorismo. Para analistas institucionales, confirma la firmeza ejecutiva en la culminación de condenas pendientes en bases castrenses."
     },
     {
-      "title": "GWAR Set For 2027 ‘Riot Fest’",
-      "url": "https://www.theprp.com/2026/12/04/news/gwar-set-for-2027-riot-fest/",
-      "image": "https://www.theprp.com/app/uploads/2026/06/gwar2026large-1200x675.webp",
-      "source": "The PRP",
-      "language": "en",
-      "que_paso": "An advent calendar was released revealing GWAR as part of the 2027 Riot Fest lineup, confirming the festival’s schedule and ticket sales details. The calendar gives fans a daily preview of the upcoming performers.",
+      "title": "La Real Sociedad agranda su nubarrón ante el Villarreal y ya encadena cinco derrotas seguidas",
+      "url": "https://elpais.com/deportes/futbol/2026-12-05/la-real-sociedad-agranda-su-nubarron-a-domicilio-ante-el-villarreal.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/LBTI35F3AVNQHD3JYI3I4NTAGU.jpg?auth=50bdd4180099a0b37074d4ebc1e2a41211e2deca919f21604e68e9375cdaa91f",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "La Real Sociedad sufrió su quinta derrota consecutiva al caer ante el Villarreal, ampliando su crisis en la liga. Al mismo tiempo, el equipo de Castellón mostró solidez al superar a un rival que llevaba cuatro derrotas seguidas en LaLiga y una más en la Europa League.",
       "datos": [
-        "The 2027 Riot Fest will run from September 17 to September 19, 2027.",
-        "The event is set at Douglass Park in Chicago, Illinois.",
-        "GWAR, a recurring act at Riot Fest, was the first artist announced in the calendar.",
-        "Presale tickets are currently available through riotfest.org.",
-        "The festival is an annual event organized by Riot Fest LLC."
+        "Real Sociedad ha acumulado cinco derrotas seguidas",
+        "La última derrota fue contra el Villarreal",
+        "El rival mencionado ha perdido sus últimos cuatro partidos de Liga",
+        "Ese mismo rival perdió también un partido en la Europa League",
+        "Los equipos citados son Real Sociedad, Villarreal y Castellón"
       ],
-      "conclusion": "The early lineup reveal and open presales give attendees and partners a clear timeline for planning and marketing, emphasizing the importance of securing tickets promptly."
+      "conclusion": "La racha negativa de la Real Sociedad compromete su posición en la tabla y obliga a replantear su estrategia, mientras que la contundencia de Castellón indica que equipos con buena organización pueden revertir tendencias negativas."
     },
     {
-      "title": "Chrome will stop trusting popular HTTPS certificates in March",
-      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg",
-      "source": "Ars Technica",
-      "language": "en",
-      "que_paso": "Google announced that Chrome will cease to trust Certification Authority keys that use the ECDSA P‑256 algorithm starting on March 15, 2027, prompting a rapid migration effort for certificate issuers and website operators. The change is framed as a response to emerging quantum‑computing risks and reports that P‑256 may already be vulnerable, so Google is urging a shift to CNSA‑1.0‑compliant keys and hybrid ML‑KEM agreements.",
-      "datos": [
-        "Chrome will stop trusting ECDSA P‑256 CA keys on March 15, 2027.",
-        "27.5% of new TLS certificates issued in November 2026 were signed by CAs using P‑256 keys.",
-        "Google has contacted all issuers that rely on P‑256 to inform them of the upcoming deprecation.",
-        "Google recommends moving to CNSA 1.0‑compliant keys and a hybrid ML‑KEM key‑agreement setup.",
-        "Google announced support for Merkle Tree Certificates (MTCs) in February 2026."
-      ],
-      "conclusion": "Operators must audit and replace P‑256 certificates now or face Chrome warnings and possible site blockage after the deadline; the shift also accelerates adoption of post‑quantum‑resistant cryptography."
-    },
-    {
-      "title": "Rammstein Release “Te Quiero Puta!” Video From ‘Rammstein – Live In Mexico City’",
-      "url": "https://www.theprp.com/2026/12/04/news/rammstein-release-te-quiero-puta-video-from-rammstein-live-in-mexico-city/",
-      "image": "https://www.theprp.com/app/uploads/2026/09/rammsteinlargemexico-1200x675.webp",
-      "source": "The PRP",
-      "language": "en",
-      "que_paso": "Rammstein issued a new live video for the song “Te Quiero Puta!” as part of the ongoing promotion of their ‘Rammstein – Live In Mexico City’ concert film. The footage comes from three October 2022 shows at Mexico City’s Foro Sol and was released on December 4, 2026.",
-      "datos": [
-        "The video was released on December 4, 2026.",
-        "“Te Quiero Puta!” originally appeared on the 2005 album Rosenrot.",
-        "The performance was recorded at three shows in October 2022 at Foro Sol, Mexico City.",
-        "The ‘Rammstein – Live In Mexico City’ concert film premiered in theaters in November 2026.",
-        "A live album accompanying the film was issued in November 2026."
-      ],
-      "conclusion": "The release leverages a Spanish‑language track to deepen engagement with the Mexican market and demonstrates how legacy acts can sustain revenue streams through staggered multimedia content."
-    },
-    {
-      "title": "Vox retiene por sólo 300 papeletas su segundo escaño en Almería, que el PP aspiraba a arrebatarle con el voto exterior",
-      "url": "https://www.eldiario.es/andalucia/almeria/vox-mantiene-300-papeletas-segundo-escano-almeria-pp-confiaba-arrebatarle-voto-cera_1_13718335.html",
-      "image": "https://static.eldiario.es/clip/4f6842d7-865b-4a49-b4e6-1ce8810562ef_facebook-aspect-ratio-1200-675_default_0_x673y33.jpg",
+      "title": "Del museo al lineal: por qué nos obsesiona visitar supermercados cuando viajamos",
+      "url": "https://www.eldiario.es/viajes/museo-lineal-obsesiona-visitar-supermercados-viajamos_1_13717914.html",
+      "image": "https://static.eldiario.es/clip/38383c17-3055-4809-b1c2-422954cd1461_facebook-aspect-ratio-1200-675_default_0.jpg",
       "source": "elDiario.es",
       "language": "es",
-      "que_paso": "Tras el recuento del voto del Censo Electoral de Residentes Ausentes (CERA) realizado el 29 de noviembre, Vox mantuvo su segundo escaño en Almería, mientras que el PP no logró reducir la ventaja que le separaba del candidato de Vox. El resultado se confirmó al contabilizar los votos de los residentes fuera de la provincia.",
+      "que_paso": "El autor narra su primera experiencia de “turismo de supermercado” durante un viaje a Ámsterdam, donde ingresó a una conocida cadena holandesa y quedó sorprendido por la variedad de productos, especialmente en la panadería, contrastando con la situación de las panaderías españolas en aquel momento.",
       "datos": [
-        "El recuento final del CERA se efectuó la tarde del viernes 29 de noviembre de 2026.",
-        "Vox obtuvo 628 votos, el PP 815 y el PSOE 1.734 en el CERA.",
-        "La diferencia entre el PP y Vox fue de 187 votos, insuficiente para acortar la ventaja inicial de 493 votos.",
-        "Participaron 3.679 votantes del CERA en la circunscripción almeriense.",
-        "Los porcentajes finales fueron 38,99 % para el PP, 27,54 % para el PSOE y 26,08 % para Vox.",
-        "Los candidatos que ingresarán al Congreso por Vox son Rocío de Meer y Rodrigo Alonso; por el PP, Carmen Crespo y Rafael Hernando."
+        "Ámsterdam fue la ciudad donde ocurrió la primera visita al supermercado extranjero del autor",
+        "El establecimiento pertenecía a una de las cadenas holandesas más conocidas",
+        "En España, las panaderías estaban en declive por la introducción masiva de masas congeladas y pan precocido industrial",
+        "Los términos “masa madre” y “espelta” aún no eran familiares para el público español en esa época"
       ],
-      "conclusion": "La retención del escaño refuerza la presencia de Vox en Almería y evidencia la dificultad del PP para convertir pequeñas ventajas en escaños adicionales, lo que condicionará sus estrategias de alianzas en el Congreso."
+      "conclusion": "Este relato ilustra cómo la globalización de la oferta alimentaria puede alterar percepciones locales y anticipa la posterior adopción de productos artesanales como la masa madre en España."
     },
     {
-      "title": "Ars Live: How to make sure AI benefits society",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
-      "source": "Ars Technica",
-      "language": "en",
-      "que_paso": "A live webcast titled \"Ars Live: How to make sure AI benefits society\" will feature former OSTP director and current Institute for Advanced Study professor, Nelson, discussing effective AI policy and the role of user rights and industry regulation. The event is scheduled for December 8, with a focus on practical perspectives beyond typical tech press coverage.",
-      "datos": [
-        "The webcast begins at 1:30 pm Eastern on December 8 and will be streamed on YouTube.",
-        "The Biden administration released an AI Bill of Rights and an accompanying executive order to guide AI regulation.",
-        "Nelson holds the Harold F. Linder chair and professorship at the Institute for Advanced Study’s School of Social Science.",
-        "Nelson served in the Office of Science and Technology Policy during the lead‑up to the AI Bill of Rights and was OSTP director for nearly one year.",
-        "The AI Bill of Rights aims to protect users from discrimination, other harms, and to safeguard privacy."
-      ],
-      "conclusion": "Understanding the policy framework and stakeholder perspectives shared in this discussion can help operations leaders shape responsible AI deployments and anticipate regulatory expectations."
-    },
-    {
-      "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
-      "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931-1152x648.jpg",
-      "source": "Ars Technica",
-      "language": "en",
-      "que_paso": "The Trump administration is actively exploring how to split the combined measles‑mumps‑rubella (MMR) vaccine into three separate shots, a proposal pushed by President Trump despite scientific opposition. FDA officials have met with an Indian vaccine maker to discuss monovalent versions, while major U.S. manufacturers have refused to develop them.",
-      "datos": [
-        "President Trump announced the split‑MMR idea at a press event in August 2026.",
-        "No monovalent measles, mumps, or rubella vaccines are currently approved by the U.S. FDA.",
-        "Merck and GSK issued statements that they have no intention to develop separate MMR shots.",
-        "On November 18, 2026, FDA vaccine regulator Karim Mikhail met with three representatives of India‑based Biological E to discuss development of monovalent vaccines.",
-        "The standard U.S. schedule calls for two doses of the combined MMR vaccine; splitting it would require six separate injections across six appointments.",
-        "Standalone measles, mumps, and rubella vaccines are used in a handful of African countries but not in the United States."
-      ],
-      "conclusion": "If pursued, the split would increase the number of pediatric visits and costs without proven safety or efficacy benefits, highlighting the influence of political pressure on vaccine policy."
-    },
-    {
-      "title": "Para celebrar su 36 cumpleaños, Adel Mechaal se regala un maratón",
-      "url": "https://elpais.com/deportes/2026-12-04/para-celebrar-su-36-cumpleanos-adel-mechaal-se-regala-un-maraton.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/56VPFXPQKRM3VJLJ2WSDFFHZHU.jpg?auth=1a6fd8a5c255eb233ff95b6269a34babd3480fb9d5c55ca35631aec562ff8cd0",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Adel Mechaal, corredor mediofondista catalán de 36 años, decidió celebrar su cumpleaños participando en el Maratón de Valencia, que se celebra este domingo. La decisión lo convierte en una de las principales atracciones del día, añadiendo un elemento de celebración personal al evento deportivo.",
-      "datos": [
-        "Adel Mechaal tiene 36 años",
-        "El Maratón de Valencia es una carrera de 42 km",
-        "La carrera se disputará este domingo en Valencia, España",
-        "Mechaal es conocido por sus actuaciones en pruebas de mediofondo como los 1500 m",
-        "El Maratón de Valencia está catalogado entre los maratones más prestigiosos a nivel mundial"
-      ],
-      "conclusion": "Su presencia aporta visibilidad al evento y muestra la versatilidad de atletas de mediofondo, lo que puede inspirar estrategias de marca y patrocinio en el deporte."
-    },
-    {
-      "title": "The Verge’s 2026 holiday gift guide",
-      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "source": "The Verge",
-      "language": "en",
-      "que_paso": "The Verge released a holiday gift guide that curates a mix of high‑tech gadgets and analog kits for the 2026 shopping season, highlighting items such as smart rings, open‑source productivity tools, and specialty lighting. The guide is intended to help shoppers find niche products that combine functionality with novelty, and it includes affiliate links that generate commissions for the site.",
-      "datos": [
-        "The Busy Bar features a pixelated LED screen and open‑source software designed to reduce coworker interruptions",
-        "Flipper’s tool is marketed as a hacker‑friendly productivity device",
-        "The Wuben G5 flashlight delivers 400 lumens, uses USB‑C charging, and has a compact, spy‑inspired design",
-        "Dyson’s PencilVac FluffyCones is a lightweight stick vacuum for hard floors and stairs, but it does not clean carpets",
-        "Keychron’s K2 HE Concrete Edition combines Bluetooth and 2.4 GHz connectivity with Hall‑effect switches whose actuation distance can be adjusted"
-      ],
-      "conclusion": "The guide spotlights emerging tools that can boost personal efficiency and offer unique gifting options, helping the reader prioritize practical, data‑driven purchases for the holiday season."
-    },
-    {
-      "title": "Una avioneta lanza panfletos sobre La Habana pidiendo el fin del régimen comunista",
-      "url": "https://elpais.com/america/2026-12-04/diaz-canel-denuncia-que-una-avioneta-violo-el-espacio-aereo-de-cuba-y-lanzo-panfletos-sobre-la-habana.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/NWQ653BJNJKSBKX5JKXZZVYJDY.jpg?auth=9316c4c8cdb91a54421addc4f8e0aff2588316e9b05d2189608b12c912980968",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Una avioneta sobrevoló La Habana y dejó caer panfletos que exigían el fin del régimen comunista; el presidente Miguel Díaz‑Canel denunció la incursión como una violación del espacio aéreo cubano y la calificó de provocación contrarrevolucionaria. El incidente se produce en medio de crecientes tensiones entre el gobierno cubano y grupos opositores que buscan desestabilizar al régimen.",
-      "datos": [
-        "La avioneta sobrevoló la capital cubana, La Habana, el 5 de diciembre de 2026",
-        "Los panfletos distribuídos pedían el fin del régimen comunista",
-        "El presidente Miguel Díaz‑Canel denunció la violación del espacio aéreo cubano",
-        "Díaz‑Canel describió la acción como una \"clara provocación contrarrevolucionaria\"",
-        "No se reportaron daños materiales ni heridos durante el suceso",
-        "Las autoridades cubanas anunciaron la apertura de una investigación y el refuerzo de la vigilancia aérea"
-      ],
-      "conclusion": "El hecho muestra que la oposición cubana recurre a tácticas de presión visibles, lo que obliga al gobierno a reforzar la seguridad aérea y podría intensificar la confrontación política en la isla."
-    },
-    {
-      "title": "‘La bola negra’ arranca con fuerza su carrera en los premios de Hollywood con 11 nominaciones en los Critics Choice",
-      "url": "https://elpais.com/us/entretenimiento/2026-12-04/la-bola-negra-arranca-con-fuerza-su-carrera-en-los-premios-de-hollywood-con-11-nominaciones-en-los-critics-choice.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/BRZHKBSEBRBK3F6L3EFFA5IOHE.jpg?auth=ac93c1848bafd9abf8efc96becb73bbffc622e8726dd0314ac075a1b5578af3c",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "La película española \"La bola negra\", dirigida por Javier Calvo y Javier Ambrossi, obtuvo once nominaciones en los Critics Choice Awards, situándose como la tercera producción con más candidaturas del evento. Solo le preceden \"La odisea\" y comparte el mismo número de nominaciones con \"Dune 3\".",
-      "datos": [
-        "11 nominaciones en los Critics Choice Awards",
-        "Dirigida por Javier Calvo y Javier Ambrossi",
-        "Tercera con más candidaturas del círculo de críticos",
-        "Solo por detrás de \"La odisea\"",
-        "Empatada en número de nominaciones con \"Dune 3\""
-      ],
-      "conclusion": "El reconocimiento posiciona a \"La bola negra\" como una de las producciones españolas más competitivas a nivel internacional, lo que puede traducirse en mayor visibilidad y oportunidades de distribución fuera de España."
-    },
-    {
-      "title": "Oceans Ate Alaska Launch “Manifest Misery” Music Video",
-      "url": "https://www.theprp.com/2026/12/04/news/oceans-ate-alaska-launch-manifest-misery-music-video/",
-      "image": "https://www.theprp.com/app/uploads/2026/10/oceansatealaskalarge2026-1200x675.webp",
-      "source": "The PRP",
-      "language": "en",
-      "que_paso": "Oceans Ate Alaska released a new music video for the single \"Manifest Misery,\" which was directed by Shaun Hodson. The video drops ahead of the band’s upcoming album \"Purge,\" scheduled for release on January 22, 2027. This marks the first record featuring vocalist Joel Heywood.",
-      "datos": [
-        "Shaun Hodson, known for work with Sleep Token and Lorna Shore, directed the \"Manifest Misery\" video",
-        "The single \"Manifest Misery\" is now streaming on major platforms",
-        "\"Purge,\" the forthcoming album, is slated for a January 22, 2027 release",
-        "It is the first Oceans Ate Alaska album to include vocalist Joel Heywood",
-        "The band describes the song as a personal commentary on how misery spreads faster than positivity",
-        "The band’s statement: \"'Manifest Misery' showcases how misery, like a virus, just spreads – and it spreads so much quicker than positivity does.\""
-      ],
-      "conclusion": "The release signals a strategic push for the band’s new lineup and album, offering fresh content for fans and potential licensing opportunities in metal and gaming media."
-    },
-    {
-      "title": "Un consejero del Tribunal de Cuentas rechaza el suspenso a Vox y cree que se le ha examinado más que al resto",
-      "url": "https://www.europapress.es/nacional/noticia-consejero-tribunal-cuentas-rechaza-suspenso-vox-cree-le-examinado-mas-resto-20261204192737.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261204192737_1200.jpg",
-      "source": "Europa Press Ciencia",
-      "language": "es",
-      "que_paso": "Javier Morillas Gómez, uno de los doce consejeros del Tribunal de Cuentas, se opuso a la resolución del Pleno que negó el aval a las cuentas de Vox de los ejercicios 2021 y 2022, alegando que la fiscalización a la formación de Santiago Abascal fue mucho más exhaustiva que la aplicada a otros partidos.",
-      "datos": [
-        "Javier Morillas Gómez es consejero del Tribunal de Cuentas\",\"El Pleno del Tribunal de Cuentas decidió no avalar las cuentas de Vox para 2021 y 2022\",\"Vox está presidida por Santiago Abascal\",\"Morillas afirma que la fiscalización a Vox fue \"muy exhaustiva\" en comparación con otros partidos\",\"El Tribunal de Cuentas cuenta con doce consejeros\""
-      ],
-      "conclusion": "Esta discrepancia percibida sugiere posibles sesgos en la supervisión contable de partidos, lo que podría influir en la confianza institucional y en la estrategia de cumplimiento de Vox."
-    },
-    {
-      "title": "The European Space Agency is seeking its own human spaceflight program",
-      "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2304012313-1152x648.jpg",
-      "source": "Ars Technica",
-      "language": "en",
-      "que_paso": "ESA is asking its 23 member‑state ministers in Rome to approve the first steps of an independent European human spaceflight program, reallocating existing budget to crew‑vehicle studies and related projects. The agency aims to have a launch capability for European astronauts by 2036, driven by the impending loss of U.S. Crew Dragon and limited access to Russian Soyuz.",
-      "datos": [
-        "The December 15, 2026 meeting will decide the approval.",
-        "ESA plans to redirect $108 million (100 million euros) toward crew‑vehicle studies.",
-        "ESA will move $65 million (60 million euros) for additional Orion service modules.",
-        "The program’s first tranche is $110 million, part of an estimated $10 billion over ten years.",
-        "SpaceX intends to retire its Crew Dragon spacecraft by the end of the decade.",
-        "ESA director general Josef Aschbacher said ESA may need to spend more than $5 billion over ten years for its own crew capability."
-      ],
-      "conclusion": "Securing its own crew launch capability would reduce Europe’s reliance on external providers and shape long‑term operational planning for space missions."
-    },
-    {
-      "title": "La presencia del partido de Le Pen en el homenaje a las víctimas del atentado racista de Trappes indigna a los familiares",
-      "url": "https://elpais.com/internacional/2026-12-04/la-presencia-del-partido-de-le-pen-en-el-homenaje-a-las-victimas-del-atentado-racista-de-trappes-indigna-a-los-familiares.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/CLMEY7GDCZJ3ZLIHM6PBNES2GQ.jpg?auth=892a58304f648ba4355ed2c4a812561ba6d27b9ca3262b95dce0ae3f7284e435",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "El gobierno francés organizó un acto conmemorativo para las víctimas del atentado racista en Trappes, y en él asistieron representantes del partido de Marine Le Pen, lo que provocó la protesta de los familiares de los fallecidos. Los familiares denunciaron la presencia del partido como una falta de respeto a la memoria de las víctimas.",
-      "datos": [
-        "El homenaje se celebró en Trappes, un suburbio del suroeste de París.",
-        "El atacante disparó al azar en la calle buscando personas que no fueran blancas.",
-        "Familiares de las víctimas expresaron su indignación por la presencia del partido de Le Pen en el acto.",
-        "Representantes del partido de Marine Le Pen asistieron al homenaje."
-      ],
-      "conclusion": "La participación del partido de extrema derecha en el homenaje polariza la memoria del ataque racista y evidencia cómo la política de identidad sigue influyendo en la gestión pública de tragedias en Francia."
-    },
-    {
-      "title": "InVoker (Filth) Premiere “Apex Predator”, Reveal December Release For “Annihilation Amendment” EP",
-      "url": "https://www.theprp.com/2026/12/04/news/invoker-filth-premiere-apex-predator-reveal-december-release-for-annihilation-amendment-ep/",
-      "image": "https://www.theprp.com/app/uploads/2026/11/invokerlarge-1200x675.webp",
-      "source": "The PRP",
-      "language": "en",
-      "que_paso": "The side project InVoker, formed by Filth’s vocalist Dustin Mitchell and guitarist David Gantt, dropped a new song called “Apex Predator” on December 4, 2026. The group also announced that its EP “Annihilation Amendment” will be released on December 18, 2026.",
-      "datos": [
-        "InVoker is an offshoot of the North Carolina deathcore band Filth.",
-        "The lineup includes Filth vocalist Dustin Mitchell and guitarist David Gantt.",
-        "The EP titled “Annihilation Amendment” is scheduled for release on December 18, 2026.",
-        "The track “Apex Predator” premiered on December 4, 2026.",
-        "Prior to this, the duo released a cover of a System of a Down song."
-      ],
-      "conclusion": "The release signals a near‑term expansion of Filth’s creative output and gives fans a concrete timeline for new material, allowing operations planning for promotion and distribution."
-    },
-    {
-      "title": "La Fiscalía pide cinco años de cárcel para los dueños del hinchable en el que murieron dos niñas en Mislata",
-      "url": "https://elpais.com/espana/2026-12-04/la-fiscalia-pide-cinco-anos-de-carcel-para-los-duenos-del-hinchable-en-el-que-murieron-dos-ninas-en-mislata.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/PDCDL47F4FAKJG6DUC3EQCUG3Y.JPG?auth=b3dddba567b7f43655378616428abe75fba08e64a8cfec68418df3a2c49acab9",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "La Fiscalía ha solicitado que los propietarios del inflable donde fallecieron dos niñas en Mislata sean condenados a cinco años de prisión. Además, el ingeniero responsable del diseño del hinchable recibiría la misma pena, a la que se suma un año y nueve meses por presunta falsedad documental.",
-      "datos": [
-        "Cinco años de cárcel solicitados para los dueños del hinchable",
-        "Dos niñas murieron en el inflable en Mislata",
-        "El ingeniero enfrenta la misma pena de cinco años",
-        "Se le añaden un año y nueve meses por presunta falsedad documental",
-        "El ministerio público formula la solicitud"
-      ],
-      "conclusion": "El caso subraya la necesidad de reforzar la supervisión de equipos recreativos y la responsabilidad legal de quienes los diseñan y gestionan."
-    },
-    {
-      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-      "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268737_AirPods_5_AKrales_0125.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "source": "The Verge",
-      "language": "en",
-      "que_paso": "Apple has reduced the price of its entry‑level AirPods 5 to $99, a $30 discount, and the earbuds are now being sold through Amazon, Best Buy and Target. The deal follows Black Friday and positions the base model against higher‑priced alternatives like the AirPods Pro 3.",
-      "datos": [
-        "Retail price set at $99, representing a $30 reduction from the standard list price.",
-        "The discounted units are stocked at Amazon, Best Buy and Target as of early December 2026.",
-        "Features include live translation when paired with an iPhone 15 Pro or newer, adaptive audio, transparency mode, and Apple’s Find My tracking.",
-        "Active‑noise‑cancellation operation reduces battery runtime to five hours.",
-        "iOS 27 introduces a three‑band equalizer for the AirPods 5."
-      ],
-      "conclusion": "The discount makes the AirPods 5 the most affordable Apple earbuds with full ecosystem integration, offering a cost‑effective hardware option for users who need reliable audio and device switching in a business or AI workflow."
-    },
-    {
-      "title": "La caída de las tecnológicas estropea la semana de Wall Street",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-04/la-correccion-se-agrava-en-las-bolsas-por-las-dudas-sobre-la-ia.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/36DTGLA2TNHIRBD2EAXWSN5EQQ.png?auth=226d917eb28475ee638b62b20979b1e58cadbca0a915e3da2f2270724055e69c",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Nvidia anunció que pospondrá la publicación de sus resultados trimestrales, lo que provocó una caída de más del 8 % de sus acciones en la sesión del viernes; la caída arrastró al Ibex 35, que perdió un 0,6 % y registró su segundo día consecutivo a la baja.",
-      "datos": [
-        "Nvidia retrasó la presentación de su informe trimestral, prevista originalmente para el 12 de diciembre de 2026.",
-        "Las acciones de Nvidia cayeron un 8,3 % en la sesión del viernes 5 de diciembre de 2026.",
-        "El índice Ibex 35 descendió un 0,6 % en la misma jornada.",
-        "El Ibex 35 había registrado un descenso el día anterior, marcando dos jornadas seguidas en rojo.",
-        "El sector tecnológico del Ibex perdió aproximadamente 1,2 % en la jornada.",
-        "El anuncio fue hecho por el CEO Jensen Huang en una conferencia telefónica a las 14:00 CET."
-      ],
-      "conclusion": "El retraso de Nvidia subraya la sensibilidad del mercado a la incertidumbre de resultados en el sector tecnológico, lo que implica que los gestores deben vigilar de cerca los calendarios de reporte para anticipar volatilidad en sus carteras y en la planificación operativa."
-    },
-    {
-      "title": "Imminence Guitarist/Vocalist Harald “Witch King” Barrett Launches HIs Own Haircare Line",
-      "url": "https://www.theprp.com/2026/12/04/news/imminence-guitarist-vocalist-harald-witch-king-barrett-launches-his-own-haircare-line/",
-      "image": "https://www.theprp.com/app/uploads/2026/12/haraldwitchking-1200x675.webp",
-      "source": "The PRP",
-      "language": "en",
-      "que_paso": "Harald “Witch King” Barrett, the guitarist and vocalist of symphonic metalcore band Imminence, has entered the consumer market by unveiling his own hair‑care brand. The launch follows the band’s recent surge in popularity and is presented as an extension of his personal aesthetic.",
-      "datos": [
-        "Harald “Witch King” Barrett is the guitarist/vocalist of Imminence.",
-        "The WK Haircare Line was launched the week of November 28, 2026.",
-        "The line is marketed as 100% natural, vegan, cruelty‑free and paraben‑free.",
-        "Barrett described the products as “salon standard” in his launch statement.",
-        "The products are sold through Barrett’s official webstore."
-      ],
-      "conclusion": "The launch demonstrates how artists can diversify revenue streams by leveraging personal branding into niche consumer products, offering a practical example of brand‑aligned product development. Operations leaders can note the value of clear, health‑focused positioning to capture a dedicated fan base."
-    },
-    {
-      "title": "The Universe Might Have A Second \"Dark\" Periodic Table Of Elements, With \"Twin\" Atoms As Heavy As Carbon",
-      "url": "https://www.iflscience.com/the-universe-might-have-a-second-dark-periodic-table-of-elements-with-twin-atoms-as-heavy-as-carbon-85331",
-      "image": "https://assets.iflscience.com/assets/articleNo/85331/aImg/93877/bullet-cluster-l.png",
-      "source": "IFLScience",
-      "language": "en",
-      "que_paso": "Physicists have put forward a theoretical model that posits a parallel set of elements in a hidden, or \"dark,\" sector, mirroring the familiar periodic table. In this model, \"twin\" atoms could have masses comparable to ordinary carbon atoms, offering a possible explanation for why the cosmic abundances of dark matter and normal matter are similar. The proposal builds on ongoing attempts to resolve the so‑called matter coincidence problem in cosmology.",
-      "datos": [
-        "The model introduces a second periodic table composed of dark‑sector particles analogous to the known elements.",
-        "Twin atoms in the dark sector are predicted to have masses on the order of carbon’s atomic mass (~12 u).",
-        "The theory is intended to address the matter coincidence problem, i.e., the comparable densities of dark matter and ordinary matter in the universe.",
-        "The idea was presented in a pre‑print released in early December 2026.",
-        "No experimental evidence for dark‑sector elements has been reported; the proposal remains purely theoretical."
-      ],
-      "conclusion": "If validated, the framework could reshape dark‑matter searches by providing concrete mass targets, and it offers a fresh angle on why ordinary and dark matter densities are so closely matched."
-    },
-    {
-      "title": "How Trump and Kennedy Have Overruled F.D.A. Scientists on Product Safety",
-      "url": "https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html",
-      "image": "https://static01.nyt.com/images/2026/10/07/multimedia/00dc-fda-interefence/00dc-fda-interefence-mediumSquareAt3X-v2.jpg",
-      "source": "NYT Science",
-      "language": "en",
-      "que_paso": "Former President Donald Trump and political figure Robert F. Kennedy intervened in FDA decision‑making, directing the agency to reject scientists’ recommendations on product safety. Their involvement bypassed the usual scientific review process, marking a rare political intrusion into a traditionally nonpartisan regulator.",
-      "datos": [
-        "Donald Trump is a former U.S. President",
-        "Robert F. Kennedy is a political figure involved in the interference",
-        "They overruled FDA scientists on product safety decisions",
-        "The FDA is designated as a nonpolitical, science‑driven agency",
-        "The actions are described as an unusual level of interference"
-      ],
-      "conclusion": "Political overruling of FDA scientists undermines the agency’s scientific integrity and could expose consumers to products lacking proper safety validation."
-    },
-    {
-      "title": "Golden Pre-Hispanic Rituals That Inspired The Legend Of El Dorado Weren’t Restricted To The Elites",
-      "url": "https://www.iflscience.com/golden-pre-hispanic-rituals-that-inspired-the-legend-of-el-dorado-werent-restricted-to-the-elites-85350",
-      "image": "https://assets.iflscience.com/assets/articleNo/85350/aImg/93895/figurines-l.png",
-      "source": "IFLScience",
-      "language": "en",
-      "que_paso": "Archaeologists have identified a set of ceremonial objects—phallic-shaped vases, emeralds and gold trays—that appear to have been placed as offerings in shamanic rites, suggesting these practices were more widespread than previously thought and not limited to the ruling elite, a factor that may have fed the later El Dorado myth.",
-      "datos": [
-        "Phallic vases were among the artifacts uncovered",
-        "Emeralds were recovered alongside the vases",
-        "Gold trays were found containing residues of hallucinogenic plants",
-        "Researchers propose the items were deposited during shamanic rituals",
-        "The findings challenge the notion that such rituals were exclusive to elites",
-        "The evidence links these practices to the origins of the El Dorado legend"
-      ],
-      "conclusion": "The broader participation in ritual offerings reshapes our understanding of pre‑Hispanic social dynamics and explains how the El Dorado legend could arise from widespread, not elite‑only, ceremonial activity."
-    },
-    {
-      "title": "‘La bola negra’ planta cara a ‘La Odisea’ y triunfa en unas nominaciones de los Critics Choice que también encumbran a Penélope Cruz",
-      "url": "https://www.eldiario.es/cultura/cine/bola-negra-planta-cara-odisea-triunfa-nominaciones-critics-choice-encumbran-penelope-cruz_1_13718149.html",
-      "image": "https://static.eldiario.es/clip/9a217c82-773e-4fe2-8aec-85d83cc198fa_facebook-aspect-ratio-1200-675_default_0_x1086y538.jpg",
+      "title": "¿Qué se considera un coche fabricado en Europa? Los límites del 'Made in Europe' dividen a la UE y a la industria",
+      "url": "https://www.eldiario.es/motor/sector_y_mercado/considera-coche-fabricado-europa-limites-made-in-europe-dividen-ue-industria_1_13716777.html",
+      "image": "https://static.eldiario.es/clip/388ec593-f899-444b-9afb-c50e76799bf5_facebook-aspect-ratio-1200-675_default_0.jpg",
       "source": "elDiario.es",
       "language": "es",
-      "que_paso": "La película española \"La bola negra\" recibió 11 nominaciones en la 32ª edición de los Critics Choice, situándose como la segunda más nominada detrás de \"La odisea\" con 19, y compite en categorías principales como Mejor película internacional, dirección y guion adaptado. Además, la producción marca la primera vez que una película española está presente en esas categorías mayores.",
+      "que_paso": "Los ministros de Industria de la UE siguen sin llegar a un consenso sobre la definición de \"Made in Europe\" para automóviles, mientras intentan cerrar antes de fin de año la Ley de Aceleración Industrial que determinará qué vehículos y componentes podrán acceder a ayudas públicas. La disputa gira en torno a si solo los componentes fabricados en los 27 Estados miembros o también los de socios como Japón o Corea del Sur pueden considerarse europeos.",
       "datos": [
-        "11 nominaciones para \"La bola negra\" en los Critics Choice 2026",
-        "32ª edición de los Critics Choice",
-        "\"La odisea\" obtuvo 19 nominaciones, la mayor del evento",
-        "Primera película española nominada en Película, Dirección, Guion adaptado y Actor de reparto",
-        "Penélope Cruz nominada al Mejor actor de reparto por \"La invitación\""
+        "La Comisión Europea propuso en marzo que componentes de vehículos eléctricos financiados públicamente cumplan requisitos mínimos de fabricación europea.",
+        "España, Francia, Italia, Alemania, Grecia, Chipre y Portugal defienden una definición restrictiva del \"Made in Europe\".",
+        "Alrededor de veinte Estados miembros prefieren una fórmula más abierta que incluya a socios como Suiza, Reino Unido, Japón y Corea del Sur.",
+        "La presidencia irlandesa del Consejo de la UE planea presentar una nueva propuesta antes de que termine 2026.",
+        "Jordi García Brustenga, secretario de Estado de Industria español en funciones, afirmó que la preferencia europea debe originarse en los 27 Estados miembros."
       ],
-      "conclusion": "El amplio reconocimiento de \"La bola negra\" eleva la visibilidad del cine español en el circuito de premios internacionales y aumenta sus posibilidades de éxito en los Oscar."
+      "conclusion": "La definición que se adopte determinará qué fabricantes y proveedores recibirán financiación pública, influyendo en sus decisiones de inversión y ubicación de plantas dentro de la UE."
     },
     {
-      "title": "Neanderthals And Homo Sapiens May Have Hooked Up In The Levant Tens Of Thousands Of Years Ago",
-      "url": "https://www.iflscience.com/neanderthals-and-homo-sapiens-may-have-hooked-up-in-the-levant-tens-of-thousands-of-years-ago-85351",
-      "image": "https://assets.iflscience.com/assets/articleNo/85351/aImg/93897/human-l.png",
-      "source": "IFLScience",
-      "language": "en",
-      "que_paso": "Researchers used habitat‑distribution models for Neanderthals and modern humans covering 60,000–43,000 years ago and identified the Levant as the most probable zone where the two groups overlapped, implying a significant interbreeding episode there.",
-      "datos": [
-        "The study examined the period from 60,000 to 43,000 years before present.",
-        "Both Neanderthal and Homo sapiens potential ranges were modeled across the Levant region.",
-        "The overlap of the two modeled ranges points to the Levant as the likeliest contact zone.",
-        "The authors describe the event as a \"major round of interbreeding\" between the species.",
-        "The analysis relies on paleo‑environmental reconstructions and archaeological site distributions."
-      ],
-      "conclusion": "Knowing the Levant was the primary interbreeding hotspot lets researchers concentrate genetic sampling there, cutting costs and accelerating insights into human evolution."
-    },
-    {
-      "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
-      "url": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
-      "image": "https://static01.nyt.com/images/2026/12/04/business/00huang-family/00huang-family-mediumSquareAt3X.jpg",
-      "source": "NYT Tech",
-      "language": "en",
-      "que_paso": "Kang Wei, after two decades in the ambiguous sector of Chinese finance and a series of failed deals and fraud accusations, pivoted to constructing data centers that later became central to the Nvidia espionage investigation.",
-      "datos": [
-        "Kang Wei worked in Chinese finance for roughly 20 years.",
-        "He faced fraud accusations and multiple failed deals prior to 2026.",
-        "He is married to Alice Huang.",
-        "He built data centers linked to the Nvidia spy saga.",
-        "The data centers are alleged to have facilitated the theft of Nvidia's AI chip designs."
-      ],
-      "conclusion": "The episode highlights supply‑chain and partner‑risk vulnerabilities in AI hardware projects, underscoring the need for rigorous due‑diligence when selecting infrastructure providers."
-    },
-    {
-      "title": "Emma Thompson, la quinta mujer en ser admitida en el exclusivo club The Garrick en Londres",
-      "url": "https://elpais.com/gente/2026-12-04/emma-thompson-la-quinta-mujer-en-ser-admitida-en-el-exclusivo-club-the-garrick-en-londres.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/T2AFF2HVHJFZ3LOFT6BJOUHXBI.jpg?auth=1ddc561312e4f742db4a50ba0a48b021b0b8503938b828c1454d052d467869ac",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Emma Thompson, actriz de 67 años y dobleganadora del Oscar, provocó revuelo al asistir al club The Garrick en Londres tras ser admitida como la quinta mujer en la historia del recinto, que tradicionalmente ha sido exclusivo para hombres de la alta sociedad. Su vestimenta informal y su risa alta contrastaron con el estricto código de etiqueta del club, generando debate sobre la modernización de instituciones centenarias.",
-      "datos": [
-        "Emma Thompson tiene 67 años y ha ganado dos premios Oscar.",
-        "Es la quinta mujer en ser admitida en The Garrick.",
-        "The Garrick fue fundado en 1831.",
-        "El club cuenta con aproximadamente 1.500 miembros masculinos de la alta sociedad inglesa.",
-        "La admisión de Thompson se anunció en diciembre de 2026.",
-        "El código de vestimenta del club es tradicionalmente formal, y su atuendo fue descrito como informal."
-      ],
-      "conclusion": "La incorporación de Thompson evidencia una apertura gradual de clubes tradicionales hacia la diversidad de género, lo que sugiere que incluso instituciones muy conservadoras pueden adaptarse a presiones sociales contemporáneas."
-    },
-    {
-      "title": "Transcribe, resume y crea presentaciones con IA: así es esta grabadora de bolsillo con 16 GB y que se pega al móvil",
-      "url": "https://www.xataka.com/seleccion/transcribe-resume-crea-presentaciones-ia-asi-esta-grabadora-bolsillo-16-gb",
-      "image": "https://i.blogs.es/e4bebf/comu-action-pro-grabadora/840_560.jpeg",
-      "source": "Xataka",
-      "language": "es",
-      "que_paso": "Una empresa ha lanzado la Comu Action Pro, una grabadora del tamaño de una tarjeta que se adhiere magnéticamente al móvil y combina captura de audio con IA para transcribir, traducir y generar resúmenes y borradores de documentos, dirigida a profesionales que necesitan documentar reuniones sin agotar la batería del teléfono.",
-      "datos": [
-        "Precio original de 179,99 €, con cupón de 72 € que reduce el coste a 137,99 €",
-        "Incluye 16 GB de almacenamiento interno",
-        "Dispone de seis micrófonos MEMS con alcance de 7‑8 metros",
-        "Autonomía de hasta 70 horas de grabación continua",
-        "Ofrece transcripción y traducción en 113 idiomas",
-        "Compatible con apps para iOS, Android y versión web"
-      ],
-      "conclusion": "Este dispositivo permite ahorrar tiempo y batería al automatizar la captura y síntesis de información, lo que mejora la eficiencia en entornos de alta reunión como oficinas o universidades."
-    },
-    {
-      "title": "Al menos 5 personas mueren en una explosión en el principal centro nuclear de Rusia, según las autoridades",
-      "url": "https://www.bbc.com/mundo/articles/c6lym134g48ro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/news/1200/branded_mundo/917c/live/43ad2fa0-eff7-11f1-99a1-253766e7ad8b.jpg",
+      "title": "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
+      "url": "https://www.bbc.com/mundo/articles/cmgrez1dkq4po?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/news/1200/branded_mundo/3c57/live/ccdb3c60-f0db-11f1-9e7a-2f3e6e7f1688.jpg",
       "source": "BBC Mundo",
       "language": "es",
-      "que_paso": "Un accidente se produjo en la instalación de investigación nuclear de Sarov, provocando la muerte de varios empleados y generando declaraciones oficiales que minimizan riesgos radiológicos, mientras se descartaba cualquier vínculo con ataques externos.",
+      "que_paso": "Nidal Hasan, excomandante del Ejército de EE.UU. responsable del tiroteo de Fort Hood en 2009, fue ejecutado este sábado mediante pelotón de fusilamiento en la misma base donde perpetró el ataque. La Corte Suprema rechazó minutos antes la última solicitud de sus abogados para suspender la pena, y el ejército declaró su muerte a las 13:17 hora local.",
       "datos": [
-        "Cinco personas fallecieron en el accidente",
-        "El incidente ocurrió la noche del jueves durante trabajos programados de mantenimiento",
-        "La causa oficial se atribuye a la autodetonación de una carga de pólvora en una instalación de producción de municiones convencionales",
-        "El Ministerio de Situaciones de Emergencia informó que los niveles de radiación permanecían dentro de los límites normales",
-        "El centro pertenece a Rosatom y está ubicado a unos 370 km al sureste de Moscú, en la región de Nizhni Nóvgorod"
+        "La ejecución tuvo lugar el 6 de diciembre de 2026 a las 13:00 hora local (19:00 GMT) y se confirmó la muerte a las 13:17 (19:17 GMT).",
+        "El pelotón estuvo compuesto por 14 soldados: cuatro con munición real, nueve con munición de fogueo y un oficial, e incluyó a una mujer.",
+        "Los fusiles utilizados fueron M110 SASS.",
+        "55 víctimas y familiares, junto a dos representantes de medios, presenciaron el fusilamiento.",
+        "Fue la primera ejecución militar en EE.UU. desde 1961 y la primera por fusilamiento en el ejército desde el final de la Segunda Guerra Mundial.",
+        "Hasan fue condenado por 13 asesinatos premeditados y 32 intentos de asesinato por el ataque de Fort Hood en 2009, que dejó 12 soldados y un civil muertos y 31 heridos."
       ],
-      "conclusion": "El suceso evidencia que, a pesar de las sanciones y la presión geopolítica, los riesgos operacionales en instalaciones estratégicas siguen presentes, lo que obliga a reforzar protocolos de seguridad y planes de contingencia."
+      "conclusion": "Esta ejecución marca un regreso raro del método de fusilamiento en la justicia militar estadounidense, lo que podría influir en futuros debates sobre métodos de pena capital y su aplicación en casos de terrorismo interno."
     },
     {
-      "title": "Este walkie-talkie funciona por WiFi para que los niños hablen sin móvil ni tarjeta SIM",
-      "url": "https://www.xataka.com/seleccion/este-walkie-talkie-funciona-wifi-ninos-hablen-movil-tarjeta-sim",
-      "image": "https://i.blogs.es/cca3cc/walkie-talkie-talkid/840_560.jpeg",
+      "title": "Irán informa de explosiones en cinco petroleros en Ormuz",
+      "url": "https://www.europapress.es/internacional/noticia-iran-informa-explosiones-cinco-petroleros-ormuz-20261205213642.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261205213642_1200.jpg",
+      "source": "Europa Press Tecnología",
+      "language": "es",
+      "que_paso": "La Guardia Revolucionaria Iraní comunicó que varios buques petroleros fueron alcanzados por explosiones mientras intentaban atravesar el estrecho de Ormuz sin permiso. Las explosiones provocaron incendios en los buques, lo que indica una respuesta enérgica de Irán a navegaciones no autorizadas en una zona clave para el comercio de energía.",
+      "datos": [
+        "La Guardia Revolucionaria Iraní informó el domingo 6 de diciembre de 2026",
+        "Se reportaron hasta cinco explosiones",
+        "Cada explosión ocurrió en un petrolero distinto",
+        "Los buques intentaban cruzar el estrecho de Ormuz sin autorización iraní",
+        "Los incidentes provocaron incendios en los cinco buques",
+        "El estrecho de Ormuz es una ruta marítima estratégica para el transporte de petróleo"
+      ],
+      "conclusion": "El hecho eleva la tensión en una vía crítica para el suministro global de petróleo y muestra que Irán está dispuesto a usar la fuerza para controlar el tráfico marítimo, lo que podría impactar los precios y la logística del sector energético."
+    },
+    {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+      "source": "The Verge",
+      "language": "en",
+      "que_paso": "OpenAI and Anthropic each discovered mathematical flaws in the cryptographic algorithms that secure internet communications while testing unreleased models, and they reported the findings to the U.S. government. The companies said the weaknesses are inherent to current cryptography and do not compromise NIST’s post‑quantum standards, but the NSA warned that adversaries could harvest encrypted data for future decryption.",
+      "datos": [
+        "OpenAI and Anthropic issued a joint statement confirming separate discoveries of cryptographic weaknesses.",
+        "The weaknesses were disclosed to the U.S. government immediately after detection.",
+        "The companies were identified as the “frontier SI companies” in the NSA’s December 2, 2024 announcement urging accelerated post‑quantum transition.",
+        "The flaws reside in the underlying mathematics of current cryptographic systems and do not affect NIST’s post‑quantum standards.",
+        "The NSA cautioned that malicious actors may already be collecting encrypted data for future decryption."
+      ],
+      "conclusion": "The revelation underscores the urgency for organizations to adopt post‑quantum encryption before existing algorithms become exploitable, and it validates the U.S. government’s push for faster migration. Operations teams should prioritize updating cryptographic libraries to mitigate future decryption risks."
+    },
+    {
+      "title": "Nidal Hasan es ejecutado en el primer fusilamiento militar en EEUU desde hace 65 años",
+      "url": "https://www.europapress.es/internacional/noticia-nidal-hasan-ejecutado-primer-fusilamiento-militar-eeuu-hace-65-anos-20261205204800.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261205204800_1200.jpg",
+      "source": "Europa Press Tecnología",
+      "language": "es",
+      "que_paso": "Nidal Hasan, psiquiatra del Ejército de EE. UU., fue fusilado en la base de Fort Hood, Texas, después de que un tribunal lo condenara por el tiroteo de 2009 que dejó trece muertos. La ejecución se realizó este sábado y constituye el primer fusilamiento militar en el país desde 1965.",
+      "datos": [
+        "Hasan fue condenado a muerte por el ataque del 5 de noviembre de 2009 en Fort Hood que mató a 13 militares",
+        "La ejecución tuvo lugar el 5 de diciembre de 2026 en la misma instalación de Fort Hood",
+        "El método utilizado fue el fusilamiento, el primero en EE. UU. desde 1965",
+        "El último fusilamiento militar antes de este ocurrió en 1965 en la prisión militar de Fort Leavenworth",
+        "El Departamento de Defensa confirmó que la ejecución se realizó conforme a la normativa de la pena capital militar"
+      ],
+      "conclusion": "La ejecución reaviva el debate sobre la aplicación de la pena de muerte en el ámbito militar y subraya la necesidad de reforzar la seguridad y los protocolos de prevención en bases como Fort Hood."
+    },
+    {
+      "title": "He Died After Eating a Cheesesteak, but a Tick Was Likely to Blame",
+      "url": "https://www.nytimes.com/2026/12/05/health/missouri-death-alpha-gal-syndrome.html",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04xp-cheesesteak-jhqt/04xp-cheesesteak-jhqt-mediumSquareAt3X.jpg",
+      "source": "NYT Science",
+      "language": "en",
+      "que_paso": "A 36‑year‑old man from Missouri died after eating a cheesesteak, and researchers attribute the death to a tick‑induced meat allergy, a condition highlighted in a newly published journal paper. The case underscores the growing prevalence of the allergy, which is linked to tick bites.",
+      "datos": [
+        "The deceased was a 36‑year‑old male resident of Missouri.",
+        "He died after consuming a cheesesteak.",
+        "Researchers identified a tick‑induced meat allergy (alpha‑gal syndrome) as the likely cause.",
+        "The finding was reported in a newly published peer‑reviewed journal article.",
+        "Experts quoted in the article say the syndrome is spreading."
+      ],
+      "conclusion": "The incident highlights the expanding public‑health threat of tick‑borne meat allergies, prompting clinicians and employers to consider screening and awareness measures."
+    },
+    {
+      "title": "Un Comité Federal del PSOE de tregua",
+      "url": "https://elpais.com/videos/2026-12-05/un-comite-federal-del-psoe-de-tregua.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/S6NEKCDCP5AQDIGRSYQ2AUSMIM.jpg?auth=f965e2e02c5900ca7c61ff6f6493f06ab79506ab5d5c8a070f7f04110eefc9a3",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "El Comité Federal del PSOE acordó crear una gestora provisional que será encabezada por Francina Armengol y permanecerá en funciones hasta que se elija al sucesor de Pedro Sánchez como secretario general.",
+      "datos": [
+        "La decisión fue aprobada por unanimidad por el Comité Federal del PSOE.",
+        "La gestora será dirigida por Francina Armengol.",
+        "El mandato de la gestora se extiende hasta la elección del relevo de Pedro Sánchez.",
+        "El órgano que tomó la decisión es el Comité Federal del PSOE."
+      ],
+      "conclusion": "Esta medida asegura continuidad operativa del partido mientras se prepara la sucesión de liderazgo, lo que puede influir en la agenda interna y la estrategia electoral del PSOE."
+    },
+    {
+      "title": "Hace 2.500 años, alguien enterró 20 lingotes de hierro junto al Rin. Ahora sabemos de dónde venían",
+      "url": "https://www.xataka.com/magnet/hace-2-500-anos-alguien-enterro-20-lingotes-hierro-al-rin-ahora-sabemos-donde-venian",
+      "image": "https://i.blogs.es/687e2a/lingo/840_560.jpeg",
       "source": "Xataka",
       "language": "es",
-      "que_paso": "Durante la campaña navideña, la empresa Talkid lanzó al mercado un walkie‑talkie conectado por WiFi dirigido a niños de 7 a 12 años, con pantalla a color y botones físicos, que permite conversar sin tarjeta SIM ni límite de distancia siempre que haya red WiFi. El dispositivo también incluye una app gratuita para que los adultos respondan desde su smartphone y admite mensajes de voz, texto y emojis.",
+      "que_paso": "Un equipo de investigación analizó veinte lingotes de hierro de doble punta encontrados entre Speyer y Schifferstadt, a unos tres kilómetros del río Rin, y determinó su origen mediante datación por radiocarbono y análisis isotópico. Los resultados revelan que la gran mayoría proviene de una zona a más de cien kilómetros al norte, en Lorena o el sur de Luxemburgo, lo que sugiere rutas de comercio fluvial en la Europa celta.",
       "datos": [
-        "Precio de venta: 49,99 euros",
-        "Rango de edad objetivo: 7‑12 años",
-        "Funciona mediante conexión WiFi, sin necesidad de tarjeta SIM ni datos móviles",
-        "Permite comunicación entre dispositivos en distintas casas o ciudades siempre que haya WiFi",
-        "Los adultos pueden usar una aplicación gratuita en su móvil para responder a los niños"
+        "20 lingotes de doble punta fueron analizados",
+        "Los lingotes fueron hallados entre Speyer y Schifferstadt, a unos 3 km del Rin",
+        "Cada lingote mide medio metro y pesa aproximadamente cinco kilos",
+        "La datación por radiocarbono sitúa su fabricación entre 800 y 400 a.C.",
+        "El análisis isotópico indica que 19 de los 20 provienen probablemente de un yacimiento no identificado en Lorena (Francia) o del sur de Luxemburgo, a más de 100 km del hallazgo",
+        "Es la primera vez que se mide la proporción renio‑osmio en hierro arqueológico para rastrear su origen"
       ],
-      "conclusion": "Este producto ilustra la creciente demanda de soluciones de comunicación intermedia que combinan seguridad parental con conectividad sin depender de redes móviles, ofreciendo a los niños una alternativa controlada al smartphone."
+      "conclusion": "Este hallazgo muestra que el hierro de la Edad del Hierro se transportaba a largas distancias mediante el Rin, lo que permite reconstruir redes de poder y comercio; además, la nueva técnica isotópica abre la puerta a mapear el origen de metales en otros contextos arqueológicos."
     },
     {
-      "title": "Maldita.es presents its investigation into child sexual abuse material on TikTok at the European Parliament",
-      "url": "https://maldita.es/policy/20261204/maldita-european-parliament-tiktok/",
-      "image": "https://files.maldita.es/uploads/images/2026/12/6b12eb7ab160ebruselas-1-png.png",
-      "source": "Maldita.es",
+      "title": "Araqchi subraya que EEUU \"no ha conseguido ninguno de sus objetivos\" con la guerra contra Irán",
+      "url": "https://www.europapress.es/internacional/noticia-araqchi-subraya-eeuu-no-conseguido-ninguno-objetivos-guerra-contra-iran-20261205195352.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261205195352_1200.jpg",
+      "source": "Europa Press Tecnología",
       "language": "es",
-      "que_paso": "La Fundación Maldita.es presentó en la Sala de Prensa del Parlamento Europeo, en Bruselas, los resultados de su investigación sobre la presencia de material de abuso sexual infantil en TikTok, revelando la magnitud del problema y generando un debate con los eurodiputados Laura Ballarín y Javier Zarzalejos sobre medidas de protección.",
+      "que_paso": "El ministro de Relaciones Exteriores de Irán, Abbas Araqchi, declaró en Doha que Estados Unidos no ha alcanzado ninguno de los objetivos que había anunciado antes de iniciar la guerra contra Irán, y pidió una solución diplomática a largo plazo.",
       "datos": [
-        "Más de 1.000 vídeos de abuso sexual infantil fueron encontrados publicados en abierto en TikTok",
-        "Estos vídeos acumularon más de 48 millones de visualizaciones",
-        "El 2 de diciembre de 2026 se realizó la presentación en Bruselas",
-        "De una muestra de 50 vídeos denunciados por usuarios, solo el 10 % fue eliminado",
-        "Los algoritmos de TikTok recomiendan dichos contenidos en el feed “Para ti” cuando detectan interés del usuario"
+        "Abbas Araqchi es el ministro de Asuntos Exteriores de Irán.",
+        "La declaración se realizó en Doha, Qatar, el sábado 5 de diciembre de 2026.",
+        "Estados Unidos había anunciado varios objetivos antes de la guerra contra Irán, según Araqchi, ninguno de los cuales se ha cumplido.",
+        "Araqchi solicitó una solución diplomática de largo plazo para el conflicto.",
+        "La guerra contra Irán fue iniciada por Estados Unidos, según la posición oficial del ministro iraní."
       ],
-      "conclusion": "Los datos demuestran una falla sistemática de TikTok en la detección y eliminación de CSAM, lo que obliga a los legisladores y a las plataformas a reforzar los mecanismos de reporte y control para proteger a menores en entornos digitales."
+      "conclusion": "Este pronunciamiento indica que la diplomacia podría volver a ser la vía principal, lo que implica que las empresas deben vigilar posibles cambios regulatorios y de riesgo geopolítico que afecten sus operaciones y cadenas de suministro."
+    },
+    {
+      "title": "El supervisor del mercado de valores de EEUU acusa de fraude al presidente de la Federación Internacional de Ajedrez",
+      "url": "https://elpais.com/ajedrez/actualidad/2026-12-05/el-supervisor-del-mercado-de-valores-de-eeuu-acusa-de-fraude-al-presidente-de-la-federacion-internacional-de-ajedrez.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/5BKWIC7GWBBL3AQNPJA2YGHATQ.jpg?auth=8e9e502ccd57f5756c2860166219724046df54b5245514888f66c33613152d21",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "El regulador del mercado de valores de EE. UU. presentó una denuncia por fraude contra el presidente de la Federación Internacional de Ajedrez, el multimillonario kazajo de origen ruso Turlov. La acusación se produce tras su elección en septiembre y afecta a su conglomerado empresarial Freedom.",
+      "datos": [
+        "Turlov es multimillonario",
+        "Turlov es de origen ruso y nacionalidad kazaja",
+        "Fue elegido presidente de la Federación Internacional de Ajedrez en septiembre",
+        "Dirige el grupo empresarial Freedom",
+        "El regulador del mercado de valores de EE. UU. lo acusa de fraude",
+        "Turlov ha declarado que él y Freedom son inocentes"
+      ],
+      "conclusion": "La denuncia podría desestabilizar la gestión de la FIDE y generar sanciones legales que impacten sus finanzas y reputación."
+    },
+    {
+      "title": "El cambio climático tiene un efecto silencioso en tu taza de café: está degradando su sabor",
+      "url": "https://www.xataka.com/investigacion/cambio-climatico-tiene-efecto-silencioso-tu-taza-cafe-esta-degradando-su-sabor",
+      "image": "https://i.blogs.es/3f24e4/cafe-grano/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "Un estudio de 17 fincas de café en la zona de Antigua, Guatemala, comparó las puntuaciones de calidad entre 2015 y 2021 y detectó una ligera disminución vinculada al aumento de la temperatura mínima anual. Los autores también modelaron la evolución de la calidad para los próximos 30 años bajo escenarios de calentamiento de +2 °C y +4 °C, mostrando riesgos de caer bajo el umbral de especialidad.",
+      "datos": [
+        "Las puntuaciones medias pasaron de 85,1 en 2015 a 84,2 en 2021.",
+        "Cada grado de aumento de la temperatura mínima anual reduce la puntuación en 0,25 puntos.",
+        "Las variedades tradicionales etíopes alcanzaron 86 puntos, mientras que otras especies rondaron los 84 puntos.",
+        "En el escenario de +4 °C la puntuación media proyectada sería 83,6 puntos, con un mínimo proyectado de 77,0 puntos.",
+        "Seis años proyectados caerían por debajo de los 80 puntos, perdiendo la categoría de café de especialidad.",
+        "La caída de 85,1 a 84,2 puntos redujo los ingresos del productor en aproximadamente 0,30 dólares por libra."
+      ],
+      "conclusion": "El deterioro de la calidad del café por el calor implica que los proveedores deben anticipar riesgos climáticos y adoptar variedades o prácticas más resilientes para mantener los estándares de especialidad y la rentabilidad."
+    },
+    {
+      "title": "España coge aire en el Europeo femenino de balonmano a costa de una frágil Grecia",
+      "url": "https://elpais.com/deportes/2026-12-05/espana-coge-aire-en-el-europeo-femenino-de-balonmano-a-costa-de-una-fragil-grecia.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/VHIEPXJKAJA5ZOU3QOCYOEQ6NA.jpeg?auth=2bffe1cdeb1c6800b53d339006fb3968da1c584ced9fd85a9abf5d2034834d05",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "España superó a Grecia en el Europeo femenino de balonmano, logrando una ventaja decisiva después del descanso y asegurando la oportunidad de disputar el pase a la fase principal.",
+      "datos": [
+        "Resultado final: España 33, Grecia 21.",
+        "Ventaja obtenida tras el descanso, con una diferencia de 12 goles.",
+        "El partido forma parte del Campeonato Europeo femenino de balonmano.",
+        "España jugará el lunes contra Turquía, país anfitrión, por el pase a la Main Round.",
+        "Grecia fue descrita como un equipo frágil en el encuentro."
+      ],
+      "conclusion": "La victoria coloca a España en posición de competir por el acceso a la fase principal contra la anfitriona, lo que refuerza sus posibilidades de avanzar en el torneo."
+    },
+    {
+      "title": "Lorna Shore’s Will Ramos Shows Off His Actual New Head Tattoo Following Recent Hoax",
+      "url": "https://www.theprp.com/2026/12/05/news/lorna-shores-will-ramos-shows-off-his-actual-new-head-tattoo-following-recent-hoax/",
+      "image": "https://www.theprp.com/app/uploads/2026/12/willramostattoohead-1200x675.webp",
+      "source": "The PRP",
+      "language": "en",
+      "que_paso": "Will Ramos, vocalist of Lorna Shore, posted a video that seemed to show him receiving a new head tattoo, prompting speculation that the clip was AI‑generated; shortly after, the genuine tattoo was revealed, confirming the original footage was a staged stunt.",
+      "datos": [
+        "The initial video was posted by Will Ramos earlier this week.",
+        "Tattoo artist Peter Morgan later admitted the footage was a publicity stunt.",
+        "The real tattoo is a full‑head piece, not a face tattoo.",
+        "The hoax led observers to suspect AI‑generated imagery.",
+        "Footage of the actual tattoo has been released publicly."
+      ],
+      "conclusion": "The episode highlights how AI‑based deceptions can spread quickly in music promotion, underscoring the need for verification before accepting visual claims."
+    },
+    {
+      "title": "TikTok retira contenidos sobre migración irregular por \"incumplir las normas\" tras una petición de Senegal",
+      "url": "https://www.europapress.es/internacional/noticia-tiktok-retira-contenidos-migracion-irregular-incumplir-normas-peticion-senegal-20261205184245.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261205184245_1200.jpg",
+      "source": "Europa Press Tecnología",
+      "language": "es",
+      "que_paso": "TikTok comenzó a eliminar videos y publicaciones relacionadas con la migración irregular después de que la Policía Nacional de Senegal le solicitara la acción. La autoridad senegalesa alegó que la plataforma se utilizaba para alentar a personas a intentar la travesía del Atlántico hacia Europa, con especial énfasis en las Islas Canarias.",
+      "datos": [
+        "TikTok inició la retirada de contenidos sobre migración irregular en diciembre de 2026.",
+        "La solicitud de eliminación provino de la Policía Nacional de Senegal.",
+        "Según la autoridad senegalesa, los contenidos incitaban a migrantes a cruzar el océano Atlántico.",
+        "El principal destino mencionado en los contenidos era el archipiélago de las Islas Canarias, territorio español.",
+        "TikTok calificó la infracción como un \"incumplimiento\" de sus normas comunitarias."
+      ],
+      "conclusion": "La medida evidencia cómo la presión gubernamental puede acelerar la aplicación de políticas de moderación en plataformas globales, lo que afecta la difusión de información sobre rutas migratorias y plantea riesgos operacionales para la gestión de contenidos y cumplimiento normativo."
+    },
+    {
+      "title": "En 1993, un científico de la NASA inventó un sensor para las cámaras espaciales, hoy en día todos lo llevamos en nuestros móviles",
+      "url": "https://www.xataka.com/espacio/1993-cientifico-nasa-invento-sensor-para-camaras-espaciales-hoy-dia-todos-llevamos-nuestros-moviles",
+      "image": "https://i.blogs.es/a22875/camara-movil/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "En los años 90, el ingeniero Eric Fossum, contratado por el Jet Propulsion Laboratory de la NASA, desarrolló un sensor de imagen basado en tecnología CMOS que sustituyó a los voluminosos y hambrientos de energía sensores CCD usados en misiones espaciales, y cuya arquitectura se adoptó posteriormente en las cámaras de los teléfonos móviles actuales.",
+      "datos": [
+        "Eric Fossum fue contratado por el JPL en la década de 1990 como experto en CCD.",
+        "El sensor CMOS fue inventado en 1993.",
+        "Los sensores CCD dominaban la fotografía digital desde finales de los años 70.",
+        "La cámara de la sonda Cassini, basada en CCD, pesaba 57 kg.",
+        "Los sensores CMOS se estudiaban como alternativa desde los años 60, pero presentaban mucho ruido antes de la mejora de Fossum."
+      ],
+      "conclusion": "El desarrollo de este sensor permitió reducir drásticamente el consumo energético y el tamaño de las cámaras, lo que hizo posible su integración masiva en dispositivos móviles, demostrando cómo la inversión espacial genera retornos tecnológicos cotidianos."
+    },
+    {
+      "title": "Salvamento busca a siete ocupantes de una neumática que se lanzaron al mar al avistar Gran Canaria",
+      "url": "https://www.eldiario.es/canariasahora/migraciones/salvamento-busca-siete-ocupantes-neumatica-lanzaron-mar-avistar-gran-canaria_1_13719398.html",
+      "image": "https://static.eldiario.es/clip/ebd8d824-f1e4-4118-b275-ed2649d9bb13_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "source": "elDiario.es",
+      "language": "es",
+      "que_paso": "El Servicio de Salvamento Marítimo de Gran Canaria está buscando a siete personas que abandonaron una neumática en el mar el sábado por la mañana para intentar nadar hasta la costa. Los otros 23 migrantes que viajaban en la misma embarcación fueron rescatados y llevados al muelle de Arguineguín. La búsqueda se realiza a varios kilómetros de la zona donde se efectuó el rescate inicial.",
+      "datos": [
+        "La Salvamar Macondo y el helicóptero Helimer 211 están involucrados en la búsqueda de los siete desaparecidos.",
+        "Los 23 migrantes rescatados fueron desembarcados en Arguineguín alrededor de las 15:30 (hora local).",
+        "Cuatro ocupantes se lanzaron al mar a las 07:00 y los tres restantes a las 10:00, según un migrante rescatado.",
+        "El área de búsqueda está a unos 30 km de Arguineguín y 23 km del Puerto de Mogán.",
+        "La neumática fue localizada tras una llamada al 112 recibida alrededor de las 12:00 del sábado por el Centro Coordinador de Emergencias y Seguridad del Gobierno de Canarias."
+      ],
+      "conclusion": "El incidente subraya la vulnerabilidad de los migrantes que cruzan el estrecho en embarcaciones precarias y la necesidad de una coordinación rápida entre los recursos de rescate marítimo."
+    },
+    {
+      "title": "China consigue tomar muestras de un asteroide, la cuasiluna Kamo’oalewa, a 20 millones de kilómetros de la Tierra",
+      "url": "https://elpais.com/ciencia/2026-12-05/china-consigue-muestras-de-un-asteroide-a-20-millones-de-kilometros-de-la-tierra.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/F54EQZ55IBE6LI7VQWWPYGN6VM.jpg?auth=03838a3e8e283f658d3c1557b3118644d3046e49d2d96035805587111bc257c0&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "La sonda Tianwen‑2, lanzada por la CNSA, realizó en julio de 2026 una maniobra de recolección de material en el asteroide 2016 HO3 (Kamo’oalewa) usando su brazo robótico a 30 m de altura. La operación, que requirió igualar la rotación del cuerpo (una vuelta cada 28 min) y su orientación, marca la primera vez que China captura muestras de un asteroide tan pequeño (≈20 m). El objetivo es devolver la cápsula a la Tierra antes de finales de 2027.",
+      "datos": [
+        "Tianwen‑2 despegó el 29 de mayo de 2025 y llegó al asteroide en julio de 2026",
+        "La recolección se efectuó a 30 m de distancia del asteroide",
+        "El asteroide Kamo’oalewa mide aproximadamente 20 m de diámetro según imágenes de la sonda",
+        "Rota una vez cada 28 min, mucho más rápido que los asteroides previamente muestreados",
+        "Si la cápsula regresa, China será el tercer país en traer muestras de asteroides, tras Japón y EE. UU",
+        "Se prevé que la cápsula aterrice en la Tierra a finales de 2027"
+      ],
+      "conclusion": "Este logro muestra la capacidad de China para ejecutar operaciones robóticas autónomas de alta precisión en entornos dinámicos, lo que abre posibilidades para la extracción de recursos y la investigación de objetos cercanos a la Tierra."
+    },
+    {
+      "title": "Mangione pide limitar a 25 años de cárcel su condena por el asesinato del consejero delegado de UnitedHealtcare",
+      "url": "https://www.europapress.es/internacional/noticia-mangione-pide-limitar-25-anos-carcel-condena-asesinato-consejero-delegado-unitedhealtcare-20261205181049.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261205181049_120.jpg",
+      "source": "Europa Press Tecnología",
+      "language": "es",
+      "que_paso": "Luigi Mangione, acusado del homicidio de Brian Thompson, ha presentado ante un juez federal una petición para que su pena máxima no exceda los 25 años de prisión. La solicitud forma parte del proceso judicial que sigue al asesinato ocurrido en diciembre de 2024.",
+      "datos": [
+        "Luigi Mangione es el acusado del asesinato de Brian Thompson",
+        "Brian Thompson era el consejero delegado de UnitedHealthcare",
+        "El homicidio tuvo lugar en diciembre de 2024",
+        "Mangione ha pedido a un juez federal limitar su condena a 25 años de cárcel",
+        "La petición se ha presentado ante un tribunal federal de EE. UU."
+      ],
+      "conclusion": "Limitar la pena a 25 años podría influir en la sentencia final y refleja la estrategia defensiva del acusado en un caso de alto perfil."
+    },
+    {
+      "title": "El gran enemigo de Marvel y Star wars está claro: están obsesionadas con sus propios pasados",
+      "url": "https://www.xataka.com/opinion/gran-enemigo-marvel-star-wars-esta-claro-estan-obsesionadas-sus-propios-pasados",
+      "image": "https://i.blogs.es/9ee26e/xataka-opinion-marvel-star-wars-espejo/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "Disney lanzó dos avances, uno de \"Vengadores: Doomsday\" y otro de \"Star Wars: Starfighter\", evidenciando una estrategia que apuesta por la nostalgia para reactivar dos franquicias que atraviesan una fase de estancamiento y críticas por su exceso de referencias al pasado. Los trailers sugieren un intento de limpiar la narrativa y atraer tanto a fans veteranos como a nuevas audiencias, aunque generan dudas sobre la efectividad de repetir fórmulas antiguas.",
+      "datos": [
+        "El avance de \"Vengadores: Doomsday\" se presentó una semana antes del estreno previsto para el 18 de diciembre de 2026",
+        "El teaser de \"Star Wars: Starfighter\" tiene fecha de lanzamiento el 28 de mayo de 2027",
+        "Jonathan Majors fue retirado rápidamente del proyecto de Marvel tras la controversia con Kang",
+        "Ryan Gosling será el protagonista principal de \"Star Wars: Starfighter\"",
+        "Robert Downey Jr. regresa a Marvel en un papel distinto al de Iron Man"
+      ],
+      "conclusion": "Esta movida muestra que Disney está dispuesta a invertir en grandes campañas de nostalgia para intentar revertir la caída de taquilla, pero el éxito dependerá de si logra equilibrar referencias pasadas con contenido fresco que atraiga a nuevos consumidores."
+    },
+    {
+      "title": "New Apple Watch Listens to Every Intimate Conversation and Feeds It to AI",
+      "url": "https://futurism.com/future-society/new-apple-watch-listens-every-conversation-ai",
+      "image": "https://futurism.com/wp-content/uploads/2026/12/new-apple-watch-listens-every-conversation-ai.jpg?quality=85&w=1200",
+      "source": "Futurism",
+      "language": "en",
+      "que_paso": "Apple launched two new features, Live Rewind and Siri Recap, on its latest Apple Watch models that continuously record ambient audio and feed transcripts to Siri for summarization. The rollout has drawn immediate backlash because the watches can capture conversations of nearby people without their consent, and early testers report inaccurate or overly broad summaries.",
+      "datos": [
+        "Apple introduced two new Apple Watch features called Live Rewind and Siri Recap.",
+        "Live Rewind creates transcripts of the last 15 seconds of audio; Siri Recap compiles transcripts of conversations throughout the day.",
+        "The features are enabled by default but require user opt‑in.",
+        "Reviewer Joseph Cox reported his watch captured multiple unrelated conversations at a coffee shop, including personal details he did not hear.",
+        "The Verge’s Victoria Song noted Siri Recap does not train on the user’s voice, leading to inaccurate summaries.",
+        "Apple strips speaker‑identifying information from the transcripts."
+      ],
+      "conclusion": "The capability creates significant privacy and compliance risks for any organization that permits such devices, and the poor accuracy suggests the feature may add more liability than value."
+    },
+    {
+      "title": "Francina Armengol, dentro del Comité Federal: \"Mi intención es hablar, escuchar y luego decidir juntos el calendario\"",
+      "url": "https://www.eldiario.es/politica/francina-armengol-reunion-comite-federal-intencion-hablar-escuchar-luego-decidir-calendario_1_13719133.html",
+      "image": "https://static.eldiario.es/clip/9f21a21a-b6b4-4150-a2d8-17e56d3f33c4_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "source": "elDiario.es",
+      "language": "es",
+      "que_paso": "Francina Armengol cerró la reunión del Comité Federal del PSOE reiterando que las decisiones sobre el futuro del partido se tomarán por consenso, tras escuchar a los militantes. Subrayó la necesidad de evitar disputas internas mientras se prepara la oposición al próximo Gobierno PP‑Vox.",
+      "datos": [
+        "Francina Armengol, presidenta del Congreso y líder del PSOE en Baleares, dirigió la reunión del Comité Federal del partido.",
+        "La reunión se celebró a puerta cerrada y concluyó con la promesa de decidir el calendario del proceso sucesorio mediante consenso.",
+        "El próximo miércoles se llevará a cabo la primera reunión de la Comisión Gestora, donde se decidirá el calendario y los equipos de los grupos parlamentarios.",
+        "El debate interno se centra en si elegir al nuevo secretario general antes o después de las elecciones autonómicas y municipales de mayo.",
+        "Armengol recordó que el PSOE cuenta con más de ocho millones de votantes el 29 de noviembre.",
+        "Advirtió que el próximo Gobierno será una coalición PP‑Vox y que el partido debe enfocarse en la oposición."
+      ],
+      "conclusion": "El consenso interno definirá el ritmo del relevo de liderazgo y la capacidad del PSOE para presentar una oposición coordinada ante el Gobierno PP‑Vox y las próximas elecciones."
+    },
+    {
+      "title": "Cómo \"2+2=5\" se convirtió en un símbolo de libertad y poder",
+      "url": "https://www.bbc.com/mundo/watch/cm62pdnrvdvno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/news/1200/branded_mundo/12a4/live/376c6430-f0c5-11f1-9105-71ad8febac3b.png",
+      "source": "BBC Mundo",
+      "language": "es",
+      "que_paso": "El artículo recorre el recorrido histórico de la ecuación \"2+2=5\" desde su uso por filósofos y escritores como Descartes, Dostoievski, Hugo, Camus y Orwell, hasta su adopción como símbolo de libertad, propaganda y cuestionamiento de la verdad, mostrando cómo una falsedad matemática se ha convertido en herramienta retórica en debates sobre poder y realidad.",
+      "datos": [
+        "René Descartes (1596‑1650) abordó la paradoja en sus escritos sobre duda metodológica",
+        "Fiódor Dostoievski (1821‑1881) empleó la idea en ensayos sobre la libertad individual",
+        "Victor Hugo (1802‑1885) incluyó la referencia en discursos políticos de su época",
+        "Albert Camus (1913‑1960) citó \"2+2=5\" en su ensayo \"El mito de Sísifo\" (1942) para ilustrar la rebelión contra lo absurdo",
+        "George Orwell (1903‑1950) popularizó la ecuación como lema del Partido en \"1984\" (publicada en 1949)"
+      ],
+      "conclusion": "Este recorrido muestra que incluso una afirmación evidentemente falsa puede ser utilizada para manipular percepciones o impulsar la resistencia, una lección clave para quien gestiona datos y narrativas en entornos operacionales."
+    },
+    {
+      "title": "En 2020, Reino Unido hizo algo insólito en la historia de sus condecoraciones militares: premiar a una rata por su valor",
+      "url": "https://www.xataka.com/magnet/2020-reino-unido-hizo-algo-insolito-historia-sus-condecoraciones-premiar-a-rata-su-valor",
+      "image": "https://i.blogs.es/d75bf8/magawa_hd/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "En septiembre de 2020 la organización británica PDSA concedió su medalla de oro, equivalente animal a la Cruz de Jorge, a Magawa, una rata gigante africana entrenada por APOPO, en reconocimiento a su labor de detección de minas en Camboya; la distinción marcó la primera vez que un roedor recibía tal galardón dentro de los 77 años de historia de la condecoración.",
+      "datos": [
+        "La medalla se otorgó en septiembre de 2020 por la PDSA (People's Dispensary for Sick Animals).",
+        "Magawa localizó 71 minas terrestres y 38 artefactos explosivos sin detonar durante cinco años de servicio.",
+        "Su trabajo permitió recuperar más de 225 000 m² (aprox. 22,5 ha) de terreno agrícola en Camboya.",
+        "Según APOPO, Magawa inspeccionaba una pista de tenis en 30 minutos, mientras el método convencional requería hasta cuatro días.",
+        "En 2021 la BBC estimó que en Camboya había hasta seis millones de minas sin detonar, legado de la guerra civil que terminó en 1998."
+      ],
+      "conclusion": "El reconocimiento demuestra que soluciones poco convencionales, como el entrenamiento de roedores, pueden acelerar la descontaminación de tierras y reducir costos, una lección práctica para la gestión operativa y la planificación de riesgos."
+    },
+    {
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Charl-Laubscher-Co-founder-and-CEO-Telepathic-Instruments-Credit_-Adam-Katz-Sinding.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C34.904013961606&w=1200",
+      "source": "The Verge",
+      "language": "en",
+      "que_paso": "Charl Laubscher, CEO and co‑founder of Telepathic Instruments, discussed his heavy reliance on Google productivity tools and announced a limited‑edition Nitrous version of the Orchid synth, slated for release on December 8 in partnership with musician Don Toliver.",
+      "datos": [
+        "Laubscher founded the design firm Love and Money fourteen years ago.",
+        "He holds a bachelor of design degree from Massey University after dropping out of a jazz program.",
+        "Telepathic Instruments' Orchid synth has a new Nitrous edition releasing on December 8, featuring a purple‑cast transparent Arctic model.",
+        "The Nitrous edition is being released in partnership with Don Toliver.",
+        "Laubscher listed Google Meet, Google Calendar, Superhuman Docs, a Google Sheet budget, and a Pomodoro clock as core tools for the company.",
+        "He described his weekly business cadence as managed through a Superhuman document shared with his team."
+      ],
+      "conclusion": "The reliance on a single ecosystem highlights operational risk but also efficiency for a small hardware startup, while the upcoming Nitrous edition shows Telepathic Instruments is actively expanding its product line and leveraging celebrity partnerships to boost market visibility."
+    },
+    {
+      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/psornament.jpg?quality=90&strip=all&crop=0%2C10.742156686491%2C100%2C78.515686627017&w=1200",
+      "source": "The Verge",
+      "language": "en",
+      "que_paso": "Hallmark introduced a PlayStation‑themed holiday ornament that mimics the original 1995 console, complete with lights, sound, and a miniature controller, and it is now being sold at a discount on Amazon. The piece is part of Hallmark’s 2026 Keepsake line, which previously included an Xbox 360 replica.",
+      "datos": [
+        "MSRP of the ornament is $28.99.",
+        "Current Amazon price is $19.91, about $9 off the MSRP.",
+        "The ornament is part of Hallmark’s 2026 Keepsake series.",
+        "It replicates the pre‑DualShock PlayStation (model SCPH‑1080) with a power plug, faux A/V port, and glued controller.",
+        "Pressing the power button triggers green LED lights and the original PlayStation boot sound.",
+        "It includes a 1.5‑volt coin battery."
+      ],
+      "conclusion": "The low price makes the ornament an accessible collector’s item and shows Hallmark’s ability to monetize nostalgia through seasonal licensing."
+    },
+    {
+      "title": "Santi Almarcha, el joven catalán detenido por el ICE, regresa a España",
+      "url": "https://elpais.com/us/migracion/2026-12-05/santi-almarcha-el-estudiante-catalan-detenido-por-el-ice-regresa-a-espana.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/WDYKOXJKIJBZVFGV6FVIBDGFAI.jpg?auth=cd82060b792d5cf6db50f3718460bdd4cb8f64533e10b2b33ea5fcc4e359a11e",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Santi Almarcha, un joven catalán, fue detenido por el ICE en EE. UU bajo sospecha de hurto y, tras pasar más de veinte días en custodia, fue puesto en libertad y regresó a España. La autoridad migratoria no presentó cargos adicionales y la liberación se produjo sin una condena.",
+      "datos": [
+        "Santi Almarcha es de Cataluña",
+        "La detención la realizó Immigration and Customs Enforcement (ICE) de EE. UU",
+        "La acusación formal fue por “hurto”",
+        "El tiempo de encarcelamiento superó los 20 días",
+        "Fue liberado y repatriado a España"
+      ],
+      "conclusion": "El caso ilustra los riesgos de detenciones migratorias prolongadas en EE. UU y la importancia de contar con defensa legal inmediata para minimizar la duración del encierro."
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
+      "source": "The Verge",
+      "language": "en",
+      "que_paso": "Oliver Cameron, CEO of Odyssey and former self‑driving car executive, gave a live‑taped interview at the AWS re:Invent conference arguing that current robot designs are too narrow and that video‑trained world models could make robots far more versatile. He highlighted the need for massive video data, discussed pricing, and compared the trajectory of these models to the recent inflection point in autonomous‑vehicle technology.",
+      "datos": [
+        "Oliver Cameron is the CEO of Odyssey and previously worked on self‑driving cars such as Zoox in Las Vegas",
+        "Odyssey is developing \"world models\" trained on large video datasets to control robots and other mechanical devices",
+        "During the AWS re:Invent session a data vendor offered video footage to Odyssey at $100 per hour",
+        "Cameron noted that most of the world’s robots are currently manufactured in China",
+        "He said the timeline for robots taking jobs is hard to set but likened the situation to an inflection point in driverless‑car development"
+      ],
+      "conclusion": "If video‑based world models prove effective, robotics firms may need to secure large, costly video datasets, reshaping data‑acquisition strategies and accelerating the deployment of more adaptable robots in a market still dominated by Chinese hardware."
+    },
+    {
+      "title": "Frogs In \"Pants\" Help Scientists Figure Out How Tadpoles In The Amazon Wind Up 30 Meters Off The Forest Floor",
+      "url": "https://www.iflscience.com/frogs-in-pants-help-scientists-figure-out-how-tadpoles-in-the-amazon-wind-up-30-meters-off-the-forest-floor-85368",
+      "image": "https://assets.iflscience.com/assets/articleNo/85368/aImg/93918/brilliant-thighed-poison-frog-l.png",
+      "source": "IFLScience",
+      "language": "en",
+      "que_paso": "Researchers in the Amazon equipped frogs with custom‑made harnesses—nicknamed “frog pants”—to monitor how far tadpoles can be displaced from their natal pools, finding they sometimes end up as far as 30 meters above the forest floor. The work was led by Dr. Andrius Pašukonis, who noted the technique demands considerable dexterity and patience.",
+      "datos": [
+        "Dr. Andrius Pašukonis is the lead scientist on the study",
+        "The experiment took place in the Amazon rainforest",
+        "Tadpoles were observed up to 30 meters off the forest floor",
+        "The tracking devices are referred to as “frog pants”",
+        "Dr. Pašukonis told IFLScience the method requires practice, patience, and fine motor skills"
+      ],
+      "conclusion": "Understanding the unexpected vertical dispersal of tadpoles improves models of amphibian population dynamics and can inform more effective conservation strategies in tropical ecosystems."
+    },
+    {
+      "title": "500 personas quieren este piso con balcón: “He visto cosas terroríficas por el mismo precio, sin ventanas, sin aire, sin calefacción”",
+      "url": "https://elpais.com/economia/2026-12-05/500-personas-quieren-este-piso-con-balcon-he-visto-cosas-terrorificas-por-el-mismo-precio-sin-ventanas-sin-aire-sin-calefaccion.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/C3OWOTR4GBAFZL4G2IJW334ZKU.jpg?auth=8b8ef513c8ea84bafba50da6e2de26481b2d8c7a99de564c4c2a600eaca61577&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Una casera de Lavapiés publicó un piso de 43 m² por 900 €, y en una semana más de 500 personas enviaron su candidatura; la decisión se tomará entre los cinco candidatos que podrán visitar el inmueble en un día.",
+      "datos": [
+        "El anuncio se publicó el 24 de noviembre.",
+        "El apartamento tiene 43 metros cuadrados.",
+        "El precio del alquiler es 900 euros al mes.",
+        "Más de 500 personas se interesaron en la vivienda en una semana.",
+        "Cinco personas tienen cita para visitar el piso en un solo día.",
+        "La casera, Raquel, trabaja en el periódico que publica este artículo."
+      ],
+      "conclusion": "Este caso evidencia la escasez de alquileres asequibles en el centro de Madrid y la necesidad de procesos de selección más eficientes para evitar la sobrecarga a los propietarios."
+    },
+    {
+      "title": "Scientists Puzzled to Find Evidence That Weed Smokers Are Significantly More Mentally Sharp",
+      "url": "https://futurism.com/health-medicine/weed-heals-brain",
+      "image": "https://futurism.com/wp-content/uploads/2026/12/evidence-weed-good-for-brain.jpg?quality=85&w=1200",
+      "source": "Futurism",
+      "language": "en",
+      "que_paso": "Researchers analyzed data from the UK Biobank to compare older adults who reported ever using cannabis with those who never did, finding the former group performed better on several cognitive measures. The work was led by Zening Fu and published in a peer‑reviewed journal, but the authors stress it is observational and not proof of causation.",
+      "datos": [
+        "The study examined health data from 24,000 participants aged 44 to 81.",
+        "It was led by Zening Fu at the Tri‑Institutional Center for Translational Research in Neuroimaging and Data Science in Atlanta.",
+        "Results were published in the journal Communications Biology.",
+        "Cannabis users outperformed non‑users on six of nine cognitive tests, including memory, reasoning, and vocabulary.",
+        "Brain scans showed stronger functional connections in older cannabis users compared to non‑users.",
+        "The researchers described the work as observational and not causal."
+      ],
+      "conclusion": "The findings suggest a possible link between cannabis use and preserved cognition in aging, but operational decisions should await controlled studies before treating it as a proven brain‑health strategy."
+    },
+    {
+      "title": "Local Americans Beg Iran to Blow Up the Data Centers in Their Neighborhoods",
+      "url": "https://futurism.com/artificial-intelligence/local-americans-beg-iran-to-blow-up-the-data-centers-in-their-neighborhoods",
+      "image": "https://futurism.com/wp-content/uploads/2026/12/americans-beg-iran-data-centers.jpg?quality=85&w=1200",
+      "source": "Futurism",
+      "language": "en",
+      "que_paso": "Iranian national security chief Mohsen Rezaei warned that a renewed conflict initiated by President Donald Trump would lead Iran to target artificial‑intelligence data centers in the United States, and the threat quickly sparked viral social‑media posts from Americans urging Iran to act. The remarks came amid a midterm election cycle where anti‑AI sentiment was high and Democratic candidates used opposition to new data‑center construction as a campaign issue.",
+      "datos": [
+        "Mohsen Rezaei, Iran's top national security official, said the threat in a CNN interview that aired on Monday.",
+        "He warned that the US capital market would suffer a massive collapse and no American family would be untouched.",
+        "Iran has previously struck non‑AI data centers in the United Arab Emirates and Bahrain.",
+        "A viral post shared the coordinates of a data center at 3801 Britton Rd, Mansfield, TX 76063, describing it as roughly 429,600 sq ft on a 27‑acre site.",
+        "Polls before the midterm elections showed 57 % of Americans believed AI was outright bad for society, and voters supported 40 of 41 local ballot measures restricting AI data centers."
+      ],
+      "conclusion": "The episode highlights how geopolitical tensions can translate into direct threats against domestic AI infrastructure, while strong public opposition to data‑center expansion may force policymakers and operators to reassess security and community‑engagement strategies."
+    },
+    {
+      "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
+      "url": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
+      "image": "https://static01.nyt.com/images/2026/11/30/pageoneplus/00xp-aibooks/00xp-aibooks-mediumSquareAt3X.png",
+      "source": "NYT Tech",
+      "language": "en",
+      "que_paso": "A number of independent used‑book retailers have suddenly received bulk purchases that far exceed typical demand. The sellers, many operating small shops, suspect the orders are placed by entities seeking large quantities of text for machine‑learning purposes, raising concerns about how their inventory might be exploited.",
+      "datos": [
+        "Used booksellers reported receiving unusually large orders of titles.",
+        "The orders generated a significant revenue boost for the sellers.",
+        "Some sellers suspect the purchased books are being used to train artificial intelligence models.",
+        "Sellers view the AI training as a threat to their livelihoods.",
+        "The situation raises questions about the use of copyrighted material in AI model training."
+      ],
+      "conclusion": "If the books are being harvested for AI training without compensation, it could erode revenue for small booksellers and underscores the need for clearer legal rules on copyrighted content in AI development."
+    },
+    {
+      "title": "Un herido crítico por disparos de un agente del ICE en San Antonio, Texas",
+      "url": "https://www.europapress.es/internacional/noticia-herido-critico-disparos-agente-ice-san-antonio-texas-20261205144030.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261205144030_1200.jpg",
+      "source": "Europa Press Tecnología",
+      "language": "es",
+      "que_paso": "Un agente del ICE disparó contra José Marcos Izaguirre mientras huía a pie en San Antonio, dejándolo en estado crítico. El suceso se dio en medio de una ola de operativos de control migratorio en el sur de EE. UU.",
+      "datos": [
+        "Víctima: José Marcos Izaguirre",
+        "Autor del disparo: agente del Servicio de Inmigración y Control de Aduanas (ICE)",
+        "Lugar del tiroteo: San Antonio, Texas",
+        "Tipo de persecución: a pie",
+        "Estado de la víctima: crítico"
+      ],
+      "conclusion": "El caso evidencia los riesgos del uso letal de la fuerza en operativos de inmigración y sugiere revisar los protocolos de detención para reducir incidentes mortales."
+    },
+    {
+      "title": "El joven catalán detenido por el ICE en Estados Unidos regresa a Catalunya",
+      "url": "https://www.europapress.es/catalunya/noticia-joven-catalan-detenido-ice-estados-unidos-regresa-catalunya-20261205143922.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261205143922_120.jpg",
+      "source": "Europa Press Tecnología",
+      "language": "es",
+      "que_paso": "El conseller Jaume Duch informó que el joven catalán de 22 años, detenido por el ICE en EE. UU. en noviembre, ha sido devuelto a Cataluña y se ha reunido con su familia.",
+      "datos": [
+        "Jaume Duch, conseller de Unión Europea y Acción Exterior de la Generalitat, anunció la devolución",
+        "El detenido tiene 22 años",
+        "Fue arrestado por el Servicio de Inmigración y Control de Aduanas (ICE) en noviembre de 2026",
+        "El regreso se realizó a Cataluña, España",
+        "La familia del joven lo recibió al llegar"
+      ],
+      "conclusion": "El caso evidencia la capacidad de la Generalitat para intervenir en detenciones internacionales y la relevancia de la cooperación consular en la repatriación de ciudadanos."
+    },
+    {
+      "title": "Salvamento rescata a 422 personas en ocho embarcaciones cerca de Canarias desde la noche del viernes",
+      "url": "https://www.eldiario.es/canariasahora/migraciones/salvamento-rescata-422-personas-ocho-embarcaciones-cerca-canarias-noche-viernes_1_13719172.html",
+      "image": "https://static.eldiario.es/clip/39fea334-8530-4e9f-b57e-00bc090d1875_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "source": "elDiario.es",
+      "language": "es",
+      "que_paso": "Durante la madrugada del viernes y la mañana del sábado, los servicios de Salvamento Marítimo rescataron ocho embarcaciones con migrantes cerca de las Islas Canarias, seis dirigidas a El Hierro y dos a Lanzarote. Las operaciones fueron coordinadas por los patrulleros Salvamar Navia y Salvamar Dipha, que acompañaron a los cayucos desde su salida en Senegal y Marruecos hasta los puertos locales.",
+      "datos": [
+        "422 migrantes atendidos en total",
+        "337 personas desembarcaron en el puerto de La Restinga (El Hierro)",
+        "El primer cayuco llegó a las 21:00 con 55 personas (50 hombres, 4 mujeres, 1 menor) tras cinco días de navegación desde Mbour, Senegal",
+        "El segundo cayuco arribó a las 23:00 con 56 personas (54 hombres, 2 menores) tras cinco días desde Saint‑Louis, Senegal",
+        "En Lanzarote, dos embarcaciones procedentes de Marruecos llegaron con 35 y 50 personas, todas hombres, de los cuales 17 son menores",
+        "Una de las embarcaciones de Lanzarote transportaba a un menor que fue derivado a un centro hospitalario"
+      ],
+      "conclusion": "El volumen y la rapidez de las llegadas ponen de relieve la presión creciente sobre los recursos de rescate y atención en Canarias, subrayando la necesidad de reforzar la coordinación operativa y los protocolos de atención a menores."
+    },
+    {
+      "title": "Los expertos coinciden: bajar un grado la calefacción ahorra un 7% de energía",
+      "url": "https://www.xataka.com/energia/expertos-coinciden-bajar-grado-calefaccion-ahorra-7-energia",
+      "image": "https://i.blogs.es/9b8e70/huum-3_nf1qkjgf4-unsplash/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "Los especialistas advierten que reducir la temperatura del termostato en un grado durante el uso cotidiano de la calefacción puede generar un ahorro significativo de energía, y recomiendan ajustar la programación según la ocupación del inmueble. Además, indican que mantener la calefacción encendida todo el día no es la opción más eficiente y sugieren medidas complementarias para minimizar pérdidas térmicas.",
+      "datos": [
+        "Bajar el termostato un grado puede suponer un ahorro de hasta el 7 % de energía.",
+        "El rango recomendado de temperatura para la calefacción es entre 20 °C y 21 °C cuando hay ocupantes.",
+        "El IDAE aconseja apagar la calefacción durante la noche o, en inmuebles mal aislados, mantenerla alrededor de 15 °C.",
+        "El estudio citado proviene de El Confidencial y es reforzado por Madridinforma.",
+        "Mantener la calefacción encendida varias horas al día incrementa el consumo proporcionalmente a la diferencia entre interior y exterior.",
+        "El IDAE sugiere bajar persianas y usar cortinas para evitar pérdidas de calor nocturnas."
+      ],
+      "conclusion": "Aplicar estos ajustes permite reducir el consumo y los costes energéticos sin sacrificar el confort, una práctica clave para la gestión eficiente de edificios y hogares."
+    },
+    {
+      "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+      "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-jensen-transcript-cjqh/02biz-jensen-transcript-cjqh-mediumSquareAt3X.jpg",
+      "source": "NYT Tech",
+      "language": "en",
+      "que_paso": "Nvidia CEO Jensen Huang testified in a closed‑door House hearing, stating that after accompanying President Donald Trump on a May visit to China he met with a woman identified as Alice Huang, who is linked to Chinese intelligence. The disclosure was made to members of the U.S. House of Representatives and was not part of the public record.",
+      "datos": [
+        "Jensen Huang is the chief executive officer of Nvidia",
+        "The meeting occurred after a May 2026 trip to China with President Donald Trump",
+        "The woman he met is named Alice Huang and is described as linked to Chinese intelligence",
+        "Huang disclosed the meeting during a closed‑door session before House members"
+      ],
+      "conclusion": "The revelation raises security and compliance concerns for a leading AI chip maker, suggesting that U.S. officials may scrutinize corporate ties to foreign intelligence in the context of strategic technology partnerships."
+    },
+    {
+      "title": "El kakapo es el loro más raro y amenazado del mundo: ha pasado de 51 a 325 ejemplares tras 30 años de rescate",
+      "url": "https://www.xataka.com/ecologia-y-naturaleza/1995-apenas-habia-51-ejemplares-loro-pesado-mundo-hoy-325-su-supervivencia-empieza-a-ser-posible",
+      "image": "https://i.blogs.es/9aac76/kakapo_head/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "El Departamento de Conservación de Nueva Zelanda (DOC) informó que en 2026 la población de kakapos alcanzó 325 individuos, tras décadas de un programa de recuperación que comenzó en 1995. La temporada actual registró 90 polluelos, lo que eleva el número total de aves de 235 a 325.",
+      "datos": [
+        "En 1995 había solo 51 kakapos, de los cuales 20 eran hembras.",
+        "En 2026 la población total subió de 235 a 325 aves.",
+        "La temporada 2026 produjo 90 polluelos, cifra que tardó 16 años en alcanzarse en el programa anterior.",
+        "Durante la temporada 2026 se anidaron 79 hembras, pusieron 258 huevos y eclosionaron 106 crías.",
+        "El último registro de más de 300 individuos data de hace aproximadamente 75 años.",
+        "Los kakapos viven hasta 80 años, pesan hasta 4 kg y sólo se reproducen cada 2‑4 años cuando los árboles nativos fructifican."
+      ],
+      "conclusion": "El incremento demuestra que la inversión sostenida y basada en datos puede revertir la trayectoria de especies críticas, ofreciendo un modelo de gestión de recursos escasos aplicable a proyectos de alta complejidad y larga duración."
+    },
+    {
+      "title": "Solitaire is having a moment",
+      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/solitaireish_Key-Art.png?quality=90&strip=all&crop=0%2C3.4506680566948%2C100%2C93.09866388661&w=1200",
+      "source": "The Verge",
+      "language": "en",
+      "que_paso": "Several indie developers have released new takes on solitaire in recent weeks, including an Apple Arcade roguelike called Solitaire(ish) from Playstack, Puzzmo’s anniversary lineup featuring (Not) Solitaire and a browser version of Zach Gage’s Flipflop Solitaire, and a Playdate port named Rae’s Solitaire.",
+      "datos": [
+        "Solitaire(ish) is an Apple Arcade exclusive developed by Playstack, the indie studio behind Balatro.",
+        "(Not) Solitaire is an online variant hosted on Puzzmo that shows multiple players in a shared virtual room.",
+        "Puzzmo released these games while marking its third anniversary.",
+        "Flipflop Solitaire, originally designed by Zach Gage a decade ago, is now available in a browser version on Puzzmo.",
+        "Rae’s Solitaire was adapted for the Playdate, Panic’s handheld console with a black‑and‑white screen.",
+        "The Verge article reporting this was published on December 6, 2026."
+      ],
+      "conclusion": "The wave of reinvented solitaire shows how classic, low‑cost games can be repurposed for modern platforms, giving indie studios a low‑risk way to attract users and generate revenue."
+    },
+    {
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "image": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/191:100/w_1280,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
+      "source": "Wired",
+      "language": "en",
+      "que_paso": "Anthropic released a theoretical, impractical attack on lattice‑based post‑quantum cryptography, prompting the newly formed Cryptography Incident Review Group to post a vague \"forthcoming statement\" page after Thanksgiving, which sparked widespread alarm. Prominent figures including Elon Musk, Cloudflare CEO Matthew Prince, and researcher Scott Aaronson added to the noise with speculative posts, while Bitcoin’s price dropped sharply amid the confusion.",
+      "datos": [
+        "Anthropic announced a theoretical attack on lattice‑based post‑quantum cryptography in early December 2026.",
+        "The Cryptography Incident Review Group (CIRG) posted a \"forthcoming statement\" page after Thanksgiving (Nov 28 2026).",
+        "Elon Musk tweeted on X that he heard rumors of an AI lab cracking 2048‑bit RSA, without any supporting evidence released.",
+        "Cloudflare CEO Matthew Prince warned that RSA and Elliptic Curve cryptography might be affected and later advised following NSA guidelines to adopt post‑quantum algorithms.",
+        "Bitcoin’s market price fell sharply following the cryptography panic.",
+        "Scott Aaronson of the University of Texas at Austin posted early rumors about Anthropic’s research on his blog to promote transparency."
+      ],
+      "conclusion": "The episode shows how speculative posts can amplify panic around emerging cryptographic risks, underscoring the need for clear, authoritative communication and immediate migration to post‑quantum standards."
+    },
+    {
+      "title": "Qué debes comer si tomaste alcohol de más y quieres minimizar los síntomas de la resaca",
+      "url": "https://www.bbc.com/mundo/articles/cm20qdev2xqyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/news/1200/branded_mundo/584d/live/a93c54e0-eff7-11f1-94e8-f5fc2bd6120d.jpg",
+      "source": "BBC Mundo",
+      "language": "es",
+      "que_paso": "El médico Andrew Scholey, del Alcohol Hangover Research Group, explicó que lo que se come antes, durante y después de una noche de copas influye en la velocidad de absorción del alcohol y en la intensidad de la resaca. Recomienda consumir una comida completa, preferiblemente pasta integral con proteínas magras y verduras, y beber agua entre cada trago para ralentizar la absorción.",
+      "datos": [
+        "Andrew Scholey es profesor de Psicofarmacología Humana en la Universidad de Northumbria y miembro del Alcohol Hangover Research Group, que reúne a unos 20 científicos internacionales.",
+        "El grupo señala que la velocidad de absorción del alcohol depende de si el estómago está vacío o lleno.",
+        "Scholey sugiere comer pasta integral rica en fibra antes de beber, acompañada de proteínas magras como pollo, pescado, garbanzos o lentejas y verduras de colores.",
+        "Recomienda beber un vaso de agua entre cada bebida alcohólica para reducir la velocidad de paso del alcohol al torrente sanguíneo.",
+        "Prefiere los frutos secos a las patatas fritas porque las fritas contienen grasas saturadas que pueden irritar el estómago."
+      ],
+      "conclusion": "Seguir esas pautas puede disminuir la inflamación y la rapidez de absorción del alcohol, reduciendo la intensidad de la resaca al día siguiente."
+    },
+    {
+      "title": "El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-aprueba-por-unanimidad-la-gestora-pilotada-por-armengol-ahora-mas-que-nunca-nos-toca-defender-una-democracia-fuerte-y-robusta.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/MZDMZCOCMRAVZGQXORKYCNR4HM.jpg?auth=8ad65ba3267266ca4ed151022415869b9d7ef8217dd2c1e58e3e0322859efe78",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "El comité del PSOE aprobó por unanimidad la gestora propuesta por Marga Armengol y la presidenta interina de la dirección elogió a Pedro Sánchez, subrayando la necesidad de defender una democracia fuerte y robusta. El cónclave ovacionó al exsecretario general reconociendo su legado.",
+      "datos": [
+        "La votación fue unánime entre los miembros del PSOE presentes.",
+        "La gestora está liderada por Marga Armengol.",
+        "La presidenta interina de la dirección elogió a Pedro Sánchez, calificando su legado de “dignidad enorme”.",
+        "El cónclave ovacionó al exsecretario general del partido.",
+        "Se enfatizó la necesidad de defender una democracia “fuerte y robusta”."
+      ],
+      "conclusion": "Esta unanimidad refuerza la alineación interna del PSOE con la visión de Armengol y muestra un compromiso colectivo de proteger la democracia, lo que sugiere una mayor cohesión para futuras decisiones estratégicas."
+    },
+    {
+      "title": "Por qué Trump otorgó un indulto póstumo a la estrella del jazz Billie Holiday",
+      "url": "https://www.bbc.com/mundo/articles/c83vg7de6r49o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/news/1200/branded_mundo/39c1/live/19287a00-f0a1-11f1-bfdd-1def33bf93bb.jpg",
+      "source": "BBC Mundo",
+      "language": "es",
+      "que_paso": "El presidente Donald Trump concedió un indulto póstumo a la legendaria cantante de jazz Billie Holiday, cuya condena por posesión de narcóticos en 1947 había sido polémica. La decisión se enmarca en una serie de indultos simbólicos que el mandatario ha otorgado esta semana, entre ellos a Pete Rose y al boxeador Joe Louis.",
+      "datos": [
+        "El indulto se emitió el miércoles y se anunció el viernes de la misma semana",
+        "Billie Holiday fue condenada en 1947 por posesión de heroína y sentenciada a un año y un día de prisión",
+        "Trump ha concedido más de 60 indultos en total durante este periodo",
+        "Holiday falleció en 1959 a los 44 años; su nombre real era Eleanora Fagan",
+        "La canción \"Strange Fruit\" fue nombrada canción del siglo por la revista Time en 1999"
+      ],
+      "conclusion": "El gesto muestra cómo la autoridad presidencial puede reexaminar casos históricos, generando discusión sobre la justicia simbólica y la influencia cultural de figuras como Holiday."
+    },
+    {
+      "title": "Ebro S400 Plus HEV, primeras impresiones: un serio candidato a ser el nuevo coche del pueblo",
+      "url": "https://www.xataka.com/movilidad/ebro-s400-plus-hev-opiniones-primera-toma-contacto-fotos",
+      "image": "https://i.blogs.es/7fecfc/img_3400-2/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "Ebro, la marca española revitalizada con capital chino, ha lanzado la versión Plus de su híbrido S400, apuntando a compradores mayores y jóvenes que buscan un SUV asequible. El modelo incorpora mejoras de rendimiento y un equipamiento tecnológico avanzado, y sus ventas ya superan a competidores tradicionales en el mercado español.",
+      "datos": [
+        "Ebro ha vendido 23.664 coches en España en lo que lleva del año, según datos de ANFAC.",
+        "Esta cifra supera en aproximadamente 5.000 unidades a las ventas de Ford en el mismo periodo.",
+        "Jaecoo ha colocado 13.000 unidades en el mercado, mientras Opel ha registrado cerca de 26.000 matrículas hasta noviembre.",
+        "El S400 Plus HEV incorpora una pantalla de infoentretenimiento de 12,3 pulgadas compatible con Android Auto y Apple CarPlay.",
+        "El vehículo incluye cargador inalámbrico de 50 W, cámara panorámica de 540°, volante calefactado y tres modos de regeneración en la frenada.",
+        "Pedro Calef, CEO de Ebro, afirmó que el modelo está pensado para clientes tanto de mayor como de menor edad."
+      ],
+      "conclusion": "El éxito de ventas y la propuesta híbrida de bajo coste posicionan a Ebro como un competidor serio en el segmento SUV, lo que implica oportunidades y retos operativos para la cadena de suministro y la estrategia de mercado."
+    },
+    {
+      "title": "Aragón contratará dos helicópteros medicalizados y no concreta cuándo recuperará el servicio de emergencias",
+      "url": "https://www.eldiario.es/aragon/aragon-contratara-helicopteros-medicalizados-no-concreta-recuperara-servicio-emergencias_1_13718991.html",
+      "image": "https://static.eldiario.es/clip/124bcdb5-8212-4ea4-b550-b6938e7fe655_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "source": "elDiario.es",
+      "language": "es",
+      "que_paso": "El Gobierno de Aragón activó una contratación de urgencia para sustituir los helicópteros medicalizados que dejó sin servicio la quiebra de Eliance Helicopter Global Services. Seleccionó a Avincis Aviation España y SAF Hélicoptères para operar en Zaragoza y Teruel, aunque los aviones no estarán operativos durante el próximo puente festivo.",
+      "datos": [
+        "Avincis Aviation España operará un helicóptero A109S desde la base de Villanueva de Gállego (Zaragoza) y lo sustituirá por un A109E a partir del segundo mes",
+        "SAF Hélicoptères aportará un Airbus H135 P3 para la base de Teruel",
+        "El contrato de emergencia tiene una duración estimada de seis meses",
+        "El helicóptero de Teruel estuvo parado desde el 21 de noviembre por una avería y el de Zaragoza dejó de prestar servicio el viernes anterior al 6 de diciembre de 2026",
+        "La movilización del nuevo aparato debe realizarse en un máximo de siete días naturales desde la aceptación escrita del contrato"
+      ],
+      "conclusion": "Esta medida garantiza la continuidad parcial del transporte sanitario aéreo mientras se prepara la contratación ordinaria, pero la falta de disponibilidad inmediata mantiene una dependencia temporal de la cobertura aérea de la Guardia Civil."
+    },
+    {
+      "title": "Vecinas de Granada llevan veinte años levantando un belén que se recorre a pie y su historia se remonta a la antigua Roma",
+      "url": "https://www.xataka.com/magnet/vecinas-granada-llevan-veinte-anos-levantando-belen-que-se-recorre-a-pie-su-historia-se-remonta-a-antigua-roma",
+      "image": "https://i.blogs.es/5b9dbb/portal/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "La Asociación de Mujeres Zalabí organiza en Exfiliana una recreación inmersiva y transitable del nacimiento que ocupa un solar al aire libre en lugar de exhibirse tras vitrinas. La iniciativa comunitaria sustituye a los actores vivos por figuras a escala real integradas en réplicas de oficios tradicionales locales por donde el público camina libremente. El proyecto transforma una celebración estacional en un recorrido etnográfico que articula el turismo del municipio a través de su propio trazado urbano.",
+      "datos": [
+        "Inicio del proyecto comunitario: año 2006 en el barrio de Las Casillas, alrededor de la calle Libertad.",
+        "Fechas oficiales de apertura: del martes 8 de diciembre de 2026 al viernes 8 de enero de 2027, con acceso gratuito ininterrumpido según el Patronato Provincial de Turismo.",
+        "Organización: Asociación de Mujeres Zalabí en coordinación con el Ayuntamiento del Valle del Zalabí.",
+        "Toponimia documentada: Exfiliana procede del asentamiento romano Ex-Julia ('fuera de Guadix').",
+        "Digitalización y señalización: incorporación de códigos QR en la plaza de la iglesia y cartelería guía hacia puntos locales como la Casa Caramelo."
+      ],
+      "conclusion": "La iniciativa demuestra cómo un despliegue operativo autogestionado y de bajo coste técnico puede estructurar la dinamización turística y patrimonial de un municipio sin recurrir a infraestructuras comerciales complejas."
+    },
+    {
+      "title": "150 vecinos participan este fin de semana en el pesebre viviente de este pueblo gaditano conocido por sus dulces y sus vistas",
+      "url": "https://www.eldiario.es/viajes/150-vecinos-participan-semana-pesebre-viviente-pueblo-gaditano-conocido-dulces-vistas-pm_1_13718705.html",
+      "image": "https://static.eldiario.es/clip/5c7dcdee-d59a-4abd-9b0f-9009b4e404de_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "source": "elDiario.es",
+      "language": "es",
+      "que_paso": "Este domingo 6 de diciembre, alrededor de 150 residentes de Bornos se convirtieron en los protagonistas de un pesebre viviente en el centro del municipio, recreando escenas bíblicas y cotidianas de la época. La actuación, organizada por asociaciones locales, se desarrolló en la calle Calvario y la ermita del Calvario, ofreciendo a los visitantes una experiencia cultural y paisajística durante el puente de diciembre.",
+      "datos": [
+        "150 vecinos y vecinas participaron como actores del pesebre viviente",
+        "El evento tuvo lugar el domingo 6 de diciembre de 2026",
+        "Se representaron aproximadamente 30 escenas diferentes a lo largo de la calle Calvario",
+        "Bornos fue nombrado la \"Más Mágica de Andalucía\" en 2025",
+        "El escenario incluyó la ermita del Calvario, que alberga una talla de San Francisco de Paula del siglo XVIII y un lienzo del Descendimiento de la escuela italiana del siglo XVI"
+      ],
+      "conclusion": "El pesebre viviente refuerza la identidad cultural de Bornos y atrae turismo regional, lo que beneficia a la economía local y preserva tradiciones comunitarias."
+    },
+    {
+      "title": "Qué es \"el niño que se ahoga\", uno de los experimentos mentales más influyentes de la filosofía contemporánea",
+      "url": "https://www.bbc.com/mundo/articles/crkvxdz5z3vo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/news/1200/branded_mundo/7262/live/f006c3f0-6a4c-11f1-9742-4f68b41a569d.jpg",
+      "source": "BBC Mundo",
+      "language": "es",
+      "que_paso": "Peter Singer, filósofo australiano de la Universidad de Oxford, formuló en 1971 el experimento mental del niño que se ahoga mientras caminaba por el jardín de Worcester College, planteando que la obligación moral de salvar al niño es análoga a la de donar a causas de vida salvada. El escenario sirve para criticar la inacción frente a la pobreza y el sufrimiento global, especialmente durante la crisis de Bangladesh.",
+      "datos": [
+        "Singer ideó el experimento en 1971 cuando tenía 24 años.",
+        "El ensayo \"Famine, Affluence, and Morality\" se publicó en 1972 en la revista Philosophy and Public Affairs.",
+        "En noviembre de 1971 Singer describió la muerte de personas en Bengala Oriental por falta de alimentos, refugio y atención médica.",
+        "La Guerra de Liberación de Bangladés dejó al menos 9 millones de refugiados indigentes.",
+        "El escenario se sitúa en un estanque del Worcester College, Oxford, donde el autor llevaba puestos sus zapatos más caros."
+      ],
+      "conclusion": "El argumento muestra que pequeñas donaciones pueden salvar vidas, por lo que los gestores operacionales deben integrar decisiones de gasto con criterios de impacto moral y eficiencia."
+    },
+    {
+      "title": "Por fin una victoria para Paris Jackson: la hija del rey del pop consigue que los albaceas de su padre le paguen un millón de dólares",
+      "url": "https://elpais.com/gente/2026-12-05/por-fin-una-victoria-para-paris-jackson-la-hija-del-rey-del-pop-consigue-que-los-albaceas-de-su-padre-le-paguen-un-millon-de-dolares.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/66VUBKTCRVG3RBI5OVBDR7CSCY.jpg?auth=02c3db666f0284756f19886f4a9b76c8aa397bbe3ac887c48cd59362ba406473",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Después de varios meses de denuncias contra los albaceas del patrimonio de Michael Jackson por presunto beneficio propio y negligencia, el viernes 4 de diciembre de 2026 un juzgado de Los Ángeles dictó sentencia a favor de Paris Jackson, obligando a los administradores a pagarle un millón de dólares.",
+      "datos": [
+        "Paris Jackson presentó la demanda contra los albaceas del patrimonio de Michael Jackson.",
+        "El tribunal que falló es el Tribunal del Condado de Los Ángeles.",
+        "La sentencia se dictó el viernes 4 de diciembre de 2026.",
+        "El monto ordenado a pagar es de un millón de dólares.",
+        "Un representante de los demandados declaró que cumplirán la decisión."
+      ],
+      "conclusion": "La decisión obliga a los administradores a responder financieramente, reforzando la responsabilidad fiduciaria de los albaceas y creando un precedente para futuros litigios de herederos."
+    },
+    {
+      "title": "Alegría (PSOE) afirma que no tienen \"tiempo que perder\" y que harán una oposición \"distinta\" al Gobierno \"Francoenstein\"",
+      "url": "https://www.europapress.es/nacional/noticia-alegria-psoe-afirma-no-tienen-tiempo-perder-haran-oposicion-distinta-gobierno-francoenstein-20261205120352.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261205120352_1200.jpg",
+      "source": "Europa Press Ciencia",
+      "language": "es",
+      "que_paso": "Pilar Alegría, secretaria general del PSOE de Aragón, declaró este sábado que el partido no dispone de tiempo para esperar y que su estrategia de oposición será radicalmente distinta a la que ha prevalecido en los últimos cuatro años. Criticó al gobierno encabezado por PP y Vox, al que calificó de \"Francoenstein\", y advirtió que intentará recortar derechos y libertades.",
+      "datos": [
+        "Pilar Alegría, secretaria general del PSOE de Aragón, habló el sábado 6 de diciembre de 2026.",
+        "Calificó al gobierno de PP y Vox como \"Francoenstein\" y afirmó que será \"intransigente\" con él.",
+        "Aseguró que el PSOE no tiene \"tiempo que perder\" y que la oposición será \"muy distinta\" a la de los últimos cuatro años.",
+        "Afirmó que el gobierno pretende \"recortar derechos y libertades\".",
+        "Se refirió a los cuatro años de gestión del actual gobierno como un periodo que el país ha tenido que soportar."
+      ],
+      "conclusion": "Esta postura indica que el PSOE de Aragón adoptará una línea más combativa, lo que podría intensificar el debate legislativo y afectar la agenda de reformas del gobierno."
+    },
+    {
+      "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
+      "url": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
+      "image": "https://media.wired.com/photos/6b13106cf0d8fad8b2a11a31/191:100/w_1280,c_limit/674416897",
+      "source": "Wired",
+      "language": "en",
+      "que_paso": "Researchers reported that tardigrade cells are pre‑organized to survive dehydration, with a densely packed cytoplasm and most ribosomes kept inactive even under normal conditions, and that blocking protein synthesis during rehydration hampers recovery.",
+      "datos": [
+        "The study was published in the journal Nature.",
+        "Tardigrade cells contain nearly three times as much dry matter as typical human cells.",
+        "About 83 % of tardigrade ribosomes remain in a hibernated state while the animals are hydrated and feeding.",
+        "Experimental inhibition of protein synthesis during rehydration caused tardigrades to struggle to restart biological activity.",
+        "Tardigrades can survive exposure to the vacuum of space, extreme temperatures, and high doses of radiation."
+      ],
+      "conclusion": "Understanding these pre‑emptive cellular defenses could inform the design of robust synthetic biology systems and improve preservation techniques for biotech products."
+    },
+    {
+      "title": "La teoría más amarga sobre el declive de la fertilidad: los jóvenes creen que tener hijos les hará más infelices",
+      "url": "https://www.xataka.com/magnet/teoria-amarga-declive-fertilidad-jovenes-creen-que-tener-hijos-les-hara-infelices",
+      "image": "https://i.blogs.es/f148d0/photo-1614704491351-999da01877ae/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "Un estudio reciente llamado \"Matrimonio, hijos y prioridades vitales\" encuestó a unos 8.000 adultos estadounidenses y encontró que, para la mayoría de los solteros de 25 a 34 años, factores como la relación de pareja, la carrera y la vivienda son percibidos como más importantes para la satisfacción vital que tener hijos. Al mismo tiempo, encuestas en España muestran que los motivos para no tener hijos varían entre la falta de recursos económicos, problemas de conciliación y la simple falta de deseo de maternidad, lo que mantiene abierta la discusión entre una explicación cultural y una económica del descenso de la fecundidad.",
+      "datos": [
+        "\"Matrimonio, hijos y prioridades vitales\" encuestó a aproximadamente 8.000 adultos estadounidenses",
+        "Los encuestados de 25‑34 años sin hijos valoran más la relación amorosa, la carrera, finanzas holgadas y vivienda propia que la paternidad",
+        "Según Pew, el 57 % de los adultos estadounidenses menores de 50 años sin hijos que afirman no tenerlos lo hacen porque no los quieren",
+        "En la encuesta del CIS en España, el 77 % cita falta de medios económicos y el 44 % problemas de conciliación como razones para no tener hijos",
+        "En la Encuesta de Fecundidad del INE 2025, el 42 % de las mujeres españolas encuestadas indica que no quiere ser madre"
+      ],
+      "conclusion": "Los datos sugieren que, más allá de la capacidad económica, las preferencias personales y la percepción de bienestar influyen significativamente en la decisión de tener hijos, lo que implica que políticas de recursos humanos y de apoyo familiar deben abordar tanto factores financieros como culturales para mitigar la caída de la natalidad."
+    },
+    {
+      "title": "Los enemigos de James Bond llevan décadas disparándole y su puntería es un auténtico desastre",
+      "url": "https://www.eldiario.es/spin/enemigos-james-bond-llevan-decadas-disparandole-punteria-autentico-desastre-pm_1_13713846.html",
+      "image": "https://static.eldiario.es/clip/7f24aa89-6675-4f52-a150-44d228103fe7_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "source": "elDiario.es",
+      "language": "es",
+      "que_paso": "El artículo analiza cómo, a lo largo de cinco décadas, los villanos de la saga de James Bond han fallado sistemáticamente al intentar dispararle al agente, describiendo el fenómeno narrativo del \"efecto Stormtrooper\" y la \"ley de conservación del ninjutsu\". Además, señala que la última muerte cinematográfica de Bond ocurrió en 2021 con \"Sin tiempo para morir\", y que la franquicia se prepara para el relevo de Daniel Craig por Robert Pattinson.",
+      "datos": [
+        "El recuento publicado en 2012 en New Scientist por Gordon Stanger contabilizó 4.662 disparos contra Bond en los primeros 50 años de la franquicia.",
+        "Tras ese recuento, el número total de disparos realizados contra el personaje se acercó a 5.000.",
+        "La muerte de Bond en pantalla tuvo lugar en 2021 con la película \"Sin tiempo para morir\".",
+        "El villano Lyutsifer Safin fue interpretado por Rami Malek.",
+        "Daniel Craig defendió la necesidad de un reinicio del personaje antes de su salida.",
+        "Robert Pattinson será el próximo actor en interpretar a James Bond."
+      ],
+      "conclusion": "El análisis muestra cómo la protección narrativa garantiza la continuidad de la saga, pero la muerte de Bond y el cambio de intérprete indican que los futuros guiones podrían replantear esas convenciones para mantener la credibilidad y el interés del público."
+    },
+    {
+      "title": "Walt Disney prefirió bloquear el 'Peter Pan' de Audrey Hepburn, que pudo reportar una millonada a un hospital infantil, antes que permitir otra versión de su clásico animado",
+      "url": "https://www.eldiario.es/spin/walt-disney-prefirio-bloquear-peter-pan-audrey-hepburn-pudo-reportar-millonada-hospital-infantil-permitir-version-clasico-animado-pm_1_13701841.html",
+      "image": "https://static.eldiario.es/clip/5fc9b060-1093-4e6e-8fea-f5b38c5ea3c9_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "source": "elDiario.es",
+      "language": "es",
+      "que_paso": "Walt Disney impidió que se realizara una versión cinematográfica de acción real de \"Peter Pan\" con Audrey Hepburn y Laurence Olivier, argumentando que competía con su película animada de 1953, lo que desencadenó una larga disputa legal con el Great Ormond Street Hospital, titular de los derechos de la obra. La controversia se prolongó varios años y sólo se resolvió con una compensación limitada en 1969.",
+      "datos": [
+        "La película animada de Disney \"Peter Pan\" se estrenó en 1953.",
+        "El proyecto de adaptación en vivo se inició en 1964 bajo la dirección de George Cukor.",
+        "El presupuesto previsto para la versión de Cukor era de diez millones de dólares.",
+        "En 1939 Disney pagó 5.000 libras esterlinas al Great Ormond Street Hospital por los derechos de la película animada.",
+        "J. M. Barrie legó en 1929 los derechos cinematográficos de su obra al Great Ormond Street Hospital.",
+        "La disputa legal se resolvió en 1969 cuando el hospital aceptó una compensación económica modestamente inferior a sus expectativas."
+      ],
+      "conclusion": "El caso ilustra la disposición de Disney a proteger sus activos clave aun a costa de limitar ingresos potenciales de terceros, una lección sobre la gestión de derechos de propiedad intelectual y sus repercusiones financieras para socios externos."
     }
   ]
 }
