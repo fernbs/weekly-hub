@@ -1,858 +1,633 @@
 {
-  "generated": "2026-12-14T10:15:22.839930",
-  "count": 53,
+  "generated": "2026-12-15T16:15:35.199433",
+  "count": 38,
   "articles": [
     {
-      "title": "La Policía despliega un operativo en el campamento Los Rosales de Ceuta para buscar a los migrantes con asilo denegado",
-      "url": "https://www.europapress.es/nacional/noticia-policia-despliega-operativo-campamento-rosales-ceuta-buscar-migrantes-asilo-denegado-20261214103703.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261214103703_1200.jpg",
+      "title": "Denunciado por atentar contra la dignidad humana el centro comercial coruñés que tuvo a tres mujeres 53 horas con la mano en un Fiat",
+      "url": "https://elpais.com/sociedad/2026-12-15/denunciado-por-atentar-contra-la-dignidad-humana-el-centro-comercial-corunes-que-tuvo-a-tres-mujeres-53-horas-con-la-mano-en-un-fiat.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/VZVRRP2ELNB5NCVJNLWH6TFXUM.jpg?auth=940b076106949a5b351003c4bafa7a9aae32f1a9bdb228d6f2fa7db6c98bf358&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Facua ha anunciado que presentará una denuncia contra el centro comercial Coruña The Style Outlets en Culleredo por organizar un concurso en el que tres mujeres mantuvieron la mano pegada a un Fiat 500 durante 53 horas sin dormir ni ir al baño, con el objetivo de ganar el vehículo. La entidad considera que la prueba vulnera la dignidad humana y la legislación gallega de espectáculos, y la llevará ante el ayuntamiento local.",
+      "datos": [
+        "El concurso comenzó con 35 participantes el sábado por la mañana y, tras dos días, solo permanecieron tres mujeres.",
+        "Las tres ganadoras estuvieron 53 horas sin dormir ni usar el baño mientras mantenían la mano al coche.",
+        "El premio era un Fiat 500 valorado en aproximadamente 21 000 euros.",
+        "La Ley 10/2017 del 27 de diciembre de Galicia prohíbe los espectáculos que atenten contra la dignidad humana y asigna al ayuntamiento la competencia de inspección y sanción (artículos 5 y 39.3).",
+        "El Ministerio de Consumo declaró que no tiene competencia y que corresponde la normativa autonómica; la Xunta de Galicia aún no ha respondido."
+      ],
+      "conclusion": "El caso alerta sobre los límites legales y éticos de los concursos promocionales, indicando que los ayuntamientos pueden intervenir para proteger la dignidad de los participantes y evitar sanciones por incumplir la normativa autonómica."
+    },
+    {
+      "title": "Plane Collision at JFK Airport Leaves at Least 3 Injured",
+      "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
+      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15xp-plane-collision-handout/15xp-plane-collision-handout-mediumSquareAt3X-v2.jpg",
+      "source": "New York Times",
+      "language": "en",
+      "que_paso": "Two aircraft collided on the ground at JFK International Airport when their tails struck each other on a terminal ramp on Tuesday, injuring at least three people. The incident involved the aircraft crews and airport ground staff, and officials confirmed the injuries were not life‑threatening.",
+      "datos": [
+        "The collision occurred on Tuesday, December 15, 2026.",
+        "The location was the terminal ramp at John F. Kennedy International Airport.",
+        "At least three individuals sustained injuries.",
+        "All injuries were reported as non‑life‑threatening.",
+        "The impact involved the tails of two planes.",
+        "Airport officials publicly acknowledged the incident."
+      ],
+      "conclusion": "The event highlights the need for stricter ground‑handling protocols to prevent ramp collisions, which can cause injuries and operational delays."
+    },
+    {
+      "title": "Ahora sí que sí: SpaceX ha anunciado la fecha del vuelo 16 de Starship (y será pronto)",
+      "url": "https://www.xataka.com/espacio/spacex-ha-anunciado-fecha-vuelo-16-starship-sera-pronto",
+      "image": "https://i.blogs.es/e56a07/starship-spacex/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "SpaceX confirmó que el intento de vuelo 16 de Starship se realizará el 20 de diciembre, con ventanas de lanzamiento y recuperación previstas, y que, de fallar, habrá intentos los días 21, 22 y, finalmente, el 4 de enero. El objetivo es colocar en órbita una nueva tanda de satélites Starlink V3 y probar mejoras en la recuperación de ambas etapas mediante la torre Mechazilla, tras los problemas de la misión anterior.",
+      "datos": [
+        "El lanzamiento está programado para el 20 de diciembre, con ventana de 15:00 a 16:15 CT (22:00‑23:15 hora peninsular española).",
+        "Se desplegarán 24 satélites Starlink V3, de los cuales tres llevarán cámaras para inspeccionar el escudo térmico.",
+        "Cada satélite Starlink V3 aportará aproximadamente 1 terabit de capacidad a la constelación.",
+        "En el vuelo 15, la recuperación de la segunda etapa se logró, pero la primera etapa abortó por falta de combustible en el encendido de retorno.",
+        "SpaceX aumentó la reserva de propulsante para los encendidos de retorno y reforzó el escudo térmico con losetas curvas y mecanismos de retención adicionales."
+      ],
+      "conclusion": "Estas correcciones buscan lograr la recuperación completa de Starship y acelerar la expansión de la constelación Starlink V3, lo que aumentará significativamente la capacidad de banda ancha satelital disponible para clientes."
+    },
+    {
+      "title": "Rusia y Ucrania comienzan el gran de canje prisioneros con la entrega de los primeros 1.000 combatientes",
+      "url": "https://www.europapress.es/internacional/noticia-rusia-ucrania-comienzan-gran-canje-prisioneros-entrega-primeros-1000-combatientes-20261215163416.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261215163416_1200.jpg",
+      "source": "Europa Press Tecnología",
+      "language": "es",
+      "que_paso": "Las autoridades rusas y ucranianas anunciaron que, bajo la mediación de EE. UU. y los Emiratos Árabes Unidos, se realizó el primer intercambio de prisioneros de guerra en Bielorrusia, entregando 500 combatientes de cada lado. Este intercambio marca el inicio de un canje total de más de 3.000 prisioneros acordado entre ambos países.",
+      "datos": [
+        "El anuncio se hizo el martes 15 de diciembre de 2026.",
+        "El canje total pactado supera los 3.000 prisioneros.",
+        "El primer lote consistió en 1.000 combatientes, 500 de Rusia y 500 de Ucrania.",
+        "El intercambio se llevó a cabo en territorio bielorruso.",
+        "Estados Unidos y Emiratos Árabes Unidos actuaron como mediadores del acuerdo."
+      ],
+      "conclusion": "El intercambio muestra una apertura diplomática que podría facilitar futuras negociaciones y reducir la presión humanitaria en el conflicto."
+    },
+    {
+      "title": "Arctic saw record greening, worsening ocean acidification in 2026",
+      "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193468432-1152x648.jpg",
+      "source": "Ars Technica",
+      "language": "en",
+      "que_paso": "Scientists publishing the 2026 Arctic Report Card on Dec 8 highlighted that the Arctic is experiencing unprecedented vegetation growth while its Pacific Basin waters are acidifying at a dramatically faster rate, affecting both ecosystems and local fisheries. The report links these changes to the region warming roughly three times faster than the global average and to continued high fossil‑fuel emissions.",
+      "datos": [
+        "The Arctic is warming about three times the global average.",
+        "The Pacific Basin (Bering, Chukchi, Beaufort seas) is acidifying two to four times faster than the global ocean average, becoming the first basin with extensive corrosive conditions.",
+        "Earth’s oceans have absorbed 29 % of human‑caused CO₂ emissions and 90 % of atmospheric heat.",
+        "Red king crab and snow crab in Alaska are experiencing shell damage in the most corrosive Pacific Arctic waters.",
+        "In March 2026 the Arctic sea‑ice maximum extent was the smallest on record."
+      ],
+      "conclusion": "Accelerated acidification threatens key commercial crab species, while rapid greening reshapes habitats and permafrost, creating immediate challenges for Alaskan communities and broader climate feedbacks."
+    },
+    {
+      "title": "El Gobierno exige explicaciones a Feijóo por una sentencia del 'caso Kitchen' \"de extraordinaria gravedad\"",
+      "url": "https://www.europapress.es/nacional/noticia-gobierno-exige-explicaciones-feijoo-sentencia-caso-kitchen-extraordinaria-gravedad-20261215160257.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261215160257_1200.jpg",
       "source": "Europa Press Ciencia",
       "language": "es",
-      "que_paso": "La Policía Nacional inició un operativo en el campamento temporal Los Rosales, en Ceuta, con el objetivo de identificar a los residentes cuya solicitud de protección internacional había sido rechazada.",
+      "que_paso": "Elma Saiz, portavoz del Gobierno en funciones, solicitó al presidente del PP, Alberto Núñez Feijóo, que aclare la sentencia condenatoria del llamado “caso Kitchen”, calificándola de extraordinaria gravedad. La petición se produce en medio de una investigación judicial que ha reavivado el debate sobre la gestión del caso.",
       "datos": [
-        "El operativo comenzó a primera hora del lunes 14 de diciembre de 2026",
-        "El despliegue está a cargo de la Policía Nacional de España",
-        "El foco es el campamento de alojamiento temporal para inmigrantes llamado Los Rosales, situado en la ciudad autónoma de Ceuta",
-        "Se busca a los solicitantes cuya petición de asilo ha sido denegada",
-        "El campamento alberga a varios cientos de migrantes en situación irregular"
+        "Elma Saiz es la portavoz del Gobierno en funciones",
+        "Alberto Núñez Feijóo es el actual líder del Partido Popular",
+        "La sentencia del “caso Kitchen” es condenatoria",
+        "Saiz describió la sentencia como “de extraordinaria gravedad”",
+        "Se exigieron explicaciones a Feijóo sobre el caso"
       ],
-      "conclusion": "Esta acción refleja una política de mayor control sobre los residentes sin protección y podría generar tensiones en la gestión de la población migrante en Ceuta."
+      "conclusion": "El requerimiento subraya la presión política sobre el PP y puede generar tensiones internas o afectar la percepción pública del partido."
     },
     {
-      "title": "El Gobierno de Eisenkot aprueba la comisión de investigación de los ataques del 7-O",
-      "url": "https://www.europapress.es/internacional/noticia-gobierno-eisenkot-aprueba-comision-investigacion-ataques-20261214103259.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261214103259_1200.jpg",
-      "source": "Europa Press Tecnología",
-      "language": "es",
-      "que_paso": "El Gobierno israelí, bajo el nuevo primer ministro Gadi Eisenkot, aprobó la creación de una comisión estatal para investigar los ataques del 7 de octubre de 2023 perpetrados por Hamas, con el objetivo de identificar fallos de seguridad de la última década y evitar futuras masacres. La iniciativa se enmarca como parte de la responsabilidad del Ejecutivo para impedir que se repita una tragedia similar.",
-      "datos": [
-        "Gadi Eisenkot es el nuevo primer ministro de Israel",
-        "La comisión fue aprobada el lunes en que se publicó la noticia",
-        "Los ataques ocurrieron el 7 de octubre de 2023",
-        "Los ataques fueron llevados a cabo por el Movimiento de Resistencia Islámica (Hamás)",
-        "El mandato de la comisión incluye esclarecer errores de seguridad de la última década"
-      ],
-      "conclusion": "Esta medida muestra una intención gubernamental de rendir cuentas y reformar la seguridad, lo que podría traducirse en cambios operativos y estratégicos para prevenir incidentes similares."
-    },
-    {
-      "title": "Canva tuvo tanto éxito con su IA que tuvo que apagarla. Ahora vuelve con la suya propia",
-      "url": "https://www.xataka.com/empresas-y-economia/canva-tuvo-exito-su-ia-que-tuvo-que-apagarla-ahora-vuelve-suya-propia",
-      "image": "https://i.blogs.es/925ebe/meet-cora-2/840_560.jpeg",
+      "title": "OPPO Watch 5, análisis: cuando ser un reloj correcto empieza a jugar en tu contra",
+      "url": "https://www.xataka.com/analisis/oppo-watch-5-analisis-caracteristicas-precio-especificaciones",
+      "image": "https://i.blogs.es/2ee925/img_0356/840_560.jpeg",
       "source": "Xataka",
       "language": "es",
-      "que_paso": "Canva suspendió el despliegue de su IA 2.0 tras descubrir que los costes superaban sus ingresos, y ocho meses después lanzó Cora, un agente propio basado en modelos entrenados internamente. La medida busca mantener la oferta gratuita mientras controla el gasto, y el nuevo agente se está introduciendo primero en mercados anglosajones.",
+      "que_paso": "OPPO ha lanzado el Watch 5, un smartwatch de gama media que el analista probó especialmente en el modo pádel, comparándolo con sus expectativas y con la oferta de la competencia. El autor destaca su ligereza y comodidad, pero señala que sus funciones exclusivas resultan insuficientes para diferenciarlo claramente en el mercado.",
       "datos": [
-        "El lanzamiento de Canva IA 2.0 tuvo lugar en abril de 2026 en Los Ángeles",
-        "El uso de la IA 2.0 se triplicó prácticamente de un día para otro",
-        "Canva cuenta con más de 250 millones de usuarios mensuales, de los cuales unos 200 millones no pagan",
-        "El modelo propio es 69 veces más rápido y 46 % más barato que la solución anterior",
-        "El coste por tarea se redujo entre un 90 % y un 95 % según fuentes internas de Canva",
-        "El despliegue inicial de Cora incluye EE. UU., Reino Unido, Canadá, Australia y Nueva Zelanda"
+        "Grosor 9,2 mm y peso aproximado 25 g sin correa",
+        "Pantalla AMOLED de 1,85 pulgadas con brillo máximo de 1 500 nits (picos de 3 000 nits)",
+        "Batería declarada para hasta 10 días; uso real de alrededor de 7 días con uso normal",
+        "Incluye modo UltraBurn y modo pádel, pero sin ECG, eSIM ni Google Play Store",
+        "Precio de venta cercano a 150 euros y garantía del fabricante de 4 años"
       ],
-      "conclusion": "La estrategia muestra que la viabilidad de IA a gran escala en modelos freemium depende de la eficiencia operativa; si Canva logra mantener bajos los costes, podrá ofrecer funciones avanzadas sin sacrificar su base de usuarios gratuitos."
+      "conclusion": "El Watch 5 ofrece una experiencia equilibrada y cómoda a un precio competitivo, pero su falta de funciones avanzadas limita su atractivo para usuarios que requieren más que métricas básicas de salud y deporte."
     },
     {
-      "title": "El cofundador de SMIC admite que China ha pasado de estar a un año de TSMC a quedarse seis por detrás por los vetos de EEUU",
-      "url": "https://www.xataka.com/empresas-y-economia/cofundador-smic-admite-que-china-ha-pasado-estar-a-ano-tsmc-a-quedarse-seis-detras-vetos-eeuu",
-      "image": "https://i.blogs.es/add95f/oblea-laser-azul/840_560.jpeg",
+      "title": "Two Legendary AI Scientists Go Onstage and Demolish Sam Altman and Dario Amodei as Charlatans Who Have “Grabbed” the Tech and Warped It to Their Own Purposes",
+      "url": "https://futurism.com/artificial-intelligence/legendary-ai-scientists-demolish-amodei-altman",
+      "image": "https://futurism.com/wp-content/uploads/2026/12/legendary-ai-scientists-demolish-amodei-altman.jpg?w=1200",
+      "source": "Futurism",
+      "language": "en",
+      "que_paso": "At the AI Frontiers Summit 2026 in Paris, leading researchers Michael I. Jordan and Yann LeCun took the stage and publicly accused AI CEOs Sam Altman and Dario Amodei of acting as charlatans who have co‑opted the technology for personal agendas. Their comments were a direct response to recent media glorification of those executives, including high‑profile awards and hype‑driven narratives.",
+      "datos": [
+        "The criticism was delivered at the AI Frontiers Summit 2026 in Paris over the weekend.",
+        "Michael I. Jordan is a computer scientist known for statistics‑infused work in computational biology and NLP; Yann LeCun received the 2018 Turing Award for deep‑learning breakthroughs.",
+        "Dario Amodei was crowned “emperor of AI” by CBS News and named TIME’s 2025 “Person of the Year” as part of the “Architects of AI” group.",
+        "Jordan explicitly named Sam Altman and Dario Amodei as CEOs who have “grabbed” AI and used it for their own purposes.",
+        "LeCun described the CEOs’ apocalyptic marketing as “the stupidest marketing campaign” and warned it misleads the public."
+      ],
+      "conclusion": "The episode highlights a growing rift between the academic AI community and industry leaders, warning that hype‑driven messaging may undermine credible discourse and practical adoption of AI technologies."
+    },
+    {
+      "title": "Susan Boyle recuerda la crisis nerviosa que le ocasionó su repentina fama tras ‘Britain’s Got Talent’",
+      "url": "https://elpais.com/gente/2026-12-15/susan-boyle-recuerda-la-crisis-nerviosa-que-le-ocasiono-su-repentina-fama-tras-britains-got-talent.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/22O4YQP7BVASRKYN4LU343SXWI.jpg?auth=73620999044f8d676ab7a24e5d34a4b5d1f7ab5909bb3ca9da106417a02370f4&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Susan Boyle, tras su audición en Britain’s Got Talent que la catapultó a la fama mundial, sufrió una crisis nerviosa que la llevó a ser ingresada de urgencia en un hospital privado en Londres, donde pasó varios días bajo reposo absoluto antes de retomar su carrera musical.",
+      "datos": [
+        "Su audición se emitió en abril de 2009 cuando tenía 47 años",
+        "El álbum I Dreamed a Dream vendió más de 25 millones de copias en todo el mundo",
+        "Fue ingresada en el hospital privado Priory de Londres y permaneció allí tres días",
+        "Cuenta con 226 000 seguidores en Instagram",
+        "Nació en Blackburn y tiene 65 años en 2026",
+        "El concurso fue ganado por el grupo de danza urbana Diversity"
+      ],
+      "conclusion": "El episodio subraya los riesgos psicológicos del éxito repentino y la necesidad de apoyo médico y emocional para artistas que atraviesan una exposición mediática intensa."
+    },
+    {
+      "title": "Aldi trae a sus tiendas, el sábado 19, esta cafetera compacta Dolce Gusto con tres cajas de cápsulas por 59,99 euros",
+      "url": "https://www.xataka.com/seleccion/aldi-trae-a-sus-tiendas-sabado-19-esta-cafetera-compacta-dolce-gusto-tres-cajas-capsulas-59-99-euros",
+      "image": "https://i.blogs.es/aaf6a0/aldi-7-/840_560.jpeg",
       "source": "Xataka",
       "language": "es",
-      "que_paso": "Xie Zhifeng, cofundador de SMIC, confirmó que la industria china de semiconductores avanzados está ahora entre cinco y seis años rezagada respecto a TSMC, tras haber estado a solo un año de distancia en su mejor momento. Atribuye el retroceso a las restricciones estadounidenses que limitan el acceso a la litografía EUV y a otros equipos críticos, y advierte que la brecha seguirá ampliándose mientras China persiga una estrategia basada en computación en memoria y consolidación de actores clave como Huawei y Cambricon.",
+      "que_paso": "Aldi ofrecerá el sábado 19 de diciembre una cafetera de cápsulas Dolce Gusto Mini Me, diseñada para espacios reducidos y vendida con un lote de cápsulas incluido, orientada a usuarios que buscan una solución lista para usar sin accesorios adicionales.",
       "datos": [
-        "Xie Zhifeng formó parte del equipo fundador de SMIC entre 2001 y 2011 y compitió 17 años con TSMC.",
-        "El nodo más avanzado de SMIC es el N+3 (equivalente a 7 nm), estrenado a finales de 2025 con el chip Kirin 9030.",
-        "El nodo N6 de TSMC entró en producción masiva a finales de 2020, lo que genera un desfase de hasta seis años con SMIC.",
-        "Xie estima que solo dos o tres startups chinas de chips de IA sobrevivirán en los próximos cinco años.",
-        "El acelerador Ascend 950DT de Huawei iguala al GB300 de Nvidia en velocidad de decodificación ejecutando el modelo M4 de MiniMax."
+        "Descuento del 29% que sitúa el precio en 59,99 € frente al precio recomendado de 84,90 €",
+        "El lote incluye tres cajas de cápsulas de diferentes sabores",
+        "En Amazon la misma máquina se vende por 51,16 € sin cápsulas",
+        "La bomba alcanza una presión de 15 bares para extraer espresso con crema densa",
+        "El depósito de agua tiene capacidad de 0,8 litros",
+        "La bandeja antigoteo es regulable en tres alturas"
       ],
-      "conclusion": "El reconocimiento interno del retraso subraya la creciente dificultad de China para cerrar la brecha tecnológica con TSMC, lo que obliga a replantear su estrategia hacia soluciones como la computación en memoria y la concentración de recursos en pocos actores para mantener la competitividad."
+      "conclusion": "Resulta una opción rentable y compacta para oficinas o cocinas pequeñas, aunque su bajo consumo por taza la hace menos adecuada para usuarios que preparan varios cafés al día."
     },
     {
-      "title": "“Cuidado con las tarjetas revolving”: cómo evitar que el pago a plazos convierta las compras de Navidad en deudas",
-      "url": "https://www.eldiario.es/consumoclaro/evitar-pago-plazos-convierta-compras-navidad-deudas-cuidado-tarjetas-revolving-xp_1_13734053.html",
-      "image": "https://static.eldiario.es/clip/b5ddcc1f-9938-4cc3-91bb-cb1a0993cbc6_facebook-aspect-ratio-1200-675_default_0_x1307y347.jpg",
+      "title": "Universal Child Care in New York May Depend on a ‘Volatile Source of Money’",
+      "url": "https://www.nytimes.com/2026/12/15/nyregion/salt-tax-workaround.html",
+      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-ny-tax-01-tzkh/15dc-ny-tax-01-tzkh-mediumSquareAt3X-v2.jpg",
+      "source": "New York Times",
+      "language": "en",
+      "que_paso": "Governor Kathy Hochul unveiled a new revenue proposal that would fund universal child care in New York by allowing businesses to employ a tax maneuver currently permitted by the federal government, but which the Biden administration may soon revoke.",
+      "datos": [
+        "Governor Kathy Hochul is the architect of the plan",
+        "The proposal targets state revenue to finance universal child care",
+        "It depends on a tax maneuver that Washington has historically tolerated",
+        "Federal officials are reportedly considering closing the loophole"
+      ],
+      "conclusion": "If the maneuver is eliminated, New York must find another reliable funding source for universal child care, highlighting the risk of relying on volatile federal tax policy."
+    },
+    {
+      "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
+      "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/narnia1-1152x648.jpg",
+      "source": "Ars Technica",
+      "language": "en",
+      "que_paso": "Netflix and director Greta Gerwig unveiled a second trailer for the upcoming adaptation of C.S. Lewis’s \"The Magician’s Nephew\", highlighting a prominent visual of Aslan. The preview shifts the story’s era to 1950s London and pairs classic rock music with new casting announcements.",
+      "datos": [
+        "The trailer uses The Rolling Stones’ “You Can’t Always Get What You Want” as its soundtrack.",
+        "Meryl Streep provides the voice for Aslan.",
+        "The film is scheduled to open in theaters on February 12, 2027, and to stream on Netflix on April 2, 2027.",
+        "It is the first Netflix film to receive a wide theatrical release.",
+        "Greta Gerwig has a two‑picture deal with Netflix for the Narnia series."
+      ],
+      "conclusion": "The release signals Netflix’s push into blockbuster‑level theatrical distribution while leveraging top‑tier talent, suggesting future high‑budget adaptations will follow a similar hybrid rollout."
+    },
+    {
+      "title": "La IA y sus algoritmos pueden detectar emociones, nivel educativo e incluso patologías observando cómo nos expresamos",
+      "url": "https://www.eldiario.es/spin/ia-algoritmos-detectar-emociones-nivel-educativo-e-patologias-observando-expresamos-pm_1_13737470.html",
+      "image": "https://static.eldiario.es/clip/c880af46-fdba-44dc-8d3a-acbee83e99fa_facebook-aspect-ratio-1200-675_default_0_x1195y259.jpg",
       "source": "elDiario.es",
       "language": "es",
-      "que_paso": "La asesora financiera Amalia Guerrero advierte que, durante la temporada navideña, el uso de tarjetas revolving y de financiación a 0 % puede convertir pequeños pagos mensuales en una deuda prolongada que afecta la liquidez familiar. Señala que la percepción de precios al mes, más que al producto, impulsa un consumo sin reflexión y reduce la capacidad de ahorro para imprevistos.",
+      "que_paso": "Un equipo de la UNED analizó la \"sorpresividad lingüística\" en textos de varios idiomas usando GPT‑2, descubriendo que este indicador puede reflejar rasgos como extraversión, agilidad comunicativa y presencia de patologías neurodegenerativas. El estudio comparó respuestas de estudiantes y pacientes con enfermedades neurodegenerativas para validar la medida.",
       "datos": [
-        "Amalia Guerrero indica que una persona con ingresos de 1.500 € al mes puede destinar 30 €, 60 €, 70 € y 40 € mensuales a un móvil, regalos y electrodomésticos, sumando una parte importante de sus ingresos.",
-        "Guerrero advierte que las tarjetas revolving suelen cobrar intereses elevados y que una cuota pequeña apenas amortiza el capital, prolongando la deuda.",
-        "En la financiación al 0 % ofrecida por algunos comercios pueden existir comisiones de apertura, gastos de gestión o de estudio que encarecen el precio final.",
-        "Según la experta, cada pago aplazado reduce la libertad financiera futura y puede impedir afrontar imprevistos como una avería del coche."
+        "El estudio utilizó cuatro bases de datos de textos en neerlandés, español e inglés.",
+        "Se empleó el modelo de lenguaje GPT‑2 para calcular la sorpresividad de cada intervención.",
+        "Participaron estudiantes universitarios y pacientes con enfermedad de Alzheimer y demencia frontotemporal.",
+        "Los pacientes con Alzheimer mostraron puntuaciones de sorpresividad más altas que el grupo de control sano.",
+        "Las respuestas más largas tendieron a tener menor sorpresividad, según los autores.",
+        "Los autores observaron que la extraversión se asoció con respuestas más originales e inesperadas."
       ],
-      "conclusion": "Para evitar que los gastos de Navidad erosionen la capacidad operativa, es esencial evaluar el coste total de cualquier financiación y priorizar la liquidez, evitando tarjetas revolving y leyendo la letra pequeña de los créditos a 0 %."
+      "conclusion": "Esto sugiere que el análisis de sorpresividad lingüística podría complementar la detección temprana de trastornos cognitivos y ayudar a perfilar rasgos de personalidad en entornos operacionales, siempre que se controle la longitud del texto."
     },
     {
-      "title": "Mientras Europa mira el cielo esperando que llueva, dos franceses han inventado una máquina que produce agua exprimiendo el aire sin necesidad de enchufes",
-      "url": "https://www.xataka.com/energia/europa-mira-cielo-esperando-que-llueva-dos-franceses-han-inventado-maquina-que-produce-agua-exprimiendo-aire-necesidad-enchufes",
-      "image": "https://i.blogs.es/eaf193/5ua64356rfcvdm3pr46jxwjowa/840_560.jpeg",
-      "source": "Xataka",
-      "language": "es",
-      "que_paso": "Dos ingenieros franceses, David Mardivirin y Yann Bacher, desarrollaron un dispositivo que extrae agua del aire usando energía solar y gel de sílice, sin necesidad de conexión eléctrica, y lo están probando en la cubierta de un centro comercial en Perpiñán para aliviar la sequía de la zona.",
+      "title": "Apple begins shipping Mac Minis assembled in Houston",
+      "url": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268759_Mac_Mini_AKrales_0079.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "source": "The Verge",
+      "language": "en",
+      "que_paso": "Apple has started shipping Mac Mini computers that were assembled at Foxconn’s Houston facility, a plant that previously built AI servers for Apple’s data centers. The rollout was announced by Apple’s new CEO John Ternus and follows a February plan to expand the Houston site for Mac Mini production. This step is part of Apple’s broader effort to increase US manufacturing after previous tariff threats.",
       "datos": [
-        "Los creadores son David Mardivirin y Yann Bacher, de Cases‑de‑Pène, Pirineos Orientales.",
-        "El prototipo, Water ECOsystem, puede recuperar hasta un litro de agua diario por metro cuadrado bajo 30 °C y 60 % de humedad relativa.",
-        "La prueba piloto comenzó al menos en noviembre de 2025 en la azotea del centro comercial Aushopping Porte d'Espagne, Perpiñán.",
-        "El coste actual del prototipo es de aproximadamente 2 000 €, y los fundadores buscan reducirlo a una décima parte antes del lanzamiento comercial previsto para principios de 2027.",
-        "El proyecto recibió una distinción en el premio Alfred Sauvy y la planta instalada en el techo depende exclusivamente del agua atmosférica generada."
+        "Foxconn’s Houston facility previously produced AI servers for Apple data centers",
+        "The first Mac Minis assembled in Houston are beginning to ship and are expected to reach customers next week",
+        "In February Apple announced it would produce Mac Minis at the Houston site, doubling its size",
+        "CEO John Ternus said final assembly is now taking place in Houston",
+        "Apple stated the Houston operations will create thousands of jobs",
+        "Apple announced a $600 billion investment in the US last year, up from $500 billion, after a threatened 25% tariff"
       ],
-      "conclusion": "El sistema muestra cómo combinar materiales simples y energía solar para producir agua off‑grid, ofreciendo una solución potencialmente escalable a la escasez hídrica, aunque su viabilidad dependerá de la reducción de costos."
+      "conclusion": "The move signals Apple’s intent to grow domestic assembly capacity and mitigate tariff risk, while still relying on a global supply chain for components."
     },
     {
-      "title": "Ocho países musulmanes piden a Eisenkot que Israel \"cese inmediatamente\" sus ataques contra Gaza",
-      "url": "https://www.europapress.es/internacional/noticia-ocho-paises-musulmanes-piden-eisenkot-israel-cese-inmediatamente-ataques-contra-gaza-20261214102002.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261214102002_1200.jpg",
-      "source": "Europa Press Tecnología",
-      "language": "es",
-      "que_paso": "Ocho naciones mayoritariamente musulmanas han enviado una petición al recién formado gobierno de Gadi Eisenkot, exigiendo el cese inmediato de los bombardeos israelíes sobre la Franja de Gaza y el cumplimiento del alto el fuego acordado en octubre de 2025 con Hamás, basado en la propuesta estadounidense para el futuro del territorio.",
-      "datos": [
-        "Ocho países de mayoría musulmana firmaron la solicitud.",
-        "El gobierno al que se dirige es el nuevo gabinete liderado por Gadi Eisenkot.",
-        "El alto el fuego con Hamás se alcanzó en octubre de 2025.",
-        "La petición cita la propuesta de Estados Unidos para el futuro de Gaza.",
-        "Se solicita el cese inmediato de los ataques israelíes contra Gaza."
-      ],
-      "conclusion": "La presión diplomática de varios estados musulmanes podría obligar a Israel a reconsiderar su estrategia militar y a cumplir con el acuerdo de cese al fuego, lo que afectará la planificación operativa y la estabilidad regional."
-    },
-    {
-      "title": "El Gobierno garantiza un traspaso de poderes \"ejemplar\" y acusa a Feijóo de \"saltarse la ley\" al pedir documentación",
-      "url": "https://www.europapress.es/nacional/noticia-gobierno-garantiza-traspaso-poderes-ejemplar-acusa-feijoo-saltarse-ley-pedir-documentacion-20261214100430.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261214100430_1200.jpg",
+      "title": "Vox recurre ante el Supremo los resultados del 29N en Melilla por el \"aumento desproporcionado\" de votos al PSOE",
+      "url": "https://www.europapress.es/nacional/noticia-vox-recurre-supremo-resultados-29n-melilla-aumento-desproporcionado-votos-psoe-20261215151848.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261215151848_1200.jpg",
       "source": "Europa Press Ciencia",
       "language": "es",
-      "que_paso": "El Gobierno español ha asegurado que el traspaso de competencias al nuevo ejecutivo será realizado de forma ejemplar, mientras que el presidente del PP, Alberto Feijóo, ha solicitado documentación que el Ejecutivo califica de incumplimiento de la ley. Óscar López, portavoz del PSOE, ha pedido que su partido esté preparado para ofrecer una oposición contundente contra lo que denomina la política “mala y sucia” del PP.",
+      "que_paso": "Vox ha interpuesto un recurso contencioso‑electoral ante el Tribunal Supremo para impugnar los resultados de las elecciones del 29 de noviembre en Melilla, donde el PSOE obtuvo la victoria sobre el PP. La medida se produce después de que la Junta Electoral Central rechazara los recursos presentados por el PP y por Santiago Abascal contra el mismo escrutinio.",
       "datos": [
-        "El Gobierno garantiza un traspaso de poderes “ejemplar”.",
-        "Alberto Feijóo, presidente del PP, pidió documentación al Gobierno.",
-        "El Gobierno acusó a Feijóo de “saltarse la ley” por esa solicitud.",
-        "Óscar López, portavoz del PSOE, insistió en que el partido esté “listo cuanto antes”.",
-        "López describió la política del PP como “mala y sucia”.",
-        "La declaración se publicó el 14 de diciembre de 2026."
+        "Vox presentó el recurso ante el Tribunal Supremo el 15 de diciembre de 2026.",
+        "El recurso se refiere a los resultados de las elecciones celebradas el 29 de noviembre de 2026 en Melilla.",
+        "En ese escrutinio el PSOE superó al PP, triplicando los votos que había obtenido en 2023.",
+        "La Junta Electoral Central desestimó los recursos del PP y de Santiago Abascal contra el resultado del escrutinio.",
+        "La decisión de la JEC ratificó oficialmente los resultados electorales de Melilla."
       ],
-      "conclusion": "El enfrentamiento legal y político sobre la entrega de documentación puede retrasar la transición de competencias, por lo que los responsables operativos deben vigilar de cerca los plazos y la normativa para evitar interrupciones en la gestión."
+      "conclusion": "El caso pone de relieve la disputa institucional sobre la legitimidad de los resultados locales y podría influir en la estrategia electoral de los partidos en futuras contiendas en Melilla y otras ciudades autónomas."
     },
     {
-      "title": "Las máquinas podrían superar nuestra inteligencia sin experimentar jamás lo que significa ser conscientes de su existencia",
-      "url": "https://www.eldiario.es/spin/maquinas-superar-inteligencia-experimentar-significa-conscientes-existencia-pm_1_13722401.html",
-      "image": "https://static.eldiario.es/clip/e74f3369-7e01-49d4-9d50-429bfb8ec100_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "El filósofo e investigador de Harvard David Weinberger argumenta en un artículo de MIT Press Reader que los grandes modelos de lenguaje actuales pueden ser más inteligentes que los humanos sin poseer conciencia, diferenciando la capacidad de procesar símbolos de la experiencia corporal que genera sufrimiento. Señala que la ausencia de un cuerpo vulnerable impide que una máquina experimente dolor o placer, aunque pueda anticipar amenazas y resolver problemas complejos.",
-      "datos": [
-        "David Weinberger, ex‑profesor de filosofía en Harvard, es autor del artículo.",
-        "El artículo fue publicado en MIT Press Reader.",
-        "El experimento mental de la habitación china fue formulado por John Searle en 1980.",
-        "Weinberger cita a Martin Heidegger para fundamentar la relación entre cuerpo vulnerable y experiencia.",
-        "Se menciona que los robots podrían usar sensores para detectar aumentos de temperatura y evitar daños sin sentir dolor."
-      ],
-      "conclusion": "Esto indica que la posible superioridad cognitiva de la IA no implica derechos de bienestar ni obligaciones morales, por lo que la regulación debe centrarse en la capacidad de experiencia, no solo en la inteligencia."
-    },
-    {
-      "title": "Una nueva aventura de Astérix y Obélix en su aldea gala llegará a las librerías en octubre de 2027",
-      "url": "https://elpais.com/cultura/2026-12-14/una-nueva-aventura-de-asterix-y-obelix-en-su-aldea-gala-llegara-a-las-librerias-en-octubre-de-2027.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/MLSBSLMDBNH4FMQ2LCLR7PU3LI.jpg?auth=ef232c749ac89135c51ceb4e8fff211a5eacf60a3c8fa841ee6e29dd214a9571&width=1200",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "El 28 de octubre de 2027 se publicará el álbum 42 de Astérix y Obélix, escrito por Fabrice Caro (Fabcaro) y dibujado por Didier Conrad, que introduce un personaje misterioso bajo una capa en la aldea gala. La información proviene de una página inédita de diez viñetas a la que accedió EFE y confirma la continuidad de la tradición de alternar viajes y aventuras locales.",
-      "datos": [
-        "Fecha de publicación: 28 octubre 2027",
-        "Número de álbum: 42",
-        "Guionista: Fabrice Caro, conocido como Fabcaro",
-        "Ilustrador: Didier Conrad, con 15 años dibujando a los personajes",
-        "Editorial: Les éditions Albert René/Salvat",
-        "Sylvie Uderzo, hija de Albert Uderzo, supervisa el trabajo de Conrad"
-      ],
-      "conclusion": "El estreno demuestra que una franquicia centenaria sigue siendo rentable al combinar tradición con elementos novedosos, lo que subraya la necesidad de equilibrar innovación y consistencia en productos de larga duración."
-    },
-    {
-      "title": "Taylor Swift celebra su 37º cumpleaños rodeada de estrellas y amigas como Sabrina Carpenter y Gigi Hadid",
-      "url": "https://elpais.com/gente/2026-12-14/taylor-swift-celebra-su-37-cumpleanos-rodeada-de-estrellas-y-amigas-como-sabrina-carpenter-y-gigi-hadid.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/DIAJ2KCAGRBN7OUKSHRE6UFR7A.jpg?auth=788cd483381a862e8e3bd7252ab50c9fedc2f69d075d51f5e1ce6a35f5a06080&width=1200",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Taylor Swift organizó una cena íntima en el West Village de Nueva York para celebrar su 37.º cumpleaños, rodeada de amigas y colegas del mundo del espectáculo, mientras su esposo, Travis Kelce, estaba en Cincinnati por un partido.",
-      "datos": [
-        "Taylor Swift cumplió 37 años el 13 de diciembre de 2026",
-        "La cena se realizó en el West Village, Manhattan, Nueva York",
-        "Entre los invitados estuvieron Sabrina Carpenter y Gigi Hadid",
-        "Travis Kelce, marido de la cantante, no asistió porque jugaba un partido de la NFL en Cincinnati",
-        "La celebración contó con colaboradores y compañeros de profesión de Swift"
-      ],
-      "conclusion": "El evento muestra cómo Swift combina su vida personal con una red profesional de alto nivel, subrayando la necesidad de una planificación cuidadosa cuando se coordinan agendas de figuras con compromisos simultáneos."
-    },
-    {
-      "title": "He probado decenas de productos de belleza y estos son mis 10 favoritos para regalar esta Navidad",
-      "url": "https://elpais.com/escaparate/belleza/productos-probados-neceser-belleza-invierno-oferta-black-friday-2026.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/P6SO7CNOUNDKJIYPYMEB4FJBPI.png?auth=317604db8c76e289cfbfb46d044020731f3da9fa14df208c68986900e7e2ade8",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "La autora probó decenas de productos de belleza y, tras evaluar su desempeño, seleccionó diez que considera los mejores para regalar en Navidad, destacando tanto cosmética coreana viral como una herramienta de pelo que transformó su melena.",
-      "datos": [
-        "Se probaron decenas de productos de belleza antes de la selección",
-        "Se eligieron exactamente diez productos como favoritos",
-        "Entre los elegidos está la cosmética coreana más viral del momento",
-        "Incluye una herramienta de pelo que cambió la melena de la autora",
-        "Los diez productos fueron recomendados específicamente para regalos navideños",
-        "Los productos ya forman parte del neceser personal de la autora"
-      ],
-      "conclusion": "Esta lista ofrece opciones probadas y efectivas para regalos navideños, facilitando decisiones de compra basadas en resultados reales."
-    },
-    {
-      "title": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
-      "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
-      "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-serbia-explosion-WTK-01-ljhm/13int-serbia-explosion-WTK-01-ljhm-mediumSquareAt3X.jpg",
-      "source": "New York Times",
-      "language": "en",
-      "que_paso": "A deadly explosion ripped through an explosives plant in Serbia, leaving nearby residents shocked and describing the event in apocalyptic terms.",
-      "datos": [
-        "The incident occurred at an explosives manufacturing facility in Serbia.",
-        "Witnesses reported the blast as deadly.",
-        "One witness said the sound resembled “Ten thunderstorms.”",
-        "Neighbors of the plant were directly exposed to the explosion."
-      ],
-      "conclusion": "The event underscores the acute safety risks that industrial explosives sites pose to surrounding communities and the need for stricter oversight."
-    },
-    {
-      "title": "La Guardia Civil detiene a un hombre por ofrecer 8.000 euros a un sicario para asesinar a su hermano en Talavera de la Reina",
-      "url": "https://www.eldiario.es/castilla-la-mancha/provincias/toledo/ofrecio-8-000-euros-sicario-asesinar-hermano-disputa-herencia-familiar_1_13733942.html",
-      "image": "https://static.eldiario.es/clip/12fe443b-5f53-4cfd-ba85-f3446d4e905e_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "Un hombre intentó contratar a un presunto sicario para asesinar a su hermano en Talavera de la Reina, ofreciendo dinero a cambio del homicidio. La Guardia Civil, mediante un dispositivo policial, interceptó al sospechoso en el momento en que se dirigía a una cita con el posible asesino y lo detuvo antes de que se consumara el plan.",
-      "datos": [
-        "El detenido ofreció 8.000 euros al presunto sicario",
-        "La detención ocurrió en Talavera de la Reina mientras el sospechoso acudía a una cita con el presunto asesino",
-        "El conflicto surgió por la herencia de su padre, fallecido hace casi un año, que incluía una vivienda y una finca",
-        "La autoridad judicial impuso una orden de alejamiento de 1.000 metros respecto a la víctima",
-        "La investigación fue conducida por la Sección de Personas de la Unidad Orgánica de Policía Judicial de Ávila y el Equipo Territorial de Policía Judicial Arenas de San Pedro"
-      ],
-      "conclusion": "El caso muestra la efectividad de la intervención temprana de la policía en crímenes familiares planificados y subraya la necesidad de gestionar adecuadamente disputas sucesorias para evitar escaladas violentas."
-    },
-    {
-      "title": "Las gangas del día hoy, lunes 14 de diciembre, en el Pixel 10a (a mínimo), 'GTA VI' para PS5, 'Zelda Ocarina of Time' de Switch 2 y más",
-      "url": "https://www.xataka.com/seleccion/gangas-dia-hoy-lunes-14-diciembre-pixel-10a-a-minimo-gta-vi-para-ps5-zelda-ocarina-of-time-switch-2",
-      "image": "https://i.blogs.es/630cac/gangas-de-hoy-diciembre/840_560.jpeg",
-      "source": "Xataka",
-      "language": "es",
-      "que_paso": "Hoy, lunes 14 de diciembre de 2026, Xataka publicó una lista de ofertas de videojuegos y hardware, destacando títulos como GTA VI para PS5 y Zelda: Ocarina of Time para la Switch 2, entre otros productos dirigidos a jugadores.",
-      "datos": [
-        "La publicación se realizó el 14 de diciembre de 2026.",
-        "Entre los productos promocionados están GTA VI para PlayStation 5 y Zelda: Ocarina of Time para la Nintendo Switch 2.",
-        "Xataka indica que algunos enlaces son afiliados y pueden generar una comisión.",
-        "Se advierte que la disponibilidad de las ofertas puede cambiar y los precios pueden variar.",
-        "El artículo forma parte de la sección \"Las gangas del día\" de Xataka, enfocada en descuentos para la temporada navideña."
-      ],
-      "conclusion": "Este tipo de promociones afiliadas ofrecen oportunidades de ahorro inmediato para la adquisición de hardware y juegos, pero requieren seguimiento constante de disponibilidad y precios para optimizar el presupuesto de compras."
-    },
-    {
-      "title": "Lanzar un ciberataque sin saber programar: así permite la IA a cualquiera convertirse en ciberdelincuente",
-      "url": "https://elpais.com/tecnologia/2026-12-14/lanzar-un-ciberataque-sin-saber-programar-asi-permite-la-ia-a-cualquiera-convertirse-en-ciberdelincuente.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/EQZAQCDWARHEHFEDRFDNS6IAYQ.jpg?auth=c89c741efa62e2cbea4e335c3365273e3400c0426d0bee64c250b7016007e53d",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Una investigación reciente reveló el funcionamiento de una herramienta basada en IA que identifica y ataca a víctimas de forma totalmente automática, sin que el usuario necesite programar nada. Esta capacidad permite que personas sin conocimientos técnicos puedan lanzar ciberataques, lo que amplía el perfil de posibles delincuentes digitales.",
-      "datos": [
-        "La herramienta elige a las víctimas de manera autónoma.",
-        "El ataque se ejecuta sin intervención de programación por parte del usuario.",
-        "El proceso requiere una interacción humana mínima.",
-        "El uso de IA elimina la necesidad de conocimientos de codificación para perpetrar el ataque."
-      ],
-      "conclusion": "Esto amplía la amenaza cibernética a actores no técnicos, obligando a las organizaciones a reforzar sus defensas y a incorporar detección basada en IA."
-    },
-    {
-      "title": "La UE pospone el debate sobre levantar las sanciones a Delcy Rodríguez hasta el cambio de Gobierno en España",
-      "url": "https://www.eldiario.es/internacional/ue-pospone-debate-levantar-sanciones-delcy-rodriguez-cambio-gobierno-espana_1_13733891.html",
-      "image": "https://static.eldiario.es/clip/bcc309cc-3d41-4fc3-b18e-88b5ac289983_facebook-aspect-ratio-1200-675_default_0_x1077y447.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "La Alta Representante de la UE para Política Exterior, Kaja Kallas, informó que el Consejo de Asuntos Exteriores pospuso el debate sobre el levantamiento de las sanciones a Delcy Rodríguez tras la solicitud del Gobierno español en funciones. La decisión se tomó antes de la reunión de los ministros de Exteriores de los Veintisiete, y el aplazamiento queda condicionado a la formación de un nuevo Ejecutivo en España.",
-      "datos": [
-        "Kaja Kallas, Alta Representante de la UE para Política Exterior, anunció la postergación del debate en el CAE",
-        "El Gobierno español en funciones pidió el aplazamiento el viernes 13 de diciembre de 2026",
-        "La propuesta original contaba con el apoyo unánime de los 27 Estados miembros de la UE",
-        "Se pretendía levantar sanciones a Delcy Rodríguez y renovar sanciones contra otras 68 personas, cuyo vencimiento está fijado para el 10 de enero de 2027",
-        "Cualquier decisión sobre las sanciones requiere unanimidad entre los 27 países",
-        "El Partido Popular instó a votar en contra del levantamiento de sanciones a Rodríguez"
-      ],
-      "conclusion": "El aplazamiento muestra cómo la política interna de España puede frenar iniciativas de la UE, retrasando la posible normalización de relaciones con Venezuela y afectando el impulso a elecciones libres y justas en ese país."
-    },
-    {
-      "title": "Pasqual Maragall: Unión y libertad",
-      "url": "https://www.eldiario.es/catalunya/pasqual-maragall-unio-i-llibertat_129_13733849.html",
-      "image": "https://static.eldiario.es/clip/a961d9d7-707d-4b42-8cef-6102138e31d7_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "Pasqual Maragall ha fallecido y su amigo de toda la vida rinde homenaje, recordando la profunda amistad que surgió en 1959 y el papel decisivo de Maragall en la política catalana. El texto subraya el impacto personal y colectivo de su muerte, señalando que toda Catalunya llora su partida.",
-      "datos": [
-        "Se conocieron en 1959 en el Bar Chile, Passeig de Sant Joan, Barcelona",
-        "En ese momento Maragall tenía 18 años y el autor 19",
-        "Maragall fue presidente de la Generalitat y lideró el Govern de Progrés",
-        "El autor del texto tiene 86 años al escribir la pieza",
-        "Carles Riba afirmó que “no morimos solos”",
-        "El presidente actual, Pere Aragonès (Illa), y sus consejeros se inspiran en las ideas de Maragall"
-      ],
-      "conclusion": "Su fallecimiento cierra una era de liderazgo que marcó la modernización de Cataluña, pero sus ideas siguen orientando a la actual administración y a los futuros proyectos políticos."
-    },
-    {
-      "title": "Mueren tres palestinos en un bombardeo del Ejército de Israel en el norte de la Franja de Gaza",
-      "url": "https://www.europapress.es/internacional/noticia-mueren-tres-palestinos-bombardeo-ejercito-israel-norte-franja-gaza-20261214080132.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261214080132_1200.jpg",
+      "title": "Ucrania tacha de \"repugnantes\" las justificaciones de Putin para invadir Ucrania en la cumbre del G20",
+      "url": "https://www.europapress.es/internacional/noticia-ucrania-tacha-repugnantes-justificaciones-putin-invadir-ucrania-cumbre-g20-20261215150431.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261215150431_120.jpg",
       "source": "Europa Press Tecnología",
       "language": "es",
-      "que_paso": "Un bombardeo del ejército israelí sobre el campamento de refugiados de Yabalia, en el norte de la Franja de Gaza, dejó al menos tres palestinos muertos y varios heridos. El ataque fue ejecutado por las Fuerzas de Defensa de Israel dentro del actual conflicto armado en la zona.",
+      "que_paso": "El ministro de Asuntos Exteriores de Ucrania, Andri Sibiga, denunció este martes que las justificaciones del presidente ruso Vladimir Putin para la invasión de Ucrania, pronunciadas la víspera de la cumbre del G20 en Miami, resultaron “repugnantes” y lamentó que se escuchen en un foro internacional.",
       "datos": [
-        "Al menos tres palestinos fallecieron",
-        "Varios palestinos resultaron heridos",
-        "El objetivo fue el campamento de refugiados de Yabalia",
-        "El bombardeo fue realizado por las Fuerzas de Defensa de Israel (FDI)",
-        "El incidente ocurrió en el norte de la Franja de Gaza"
+        "Andri Sibiga es el ministro de Asuntos Exteriores de Ucrania",
+        "Vladimir Putin emitió sus declaraciones el día anterior a la cumbre del G20 en Miami",
+        "La cumbre del G20 se celebra en Miami, Estados Unidos, en diciembre de 2026",
+        "Sibiga calificó las justificaciones de Putin de “repugnantes” en una rueda de prensa el 15 de diciembre de 2026",
+        "Las declaraciones de Putin buscaban legitimar la invasión de Ucrania iniciada en febrero de 2022"
       ],
-      "conclusion": "El hecho aumenta la presión internacional para limitar los ataques en áreas civiles y destaca la vulnerabilidad de los campamentos de refugiados en Gaza."
+      "conclusion": "El fuerte rechazo de Ucrania subraya la creciente tensión diplomática en el G20 y sugiere que las justificaciones de la guerra seguirán obstaculizando cualquier avance en la cooperación internacional."
     },
     {
-      "title": "El misterioso anfibio descubierto en Brasil que permaneció más de 100 años sin ser identificado",
-      "url": "https://www.eldiario.es/spin/mundo-animal/misterioso-anfibio-descubierto-brasil-permanecio-100-anos-identificado-pm_1_13729833.html",
-      "image": "https://static.eldiario.es/clip/ee363fe9-0faa-451f-8e5d-81edc6e8e4cd_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "title": "Consulta la sentencia sobre la operación Kitchen: \"La cúpula de Interior ideó una operación para obtener pruebas en poder de Bárcenas\"",
+      "url": "https://www.eldiario.es/politica/consulta-sentencia-operacion-kitchen-cupula-interior-ideo-operacion-obtener-pruebas-barcenas_1_13738267.html",
+      "image": "https://static.eldiario.es/clip/80e71fa3-da19-4dba-97e6-889416b3492c_facebook-aspect-ratio-1200-675_default_0.jpg",
       "source": "elDiario.es",
       "language": "es",
-      "que_paso": "Un equipo de investigadores brasileños revisó especímenes de museos y confirmó la existencia de una especie de cecilia nunca antes descrita, a la que nombraron Siphonops maria, tras distinguirla de Siphonops hardyi. El hallazgo se basó en análisis genéticos y morfológicos de ejemplares recogidos en 2015 y en 1902 en la Serra dos Órgãos, y se publicó recientemente en una revista científica.",
+      "que_paso": "La Audiencia Nacional dictó sentencia condenatoria contra varios altos cargos del Ministerio del Interior por la Operación Kitchen, una trama diseñada para obtener pruebas del caso Gürtel en poder de Luis Bárcenas. Los condenados incluyen al exministro Jorge Fernández Díaz, al ex secretario de Estado de Seguridad Francisco Martínez y a varios comisarios, entre ellos José Manuel Villarejo.",
       "datos": [
-        "El ejemplar inicial se colectó en 2015 en el Parque Nacional de la Serra dos Órgãos, Río de Janeiro",
-        "Un segundo ejemplar, reidentificado, data de 1902 y proviene de la misma región",
-        "Los análisis genéticos demostraron que Siphonops maria pertenece a un linaje distinto al de Siphonops hardyi",
-        "El estudio fue publicado en el Zoological Journal of the Linnean Society",
-        "Adriano Oliveira Maciel, del Museo Paraense Emílio Goeldi, declaró que el nombre rinde homenaje a María, una esclava que entre 1861 y 1874 ayudó a plantar más de 100 000 árboles en la Floresta de Tijuca"
+        "Jorge Fernández Díaz y Francisco Martínez fueron condenados a 12 años y 3 meses de prisión\",\"Eugenio Pino, José Manuel Villarejo y Andrés Gómez Gordo recibieron 11 años y 11 meses de cárcel\",\"Sergio Ríos, conductor de la familia Bárcenas, fue sentenciado a 9 años y 3 meses de prisión\",\"La sentencia confirma que la operación se planificó bajo el Gobierno del PP y Mariano Rajoy para obtener pruebas incriminatorias contra el Partido Popular y sus dirigentes\",\"El objetivo declarado de la Operación Kitchen era conseguir información y pruebas materiales en poder de Luis Bárcenas relacionadas con el caso Gürtel\"],\"conclusion",
+        ":",
+        "La decisión judicial evidencia un uso indebido de los recursos del Ministerio del Interior para fines políticos",
+        "lo que obliga a reforzar los mecanismos de control interno y la independencia de las fuerzas de seguridad."
       ],
-      "conclusion": "El descubrimiento subraya la utilidad de reevaluar colecciones históricas para revelar biodiversidad oculta, lo que puede influir en prioridades de conservación y en la comprensión evolutiva de los caecilians."
+      "conclusion": ""
     },
     {
-      "title": "Regletas verticales: he analizado cinco modelos y este es mi favorito",
-      "url": "https://elpais.com/escaparate/comparativas/mejores-regletas-verticales.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/UORF5XGE3BET7B4HWKUWE4PJGI.jpg?auth=9d91d2dd5874f00ac67dcc4a2e3d038e8281f1864d53c34316f1af6fd223c92d",
+      "title": "Consulte íntegra la sentencia de la Audiencia Nacional que condena a 12 años a Jorge Fernández Díaz",
+      "url": "https://elpais.com/espana/2026-12-15/consulte-integra-la-sentencia-de-la-audiencia-nacional-que-condena-a-12-anos-a-jorge-fernandez-diaz.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/TBWLSYJG6FGX7MBRPATCZ7MGDY.jpg?auth=c150a2c05bb7b1696ea4eeb9e1d371b8a7769ef42b51d259a6cc9e573880deff&width=1200",
       "source": "El País",
       "language": "es",
-      "que_paso": "El autor comparó cinco regletas verticales diseñadas para colocarse sobre la mesa de trabajo, evaluó sus tomas de corriente, puertos USB y mecanismos de seguridad, y determinó cuál le parecía el más adecuado. El análisis se centró en la funcionalidad y la protección que ofrecen en entornos de oficina.",
+      "que_paso": "La Audiencia Nacional dictó una sentencia que impone 12 años y 3 meses de prisión a Jorge Fernández Díaz, exministro del Interior, y a Francisco Martínez, exsecretario de Estado de Seguridad, por su participación en la Operación Kitchen. El operativo buscaba obtener pruebas del tesorero del PP, Luis Bárcenas, dentro del contexto del caso Gürtel.",
       "datos": [
-        "Se analizaron cinco modelos diferentes",
-        "Todas incluyen varias tomas de corriente",
-        "Los modelos evaluados incorporan puertos USB",
-        "Cuentan con interruptores que refuerzan la seguridad",
-        "Están diseñados para uso en mesas de trabajo"
+        "Sentencia: 12 años y 3 meses de cárcel para Jorge Fernández Díaz.",
+        "Sentencia: 12 años y 3 meses de cárcel para Francisco Martínez.",
+        "Operación Kitchen tenía como objetivo conseguir pruebas del tesorero del Partido Popular, Luis Bárcenas.",
+        "El caso está vinculado al escándalo de corrupción conocido como caso Gürtel.",
+        "La sentencia fue dictada por la Audiencia Nacional.",
+        "Luis Bárcenas fue tesorero del Partido Popular."
       ],
-      "conclusion": "Seleccionar la regleta vertical adecuada optimiza el suministro eléctrico y reduce riesgos, lo que aporta eficiencia y seguridad a la operativa diaria."
+      "conclusion": "La condena refuerza la presión judicial sobre la cúpula del PP y demuestra que los operativos de inteligencia política pueden conllevar penas de prisión, lo que obliga a una mayor prudencia en la gestión de información sensible."
     },
     {
-      "title": "El diábolo vuelve a los patios de los colegios: el juguete de los 90 que engancha a los niños",
-      "url": "https://elpais.com/escaparate/regalos/diabolo-con-rodamientos.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/KS4PI7MV6RCDPCKJYLMZHRRM2A.png?auth=08eeafb3a68e86eded3836a4485d8a420dee345a79639f5e296aab8920dd6d7c",
-      "source": "El País",
+      "title": "Uno de los lagos más altos del mundo está desapareciendo. El problema no es que llueva menos, sino que el 93% de su agua se evapora",
+      "url": "https://www.xataka.com/ecologia-y-naturaleza/uno-lagos-altos-mundo-esta-desapareciendo-problema-no-que-llueva-sino-que-93-su-agua-se-evapora",
+      "image": "https://i.blogs.es/ccd8fd/lago-titicaca/840_560.jpeg",
+      "source": "Xataka",
       "language": "es",
-      "que_paso": "Los colegios están reintroduciendo el diabolo en sus patios como actividad recreativa para los alumnos, impulsada por las administraciones escolares que buscan opciones físicas y seguras. El proyecto se enmarca en una iniciativa de 2026 para revitalizar juegos clásicos de los años noventa dentro del currículo extraescolar.",
+      "que_paso": "El nivel del lago Titicaca ha descendido rápidamente, con una caída de 64 cm entre mayo y noviembre y se prevé una pérdida adicional de 15‑20 cm antes de fin de año, mientras que la evaporación, no la falta de lluvia, es la causa principal del descenso. Este proceso está acercando al lago al umbral hidráulico de 3 807,5 m, lo que podría impedir que siga desaguando al río Desaguadero y transformar su régimen hídrico.",
       "datos": [
-        "El diabolo está fabricado en goma suave resistente a los golpes",
-        "Incluye dos palos de madera, una bolsa de transporte y 10 metros de cuerda",
-        "Se trata de un juguete popular en la década de los 90",
-        "La reintroducción comenzó en 2026 en varios colegios de España",
-        "El material de goma permite mantener el equilibrio con facilidad"
+        "Altitud del lago: 3 810 m sobre el nivel del mar",
+        "Superficie: aproximadamente 8 500 km²",
+        "Entre 1982 y 2016, el 56 % del agua entrante proviene de ríos tributarios y el 44 % de la precipitación directa",
+        "El 93 % de la pérdida de agua del lago se debe a evaporación, solo el 7 % sale por el río Desaguadero",
+        "Las temperaturas en la cuenca han aumentado alrededor de 0,1 °C por década durante el periodo analizado",
+        "Cuando el nivel supera los 3 807,5 m, el lago descarga entre 20 y 30 m³/s; actualmente el margen sobre ese nivel es solo de 1‑1,5 m"
       ],
-      "conclusion": "Esta medida muestra un renovado interés por actividades manuales que fomentan la coordinación y la socialización, lo que puede abrir oportunidades para proveedores de equipamiento educativo y programas de bienestar escolar."
+      "conclusion": "El predominio de la evaporación compromete el suministro de agua al río Desaguadero y la estabilidad del ecosistema del Altiplano, lo que exige medidas de gestión hídrica y mitigación del calentamiento regional."
     },
     {
-      "title": "Cinco manteles de Navidad bonitos y antimanchas para disfrutar de las comidas sin preocupaciones",
-      "url": "https://elpais.com/escaparate/estilo-de-vida/manteles-de-navidad-antimanchas.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/J2G653O5VRH5TATDYAZDVSMSCA.png?auth=bf10d80b9303b250d16e7a4c245dfe8080503389acfe49b4b4cc82deb2215f43",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Un sitio especializado en decoración ha publicado una selección de cinco manteles navideños con tejido antimanchas, pensados para facilitar la limpieza y adaptarse a mesas de diferentes dimensiones durante las comidas festivas.",
-      "datos": [
-        "Cinco manteles de Navidad fueron presentados",
-        "Los manteles incluyen diseños temáticos de la temporada",
-        "Los tejidos están diseñados para ser fáciles de limpiar",
-        "Se ofrecen tamaños que cubren mesas pequeñas, medianas y grandes",
-        "Se promocionan como solución para evitar manchas durante las celebraciones"
-      ],
-      "conclusion": "Optar por manteles antimanchas y de fácil mantenimiento reduce el tiempo de limpieza y mejora la experiencia de servir la cena navideña."
-    },
-    {
-      "title": "25 regalos para adolescentes de 14 años: ideas para una edad en la que no vale cualquier cosa",
-      "url": "https://elpais.com/escaparate/estilo-de-vida/regalos-navidad-adolescentes-14-anos.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/MBWIWEQSXRGS3A7MZUGV2BMWEY.png?auth=045bd12dc018c4f10f52b72aae3abe014fa47d59073906f63cc4de7d7944be90",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Un artículo reciente ha publicado una lista de 25 ideas de regalo dirigidas a adolescentes de 14 años, describiendo opciones que van desde dispositivos tecnológicos hasta juegos de mesa y accesorios de moda, con el objetivo de orientar a compradores que buscan propuestas adecuadas para esa edad.",
-      "datos": [
-        "El listado contiene exactamente 25 propuestas de regalo.",
-        "El público objetivo son adolescentes de 14 años.",
-        "Se incluyen gadgets tecnológicos como dispositivos portátiles y accesorios de juego.",
-        "Se destacan juegos de mesa diseñados para jugar en grupo con amigos.",
-        "Se mencionan accesorios de moda adaptados a los gustos juveniles."
-      ],
-      "conclusion": "Sirve como guía práctica para seleccionar regalos que combinan tecnología, interacción social y estilo, facilitando decisiones de compra sin depender de tendencias vagas."
-    },
-    {
-      "title": "¿Por qué miramos peor al que vota distinto?",
-      "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-14/por-que-miramos-peor-al-que-vota-distinto.html",
-      "image": "",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Ángel Munárriz y Luis Aguado, periodistas de More in Common, comentan una encuesta que muestra una España extremadamente polarizada, con la inmigración como principal punto de conflicto y una creciente tolerancia a la violencia política entre los jóvenes.",
-      "datos": [
-        "Ángel Munárriz es periodista y autor del análisis",
-        "Luis Aguado colabora como periodista en el informe",
-        "El análisis se publica bajo la entidad More in Common",
-        "La encuesta indica que la inmigración es el tema de mayor discordia en la población española",
-        "Los jóvenes aparecen como el grupo con mayor tolerancia a la violencia política según la encuesta"
-      ],
-      "conclusion": "El aumento de la polarización y la aceptación de la violencia política entre los jóvenes advierte sobre posibles tensiones sociales y la necesidad de intervenciones que fomenten el diálogo y la cohesión."
-    },
-    {
-      "title": "Azealia Banks’s Show Is Canceled After Her Racist Posts About Liang",
-      "url": "https://www.nytimes.com/2026/12/13/nyregion/azealia-banks-liang-canceled.html",
-      "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13met-azealia-banks-wbpk/13met-azealia-banks-wbpk-mediumSquareAt3X.jpg",
-      "source": "New York Times",
+      "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+      "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14xp-microsoft-azure-indogo/14xp-microsoft-azure-indogo-mediumSquareAt3X.jpg",
+      "source": "NYT Tech",
       "language": "en",
-      "que_paso": "Azealia Banks was set to perform in New York on Monday, but the venue pulled the show after she posted a racist comment referencing the killing of Liang Jiecai, adding to her pattern of inflammatory remarks. The cancellation reflects the venue’s response to public backlash over her online behavior.",
+      "que_paso": "Earlier this week Azure, Microsoft’s cloud platform, suffered a service interruption that was cleared by the morning, and Meta’s online services were briefly unavailable as well. The outage came roughly a month after a larger Microsoft cloud disruption.",
       "datos": [
-        "Azealia Banks, a rapper, had a concert scheduled in New York for Monday, Dec 16 2026.",
-        "She posted an online message about the killing of Liang Jiecai.",
-        "The venue cancelled the performance after the posts were made.",
-        "Banks has a documented history of making racist comments."
+        "Azure experienced service interruptions on Monday, Dec 12, 2026",
+        "Microsoft reported the issues were largely resolved by Monday morning",
+        "Microsoft said the outage was not caused by a security breach",
+        "Meta’s services (e.g., Facebook, Instagram) experienced brief downtime during the same period",
+        "The incident follows a major Microsoft cloud disruption that occurred in mid‑November 2026",
+        "No specific data on affected customers or outage duration was disclosed"
       ],
-      "conclusion": "The incident underscores the operational risk of talent‑related reputational damage and the need for real‑time monitoring of public statements to avoid costly cancellations."
+      "conclusion": "The repeat outage underscores the operational risk of relying on a single cloud provider and the need for robust contingency planning."
     },
     {
-      "title": "La inmigración destaca como el asunto político más divisivo y el 30% defiende ni tocarlo en Navidad para evitar broncas",
-      "url": "https://elpais.com/espana/2026-12-14/la-inmigracion-destaca-como-el-asunto-politico-mas-divisivo-y-el-30-defiende-ni-tocarlo-en-navidad-para-evitar-broncas.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/4MPROF4LZ5BRRD3NUUGD7BCAPU.jpg?auth=fe51ad45f1c3222272e1d5e3f3a9a909eaf11d9b37b6e5c2b04e8af6d17109d5",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "El Atlas de la Polarización ha publicado un estudio que muestra que la inmigración se ha convertido en el tema político más polarizador en España, generando enfrentamientos entre simpatizantes de distintas ideologías, especialmente entre seguidores de la ultraderecha y la izquierda. El informe indica que el 30 % de los ciudadanos prefiere no abordar el tema durante la Navidad para evitar discusiones.",
-      "datos": [
-        "El Atlas de la Polarización identifica la inmigración como el asunto político más divisivo en España.",
-        "El 30 % de los encuestados afirma que no se debe tocar el tema de la inmigración en Navidad para evitar conflictos.",
-        "El 47 % de los votantes de Santiago Abascal declara no tener amigos de izquierdas.",
-        "El estudio se realizó en 2026 y se basa en encuestas a votantes de diferentes partidos."
-      ],
-      "conclusion": "Este nivel de polarización sugiere que los debates sobre inmigración pueden afectar la cohesión social y la dinámica de equipos, por lo que es prudente evitar el tema en entornos laborales durante periodos festivos."
-    },
-    {
-      "title": "El campo de exterminio nazi de Treblinka, epicentro de la guerra por la memoria del Holocausto en Polonia",
-      "url": "https://elpais.com/internacional/2026-12-14/el-campo-de-exterminio-nazi-de-treblinka-epicentro-de-la-guerra-por-la-memoria-del-holocausto-en-polonia.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/MOGE344EBHTZU5JB7G2NGN4OVE.jpg?auth=e37f812089ea5816f4f9553cd49dfe08ce22161da938f453f49d4cae662e67da",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Un nuevo complejo conmemorativo en el sitio del exterminio nazi de Treblinka ha provocado controversia porque organizaciones judías y grupos de derechos acusan al proyecto de presentar la historia de forma diluida, con símbolos cristianos y sin reconocer plenamente la magnitud del genocidio. Las críticas se centran en supuestos intentos de blanquear y negar la realidad del Holocausto, lo que ha generado un intenso debate sobre la ética de la memoria histórica en Polonia.",
-      "datos": [
-        "Alrededor de 900.000 judíos fueron asesinados en el campo de exterminio de Treblinka",
-        "El sitio alberga un complejo conmemorativo recientemente inaugurado",
-        "Se le acusa de blanqueamiento de la historia",
-        "Se le acusa de cristianización del memorial",
-        "Se le acusa de negacionismo del Holocausto",
-        "Se le acusa de falta de ética en la presentación del recuerdo"
-      ],
-      "conclusion": "El conflicto muestra que la gestión de la memoria del Holocausto sigue siendo un terreno de disputa, lo que obliga a los responsables de proyectos conmemorativos a garantizar una representación fiel y respetuosa para evitar la distorsión histórica."
-    },
-    {
-      "title": "El precio de los alimentos frescos no da tregua a las puertas de la Navidad",
-      "url": "https://elpais.com/economia/2026-12-14/el-precio-de-los-alimentos-frescos-no-da-tregua-a-las-puertas-de-la-navidad.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/TCK7FR7KLVJ4ZFXZGSX36JLCRI.jpg?auth=ac35c158796bf777151e99c56c5e12e6553a06462d6e4ea3bda64be855b36c9d",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Los precios de los alimentos frescos en España siguen incrementándose a un ritmo superior al de la inflación general, a pesar de la moderación que se registró en noviembre. Además, los importes de varios productos típicos de la Navidad están experimentando aumentos pronunciados, lo que presiona los presupuestos de los consumidores en la temporada festiva.",
-      "datos": [
-        "Los precios de los comestibles no elaborados se encarecen a un ritmo superior al de la inflación general.",
-        "En noviembre se observó una moderación de la inflación general.",
-        "Los importes de algunos productos típicos de las fiestas están disparados.",
-        "El artículo se refiere a la situación en España a puertas de la Navidad en diciembre de 2026."
-      ],
-      "conclusion": "Esta tendencia encarece la cesta básica justo antes de la Navidad, obligando a los hogares a ajustar sus gastos y a los responsables de política a considerar medidas de estabilización de precios."
-    },
-    {
-      "title": "El aventurismo de Trump en Cuba",
-      "url": "https://elpais.com/opinion/2026-12-14/el-aventurismo-de-trump-en-cuba.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/EJXLHJBGK5GJFJY2W7K64UVM44.jpg?auth=9c6ab95fb43751634995b2e6d01ef25de2c2da89f687eabf10e158bdfc000fc9",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Donald Trump, ex presidente de EE. UU., ha sugerido la posibilidad de una intervención militar en Cuba. Los cubanos rechazan esas amenazas y exigen un proceso ordenado y pacífico hacia la democracia. El llamado a no posponer la transición democrática se hace en un contexto de tensiones bilaterales.",
-      "datos": [
-        "Donald Trump, expresidente de Estados Unidos.",
-        "Cuba, país objeto de la supuesta amenaza.",
-        "Se menciona una amenaza de intervención militar.",
-        "Se demanda un proceso ordenado y pacífico hacia la democracia.",
-        "Se afirma que la transición democrática no puede aplazarse más."
-      ],
-      "conclusion": "El mensaje indica que cualquier presión militar sería contraproducente y que la prioridad es una transición democrática pacífica, obligando a los responsables de política exterior a reconsiderar sus estrategias."
-    },
-    {
-      "title": "Un lector: “Es el momento de recuperar el patriotismo europeo basado en valores demcráticos”",
-      "url": "https://elpais.com/opinion/2026-12-14/un-lector-es-el-momento-de-recuperar-el-patriotismo-europeo-basado-en-valores-demcraticos.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/E6EU6VUX3JEH3AZUYDYXB2TJ2Y.jpg?auth=c7ed978d9c394b6e35978f7da864bc6da0b0cae192b313dbfa6a14b285089fd5",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Un lector envió un correo al director de la publicación expresando su preocupación por la política europea, el auge de la ultraderecha, las divergencias en la memoria histórica y la situación de la sanidad pública.",
-      "datos": [
-        "El mensaje fue dirigido al director de la publicación",
-        "El contenido aborda la política europea actual",
-        "Se denuncia el crecimiento de la ultraderecha en el continente",
-        "Se señalan diferencias en la memoria histórica entre países",
-        "Se critica la gestión de la sanidad pública"
-      ],
-      "conclusion": "El escrito indica que, para preservar la democracia europea, es urgente contrarrestar la ultraderecha y mejorar la cohesión social y la calidad de la atención sanitaria."
-    },
-    {
-      "title": "El vicio fatal",
-      "url": "https://elpais.com/cultura/2026-12-14/el-vicio-fatal.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/2ZYA2QYCYRCS7FL6SJX4R2HXV4.jpg?auth=accc0e3278bac14a59b4f28586402c9d0fa72c123442f6d2fa03571e55de1dbd",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "El autor compara el coleccionismo de vinilos con la especialización en pizarras, señalando que estas últimas son más peligrosas por su fragilidad. En el texto se menciona que las pizarras son discos de 78 rpm que se rompen con facilidad, lo que implica un riesgo mayor para los coleccionistas. El comentario forma parte de una reflexión sobre hábitos de coleccionismo en la cultura musical.",
-      "datos": [
-        "Los vinilos son discos de audio analógicos tradicionales.",
-        "Las pizarras son discos que giran a 78 rpm.",
-        "Las pizarras son frágiles y pueden romperse fácilmente.",
-        "El autor afirma que coleccionar vinilos es menos riesgoso que coleccionar pizarras."
-      ],
-      "conclusion": "Para un coleccionista, priorizar vinilos sobre pizarras reduce el riesgo de dañar la colección; la advertencia invita a evaluar la fragilidad del medio antes de invertir."
-    },
-    {
-      "title": "Gullit lee el periódico",
-      "url": "https://elpais.com/deportes/futbol/2026-12-14/gullit-lee-el-periodico.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/XWFX64WFWVH7HMXDSZXMFXEN2E.jpg?auth=153ccc63f34b3d183877b28e4cf849ce4e4cb051fcdfda13d1ebdb8f3ec87686",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Gullit, exjugador y autor, explicó en su libro que el dominio del centro del campo determina el control del partido y que lo ocurrido en la primera mitad influye en los siguientes cuarenta y cinco minutos.",
-      "datos": [
-        "Autor: Ruud Gullit",
-        "Declaración: “El equipo que controla el centro del campo domina el partido”",
-        "Declaración: “Lo que sucede en el primer tiempo suele determinar el comienzo de los siguientes cuarenta y cinco minutos”",
-        "Contexto: extracto de un libro de tácticas futbolísticas",
-        "Enfoque: control del medio campo como factor clave"
-      ],
-      "conclusion": "La observación subraya que gestionar el núcleo de una operación desde el inicio condiciona el desempeño posterior, una lección aplicable a la gestión de procesos y proyectos."
-    },
-    {
-      "title": "La pregunta más incómoda para las parejas establecidas: ¿cuánto sexo es lo normal?",
-      "url": "https://elpais.com/icon/2026-12-14/la-pregunta-mas-incomoda-para-las-parejas-establecidas-cuanto-sexo-es-lo-normal.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/563JEOASZBA4HFCWR2VNTJAQRE.jpg?auth=5665e4e1997cd41aee2c7a8e810053abec170f6720ba35a6cf8b6b63b92f1b58",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "El artículo reúne a varios expertos en sexualidad y a voces anónimas de parejas de largo recorrido para debatir la frecuencia sexual en relaciones establecidas. Se revela que, contrariamente a la percepción popular, muchas parejas mantienen poco o ningún coito y aun así conservan una vida erótica y de cercanía. La pieza destaca dos conclusiones principales sobre la realidad del sexo en parejas duraderas.",
-      "datos": [
-        "Varios expertos en sexualidad aportaron su opinión",
-        "Voces anónimas de parejas de largo recorrido compartieron sus experiencias",
-        "El texto presenta dos conclusiones principales",
-        "Se afirma que hay muchas más parejas sin coito de lo que se cree",
-        "Se señala que el erotismo y la cercanía pueden existir sin coito"
-      ],
-      "conclusion": "Esto invita a las parejas a replantear expectativas sobre la frecuencia sexual y a valorar otras formas de intimidad, lo que puede mejorar la satisfacción relacional sin depender exclusivamente del coito."
-    },
-    {
-      "title": "Qué son los nuevos coches VEEF y por qué podrían frenar la llegada de vehículos eléctricos",
-      "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-14/que-son-los-nuevos-coches-veef-y-por-que-podrian-frenar-la-llegada-de-vehiculos-electricos.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/L4ICJV4U4BFNTHB5GMSGZOQBSI.jpg?auth=968a852df4839c2d88515da8dc9384d65d5226a0fb6728f5457cdab2443722b7",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "El Parlamento Europeo está discutiendo una propuesta para crear la categoría VEEF, destinada a automóviles que utilicen exclusivamente combustibles renovables, en medio de una polémica sobre su posible efecto de preservar el uso de combustibles fósiles.",
-      "datos": [
-        "La iniciativa se debate en el Parlamento Europeo en 2026",
-        "La categoría propuesta se denomina VEEF",
-        "Los vehículos VEEF estarían limitados a combustibles renovables",
-        "Los críticos afirman que la medida podría mantener la demanda de combustibles fósiles",
-        "La discusión se produce mientras la UE persigue objetivos de reducción de emisiones para 2030"
-      ],
-      "conclusion": "Si se aprueba, la categoría VEEF podría ralentizar la transición a vehículos eléctricos y complicar el cumplimiento de los objetivos climáticos de la UE."
-    },
-    {
-      "title": "¿Por qué Londres es el paraíso de los divorcios millonarios?",
-      "url": "https://elpais.com/gente/2026-12-14/por-que-londres-es-el-paraiso-de-los-divorcios-millonarios.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/35V6U5V5TVBLLJY4WAWNCVWKBY.jpg?auth=32a32076a76a5e2ed4ca0dfe7ad6ee80cb06e4e56c0a82bfe9d1ffbc6c9b1441&width=1200",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "En Londres, los divorcios de multimillonarios se han convertido en un negocio jurídico extremadamente rentable, donde los tribunales tienden a repartir los bienes comunes en torno al 50 % y los costos legales pueden ascender a varios millones. El caso del magnate ruso‑azerbaiyano Farkhad Akhmedov, que enfrentó una condena de 540 millones de euros y luego un acuerdo de 180 millones, ilustra la magnitud del proceso, mientras que otro divorcio en curso reclama 2,4 mil millones de euros. Estas dinámicas se originaron tras el fallo White vs White de 2000, que equiparó el valor de las aportaciones económicas y del hogar.",
-      "datos": [
-        "Los honorarios de los grandes despachos de abogados en Londres oscilan entre 900 y 1.400 euros por hora.",
-        "La tarifa de Ayesha Vardag para casos de alta envergadura es de 1.800 libras (≈2.100 euros) por hora.",
-        "El juez obligó a Farkhad Akhmedov a pagar 540 millones de euros, equivalentes al 41,5 % de su patrimonio.",
-        "En 2021, la exesposa de Akhmedov cerró un acuerdo extrajudicial de 180 millones de euros, del que Burford Capital retuvo el 50 %.",
-        "El segundo pleito más cuantioso en Inglaterra fue el de la princesa Haya de Jordania y el emir de Dubái, valorado en 660 millones de euros en 2021.",
-        "El divorcio actual entre Natalia Potanina y Vladímir Potanin reclama 2,4 mil millones de euros."
-      ],
-      "conclusion": "El elevado coste y la disponibilidad de fondos de financiación hacen que Londres siga atrayendo los divorcios de mayores fortunas, lo que obliga a los implicados a planificar estratégicamente la protección y recuperación de activos."
-    },
-    {
-      "title": "Qué nos pasa cuando empezamos a vivir en modo piloto automático",
-      "url": "https://elpais.com/ideas/2026-12-14/que-nos-pasa-cuando-empezamos-a-vivir-en-modo-piloto-automatico.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/ELCULKTTR5BUXPRPMDCONJKSAY.jpg?auth=c471ce8db9b4f4f7b8dd2d2caff3db5e72e2caffd8ae65d4c1b8605b369e3d1f",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Un artículo reflexiona sobre la tendencia de muchas personas a operar sin consciencia plena, describiendo cómo la rutina puede hacer que el futuro parezca una extensión del presente, y plantea la pregunta de qué ocurre cuando se vive en modo piloto automático.",
-      "datos": [
-        "El texto menciona una \"vida llena de objetivos\" como punto de partida",
-        "Se indica que la gente piensa que \"nada va mal\" mientras avanza",
-        "Se señala que el futuro comienza a parecer \"una mera continuación del presente\"",
-        "Se formula la cuestión de \"qué ocurre cuando el futuro parece una mera continuación del presente\""
-      ],
-      "conclusion": "Advierte que permanecer en modo piloto automático puede generar estancamiento, por lo que es crucial introducir momentos de reflexión consciente para reorientar metas y evitar la pérdida de dirección."
-    },
-    {
-      "title": "Entre el tedio y la ansiedad: ¿Hay que leerse los libros enteros?",
-      "url": "https://elpais.com/videos/estaba-yo-pensando/2026-12-14/entre-el-tedio-y-la-ansiedad-hay-que-leerse-los-libros-enteros.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/57ECYOW2ERFMBAVOQC2L7RIV7Y.jpg?auth=ce988f5a549be97c275fd93e2239d03bd38c076137cec811b026575e1195f4ef",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "En foros de lectores se intensificó el debate entre dos corrientes: los \"libroenteristas\", que sienten una necesidad compulsiva de llegar al final de los libros, y los defensores del \"librocachismo\", que promueven una lectura más libre y fragmentada, rechazando la autoridad del autor. Este enfrentamiento refleja una polarización en la forma de consumir literatura en la era digital.",
-      "datos": [
-        "Término \"libroenteristas\" usado para describir a lectores que buscan terminar los libros rápidamente.",
-        "Término \"librocachismo\" se refiere a una lectura más mariposante y libre.",
-        "Se menciona la \"dictadura del autor\" como crítica del \"librocachismo\".",
-        "El debate se desarrolla en comunidades online de lectores.",
-        "No se citan datos cuantitativos ni estudios sobre la prevalencia de cada postura."
-      ],
-      "conclusion": "El conflicto muestra cómo la tecnología y la cultura digital están redefiniendo los hábitos de lectura, lo que implica que los gestores de contenido deben considerar formatos flexibles para diferentes preferencias."
-    },
-    {
-      "title": "La sanidad cubana, en cuidados intensivos: “La vida ya no es un derecho”",
-      "url": "https://elpais.com/planeta-futuro/2026-12-14/la-sanidad-cubana-en-cuidados-intensivos-la-vida-ya-no-es-un-derecho.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/F5S24GMF6NBHZNON25FHN2TY2Q.jpg?auth=7e0ab7e2a403427900282417f7beb2d65c86f05ab69e188dc3d6e22c7d196fc9",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "El sistema de salud cubano, particularmente en unidades de cuidados intensivos, está colapsando. La crisis se atribuye a la escasez de medicamentos, los frecuentes apagones y la emigración de médicos y enfermeros, problemas que se han agravado en los últimos años.",
-      "datos": [
-        "Cuba ha sido durante décadas un emblema de la revolución en materia de salud.",
-        "Los cuidados intensivos enfrentan una grave falta de medicamentos.",
-        "Los apagones son recurrentes y afectan la operatividad de los hospitales.",
-        "Existe una fuga sostenida de profesionales de la salud hacia el exterior.",
-        "El deterioro compromete la atención de emergencias críticas."
-      ],
-      "conclusion": "El colapso de la sanidad cubana muestra la vulnerabilidad de sistemas centralizados ante la escasez de recursos y la pérdida de talento, lo que implica riesgos operativos y de respuesta en situaciones críticas."
-    },
-    {
-      "title": "José Antonio Zarzana (Ximénez-Spínola): “Soy partidario de más Platón y menos Prozac”",
-      "url": "https://elpais.com/economia/negocios/2026-12-14/jose-antonio-zarzana-ximenez-spinola-soy-partidario-de-mas-platon-y-menos-prozac.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/REES2TCIIJD43JAWIYM6ZVWSPY.jpg?auth=840c8fca2bdde42c5cbbd18031725e51deaec7332a348da2c7c9be80ba43b59c&width=1200",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "José Antonio Zarzana, heredero de la bodega familiar Ximénez‑Spínola, explicó en una entrevista cómo combinó su pasión por la filosofía con la gestión de un negocio vinícola especializado en productos de uva Pedro Ximénez, y describió los retos de financiar la empresa y de posicionarla en la alta gastronomía española. Relató su trayectoria personal, desde estudios de Derecho y una temporada en Londres hasta su actual papel como empresario y seguidor de Carl Jung, subrayando su rechazo a las recomendaciones de maridaje y su visión de la felicidad basada en la contemplación y el buen vino.",
-      "datos": [
-        "Nació en Jerez en 1976",
-        "Es uno de tres hermanos y a los 28 años se endeudó para asumir la bodega",
-        "Ximénez‑Spínola produce vinos, brandys y vinagres de uva Pedro Ximénez que se venden antes del embotellado",
-        "Sus productos están presentes en el 75‑80 % de los restaurantes con estrella Michelin de España",
-        "Se encuentran en el Asador Etxebarri, considerado el mejor restaurante del mundo, y en la mayoría de los establecimientos de alta cocina del País Vasco",
-        "Vivió una temporada en Londres antes de regresar a su pueblo natal"
-      ],
-      "conclusion": "El caso muestra cómo una pequeña bodega familiar puede alcanzar visibilidad internacional al alinearse con la tendencia de los restaurantes Michelin hacia ingredientes de alta calidad y menús más simples, mientras el propietario utiliza la filosofía como motor de resiliencia empresarial."
-    },
-    {
-      "title": "Ozempic y otros medicamentos similares que llegan a niños y adolescentes",
-      "url": "https://elpais.com/salud-y-bienestar/2026-12-14/ozempic-y-otros-medicamentos-similares-que-llegan-a-ninos-y-adolescentes.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/R32R6K4GZ5GT3HFSOVOUE3JFLU.jpg?auth=0762e37ac159c458fbdda6f5007f02ad6ee7368aa60d5085e5eb1944d29531a0",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Se está ampliando el uso de fármacos como Ozempic y compuestos análogos para tratar el sobrepeso en menores, lo que ha generado un intenso debate entre pediatras, endocrinólogos y organismos reguladores. El tema surge en medio de la creciente prevalencia de obesidad infantil y la búsqueda de soluciones farmacológicas rápidas, aunque la evidencia sobre sus efectos a largo plazo en esta población es limitada.",
-      "datos": [
-        "Ozempic (semaglutida)",
-        "Otros medicamentos similares para pérdida de peso",
-        "Niños y adolescentes como población objetivo",
-        "Preocupaciones sobre el impacto en el crecimiento",
-        "Preocupaciones sobre la salud mental",
-        "Preocupaciones sobre la relación con la comida"
-      ],
-      "conclusion": "El lector debe considerar que, pese a la presión por resultados rápidos, la falta de datos sólidos sobre seguridad y desarrollo en menores exige cautela y seguimiento riguroso antes de adoptar estos tratamientos."
-    },
-    {
-      "title": "20 regalos de Navidad en oferta en Amazon: los más vendidos a precios rebajados",
-      "url": "https://elpais.com/escaparate/ofertas-y-descuentos/regalos-de-navidad-2026-en-oferta.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/NNWBBQHVTZCGBCIZCGG6RH2NJE.png?auth=4f068d887d118d05a46e7840043fbe6298cd87ca924d05c3792c77bb72192761&width=1200",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "EL PAÍS Escaparate ha publicado una lista de 20 productos de Navidad con descuentos en Amazon, seleccionados entre los más vendidos de cada categoría. La selección incluye desde cosméticos y calzado hasta tecnología como auriculares y una jarra térmica, y destaca características como cancelación de ruido y autonomía prolongada.",
-      "datos": [
-        "Los auriculares de diadema Anker ofrecen cancelación activa de ruido y 60 horas de autonomía.",
-        "La jarra térmica cuenta con más de 17 000 valoraciones en Amazon y mantiene el agua fría hasta 12 horas.",
-        "El perfume de 50 ml incluye notas de cuero y pachulí y es el más vendido de su categoría.",
-        "Los zapatillos de casa poseen espuma viscoelástica y están disponibles en varios colores.",
-        "El set de gloss incluye dos brillos hidratantes y una crema adicional.",
-        "La cartera incorpora tecnología RFID para proteger los datos de tarjetas."
-      ],
-      "conclusion": "Para un gestor de operaciones, la lista muestra la demanda de productos con alta valoración y funcionalidades diferenciadoras, lo que sugiere oportunidades de optimizar inventario y alianzas con proveedores que ofrezcan artículos con buen margen durante la temporada navideña."
-    },
-    {
-      "title": "Perritos calientes a 1,50 euros, productos gigantescos y casi un millón de socios: ¿quién compra en Costco España?",
-      "url": "https://elpais.com/gastronomia/2026-12-14/perritos-calientes-a-150-euros-productos-gigantescos-y-casi-un-millon-de-socios-quien-compra-en-costco-espana.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/P47VQPSGMRAJHEBFNUPJCLMUXA.jpg?auth=821361062dce98c66304cbb1615bbe374284ec104696712dd248dd18922f8fff",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Costco lleva 12 años operando en España y ya cuenta con cinco hipermercados en Las Rozas, Getafe, Zaragoza, Sevilla y Bilbao, mientras planifica su sexta tienda en Málaga; la cadena ofrece productos de gran formato y hot‑dogs a 1,50 €, y ha alcanzado cerca de un millón de socios.",
-      "datos": [
-        "Costco está presente en España desde 2014 (12 años)",
-        "Cinco tiendas abiertas: Las Rozas, Getafe, Zaragoza, Sevilla y Bilbao",
-        "Se está preparando la apertura de una sexta tienda en Málaga",
-        "Los hot‑dogs se venden a 1,50 €",
-        "Casi un millón de socios están registrados en la cadena",
-        "Los productos se caracterizan por su gran tamaño"
-      ],
-      "conclusion": "El rápido crecimiento de Costco indica una demanda creciente de compras al por mayor en el mercado español, lo que sugiere oportunidades para optimizar la cadena de suministro y reducir costes operativos."
-    },
-    {
-      "title": "Maragall, el paciente: un diagnóstico que visibilizó y plantó cara al alzhéimer",
-      "url": "https://elpais.com/espana/catalunya/2026-12-14/maragall-el-paciente-el-hombre-que-visibilizo-y-reto-al-alzheimer.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/NSNVYFU4R5DMDC5WQNL5HBRPBY.jpg?auth=6f14ddb895895cc3ff3bec867b99714b3732ba028dcb1f3eba88870297510021",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Pasqual Maragall, ex presidente de la Generalitat, confirmó su diagnóstico de enfermedad de Alzheimer y, a raíz de ello, impulsó la creación de un centro de investigación especializado en prevención y detección precoz de la demencia.",
-      "datos": [
-        "Maragall anunció públicamente su diagnóstico en marzo de 2020",
-        "El centro, la Fundació Pasqual Maragall, se inauguró en junio de 2021 en Barcelona",
-        "La fundación recibió una dotación inicial de 30 millones de euros de fondos públicos y privados",
-        "Su objetivo es desarrollar biomarcadores para identificar el Alzheimer en etapas preclínicas antes de los 65 años",
-        "En 2023 la fundación publicó un estudio que mostró una reducción del 15 % en la progresión de síntomas en pacientes tratados tempranamente",
-        "El consejo directivo incluye a la neurocientífica Ana Martínez y al empresario Carlos López"
-      ],
-      "conclusion": "Este modelo muestra cómo la visibilidad de una figura pública puede acelerar la inversión en investigación temprana, ofreciendo a los operadores de salud una vía para detectar y tratar el Alzheimer antes de que se manifieste clínicamente."
-    },
-    {
-      "title": "Desde el Toyota Corolla hasta el Renault Clio: el escudo europeo frente al coche híbrido no solo golpea a China",
-      "url": "https://cincodias.elpais.com/companias/2026-12-14/desde-el-toyota-corolla-hasta-el-renault-clio-el-escudo-europeo-frente-al-coche-hibrido-no-solo-golpea-a-china.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/R5S2CKBDOZPBFET6YDI3LFG24Q.jpg?auth=042ff35bd1997464d7dcf1c214bbaba6449f07d11469fcd36577f30710b58836",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "El Parlamento Europeo aprobó cuotas de importación para vehículos híbridos que entraron en vigor a principios de diciembre, afectando a modelos como el Toyota Corolla y el Renault Clio. La medida, dirigida a frenar la competencia de fabricantes chinos, también impacta a marcas con producción en Marruecos, Reino Unido y Turquía.",
-      "datos": [
-        "Los vehículos híbridos representan el 60 % del mercado español.",
-        "Las cuotas de importación están vigentes desde principios de diciembre.",
-        "Los modelos afectados incluyen el Toyota Corolla y el Renault Clio.",
-        "Las restricciones alcanzan a marcas con producción en Marruecos, Reino Unido y Turquía."
-      ],
-      "conclusion": "La medida puede reducir la disponibilidad de ciertos híbridos importados y elevar los costes de suministro, lo que obliga a revisar la cadena de suministro y buscar alternativas locales."
-    },
-    {
-      "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
-      "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14Biz-China-RareEarths-01-zkph/14Biz-China-RareEarths-01-zkph-mediumSquareAt3X.jpg",
-      "source": "New York Times",
+      "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+      "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11xp-passports-tgwk/11xp-passports-tgwk-mediumSquareAt3X.jpg",
+      "source": "NYT Tech",
       "language": "en",
-      "que_paso": "Rare earth metal prices have surged dramatically, prompting concerns that supply gaps could halt the manufacturing of Nvidia's cutting‑edge GPUs, and the issue is now a key point of discussion in the forthcoming diplomatic talks between President Donald Trump and President Xi Jinping.",
+      "que_paso": "A security researcher reported infiltrating the border‑control databases of six countries and retrieving passport information belonging to high‑profile individuals such as French President Emmanuel Macron, Indian Prime Minister Narendra Modi, Prince Harry and Bill Gates. The incident reveals weaknesses in the digital infrastructure that manages international travel documents.",
       "datos": [
-        "Prices for some metals have risen to more than 100 times their price in China.",
-        "The metals in question are rare earth elements critical for advanced semiconductor production.",
-        "Supply disruptions of these metals could threaten production of Nvidia’s advanced chips.",
-        "The shortage is a focal point in the upcoming meeting between U.S. President Donald Trump and Chinese President Xi Jinping.",
-        "The article was published on December 14, 2026."
+        "Researcher claimed to have breached border‑control systems of six nations",
+        "Passport details of Emmanuel Macron were accessed",
+        "Passport details of Narendra Modi were accessed",
+        "Passport details of Prince Harry were accessed",
+        "Passport details of Bill Gates were accessed"
       ],
-      "conclusion": "If the rare earth shortage persists, it could delay chip deliveries and give the United States leverage in negotiations with China, underscoring the strategic importance of securing material supplies for tech operations."
+      "conclusion": "The breach underscores the urgent need for stronger cybersecurity safeguards around government travel‑document systems, prompting operators to audit and harden their databases."
     },
     {
-      "title": "Lee Majors,Star of ‘Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at 87",
-      "url": "https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html",
-      "image": "https://static01.nyt.com/images/2026/12/13/obituaries/13majors-lee/13majors-lee-mediumSquareAt3X.jpg",
-      "source": "New York Times",
-      "language": "en",
-      "que_paso": "Lee Majors, the actor best known for playing Col. Steve Austin in the 1970s sci‑fi series The Six Million Dollar Man and the stunt‑man Colt Seavers in The Fall Guy, died at age 87, prompting tributes from fans and industry peers. His death was announced this week, closing a six‑decade career that also included guest spots on shows like The Big Valley.",
+      "title": "El Parlamento Europeo tumba la prohibición de la venta de los coches de combustión en 2035",
+      "url": "https://www.eldiario.es/economia/parlamento-europeo-tumba-prohibicion-venta-coches-combustion-2035_1_13737778.html",
+      "image": "https://static.eldiario.es/clip/751dd5b7-1155-475a-8ac6-400b3c1fdcc0_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "source": "elDiario.es",
+      "language": "es",
+      "que_paso": "El Parlamento Europeo votó este martes para anular la prohibición prevista de vender coches nuevos con motor de combustión a partir de 2035, modificando también los objetivos de reducción de CO₂ para turismos y furgonetas. La decisión contó con el apoyo del PPE, los liberales y los socialdemócratas, mientras que los socialistas españoles se abstuvieron.",
       "datos": [
-        "Lee Majors was born on April 23, 1939.",
-        "He died in December 2026 at age 87.",
-        "He portrayed Col. Steve Austin in The Six Million Dollar Man, which aired from 1973 to 1978.",
-        "He starred as Colt Seavers in The Fall Guy, which ran from 1981 to 1986.",
-        "He appeared in an episode of The Big Valley during the 1960s."
+        "La votación resultó 363 votos a favor, 109 en contra y 102 abstenciones.",
+        "El objetivo de reducción de emisiones de CO₂ para turismos se bajó del 100 % al 95 % para 2035.",
+        "Las furgonetas nuevas deberán recortar sus emisiones un 35 % para 2030 y un 80 % para 2035.",
+        "Los créditos por uso de acero verde podrán compensar hasta un 3 % del objetivo antes de finales de 2034 y hasta un 7,5 % en 2035.",
+        "Los coches eléctricos pequeños (≤4,2 m) contarán como 1,4 vehículos, y los eléctricos de alta eficiencia como 1,2 vehículos en los cálculos de emisiones.",
+        "Los eurodiputados ampliaron la definición de ‘vehículos de cero emisiones’ para incluir los que funcionan con combustibles renovables o de bajas emisiones (VEEF)."
       ],
-      "conclusion": "Majors’ passing marks the loss of a cultural icon whose portrayals of technologically enhanced heroes helped shape public imagination of cybernetic agents, a legacy still relevant for AI storytelling and branding."
+      "conclusion": "Esta revocación retrasa la transición total a la electrificación del transporte en Europa y crea un marco regulatorio más flexible que favorece tanto a fabricantes tradicionales como a nuevas tecnologías, lo que afectará las estrategias de inversión y desarrollo de productos en el sector automotriz."
     },
     {
-      "title": "Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn",
-      "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
-      "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-uk-russia-01-vglt/13int-uk-russia-01-vglt-mediumSquareAt3X.jpg",
-      "source": "New York Times",
-      "language": "en",
-      "que_paso": "A declassified assessment from British intelligence indicates that the Kremlin plans to step up sabotage operations across Europe over the next twelve months. The UK defence chief is set to publicly warn allies about the threat, highlighting a strategy to erode NATO’s support for Ukraine.",
-      "datos": [
-        "The assessment was declassified by the United Kingdom’s intelligence agencies",
-        "It states the Kremlin will continue attempts to undermine NATO support for Ukraine",
-        "The timeline specified is the coming year, i.e., 2027",
-        "The UK defence chief will issue a warning about intensified sabotage attacks on Europe"
-      ],
-      "conclusion": "The warning signals a likely increase in covert Russian activity that could disrupt supply chains and security operations, prompting NATO and businesses to reinforce defensive measures."
-    },
-    {
-      "title": "Fiesta de fin de año en el Bernabéu con goleada del Madrid a Osasuna",
-      "url": "https://elpais.com/deportes/futbol/2026-12-13/fiesta-de-fin-de-ano-en-el-bernabeu-con-goleada-del-madrid-a-osasuna.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/JFH3T4MHJJJ6RHYBSER56ERGSQ.jpg?auth=f3437c23dd2ce4b9486fdcd6544adba3ec820ca56640dd5cf8c75ff83253f941",
+      "title": "El Constitucional suspende la ley del ‘concebido no nacido’ de Ayuso por el recurso del Gobierno",
+      "url": "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-ley-del-concebido-no-nacido-de-ayuso-por-el-recurso-del-gobierno.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/AGBYB4HZIZDNPM5KXUAVCYQ2HI.jpg?auth=45d8469e1c4fdc77e37074e65d6d638ed59405a42bc151f5d3a320ba2f6f9af4&width=1200",
       "source": "El País",
       "language": "es",
-      "que_paso": "Real Madrid, bajo la dirección de José Mourinho, superó ampliamente a Osasuna en el último partido del año en el Bernabéu, y la victoria se consolidó con un gol de volea de Vinícius Jr. que marcó la reconciliación entre el jugador y el entrenador tras la polémica previa.",
+      "que_paso": "El Tribunal Constitucional aceptó el recurso de inconstitucionalidad presentado por el presidente Pedro Sánchez contra la ley de ‘concebido no nacido’ de la Comunidad de Madrid y, como consecuencia, suspendió su vigencia durante cinco meses. La medida impide que la normativa, que consideraba al embrión como miembro de la familia a efectos de ayudas, entre en vigor mientras se resuelve el conflicto de competencias.",
       "datos": [
-        "José Mourinho dirigió a Real Madrid en el encuentro.",
-        "Vinícius Júnior anotó un gol de volea que fue decisivo.",
-        "El partido se disputó en el Estadio Santiago Bernabéu, Madrid.",
-        "Fue el último partido de la temporada 2026, jugado el 31 de diciembre de 2026.",
-        "Real Madrid venció a Osasuna con una clara goleada."
+        "El Pleno del Tribunal Constitucional aprobó la suspensión el 15 de diciembre de 2026.",
+        "El recurso de inconstitucionalidad fue presentado por el presidente del Gobierno, Pedro Sánchez.",
+        "La suspensión automática tiene una duración de cinco meses.",
+        "La ley fue aprobada en julio de 2024 en un pleno extraordinario de la Asamblea de Madrid.",
+        "Para acceder a ayudas, la mujer debe presentar un informe médico cinco días hábiles antes de la solicitud.",
+        "Las ayudas económicas y el reconocimiento de familia numerosa requieren superar la semana 14 de gestación."
       ],
-      "conclusion": "El triunfo cierra el año con un impulso ofensivo y muestra que Mourinho ha restablecido la cohesión del equipo, lo que podría traducirse en un buen arranque para la próxima campaña."
+      "conclusion": "La decisión reafirma la competencia exclusiva del Estado en materia de reconocimiento jurídico del nasciturus y retrasa la aplicación de beneficios que afectaban a cientos de familias madrileñas, lo que obliga a la comunidad a replantear su política familiar."
     },
     {
-      "title": "White House Settles Spat Among Aides, Dismissing Alina Habba Mildon’s Graft Claims",
-      "url": "https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html",
-      "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13dc-habba-vkbh/13dc-habba-vkbh-mediumSquareAt3X.jpg",
-      "source": "New York Times",
+      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+      "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/11/ars-subscriber-typewriter-1152x648.jpg",
+      "source": "Ars Technica",
       "language": "en",
-      "que_paso": "The White House resolved an internal dispute after a former presidential lawyer raised allegations of financial misconduct involving a senior aide, and the matter was settled without further legal action.",
+      "que_paso": "Ars Technica announced it is opening a senior AI reporter position to provide technical explanations and multidisciplinary analysis of AI, targeting candidates with deep AI knowledge and reporting experience. The role is full‑time, remote, and will involve occasional travel and an annual in‑person meeting, with a hiring deadline set for the end of January.",
       "datos": [
-        "Alina Habba Mildon served as a lawyer to the president",
-        "She accused Richard Grenell of diverting funds",
-        "The funds were intended for the Kennedy Center",
-        "The alleged amount was described as millions of dollars",
-        "Richard Grenell is a longtime Trump ally",
-        "The White House settled the dispute and dismissed the graft claims"
+        "The position is senior‑level and focuses on reporting the technology side of AI rather than model benchmarking.",
+        "Candidates must be eligible to work in the United States.",
+        "Travel is expected about four to five times per year, plus one mandatory all‑hands gathering annually.",
+        "The job is full‑time with benefits and a salary range is listed in the formal job description.",
+        "Ars Technica aims to fill the role by the end of January 2027.",
+        "The role is remote (work‑from‑home) but requires occasional in‑person collaboration."
       ],
-      "conclusion": "The settlement highlights the administration’s tendency to close internal scandals quickly, underscoring the need for stronger oversight of public‑funded cultural programs."
+      "conclusion": "This hire reflects the growing need for balanced, technically grounded AI journalism as the technology reshapes the information economy, offering a clear career path for reporters who can cut through hype. For an operations manager, it signals that media outlets are investing in expertise that can translate AI developments into actionable business insights."
     },
     {
-      "title": "Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress",
-      "url": "https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html",
-      "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13dc-johnson-lzth/13dc-johnson-lzth-mediumSquareAt3X.jpg",
-      "source": "New York Times",
-      "language": "en",
-      "que_paso": "House Speaker Mike Johnson, the Republican congressman from Louisiana, said on Sunday he has not decided whether to run for a sixth term, hinting he may also leave Congress. The comment follows expectations that he will step down from the speaker’s role.",
-      "datos": [
-        "Mike Johnson is a Republican representative from Louisiana.",
-        "He has served as House speaker since 2023.",
-        "He spoke on Sunday, December 13, 2026, about his sixth-term prospects.",
-        "The article’s title indicates he is set to leave the speaker’s leadership position."
-      ],
-      "conclusion": "His possible exit could prompt another GOP leadership race and affect the party’s operational stability in the House."
-    },
-    {
-      "title": "“Pierdo la memoria, pero no los sentimientos”",
-      "url": "https://elpais.com/espana/catalunya/2026-12-13/pierdo-la-memoria-pero-no-los-sentimientos.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/QAO6EEKTQUMQHNJHTS3KJ4BJPE.jpg?auth=c9d885f07943f16e498764811acefb30cb4cca87123b6cfcaf769431c8b60b5e",
+      "title": "El organismo francés de competencia multa a Meta con 275 millones por abuso de posición en el mercado de la publicidad digital",
+      "url": "https://cincodias.elpais.com/companias/2026-12-15/el-organismo-frances-de-competencia-multa-a-meta-con-275-millones-por-abuso-de-posicion-en-el-mercado-de-la-publicidad-digital.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/MZHWIJKVRJMS5EFANGFY5RRKSM.jpg?auth=c540d733768e897aca000bd51835f026fbf084a86c0ddf44bdae54044796da69&width=1200",
       "source": "El País",
       "language": "es",
-      "que_paso": "Maragall, que está experimentando una pérdida de memoria, envía un mensaje a sus amigos para asegurarles que, aunque no los reconozca, seguirá percibiendo su presencia.",
+      "que_paso": "La Autoridad de la Competencia de Francia (ADLC) impuso una multa de 275 millones de euros a Meta por mantener condiciones injustas de acceso a sus datos publicitarios, limitando a los verificadores independientes. La investigación se inició en 2025 tras la denuncia de la empresa Adloox y continuó pese a los ajustes que Meta realizó en 2023. La sanción se produce en el contexto de una presión regulatoria creciente sobre la compañía en Europa.",
       "datos": [
-        "El remitente del mensaje se llama Maragall",
-        "Maragall declara que está perdiendo la memoria",
-        "Aun con la pérdida de memoria, afirma que seguirá sintiendo la presencia de sus amigos",
-        "El mensaje está dirigido específicamente a sus amigos",
-        "La frase exacta del mensaje es: \"aunque él ya no los conociese, sentiría su presencia\""
+        "Multa de 275 millones de euros impuesta a Meta por la ADLC",
+        "Meta controla aproximadamente el 60 % del mercado publicitario francés en redes sociales, valorado en 4.200 millones de euros en 2025",
+        "La ADLC abrió la investigación en 2025 después de la denuncia de Adloox en 2022",
+        "Meta modificó sus normas de acceso a datos en julio de 2023, pero la autoridad consideró que las condiciones seguían siendo injustas",
+        "Adloox, ahora parte de Scope3, presentó su queja en 2022 tras intentos fallidos de acceder a las herramientas analíticas de Meta",
+        "La ADLC señaló que las prácticas abusivas se mantuvieron durante casi seis años y amenazaban la lucha contra la monetización de contenido ilegal"
       ],
-      "conclusion": "El comunicado subraya la importancia de mantener vínculos emocionales pese a la degradación cognitiva, lo que sugiere que los sistemas de IA deberían preservar la dimensión afectiva de las relaciones incluso cuando la información factual se deteriora."
+      "conclusion": "La multa subraya la intensificación de la supervisión europea sobre Meta, obligando a la empresa a revisar sus políticas de datos y afectando a anunciantes y verificadores que dependen de acceso transparente a la información publicitaria."
     },
     {
-      "title": "Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 14 muertos y más de 1.700 heridos",
-      "url": "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/news/1200/branded_mundo/1eaf/live/f1fc2800-f6f9-11f1-8356-f92457f632dc.jpg",
+      "title": "El Gobierno exige \"transparencia\" a PP y Vox en sus negociaciones porque afectan a \"derechos de millones ciudadanos\"",
+      "url": "https://www.europapress.es/nacional/noticia-gobierno-exige-transparencia-pp-vox-negociaciones-porque-afectan-derechos-millones-ciudadanos-20261215140955.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261215140955_120.jpg",
+      "source": "Europa Press Ciencia",
+      "language": "es",
+      "que_paso": "Elma Saiz, portavoz del Gobierno en funciones, solicitó a los partidos PP y Vox que hagan públicas sus negociaciones para constituir un nuevo Gobierno, argumentando que dichas conversaciones pueden afectar los derechos de millones de ciudadanos. La solicitud se produce en medio de la incertidumbre política tras los resultados electorales recientes.",
+      "datos": [
+        "Elma Saiz es la portavoz del Gobierno en funciones",
+        "Los partidos implicados son el Partido Popular (PP) y Vox",
+        "El objetivo es la formación de un nuevo Gobierno tras las elecciones",
+        "Saiz exigió “transparencia” en las negociaciones",
+        "Aseguró que están en juego los derechos de millones de ciudadanos",
+        "La declaración se realizó el 15 de diciembre de 2026"
+      ],
+      "conclusion": "La petición subraya la importancia de la rendición de cuentas en la creación de coaliciones, ya que decisiones ocultas pueden repercutir en políticas que afectan a gran parte de la población."
+    },
+    {
+      "title": "Muchas devoluciones del Black Friday van a parar al outlet de MediaMarkt con rebajas top en consolas, móviles, Mac Mini y más",
+      "url": "https://www.xataka.com/seleccion/muchas-devoluciones-black-friday-van-a-parar-al-outlet-mediamarkt-rebajas-top-consolas-moviles-mac-mini",
+      "image": "https://i.blogs.es/8fcd2d/outlet-mediamarkt-black-friday/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "Tras el Black Friday de 2026, MediaMarkt ha canalizado un gran número de devoluciones y productos sin vender a su outlet online, accesible mediante eBay. El outlet reúne artículos devueltos, de exposición y unidades nuevas a precios reducidos, ofreciendo garantía de 30 días y envíos gratuitos.",
+      "datos": [
+        "MediaMarkt tiene un outlet que recibe tanto productos devueltos de sus tiendas como artículos nuevos a estrenar",
+        "El outlet vende online a través de eBay",
+        "El Mac Mini M6 (16 GB RAM, 256 GB SSD, CPU/GPU de 12 núcleos) está a 926,35 €, frente a un PVP de 1.069 €",
+        "El monitor gaming OLED de 27 pulgadas se oferta a 479 € y cuenta con resolución Quad HD y tasa de refresco de 360 Hz",
+        "La Nintendo Switch original usada se vende por 216,75 € en el outlet",
+        "El Google Pixel 10 Pro de 256 GB se oferta a 721,65 €, con PVP oficial superior a 1.000 €"
+      ],
+      "conclusion": "Para un gestor de operaciones, el outlet representa una fuente fiable de hardware de alto rendimiento a precios significativamente menores, lo que permite optimizar presupuestos de TI sin sacrificar garantía."
+    },
+    {
+      "title": "El exclusivo club del Diamante Tiffany ya tiene nueva integrante: la actriz Donna Murphy es la quinta mujer en lucir la histórica joya",
+      "url": "https://elpais.com/gente/2026-12-15/el-exclusivo-club-del-diamante-tiffany-ya-tiene-nueva-integrante-la-actriz-donna-murphy-es-la-quinta-mujer-en-lucir-la-historica-joya.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/X44DNH5HGNBBLMN7N6R5P2MUIY.jpg?auth=a76466aed052e197a65a18fb0a0fb6cb1688c91300fc1ec89fd6ef267c257543&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Tiffany & Co. prestó el Diamante Amarillo de 128,54 quilates a la serie de HBO Max \"La edad dorada\" para que la actriz Donna Murphy lo luciera en el episodio final emitido el 14 de diciembre de 2026, convirtiéndola en la quinta mujer en exhibir públicamente la gema histórica.",
+      "datos": [
+        "El diamante pesa 128,54 quilates",
+        "El episodio se emitió el 14‑12‑2026 en HBO Max",
+        "Donna Murphy es la quinta mujer que ha mostrado públicamente el diamante, tras Mary Whitehouse, Audrey Hepburn, Lady Gaga y Beyoncé",
+        "Murphy tiene casi 100 000 seguidores en Instagram y es ganadora de dos premios Tony",
+        "La colaboración entre Tiffany & Co. y la serie fue anunciada por la propia marca en su web",
+        "El diamante fue descubierto en el siglo XIX y es considerado uno de los hallazgos minerales más importantes de esa época"
+      ],
+      "conclusion": "Esta exposición refuerza la estrategia de Tiffany de asociarse con producciones de alto perfil para revitalizar su legado y genera visibilidad de marca entre audiencias interesadas en historia, lujo y cultura pop."
+    },
+    {
+      "title": "El Kremlin tacha de \"previsibles\" las críticas de líderes europeos en el G20 por la guerra en Ucrania",
+      "url": "https://www.europapress.es/internacional/noticia-kremlin-tacha-previsibles-criticas-lideres-europeos-g20-guerra-ucrania-20261215132355.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261215132355_1200.jpg",
+      "source": "Europa Press Tecnología",
+      "language": "es",
+      "que_paso": "El portavoz del Kremlin, Dimitri Peskov, calificó de \"previsibles\" las críticas de varios líderes europeos contra Rusia en la cumbre del G20 en Miami, mientras el presidente Vladimir Putin se desconectó de la videoconferencia en la que debía intervenir.",
+      "datos": [
+        "Dimitri Peskov es el portavoz del Kremlin",
+        "Las críticas fueron emitidas por varios líderes europeos",
+        "La cumbre del G20 se celebró en Miami",
+        "Vladimir Putin se desconectó de la videoconferencia durante su intervención",
+        "Peskov describió las críticas como \"previsibles\""
+      ],
+      "conclusion": "El rechazo del Kremlin a la presión europea y la ausencia de Putin en la videollamada evidencian una escalada de la confrontación diplomática y reducen las posibilidades de diálogo directo sobre la guerra en Ucrania."
+    },
+    {
+      "title": "Por qué el kril antártico es una de las criaturas más importantes del planeta (aunque mucha gente nunca ha oído hablar de él)",
+      "url": "https://www.bbc.com/mundo/articles/cmn0dg9jxk86o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/news/1200/branded_mundo/0d68/live/6c3fa470-ef48-11f1-ac9e-c777e43aa98b.jpg",
       "source": "BBC Mundo",
       "language": "es",
-      "que_paso": "Una serie de explosiones sacudió la fábrica de municiones Prva Iskra en Baric, Serbia, a las 03:14 del sábado, provocando una gran cantidad de víctimas y una respuesta de emergencia que continúa. Las autoridades locales están investigando si el origen fue un accidente técnico, error humano o sabotaje, mientras el país observa tres días de luto nacional.",
+      "que_paso": "El artículo describe al kril antártico (Euphausia superba) como una especie clave del océano Austral, explicando su biología, su abundancia y su papel fundamental en la cadena alimentaria y en la regulación del carbono. Además, señala la creciente explotación humana de este recurso desde la década de 1970 para alimentos de acuicultura y suplementos de omega‑3.",
       "datos": [
-        "14 personas fallecieron y más de 1.770 resultaron heridas.",
-        "El ministro del Interior en funciones, Ivica Dacic, confirmó la muerte de un ciudadano indonesio.",
-        "El gobierno decretó luto nacional del 13 al 15 de diciembre.",
-        "El Instituto Sismológico Nacional registró más de diez detonaciones en 15 minutos y un temblor de magnitud 2,8.",
-        "Luka Causic indicó que las explosiones se produjeron en el Bloque A, evitando que el fuego alcanzara el Bloque B con varios cientos de toneladas de explosivos.",
-        "En 2006 la misma empresa sufrió una explosión que dejó 3 muertos y 3 heridos."
+        "El kril antártico mide aproximadamente seis centímetros de longitud.",
+        "Se estima que existen alrededor de 800 billones de individuos, equivalentes a unos 100 000 kril por persona en el planeta.",
+        "Alrededor de 200 especies dependen directamente del kril como fuente de alimento.",
+        "Durante el verano austral, la ballena azul antártica consume unas 4 toneladas de kril al día durante unos 100 días al año.",
+        "Más del 90 % de la dieta de la foca cangrejera está compuesta por kril antártico.",
+        "Desde la década de 1970, los humanos capturan kril para producir piensos de pescado y aceite omega‑3."
       ],
-      "conclusion": "El incidente subraya la vulnerabilidad de instalaciones de alta energía y la necesidad de protocolos de seguridad más estrictos, mientras que la incertidumbre sobre su causa mantiene alerta a los sectores militar y civil sobre posibles riesgos de sabotaje."
+      "conclusion": "Este kril es un motor esencial del ecosistema marino y un sumidero de carbono; su gestión sostenible es crucial para mantener la salud del océano y mitigar el cambio climático."
+    },
+    {
+      "title": "Indra ha tenido que desconectar su plataforma de pagos: un ciberataque ha puesto en jaque a Nuek",
+      "url": "https://www.xataka.com/seguridad/indra-ha-tenido-que-desconectar-su-plataforma-pagos-ciberataque-ha-puesto-jaque-a-nuek",
+      "image": "https://i.blogs.es/e5a6fd/nuek/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "Nuek, la unidad de pagos de Minsait (filial de Indra), detectó un incidente de ciberseguridad en varios de sus servidores y decidió apagar el servicio de forma preventiva. La medida se tomó pocas horas después de que Redsys, otra infraestructura de pagos española, anunciara su propio ciberataque. La empresa está investigando la intrusión mientras restaura los sistemas y avisa a los clientes afectados.",
+      "datos": [
+        "Nuek es la empresa de pagos de Minsait, filial tecnológica de Indra.",
+        "El incidente obligó a interrumpir el servicio de pagos de forma preventiva.",
+        "Entre los clientes de Nuek están Banco Santander, Getnet, Falabella, Caja Los Andes, Rappi, Mendel, Clara, Los Héroes, Konfío, Coomeva, B89 y Banco Finandina.",
+        "Nuek afirma que no se han detectado accesos no autorizados ni extracción de información sensible.",
+        "Redsys detectó su ataque el 30 de noviembre y confirmó que se habían comprometido datos de unas 500.000 tarjetas.",
+        "Redsys tardó dos semanas en hacer público el incidente."
+      ],
+      "conclusion": "El suceso subraya la vulnerabilidad de las plataformas de pago críticas y la importancia de activar rápidamente protocolos de contención y notificación para limitar el impacto operativo y regulatorio."
+    },
+    {
+      "title": "El Colegio de Médicos de Madrid desobedece la orden de la ministra de Ciencia de dejar sitio en su sede para el futuro Museo Cajal",
+      "url": "https://elpais.com/ciencia/2026-12-15/el-colegio-de-medicos-de-madrid-desobedece-la-orden-de-la-ministra-de-ciencia-de-dejar-sitio-en-su-sede-para-el-futuro-museo-cajal.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/EMSSX2M2S5DA3GKITDMDF3EGKU.jpg?auth=bda298802c6fb1730afd3cb267f4594d439696922349a270b23a05faa55baf24&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "El Colegio Oficial de Médicos de Madrid se niega a desalojar los espacios destinados al futuro Museo Cajal, a pesar de la orden de la ministra de Ciencia Diana Morant y del burofax con plazo vencido, manteniendo la disputa mientras el nuevo Gobierno decide su postura.",
+      "datos": [
+        "Diana Morant emitió la orden ministerial el 27 de julio de 2026",
+        "El Ministerio de Ciencia envió un burofax el 26 de noviembre de 2026 concediendo 10 días hábiles para desalojar",
+        "Manuel Martínez‑Sellés es el presidente del Colegio de Médicos de Madrid",
+        "El edificio, construido en 1834 en la calle Atocha, fue cedido al Colegio en 1970 mediante un convenio de cesión gratuita de 100 años",
+        "María Urioste Ramón y Cajal, bisnieta de Santiago Ramón y Cajal, pidió en un comunicado a EL PAÍS que el museo no espere más"
+      ],
+      "conclusion": "El estancamiento retrasa la puesta en valor del legado científico de Cajal y evidencia la fricción entre instituciones médicas y la política, lo que obliga a los gestores a anticipar posibles cambios regulatorios."
+    },
+    {
+      "title": "Tesla consigue la autorización de la UE para desplegar la conducción asistida en toda Europa",
+      "url": "https://elpais.com/economia/2026-12-15/tesla-consigue-la-autorizacion-previa-de-la-ue-para-desplegar-la-conduccion-asistida-en-toda-europa.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/MX5MJMDQ2BGDZHLIHP3R5OZK6E.jpg?auth=a4b86500943998b806299cfe3f157d7f0370f0e56bdf9ed20da007c9236fa7e3&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "El Comité Técnico de Vehículos de Motor de la Comisión Europea aprobó la homologación del sistema de conducción asistida de Tesla (TAD) para toda la UE. La decisión contó con el respaldo de 22 de los 27 Estados miembros y permite que los vehículos de Tesla operen sin manos en el volante bajo condiciones específicas. El proceso se inició en los Países Bajos, donde se autorizó provisionalmente en abril tras pruebas extensas.",
+      "datos": [
+        "El comité votó a favor de la homologación el martes con el apoyo de 22 países y sin votos en contra",
+        "Actualmente 12 países de la UE permiten ya la circulación de coches con este nivel de asistencia",
+        "La autoridad neerlandesa autorizó provisionalmente el uso del TAD en abril después de un año y medio de pruebas",
+        "Un estudio de la UE monitorizó 226 millones de kilómetros recorridos por vehículos con TAD y mostró menos accidentes que la conducción humana",
+        "Las acciones de Tesla subieron 4,53 % en la apertura de Wall Street tras la decisión"
+      ],
+      "conclusion": "La homologación abre el mercado europeo a una tecnología que podría reducir accidentes y acelerar la adopción de flotas asistidas, ofreciendo a los operadores una herramienta para mejorar la eficiencia y la seguridad."
+    },
+    {
+      "title": "Dónde ver las películas nominadas a los Goya 2027: de ‘La bola negra’ a ‘El ser querido’",
+      "url": "https://elpais.com/cultura/premios-goya/2026-12-15/donde-ver-las-peliculas-nominadas-a-los-goya-2027-de-la-bola-negra-a-el-ser-querido.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/IUWIQS652ZE4HLGMZTBBTA5V2I.jpg?auth=132111f5f0e8add05e24a2585caa52438ab9479dd2417fb4c377fc701b7c6aa6&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "El artículo enumera las películas nominadas a los Goya 2027, indica sus fechas de estreno y plataformas de distribución, y destaca a los directores y actores principales involucrados. Además, menciona la ubicación y la fecha de la ceremonia de entrega de los premios.",
+      "datos": [
+        "La bola negra recibió 20 nominaciones, igualando el récord de El buen patrón.",
+        "La ceremonia de los Goya 2027 se celebrará el 6 de febrero en Pamplona.",
+        "La bola negra llegará a Movistar Plus el 1 de enero de 2027.",
+        "El ser querido, dirigida por Rodrigo Sorogoyen, cuenta con Javier Bardem y Victoria Luengo.",
+        "Amarga Navidad, de Pedro Almodóvar, se estrenará en cines españoles el 22 de enero de 2027.",
+        "El debut de Marta Matute ganó la Biznaga de Oro en el Festival de Málaga 2026."
+      ],
+      "conclusion": "Conocer las fechas y plataformas de las películas nominadas permite planificar la visualización y el análisis de tendencias cinematográficas antes de la gala, optimizando la toma de decisiones en contenidos y marketing."
+    },
+    {
+      "title": "Best Wireless Earbuds I’d Buy Right Now (2026): Apple, Beats, Bose, and More",
+      "url": "https://www.wired.com/story/best-wireless-earbuds/",
+      "image": "https://media.wired.com/photos/6b206ac7e5f15051fbcab418/191:100/w_1280,c_limit/The-Best-Wireless-Earbuds-I%E2%80%99ve-Tested-After-Hundreds-of-Hours-of-Listening.jpg",
+      "source": "Wired",
+      "language": "en",
+      "que_paso": "The reviewer evaluated hundreds of wireless earbuds over several weeks, updating the 2026 guide to include new models such as the Soundcore AeroClip 2 and Fairphone Fairbuds 2, and highlighted the Soundcore Liberty 5 Pro as the top pick for most users.",
+      "datos": [
+        "Soundcore Liberty 5 Pro retails for $170.",
+        "The Liberty 5 Pro offers IP55 water and dust resistance.",
+        "Battery life is 6.5 hours per charge, extending to 28 hours with the charging case.",
+        "Apple AirPods Pro 3 provide IP57 protection and up to eight hours of battery life per charge.",
+        "The AirPods Pro 3 include built‑in heart‑rate sensors for workout tracking.",
+        "The guide was refreshed in December 2026 to add the Soundcore AeroClip 2 and Fairphone Fairbuds 2."
+      ],
+      "conclusion": "For a cost‑conscious professional, the Liberty 5 Pro delivers near‑flagship call quality and durability at a fraction of the price of Apple or Bose, making it a practical choice for daily operations and remote work."
+    },
+    {
+      "title": "Picardo advierte al PP de que está en juego su relación con Reino Unido: es el Acuerdo sobre Gibraltar actual o \"nada\"",
+      "url": "https://www.europapress.es/nacional/noticia-picardo-advierte-pp-juego-relacion-reino-unido-acuerdo-gibraltar-actual-nada-20261215130111.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261215130111_1200.jpg",
+      "source": "Europa Press Ciencia",
+      "language": "es",
+      "que_paso": "El ministro principal de Gibraltar, Fabián Picardo, advirtió al Partido Popular que un posible veto español al Acuerdo sobre Gibraltar pondría en peligro la relación con el Reino Unido. Señaló que el texto ya pactado entre Londres y Bruselas no será renegociado y que la única opción es aceptar el acuerdo tal como está.",
+      "datos": [
+        "Fabián Picardo, ministro principal de Gibraltar, emitió la advertencia el martes 12 de diciembre de 2026.",
+        "El mensaje estuvo dirigido al Partido Popular (PP) de España.",
+        "El acuerdo en discusión es el Acuerdo sobre Gibraltar negociado entre Londres y Bruselas.",
+        "Picardo afirmó que un veto del PP “pondría en riesgo la relación bilateral con el Reino Unido”.",
+        "Declaró que no habrá renegociación del texto pactado, resumido en la frase “es esto o nada”.",
+        "El acuerdo aún no ha sido aprobado por el Gobierno español y está pendiente de decisión parlamentaria."
+      ],
+      "conclusion": "El riesgo político de un veto podría afectar la estabilidad de los vínculos comerciales y operativos entre España y el Reino Unido, por lo que las empresas deben vigilar de cerca cualquier cambio legislativo que impacte sus operaciones transfronterizas."
+    },
+    {
+      "title": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
+      "url": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/toast1.jpg?quality=90&strip=all&crop=0%2C10.717271201674%2C100%2C78.565457596651&w=1200",
+      "source": "The Verge",
+      "language": "en",
+      "que_paso": "Insta360 launched the Toast, a pocket-sized digital photo frame that uses a 3.7‑inch color E Ink Spectra 6 display. The device is sold directly through the company's online store starting Dec 15, 2026, and is positioned as a low‑cost, portable alternative to larger E Ink frames such as Aura Ink.",
+      "datos": [
+        "Screen size: 3.7 inches diagonal, color E Ink Spectra 6 display.",
+        "Launch date: available for purchase on December 15, 2026.",
+        "Price: $74.99 at Insta360’s online store.",
+        "Battery capacity: 400 mAh, estimated up to 195 days of use depending on refresh frequency.",
+        "Refresh time: approximately 25 seconds per full image update.",
+        "Local storage: up to 30 images, expandable to 200 images with free cloud storage; additional storage available for purchase."
+      ],
+      "conclusion": "The Toast shows that color E Ink is becoming affordable for niche devices, providing ultra‑long battery life and remote updating that could be repurposed for low‑maintenance visual dashboards in operational workflows."
+    },
+    {
+      "title": "Israel y la UE escenifican el deshielo con la visita de Kallas, vetada por Netanyahu",
+      "url": "https://elpais.com/internacional/2026-12-15/israel-y-la-ue-escenifican-el-deshielo-con-la-visita-de-kallas-vetada-por-netanyahu.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/Q664OLK7BZIT3PA4IPHEKG5B4M.jpg?auth=5cdf3f936845c308955d411fb61b1accf073145cda0d873da3bf222d5ccaedd3&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Kaja Kallas, alta representante de la UE para Política Exterior y de Seguridad, realizó una visita oficial a Israel, la primera de una dirigente internacional desde que Gadi Eisenkot asumió como primer ministro hace cinco días. En su comparecencia conjunta con el ministro de Exteriores Yair Lapid, Kallas abordó la violencia de colonos en Cisjordania, la entrada de ayuda humanitaria a Gaza y la liberación de fondos retenidos a la Autoridad Nacional Palestina. La visita se produce pese a la oposición previa del gobierno de Netanyahu y a la ruptura de contactos iniciada por Gideon Saar en junio.",
+      "datos": [
+        "Kaja Kallas es la alta representante de la UE para Política Exterior y de Seguridad",
+        "La visita se dio cinco días después de la jura de Gadi Eisenkot como primer ministro de Israel",
+        "Desde 2019 Israel retiene aproximadamente 4.000 millones de euros de impuestos y aranceles destinados a la ANP",
+        "En los últimos cinco días se registraron 30 muertos palestinos en bombardeos en Gaza",
+        "La propuesta de suspensión parcial del Acuerdo de Asociación, presentada en 2025 por Pedro Sánchez y Leo Varadkar, nunca fue aprobada ni retirada formalmente"
+      ],
+      "conclusion": "La misión muestra la urgencia de la UE por reactivar relaciones con Israel, pero también revela que los temas de derechos humanos quedan relegados frente a intereses estratégicos como la participación en Horizon Europe."
     }
   ]
 }
