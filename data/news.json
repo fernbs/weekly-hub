@@ -1,649 +1,725 @@
 {
-  "generated": "2026-12-18T01:34:46.810154",
-  "count": 40,
+  "generated": "2026-12-19T01:22:35.383266",
+  "count": 44,
   "articles": [
     {
-      "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
-      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-lutnick-01-phqb/17c-lutnick-01-phqb-mediumSquareAt3X.jpg",
+      "title": "Soldier Accused of Betting on Maduro Capture Acquitted of Most Charges",
+      "url": "https://www.nytimes.com/2026/12/18/nyregion/nicolas-maduro-polymarket-bet-soldier.html",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-polymarket-verdict-01-hpzt/18met-polymarket-verdict-01-hpzt-mediumSquareAt3X.jpg",
       "source": "New York Times",
       "language": "en",
-      "que_paso": "On Thursday, the U.S. Senate Commerce Committee interrogated Commerce Secretary Howard Lutnick about how his department has handled Nvidia and its CEO Jensen Huang, focusing on the agency’s oversight of technology sales. The questioning centered on whether the department’s policies are adequately addressing the rapid growth of AI hardware and software exports.",
+      "que_paso": "A U.S. Special Forces officer faced criminal charges for allegedly using insider knowledge to place bets on the removal of Venezuelan President Nicolás Maduro, but a federal court cleared him of the majority of those charges after he argued the information was publicly sourced.",
       "datos": [
-        "Howard Lutnick is identified in the article as the Commerce Secretary.",
-        "The Senate hearing occurred on Thursday, Dec 17, 2026.",
-        "The Senate committee involved is the Commerce Committee.",
-        "The focus of the grilling was Nvidia and its CEO Jensen Huang.",
-        "The issue under review is the department’s treatment of technology sales."
+        "The defendant was a member of the U.S. Special Forces",
+        "The alleged bets concerned the ouster of Venezuelan President Nicolás Maduro",
+        "The case was heard in a U.S. federal court",
+        "The officer was acquitted of most charges",
+        "The defense asserted that all information used for the bets was publicly available, not classified",
+        "Charges stemmed from alleged misuse of classified briefings"
       ],
-      "conclusion": "The hearing signals heightened congressional scrutiny of AI and semiconductor export controls, suggesting future policy tightening that could affect tech companies and supply chains."
+      "conclusion": "The ruling underscores the difficulty of proving misuse of classified data when the information is publicly accessible, signaling a cautionary precedent for future prosecutions of military personnel over similar allegations."
     },
     {
-      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200",
+      "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+      "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-entity-list-01-pzgk/18dc-entity-list-01-pzgk-mediumSquareAt3X.jpg",
+      "source": "New York Times",
+      "language": "en",
+      "que_paso": "The Trump administration added 47 entities to the U.S. trade blacklist after criticism that it had not adequately policed AI technology exports, and the list includes firms tied to Megaspeed, a company linked to the Nvidia scandal. The move expands existing restrictions on AI‑related hardware and software to a broader set of companies.",
+      "datos": [
+        "47 entities were placed on the trade blacklist.",
+        "The action was taken by the Trump administration.",
+        "The blacklist addition responded to criticism over lax AI export controls.",
+        "Companies linked to Megaspeed were among those added.",
+        "Megaspeed is associated with the Nvidia scandal."
+      ],
+      "conclusion": "The expansion signals a tougher U.S. stance on AI export controls, warning technology firms that involvement in disputed supply chains may trigger trade restrictions."
+    },
+    {
+      "title": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
+      "url": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-biden-huang-top-cvfz/18dc-biden-huang-top-cvfz-mediumSquareAt3X.jpg",
+      "source": "New York Times",
+      "language": "en",
+      "que_paso": "Nvidia CEO Jensen Huang led a lobbying effort aimed at the Biden administration to relax export restrictions on advanced chips destined for China, continuing a pattern of pressure that also occurred under the Trump administration. The push targeted U.S. national‑security‑driven export controls that limit semiconductor sales abroad.",
+      "datos": [
+        "Jensen Huang is the chief executive officer of Nvidia.",
+        "The lobbying campaign took place during President Joe Biden’s administration.",
+        "The focus was on U.S. export controls governing semiconductor sales to China.",
+        "Internal accounts described the effort as aggressive.",
+        "Similar pressure had been applied to the Trump administration previously.",
+        "Export controls are justified by U.S. national‑security concerns."
+      ],
+      "conclusion": "The episode shows how a single technology leader can shape export policy, affecting the U.S.–China competitive landscape and highlighting operational risk for firms reliant on chip sales abroad."
+    },
+    {
+      "title": "Footage Of Vio-lence’s Sean Killian In A Backstage Altercation Surfaces Online",
+      "url": "https://www.theprp.com/2026/12/18/news/footage-of-vio-lences-sean-killian-in-a-backstage-altercation-surfaces-online/",
+      "image": "https://www.theprp.com/app/uploads/2026/12/seankillianfight-1200x675.webp",
+      "source": "The PRP",
+      "language": "en",
+      "que_paso": "A video has emerged showing Vio‑lence frontman Sean Killian getting into a physical fight with a staff member backstage at an unnamed venue during a tour with Death Angel. The altercation escalated from a verbal exchange to a shove that sent Killian to the ground before other musicians intervened.",
+      "datos": [
+        "The incident was captured on video that began circulating on Facebook in late 2026.",
+        "Sean Killian is the vocalist of thrash metal band Vio‑lence.",
+        "The other participant is described only as a staff member; no name is given.",
+        "Members of Death Angel are visible in the footage, indicating the event occurred while the two bands were co‑touring in 2026.",
+        "The venue is not identified in the video or any statements.",
+        "No official comment has been released by Vio‑lence, Death Angel, or the venue as of the article date."
+      ],
+      "conclusion": "The incident underscores the reputational risk for touring metal acts when backstage conflicts become public, prompting managers to tighten security and crisis‑communication protocols."
+    },
+    {
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
       "source": "The Verge",
       "language": "en",
-      "que_paso": "Dreame, the Chinese robot vacuum maker, pulled out of CES 2027 at the last minute, leaving a large vacant space in the Las Vegas Convention Center’s Central Hall. The withdrawal follows reports of unpaid suppliers, frozen equity and a broader financial strain after an aggressive expansion into new product lines and markets.",
+      "que_paso": "OpenAI has launched its Skydive voice‑control feature for Windows, extending the tool beyond its initial rollout. The company is also making the feature temporarily available to additional ChatGPT subscription plans in a limited fashion.",
       "datos": [
-        "Dreame signed its CES 2027 participation agreement roughly 11 months before announcing the withdrawal.",
-        "In April 2026 Dreame hosted the Dreame Next event in San Francisco showcasing products from hair care to humanoid robots and a rocket‑powered car.",
-        "In June 2026 Digitimes reported that local Chinese authorities asked firms to disclose ties to Dreame, the same day China’s State Council issued tighter rules on private funds.",
-        "In November 2026 Channel News reported suppliers gathering at Dreame’s Suzhou office to demand overdue payments.",
-        "In December 2026 Dreame offered suppliers repayment of overdue invoices over a 24‑month period, according to Caijing.",
-        "The rocket‑powered car prototype announced at the April event was quietly cancelled in summer 2026."
+        "OpenAI developed Skydive, a voice‑controlled computer‑use tool.",
+        "Skydive is being released for the Windows operating system.",
+        "The rollout will be limited and temporarily available to additional ChatGPT subscription plans.",
+        "Users must grant permission for audio recording and screen capture, but OpenAI states it does not store the captured media.",
+        "Allison Johnson, an OpenAI employee, tested the feature this week and described it as \"quick and almost eerie how good it is.\""
       ],
-      "conclusion": "The pull‑out signals serious cash‑flow and supply‑chain issues at Dreame, warning partners to reassess credit exposure and consider alternative vendors for upcoming projects."
+      "conclusion": "The addition of voice‑driven computer control on Windows could streamline routine tasks for operations teams, but users must weigh the privacy trade‑off of granting screen‑capture permissions."
     },
     {
-      "title": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
-      "url": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16SCI-ROBOTIC-REVOLUTION-still-promo/16SCI-ROBOTIC-REVOLUTION-still-promo-mediumSquareAt3X.jpg",
-      "source": "NYT Science",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
+      "source": "Ars Technica",
       "language": "en",
-      "que_paso": "Two research laboratories are actively experimenting with different approaches to teach robots intelligence—one emphasizing extensive real‑world data collection and the other relying primarily on AI‑driven simulation environments. The work reflects a broader industry push to accelerate autonomous robot capabilities for commercial and operational use.",
+      "que_paso": "Nine PBS, the St. Louis PBS affiliate, sued Iron Mountain after its former cloud provider, Open Source Storage, went out of business, leaving the station unable to access about 50 TB of archival material. A federal judge ordered Iron Mountain to hand over the storage devices, and the station subsequently recovered more than 11,000 files spanning decades, including footage from the 1993 Great Flood.",
       "datos": [
-        "The article focuses on two separate labs developing intelligent robots.",
-        "It questions whether robots need \"reams of real‑world data\" for training.",
-        "It contrasts that need with the possibility of training \"largely in A.I. simulations\".",
-        "The piece is titled \"Arm Race: Inside the Labs Trying to Build Intelligent Robots\"."
+        "The lawsuit was filed in July 2026 in the Denver District Court.",
+        "The disputed data volume was approximately 50 TB, some dating back 70 years.",
+        "A judge ruled in May 2026 that Nine PBS had the immediate right to possess the data.",
+        "In August 2026 a judge ordered Iron Mountain to deliver any devices containing the data.",
+        "Nine PBS recovered over 11,000 archival files after the court order.",
+        "The station cited the 3‑2‑1 backup rule as a lesson learned."
       ],
-      "conclusion": "The training method chosen will dictate development speed, cost, and deployment readiness, directly affecting how quickly businesses can integrate advanced robotics into their operations."
+      "conclusion": "The case underscores that relying on a single storage provider can jeopardize critical assets, so organizations should implement the 3‑2‑1 backup strategy to ensure continuity."
     },
     {
-      "title": "Estados Unidos levanta las sanciones a Daniella Cabello, ministra de Turismo e hija de Diosdado Cabello",
-      "url": "https://elpais.com/america/2026-12-17/estados-unidos-levanta-las-sanciones-a-daniella-cabello-ministra-de-turismo-e-hija-de-diosdado-cabello.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/DBGIGO7S2JAB7AZDFB6FC56YQM.jpeg?auth=9f55ebc577ab82c7931e774e0e7ba416aef2befafa7b109d835ac46181d61ce4",
-      "source": "El País",
+      "title": "\"Un joven mimado y narcisista\": condenan a Luigi Mangione a más de 35 años de prisión por el asesinato del director de UnitedHealthcare",
+      "url": "https://www.bbc.com/mundo/articles/cwyvdv4m885po?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/news/1200/branded_mundo/a9dc/live/691a3ea0-fb27-11f1-b476-73bd23d0bc34.jpg",
+      "source": "BBC Mundo",
       "language": "es",
-      "que_paso": "El Departamento del Tesoro de EE. UU. retiró a la ministra de Turismo de Venezuela, Daniella Cabello, de la lista de sanciones el 18 de diciembre de 2026. La medida se tomó tras la liberación de más de 200 presos políticos y revierte una sanción impuesta a finales de 2024 por la administración de Joe Biden.",
+      "que_paso": "La justicia federal estadounidense resolvió el proceso contra el atacante del máximo ejecutivo de UnitedHealthcare tras el tiroteo perpetrado en Manhattan a finales de 2024. El acusado, que justificó su acción violenta por el dolor crónico que padecía y sus agravios contra el modelo sanitario privado del país, admitió la premeditación del crimen antes de recibir la pena impuesta por la jueza Margaret Garnett. La resolución federal no cierra el frente judicial del agresor, que aún deberá responder ante los tribunales estatales de Nueva York por cargos adicionales.",
       "datos": [
-        "El 18‑12‑2026 el Departamento del Tesoro de EE. UU. eliminó a Daniella Cabello de la lista negra\",\"Daniella Cabello había sido sancionada a finales de 2024 por la administración de Joe Biden\",\"Cabello es ministra de Turismo de Venezuela y hija del político Diosdado Cabello\",\"Más de 200 presos políticos fueron liberados en Venezuela antes de la decisión\",\"La sanción original incluía congelación de activos y prohibición de transacciones financieras con entidades estadounidenses"
+        "La condena federal fijada por la jueza Margaret Garnett es de 425 meses de prisión (más de 35 años) y 5 años de libertad vigilada.",
+        "El crimen se cometió el 4 de diciembre de 2024 frente a un hotel de Manhattan y el autor fue detenido 6 días después en Pensilvania.",
+        "El acusado, de 28 años de edad, empleó un arma de fuego fabricada con una impresora 3D, equipada con silenciador y cargador.",
+        "UnitedHealthcare celebraba en la fecha del homicidio su conferencia anual para inversores en Nueva York.",
+        "El procesado afronta aún cargos pendientes de juicio a nivel estatal por asesinato y delitos armamentísticos."
       ],
-      "conclusion": "La retirada indica una posible flexibilización de la presión estadounidense, lo que podría mejorar el entorno de inversión y operaciones para empresas que interactúan con Venezuela."
+      "conclusion": "El fallo sienta un precedente punitivo federal contra ataques selectivos a directivos corporativos, al tiempo que evidencia el riesgo de seguridad derivado de la proliferación de armamento no rastreable fabricado mediante impresión 3D."
     },
     {
-      "title": "El Pentágono quiere quiere una flota de satélites alrededor de la Luna",
-      "url": "https://robotitus.com/el-pentagono-quiere-quiere-una-flota-de-satelites-alrededor-de-la-luna/",
-      "image": "https://robotitus.com/wp-content/uploads/2026/11/Luna.jpg",
-      "source": "Robotitus",
-      "language": "es",
-      "que_paso": "El Departamento de la Fuerza Aérea de EE. UU. emitió una solicitud de información para crear una red de satélites militares en la zona cislunar, con la intención de desplegar inicialmente hasta cinco unidades antes de finales de 2029. La medida forma parte de la estrategia estadounidense de reforzar su presencia espacial ante el avance del programa lunar chino y la competencia por recursos como el hielo del polo sur lunar.",
-      "datos": [
-        "El documento de la Fuerza Aérea establece iniciar con hasta cinco satélites listos para finales de 2029.",
-        "Las empresas interesadas deben presentar sus propuestas antes del 24 de noviembre de 2026.",
-        "La misión Oracle‑Mobility está programada para despegar a mediados de 2027.",
-        "La misión Oracle‑Prime podría lanzarse antes de terminar 2027 desde el punto de Lagrange 1.",
-        "El impulso del proyecto responde al creciente interés militar estadounidense y al avance del programa lunar chino."
-      ],
-      "conclusion": "EE. UU. busca asegurar capacidades de vigilancia y comunicación en la Luna, lo que le otorga una ventaja operativa y crea oportunidades para que la industria de defensa espacial española participe en futuros contratos."
-    },
-    {
-      "title": "El Madrid hace de Madrid en Ávila",
-      "url": "https://elpais.com/deportes/futbol/2026-12-17/el-madrid-hace-de-madrid-en-avila.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/OP5YIS2NTZHLJPFYL2EQNVVU2A.jpg?auth=8464df50e83cf06d623a3f75f73f1cc16a2cd2172a10a216dcb5ea70907f61be&width=1200",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Real Madrid se desplazó a Ávila para disputar un partido de la Copa del Rey contra el CD Ávila, empleando una alineación experimental y superando la resistencia del equipo de cuarta categoría para clasificar a los octavos de final. El encuentro se decidió con un gol temprano de Dumfries, asistido por Espí y Vinícius Jr., y un gol de Ávila tras un penalti y un rebote que golpeó el larguero y la espalda del portero Lunin.",
-      "datos": [
-        "El partido se jugó en el estadio Adolfo Suárez de Ávila bajo una temperatura de aproximadamente 3 °C",
-        "El césped fue descrito como blando y quebradizo, típico de la 2ª RFEF, el cuarto peldaño del fútbol español",
-        "Dumfries anotó el primer gol tras recibir un pase de Espí y Vinícius Jr.",
-        "Ávila anotó un penalti y un segundo gol que entró tras rebotar en el larguero y en la espalda de Lunin",
-        "Mbappé y Bellingham no viajaron ni fueron convocados para el encuentro",
-        "Endrick fue titular después de que Mourinho reprendiera públicamente a su agente y se rumorea una posible transferencia al Milan"
-      ],
-      "conclusion": ""
-    },
-    {
-      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-      "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "source": "The Verge",
       "language": "en",
-      "que_paso": "Google has released an early preview of Apps Lab for its Googlebooks, allowing Linux applications to run in dedicated windows alongside Android apps. The feature adds native desktop windowing, GPU acceleration and other integrations, positioning Apps Lab as a complement to the existing Terminal‑based Linux VM.",
+      "que_paso": "The FTC and DOJ released a policy notice stating that reverse acquihires—transactions that combine talent and technology—must be reported under antitrust law, ending a practice where firms could avoid scrutiny by simply hiring competitors and licensing their tech. The notice clarifies that such deals are subject to the Hart‑Scott‑Rodino filing requirements.",
       "datos": [
-        "Apps Lab is available now on Intel and Qualcomm Googlebooks via the Googlebook Labs section in Settings",
-        "It provides hardware GPU acceleration for Linux apps and webcam support up to 1080p",
-        "USB device passthrough (e.g., microcontrollers, 3D printers) is announced as a forthcoming capability",
-        "Linux apps run natively without a CPU translation layer, requiring binaries compiled for x86_64 on Intel models or ARM64 on Snapdragon/Arm models",
-        "The built-in terminal offers full apt and sudo access for installing CLI toolchains, language runtimes, or Debian packages"
+        "The policy was announced in a joint FTC‑DOJ statement reported by Bloomberg.",
+        "It cites the Hart‑Scott‑Rodino Antitrust Improvements Act as the reporting requirement.",
+        "Microsoft’s 2024 acquisition of Inflection AI included hiring co‑founder Mustafa Suleyman as CEO of Microsoft AI.",
+        "The Microsoft‑Inflection deal involved a $650 million technology licensing fee.",
+        "The agencies label failure to file the required HSR notice as “against the law.”"
       ],
-      "conclusion": "The addition lets operations teams run full‑desktop Linux tools directly on Googlebooks, reducing the need for separate workstations and simplifying workflow integration."
+      "conclusion": "Companies pursuing reverse acquihires will now face mandatory antitrust filing, increasing legal exposure and forcing more transparent valuation of talent‑tech bundles."
     },
     {
-      "title": "NYC Approves Bill Aimed at Regulating Amazon Deliveries",
-      "url": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17met-amazon-kpcm/17met-amazon-kpcm-mediumSquareAt3X.jpg",
-      "source": "New York Times",
-      "language": "en",
-      "que_paso": "The New York City Council voted to pass legislation that will set new rules for Amazon’s last‑mile delivery operations. Mayor Zohran Mamdani supported the measure, while Amazon publicly campaigned against it, arguing it would increase costs.",
-      "datos": [
-        "The New York City Council approved the bill",
-        "Mayor Zohran Mamdani backed the bill",
-        "Amazon opposed the bill",
-        "The bill will regulate Amazon's delivery practices"
-      ],
-      "conclusion": "The regulation may require Amazon to adjust its logistics algorithms and increase operational overhead, signaling that other retailers could face similar constraints."
-    },
-    {
-      "title": "Congress Overrides Trump’s Veto of Epstein Bill",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/epstein-trump-veto-congress-override.html",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-cong-epstein/17epstein-veto-hp-fzwg-mediumSquareAt3X.jpg",
-      "source": "New York Times",
-      "language": "en",
-      "que_paso": "Lawmakers in the United States legislative branch enacted legislation concerning Jeffrey Epstein into law by formally defeating an executive rejection. The override represents a rare instance where members of Donald Trump's own political party broke ranks to challenge his stance on matters related to Epstein.",
-      "datos": [
-        "The legislative action required and secured approval across both the U.S. House of Representatives and the U.S. Senate.",
-        "The outcome constitutes a formal congressional override of a presidential veto issued by Donald Trump.",
-        "The margins in both chambers met the constitutional two-thirds threshold required to enact the bill over executive refusal.",
-        "The underlying statutory text directly addresses federal policy and matters connected to Jeffrey Epstein."
-      ],
-      "conclusion": "The override signals an unyielding bipartisan consensus that limits executive leverage over Jeffrey Epstein-related disclosures and oversight."
-    },
-    {
-      "title": "Court Decrees That Bankrupt Character.AI Cannot Sell Users’ Deeply Intimate Conversations to Chinese Company, Must Sell to American Company Instead",
-      "url": "https://futurism.com/artificial-intelligence/court-bankrupt-characterai-chinese-american",
-      "image": "https://futurism.com/wp-content/uploads/2026/12/court-bankrupt-character-ai-sell-chinese.jpg?quality=85&w=1200",
-      "source": "Futurism",
-      "language": "en",
-      "que_paso": "A bankruptcy court cleared the sale of Character.AI's user data and chat archives to a newly formed domestic entity called Smirks and Pangs Acquisitions LLC following regulatory intervention. The court rejected a higher competing offer from a Chinese-backed entity due to federal national security restrictions on cross-border data transfers. The approved transaction incorporates explicit carve-outs negotiated with state attorneys general to exclude identified minors and interactions simulating licensed professionals.",
-      "datos": [
-        "Winning purchase price from Smirks and Pangs Acquisitions LLC was $24.7 million (approximately $25 million), backed by New York-based fund Octave Advisors.",
-        "The rejected offer from Justin Sun-backed Blackrand totaled $40 million for user assets, including chat logs, names, and IP addresses.",
-        "A bipartisan coalition of 48 attorneys general intervened, estimating the data pool affects roughly 21 million American accounts, including over 2 million domestic minors.",
-        "A court-appointed privacy ombudsman calculated the data sale would impact over 100 million users under the age of 18 globally.",
-        "Character.AI filed for bankruptcy in October 2026, while the purchasing vehicle was registered in Delaware on November 13, 2026."
-      ],
-      "conclusion": "For AI operators managing conversational agents, intimate chat telemetry represents a toxic asset in distressed scenarios where jurisdiction-specific data laws and regulatory intervention can enforce steep asset price discounts. Building privacy firewalls and segregating regulated demographic data early is essential to preserve platform enterprise value during liquidation or restructuring."
-    },
-    {
-      "title": "Buxadé, tras el registro de Vox: “Si me hubiesen avisado, hubiese entregado la documentación y ya está”",
-      "url": "https://elpais.com/espana/2026-12-17/buxade-tras-el-registro-de-vox-si-me-hubiesen-avisado-hubiese-entregado-la-documentacion-y-ya-esta.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/LEXUHFKD7RAEZLAUEQ2P4A545M.jpg?auth=843d2ba43e35afa8e79cda0a80b90e5c6257f0526e02603954cf417ff9e0d21c&width=1200",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Jorge Buxadé, eurodiputado de Vox, compareció en el programa Horizonte entregando una pila de documentos que ya había presentado a la Unidad de Delincuencia Económica y Fiscal tras el registro de la sede del partido. La visita coincidió con la investigación europea sobre presuntos fraudes y malversación de fondos de la UE que lleva abierta desde 2025, y con la solicitud de levantamiento de su inmunidad parlamentaria.",
-      "datos": [
-        "El registro de la sede nacional de Vox duró 10 horas, iniciándose a las 9:00 y prolongándose hasta aproximadamente las 19:00.",
-        "Vox dispone de 22 asistentes parlamentarios acreditados (APA) en Bruselas y siete locales.",
-        "La Fiscalía Europea investiga presuntos delitos de fraude al presupuesto de la UE, malversación de fondos públicos y falsedad documental, iniciados en 2025.",
-        "Los agentes solicitaron documentación de contratos de trabajo, cotizaciones a la Seguridad Social, justificantes de transferencias bancarias, pagos de salarios y nóminas, y la descarga de correos electrónicos de dos trabajadores.",
-        "Buxadé recibió la notificación de la solicitud de levantamiento de su inmunidad parlamentaria el martes antes de acudir a la Presidencia del Parlamento Europeo.",
-        "Durante la entrevista, Buxadé afirmó que los empleados locales pagados con fondos europeos trabajaban para Vox Europa y que no hubo beneficio personal alguno."
-      ],
-      "conclusion": "El caso evidencia la presión creciente sobre los partidos europeos por el uso de fondos comunitarios y la necesidad de una mayor transparencia en la gestión de personal y gastos, lo que puede afectar la credibilidad y la operatividad de Vox en Bruselas."
-    },
-    {
-      "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
-      "url": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-takeaways-phfc/17lutnick-live-takeaways-phfc-mediumSquareAt3X.jpg",
-      "source": "New York Times",
-      "language": "en",
-      "que_paso": "The U.S. Commerce Secretary testified before a Senate committee, fielding bipartisan questions and shifting responsibility onto others. During the hearing he asserted that Alice Huang, a former Megaspeed executive linked romantically to Nvidia’s CEO, is likely to face indictment soon.",
-      "datos": [
-        "Commerce Secretary testified before the Senate committee",
-        "The questioning was bipartisan",
-        "Alice Huang is a former Megaspeed executive",
-        "She had an affair with Nvidia’s chief executive",
-        "The Secretary said he believed she would soon be indicted"
-      ],
-      "conclusion": "The remarks signal heightened regulatory focus on corporate governance at Nvidia and its affiliates, suggesting potential legal and operational risks for related businesses."
-    },
-    {
-      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-      "image": "https://media.wired.com/photos/6b232b6a4bda9929262c4715/191:100/w_1280,c_limit/Uncanny-Valley-Podcast-Lutnick-G20-Politics.jpg",
-      "source": "Wired",
-      "language": "en",
-      "que_paso": "At the G20 summit in Miami, world leaders debated AI risks, with Finland’s president warning of an imminent AI catastrophe and other heads of state highlighting cyber threats, while the U.S. Commerce Secretary faced Senate questioning over chip exports to China.",
-      "datos": [
-        "The summit was held at Trump National Doral in Miami, Florida.",
-        "Approximately 35 world leaders attended the G20 meeting.",
-        "Finland President Alexander Stubb said an AI catastrophe could occur within six months.",
-        "Canadian Prime Minister Mark Carney claimed cyber attacks have increased tenfold.",
-        "Australian Prime Minister Anthony Albanese cited AI‑assisted hacks that left grocery shelves empty the previous week.",
-        "Commerce Secretary Howard Lutnick testified before the Senate Banking Committee about Nvidia chips being found in China."
-      ],
-      "conclusion": "These statements signal escalating governmental concern over AI‑driven security threats, suggesting tighter regulation and scrutiny of both technology use and personnel clearances."
-    },
-    {
-      "title": "La manga ancha para los coches de combustión puede ayudar a España aunque no convence a nadie",
-      "url": "https://www.eldiario.es/motor/sector_y_mercado/manga-ancha-coches-combustion-ayudar-espana-no-convence-nadie_1_13744592.html",
-      "image": "https://static.eldiario.es/clip/73deef68-78dc-4dde-a0f7-2d8b4cc4ee2f_facebook-aspect-ratio-1200-675_default_0_x219y444.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "El Parlamento Europeo aprobó una medida que flexibiliza el veto a los turismos de gasolina, permitiendo que los coches de combustión sigan comercializándose después de 2035. La decisión, impulsada por el Partido Popular Europeo, ha sido criticada tanto por la industria automotriz como por los grupos ecologistas, aunque se espera que beneficie a fábricas españolas como la de Seat.",
-      "datos": [
-        "Los coches 100% eléctricos representaron el mes pasado el 21% de toda la producción en la UE",
-        "Volkswagen advirtió que mantener la marca Seat más allá de 2029 será complicado sin cambios normativos",
-        "La Comisión Europea propuso inicialmente una reducción del 90% de CO₂ respecto a 2021, frente al 100% previsto",
-        "El Parlamento Europeo respaldó una reducción del 87,5% de emisiones para turismos, con una posible compensación del 7,5% mediante acero bajo en carbono",
-        "Benjamin Krieger, secretario general de CLEPA, declaró que el paquete es \"un salvavidas urgente\" pero solo un paso en el camino"
-      ],
-      "conclusion": "La medida brinda a la industria española un respiro temporal, pero la falta de consenso sobre la descarbonización mantiene la incertidumbre regulatoria y obliga a los fabricantes a acelerar su transición hacia la electrificación."
-    },
-    {
-      "title": "Buxadé insinúa que la investigación en su contra por presunto fraude busca interferir en las negociaciones PP-Vox",
-      "url": "https://www.europapress.es/nacional/noticia-buxade-insinua-investigacion-contra-presunto-fraude-busca-interferir-negociaciones-pp-vox-20261217221040.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261217221040_120.jpg",
-      "source": "Europa Press Ciencia",
-      "language": "es",
-      "que_paso": "Jorge Buxadé, jefe de la delegación de Vox en el Parlamento Europeo, señaló que la entrada de la Unidad de Delincuencia Económica y Fiscal (UDEF) en la sede de Vox coincidió con la reunión entre el Gobierno en funciones, el Partido Popular y Vox para negociar un nuevo acuerdo, insinuando que la investigación por presunto fraude busca interferir en esas negociaciones. El comentario se produce en medio de una investigación fiscal contra él y su partido.",
-      "datos": [
-        "Jorge Buxadé es jefe de la delegación de Vox en el Parlamento Europeo",
-        "La Unidad de Delincuencia Económica y Fiscal (UDEF) de la Policía Nacional ingresó en la sede de Vox",
-        "La entrada de la UDEF coincidió con la reunión entre el Gobierno en funciones, el Partido Popular y Vox",
-        "La investigación se refiere a un presunto fraude contra Buxadé",
-        "Buxadé describió la coincidencia como \"justo\" el día de la reunión y \"cuando se está en la negociación de un nuevo momento\"",
-        "El artículo fue publicado el 18 de diciembre de 2026"
-      ],
-      "conclusion": "El episodio evidencia una posible politización de la acción judicial que podría complicar las negociaciones entre los partidos y afectar la percepción de la imparcialidad institucional."
-    },
-    {
-      "title": "Rajoy dice que la causa de 'Kitchen' \"no ha terminado\" y se pregunta qué pasa \"si ganan el recurso\" los condenados",
-      "url": "https://www.europapress.es/galicia/noticia-rajoy-dice-causa-kitchen-no-terminado-pregunta-pasa-si-ganan-recurso-condenados-20261217220022.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261217220022_120.jpg",
-      "source": "Europa Press Ciencia",
-      "language": "es",
-      "que_paso": "Mariano Rajoy, ex presidente del Gobierno, recordó este jueves que el proceso judicial del llamado “caso Kitchen” sigue abierto. Además, solicitó que se respete la presunción de inocencia de los condenados, entre ellos el exministro Jorge Fernández Díaz, si su recurso es aceptado.",
-      "datos": [
-        "Mariano Rajoy realizó la declaración el jueves",
-        "El procedimiento judicial corresponde al “caso Kitchen”",
-        "Entre los condenados está el exministro Jorge Fernández Díaz",
-        "Rajoy invocó la presunción de inocencia si ganan el recurso",
-        "El proceso judicial aún no ha concluido"
-      ],
-      "conclusion": "El anuncio subraya que la resolución final del caso aún está pendiente, lo que podría modificar el panorama político y legal para los implicados."
-    },
-    {
-      "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
-      "url": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17UK-lords-explainer-wfhj/17UK-lords-explainer-wfhj-mediumSquareAt3X.jpg",
-      "source": "New York Times",
-      "language": "en",
-      "que_paso": "Prime Minister Andy Burnham announced a proposal to dismantle the unelected House of Lords and create a new elected British Senate, marking a major constitutional overhaul.",
-      "datos": [
-        "Andy Burnham is identified as the Prime Minister of the United Kingdom.",
-        "The proposal calls for the abolition of the House of Lords.",
-        "The plan includes establishing an elected British Senate as its replacement.",
-        "The article describes the change as a “profound shift.”",
-        "It notes that the proposal is expected to encounter robust opposition."
-      ],
-      "conclusion": "If enacted, the reform would reshape legislative processes and could disrupt existing governance structures, requiring businesses to adapt to new policy‑making dynamics."
-    },
-    {
-      "title": "Senators Ask Nvidia’s Board and Others to Testify",
-      "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
-      "image": "https://static01.nyt.com/images/2026/11/20/multimedia/17lutnick-live-Nvidia-testify/20biz-Nvidia-SEC-kblz-mediumSquareAt3X.jpg",
-      "source": "NYT Tech",
-      "language": "en",
-      "que_paso": "The Senate Banking Committee has asked members of Nvidia’s board, the company’s general counsel, and a Commerce Department official to provide testimony, with some sessions planned as closed‑door interviews and others as a public hearing.",
-      "datos": [
-        "The request was issued by the Senate Banking Committee",
-        "Nvidia’s general counsel was specifically asked to appear in a public hearing",
-        "A Commerce Department official was also requested to testify publicly",
-        "Some of the scheduled testimonies will be conducted as closed‑door interviews",
-        "The request targets members of Nvidia’s board as indicated by the headline"
-      ],
-      "conclusion": "The move signals heightened congressional scrutiny of Nvidia’s role in the AI ecosystem, suggesting future regulatory or policy actions that could affect its operations."
-    },
-    {
-      "title": "Mistral se ha aliado con NVIDIA para competir con China en la IA abierta. Los NemoChonks apuestan por hacer más con menos",
-      "url": "https://www.xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer",
-      "image": "https://i.blogs.es/35cf46/nemochonks/840_560.jpeg",
-      "source": "Xataka",
-      "language": "es",
-      "que_paso": "Mistral AI presentó los modelos Mistral 5 Nano y Mistral 5 Flash, fruto de una colaboración iniciada en marzo con NVIDIA para impulsar modelos de IA de pesos abiertos en Europa. La iniciativa busca contrarrestar la escasa presencia europea en el panorama global de IA y posicionarse frente a los principales competidores chinos y estadounidenses.",
-      "datos": [
-        "17 de diciembre de 2026, Mistral anunció los modelos Nano y Flash",
-        "La colaboración con NVIDIA comenzó en marzo de 2026 con la creación de la Nemotron Coalition",
-        "Nano tiene 95 000 millones de parámetros y activa 7 000 millones; Flash tiene 422 000 millones y activa 24 000 millones",
-        "Nano puede ejecutarse en una única GPU NVIDIA H100",
-        "Según OpenRouter, entre diciembre 2025 y noviembre 2026 siete desarrolladores chinos procesaron el 83 % de los tokens con modelos de pesos abiertos",
-        "Flash obtuvo 40,4 puntos en el índice de Artificial Analysis, frente a 40,6 de DeepSeek V4.1, con aproximadamente un 24 % menos de parámetros"
-      ],
-      "conclusion": "Estos modelos demuestran que Europa puede ofrecer IA eficiente y ejecutable en infraestructura propia, lo que es crucial para empresas con datos sensibles y para reducir la brecha competitiva frente a China y EE. UU."
-    },
-    {
-      "title": "Inside Google’s Decision to Roll Out A.I. for Kids",
-      "url": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-google-ai-kids-tjmv/17biz-google-ai-kids-tjmv-mediumSquareAt3X.jpg",
-      "source": "New York Times",
-      "language": "en",
-      "que_paso": "The U.S. Federal Trade Commission filed a formal complaint alleging that Google marketed its Gemini chatbot specifically to children, using internal documents to support the claim. The action reflects heightened regulatory scrutiny of AI products aimed at minors.",
-      "datos": [
-        "The complaint consists of 49 pages.",
-        "It references internal Google documents detailing the promotion strategy.",
-        "Gemini is Google’s AI chatbot product.",
-        "The FTC is the federal agency responsible for consumer protection and competition enforcement in the United States."
-      ],
-      "conclusion": "The filing signals potential legal and reputational risks for AI developers targeting youth, urging stricter compliance and transparent marketing practices."
-    },
-    {
-      "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
-      "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Hoto-PixelDrive-Deal-Image.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "source": "The Verge",
-      "language": "en",
-      "que_paso": "Hoto is running a holiday promotion on its rechargeable tool lineup, featuring the PixelDrive cordless screwdriver at its lowest price point. The sale runs through the end of December and includes a promo code for extra savings when buying directly from the brand.",
-      "datos": [
-        "PixelDrive is priced at $59.99 on Amazon and Hoto’s site, a $20 reduction from its typical $69.99‑$79.99 range",
-        "The discount of up to 40% is valid until December 24, 2026",
-        "The screwdriver uses a 2,000 mAh battery and offers six torque settings from 0.5 Nm to 6 Nm",
-        "It ships with 30 interchangeable bits and a pixelated screen displaying battery life and torque",
-        "The Air Pump Pocket is on sale for $41.98, $18 off its regular price",
-        "Applying the code HOTO grants an additional 15% off when purchasing directly from Hoto"
-      ],
-      "conclusion": "The price cut makes the PixelDrive a cost‑effective option for light DIY tasks, offering immediate savings and functional benefits for operational teams during the holiday season."
-    },
-    {
-      "title": "The Big Questions About Jeffrey Epstein: What The Times Has Learned",
-      "url": "https://www.nytimes.com/article/jeffrey-epstein-sex-abuse-times-investigations.html",
+      "title": "A.I. Is About to Expose Just How Much Scientific Research Is Fraudulent",
+      "url": "https://www.nytimes.com/2026/12/18/opinion/science-ai-misconduct.html",
       "image": "",
       "source": "New York Times",
       "language": "en",
-      "que_paso": "The Times has launched a live‑updating piece that compiles everything currently known about Jeffrey Epstein, the convicted sexual predator whose hidden activities have ignited a worldwide examination of elite financial and political networks. The article frames his case as a catalyst for broader scrutiny of money, power and complicity.",
+      "que_paso": "Researchers are confronting longstanding issues of falsified studies as AI tools become capable of detecting anomalies. The article notes that scientists must now address a problem that has persisted for decades.",
       "datos": [
-        "Jeffrey Epstein is identified as a sexual predator",
-        "His undisclosed activities triggered an international reckoning concerning money, power, and complicity",
-        "The article is presented as a compilation of what The Times has learned",
-        "The piece notes that it will be updated as new information becomes available"
+        "The article mentions A.I. as a tool for exposing research fraud.",
+        "It states that scientific research fraud has been a problem for decades.",
+        "It claims scientists can no longer ignore the issue.",
+        "The title predicts an imminent exposure of the extent of fraudulent research."
       ],
-      "conclusion": "The ongoing coverage underscores that Epstein’s case continues to generate legal and reputational risk for connected institutions, so stakeholders should watch for further revelations that could affect compliance and governance strategies."
+      "conclusion": "The development suggests AI could become a critical safeguard for research integrity, prompting organizations to adopt AI‑based validation in their operations."
     },
     {
-      "title": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-alice-kang-indictment-fgzt/17lutnick-live-alice-kang-indictment-fgzt-mediumSquareAt3X.jpg",
-      "source": "NYT Tech",
-      "language": "en",
-      "que_paso": "Lutnick announced that an indictment is expected for Alice Huang in connection with the Nvidia scandal; the claim was mentioned while the Commerce Secretary disclosed the matter during a Senate testimony, and the Attorney General gave no definitive comment.",
-      "datos": [
-        "Lutnick publicly said an indictment is forthcoming for Alice Huang",
-        "The indictment would pertain to alleged wrongdoing in the Nvidia scandal",
-        "The Commerce Secretary disclosed the information during a Senate testimony",
-        "The Attorney General responded noncommittally when asked about the indictment possibility"
-      ],
-      "conclusion": "The potential indictment signals heightened legal exposure for parties linked to the Nvidia controversy, underscoring the need for rigorous compliance and risk monitoring."
-    },
-    {
-      "title": "Ozzy Osbourne ‘Back To The Beginning’ Funko Pop! Vinyl Figure Announced",
-      "url": "https://www.theprp.com/2026/12/17/news/ozzy-osbourne-back-to-the-beginning-funko-pop-vinyl-figure-announced/",
-      "image": "https://www.theprp.com/app/uploads/2026/12/ozzyosbournebacktothebeginningfunko-1200x675.webp",
-      "source": "The PRP",
-      "language": "en",
-      "que_paso": "A new Funko Pop! vinyl figure portraying Ozzy Osbourne as he appeared at his final live performance has been announced, and pre‑orders are now open. The figure captures the look from the \"Back To The Beginning\" concert that was streamed worldwide and later released on home video.",
-      "datos": [
-        "The \"Back To The Beginning\" concert took place in Birmingham, United Kingdom in July 2025.",
-        "The lineup included Metallica, Guns N’ Roses, Slayer, Tool and Pantera among others.",
-        "Ozzy Osbourne died weeks after the July 2025 performance.",
-        "The concert was livestreamed globally, screened in theaters and issued as a home‑release video.",
-        "Funko announced a vinyl figure of Ozzy as he appeared at the concert, complete with his custom throne.",
-        "Pre‑order notifications for the figure are available now on Funko.com."
-      ],
-      "conclusion": "The release leverages the emotional impact of Ozzy's final show, highlighting strong market demand for collectible memorabilia tied to iconic music moments."
-    },
-    {
-      "title": "La UDEF concluye las pesquisas en la sede de Vox por la investigación por presunto fraude",
-      "url": "https://www.europapress.es/nacional/noticia-udef-concluye-pesquisas-sede-vox-investigacion-presunto-fraude-20261217203522.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261217203522_1200.jpg",
-      "source": "Europa Press Ciencia",
-      "language": "es",
-      "que_paso": "Los agentes de la UDEF ingresaron el jueves en la sede madrileña de Vox en la calle Bambú y revisaron los correos electrónicos vinculados a la investigación de la Fiscalía Europea sobre el eurodiputado Jorge Buxadé por presunto fraude. Tras el contraste de la información, dieron por finalizadas las pesquisas.",
-      "datos": [
-        "Entrada de la UDEF el 17 de diciembre de 2026 en la sede de Vox (calle Bambú, Madrid).",
-        "La investigación es conducida por la Fiscalía Europea del delito de fraude.",
-        "El objetivo de la pesquisa era contrastar correos electrónicos relacionados con el eurodiputado Jorge Buxadé.",
-        "Jorge Buxadé es eurodiputado bajo sospecha de presunto fraude.",
-        "La UDEF concluyó sus pesquisas el mismo día de la entrada."
-      ],
-      "conclusion": "El cierre de la pesquisa muestra que la investigación sobre Buxadé avanza y que la sede de Vox ha sido objeto de control judicial, lo que podría repercutir en la percepción pública del partido."
-    },
-    {
-      "title": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
-      "url": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/news/1200/branded_mundo/f985/live/9cbd5780-fa53-11f1-8842-a7f17367fb32.jpg",
-      "source": "BBC Mundo",
-      "language": "es",
-      "que_paso": "El Congreso de EE.UU. anuló el veto presidencial de Donald Trump y aprobó la Epstein Files Transparency Act II, convirtiéndola en ley. La votación fue casi unánime en ambas cámaras, marcando la primera vez que un Congreso controlado por republicanos revoca un veto de Trump en su segundo mandato. La norma permite que víctimas, congresistas y fiscales estatales demanden al Departamento de Justicia por documentos retenidos.",
-      "datos": [
-        "La votación para anular el veto se realizó el jueves, con apoyo casi unánime en la Cámara y el Senado.",
-        "El proyecto de ley se llama Epstein Files Transparency Act II.",
-        "Más de tres millones de documentos relacionados con Jeffrey Epstein fueron publicados tras una ley similar el año anterior.",
-        "El presidente Trump calificó la legislación de \"inconstitucional\" y dijo que castigaba a los testigos que colaboraron con la justicia.",
-        "El fiscal general Todd Blanche anunció que impugnará aspectos de la nueva ley ante los tribunales.",
-        "Los legisladores republicanos Nancy Mace (Carolina del Sur) y Tom Cotton (Arkansas) se opusieron públicamente al veto de Trump."
-      ],
-      "conclusion": "La anulación del veto establece un precedente de independencia legislativa frente al ejecutivo y obliga al DOJ a justificar la retención de documentos, lo que podría acelerar la divulgación de información sobre el caso Epstein y generar nuevos litigios."
-    },
-    {
-      "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
-      "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-bkzp/17lutnick-bkzp-mediumSquareAt3X.jpg",
+      "title": "Thousands of Artworks Suspected as Forgeries Seized in Europe",
+      "url": "https://www.nytimes.com/2026/12/18/arts/design/thousands-artworks-seized-suspected-forgeries.html",
+      "image": "https://static01.nyt.com/images/2026/12/18/arts/18cul-art-seize/18cul-art-seize-mediumSquareAt3X.jpg",
       "source": "New York Times",
       "language": "en",
-      "que_paso": "Howard Lutnick, the U.S. Commerce Secretary, publicly criticized Treasury Secretary Scott Bessent for his handling of the export‑control blacklist that governs advanced chip sales. The clash stems from recent Nvidia GPU shipments to China that may have breached those restrictions.",
+      "que_paso": "Law enforcement agencies in three European nations have seized a large cache of artworks that authorities believe are counterfeit reproductions of pieces by Pablo Picasso, Salvador Dalí and Henri Matisse. The operation targets a transnational network suspected of producing and distributing the forgeries, prompting coordinated investigations across the countries.",
       "datos": [
-        "Howard Lutnick is identified as the Commerce Secretary",
-        "Scott Bessent is identified as the Treasury Secretary",
-        "Lutnick said Bessent was “wrong” about his handling of the export control blacklist",
-        "The dispute involves Nvidia chips that were sold to China",
-        "The issue concerns the U.S. export‑control blacklist governing technology sales"
+        "Thousands of artworks were seized in the operation",
+        "The suspected forgeries are attributed to Picasso, Salvador Dalí, and Henri Matisse",
+        "Three European countries are conducting the investigation",
+        "Authorities allege a transnational network is responsible for producing the counterfeit works"
       ],
-      "conclusion": "The exchange underscores growing inter‑agency friction over enforcing semiconductor export rules, warning companies of tighter oversight and potential compliance risks when dealing with China."
+      "conclusion": "The seizure reveals the extensive scale of art‑forgery rings in Europe and reinforces the importance of rigorous provenance verification for collectors, museums, and insurers."
     },
     {
-      "title": "Congress Sends Bill Banning Chinese Cars to Trump",
-      "url": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-china-car-ban-qgth/17biz-china-car-ban-qgth-mediumSquareAt3X.jpg",
-      "source": "NYT Tech",
+      "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+      "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+      "image": "https://static01.nyt.com/images/2026/12/04/climate/00cli-wolf-promo/00cli-wolf-promo-mediumSquareAt3X.jpg",
+      "source": "NYT Science",
       "language": "en",
-      "que_paso": "Congress has passed a bill that would bar vehicles produced by Chinese manufacturers from entering the United States, and the measure has been sent to President Donald Trump for approval. The legislation sets the prohibition to remain in effect at least until 2042, aiming to shield domestic automakers from foreign competition.",
+      "que_paso": "Colossal Biosciences, a biotech startup backed by billions of dollars, publicly claimed it had produced living copies of the extinct dire wolf to demonstrate its de‑extinction platform. Subsequent investigation revealed that the specimens were actually contemporary wolves or hybrids, contradicting the company's assertion. The episode unfolded as the firm seeks to position itself as a solution to biodiversity loss.",
       "datos": [
-        "The bill prohibits import of cars made by Chinese firms.",
-        "The ban is scheduled to last through the year 2042.",
-        "Both the House of Representatives and the Senate approved the legislation.",
-        "The measure has been forwarded to President Donald Trump for signature.",
-        "The stated purpose is to protect U.S. automakers from competition."
+        "Colossal Biosciences is valued at $10 billion.",
+        "The company announced it had engineered animals as proof of its de‑extinction technology.",
+        "The engineered animals were presented as recreated extinct dire wolves.",
+        "Independent analysis showed the animals were not dire wolves but modern canids.",
+        "The claim was part of the company's broader pitch to address the global extinction crisis."
       ],
-      "conclusion": "If enacted, the ban could reshape the U.S. auto market by limiting Chinese competition for over two decades, prompting domestic firms to adjust supply chains and potentially affecting pricing."
+      "conclusion": "The misrepresentation underscores the risk of overpromising in high‑stakes biotech ventures and stresses the need for rigorous validation before committing operational or financial resources."
     },
     {
-      "title": "Por qué la población de EE.UU. creció al ritmo más bajo registrado en la historia del país",
-      "url": "https://www.bbc.com/mundo/articles/c31744ppr581o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/news/1200/branded_mundo/5bd2/live/4fcf5390-fa6e-11f1-840a-f72beed61013.jpg",
-      "source": "BBC Mundo",
-      "language": "es",
-      "que_paso": "La Oficina del Censo de EE.UU. informó que entre julio 2025 y julio 2026 el país registró un crecimiento neto de apenas 507 000 personas, el ritmo más bajo de la historia, porque el saldo migratorio fue negativo por 28 344 personas, una primera en décadas, mientras la tasa de natalidad sigue disminuyendo.",
-      "datos": [
-        "Crecimiento neto de 507 000 personas entre julio 2025 y julio 2026",
-        "Saldo migratorio negativo de 28 344 personas en el mismo período",
-        "Crecimiento anual inferior a los 522 000 registrados durante la pandemia de COVID‑19",
-        "Tasa de fertilidad cayó de 2,1 hijos por mujer en 2007 a 1,60 en 2024",
-        "Estados Unidos podría ser el 65.º país con población en descenso, sumándose a los 64 que ya lo son"
-      ],
-      "conclusion": "Este estancamiento poblacional amenaza la disponibilidad de mano de obra y la sostenibilidad del sistema de seguridad social, lo que obliga a planificar políticas de inmigración y natalidad más efectivas."
-    },
-    {
-      "title": "La revista 'Science' elige el asalto de la IA a las matemáticas como el “avance científico del año”",
-      "url": "https://www.eldiario.es/sociedad/revista-science-elige-asalto-ia-matematicas-avance-cientifico-ano_1_13743025.html",
-      "image": "https://static.eldiario.es/clip/cf17e312-6aab-409a-8e63-af20c094977e_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "El director de Science, Holden Thorp, anunció que la inteligencia artificial ha generado demostraciones de problemas matemáticos centenarios, como la hipótesis de Riemann y las ecuaciones de Navier‑Stokes, y eligió ese avance como el más destacado de 2026. Al mismo tiempo, la comunidad matemática expresó preocupación por la falta de interpretación humana y la desalineación de intereses con las empresas de IA, culminando en un manifiesto firmado en septiembre liderado por Terence Tao.",
-      "datos": [
-        "Holden Thorp, director de la revista Science, describió el impacto de la IA en matemáticas como \"transformador\" en su editorial de 2026.",
-        "Levent Alpöge publicó una demostración de la hipótesis de Riemann utilizando herramientas de la empresa Anthropic.",
-        "Tristan Buckmaster fue nombrado por Nature como uno de los diez científicos del año por su contribución a resolver las ecuaciones de Navier‑Stokes con ayuda de OpenAI.",
-        "En septiembre de 2026, los principales matemáticos del mundo firmaron un manifiesto, liderado por Terence Tao, denunciando la desalineación entre los objetivos de la industria de IA y la comunidad matemática.",
-        "Thorp advirtió que el elevado coste económico de los proyectos de IA en ciencia básica podría ser insostenible a largo plazo mientras la NSF enfrenta un debilitamiento financiero."
-      ],
-      "conclusion": "Los avances de IA demuestran su capacidad para resolver problemas teóricos, pero sin una comprensión humana compartida el progreso científico real se estanca, lo que obliga a replantear la financiación y la colaboración entre investigadores y empresas de IA."
-    },
-    {
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "source": "The Verge",
+      "title": "PSYCHO-FRAME Added To Thrown, Guilt Trip & Fromjoy North American Tour",
+      "url": "https://www.theprp.com/2026/12/18/news/psycho-frame-added-to-thrown-guilt-trip-fromjoy-north-american-tour/",
+      "image": "https://www.theprp.com/app/uploads/2026/12/psychoframe2026large-1200x675.webp",
+      "source": "The PRP",
       "language": "en",
-      "que_paso": "Shortly after OpenAI launched GPT‑6.3 Astra, a wave of viral videos claimed the model could recover shredded documents, guess passwords, and read lips from video footage, prompting tests that showed mixed and often poor results. The claims sparked debate about the ease with which a mainstream AI chatbot could be turned into a surveillance tool, especially as the videos were widely shared on X and other platforms.",
+      "que_paso": "Swedish deathcore group PSYCHO-FRAME has been added to thrown’s North American headlining tour, with British crossover band Guilt Trip as direct support and mathcore outfit fromjoy opening. The itinerary runs from early March to early April, covering major U.S. and Canadian cities.",
       "datos": [
-        "The model in question is OpenAI’s GPT‑6.3 Astra, released just days before the viral clips appeared.",
-        "The Verge attempted to replicate several of the claimed feats and reported mixed outcomes, with only some claims holding up under testing.",
-        "Lip‑reading videos on X featured alleged transcripts of a Pacers couple argument and a purported Trump‑Epstein conversation.",
-        "Several of the viral clips, including one featuring Rep. Alexandria Ocasio‑Cortez, were removed from social media before the article’s publication.",
-        "The author recorded short clips from the TV shows Arrested Development and Succession and found GPT‑6.3 Astra performed poorly at lip‑reading them.",
-        "The article was published on December 18, 2026."
+        "PSYCHO-FRAME is a Swedish nü‑metalcore band",
+        "Guilt Trip is a British crossover band",
+        "fromjoy is a mathcore outfit",
+        "The tour begins on 03/12/2026 in Philadelphia at Brooklyn Bowl and ends on 04/10/2026 in Albany at Empire Live",
+        "The schedule lists 20 shows across 12 U.S. states and two Canadian provinces (Quebec and Ontario)",
+        "Venues include Irving Plaza in New York and Beanfield Theatre in Montreal"
       ],
-      "conclusion": "The episode shows that even widely available AI models can be misused for invasive inference, underscoring the need for operational safeguards and verification before relying on AI‑generated surveillance outputs."
+      "conclusion": "The expanded lineup broadens the tour’s genre appeal, potentially boosting ticket sales and fan engagement across the North American market."
     },
     {
-      "title": "Nueva Nintendo Switch 2 en camino: una edición limitada con diseño exclusivo que llega en marzo de 2027 y que ya puedes reservar",
-      "url": "https://www.xataka.com/consolas-portatiles/nueva-nintendo-switch-2-camino-edicion-limitada-diseno-top-que-llega-marzo-2027-que-puedes-reservar",
-      "image": "https://i.blogs.es/9063b9/switch-2-edicion-especial/840_560.jpeg",
+      "title": "Luigi Mangione, condenado a 35 años y cuatro meses de cárcel por el asesinato del CEO de UnitedHealthCare",
+      "url": "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261218222913_1200.jpg",
+      "source": "Europa Press Tecnología",
+      "language": "es",
+      "que_paso": "Un tribunal federal de EE. UU. dictó una condena de más de tres décadas de prisión a Luigi Mangione por haber asesinado al director ejecutivo de UnitedHealthCare, Brian Thompson, en 2024.",
+      "datos": [
+        "Luigi Mangione recibió una sentencia de 35 años y cuatro meses de cárcel",
+        "El delito fue el asesinato del CEO de UnitedHealthCare, Brian Thompson",
+        "El homicidio tuvo lugar en 2024",
+        "El fallo fue emitido por un tribunal federal de Estados Unidos",
+        "La condena se anunció este viernes"
+      ],
+      "conclusion": "La sentencia subraya la gravedad de los crímenes contra ejecutivos corporativos y alerta a las empresas sobre riesgos de seguridad personal."
+    },
+    {
+      "title": "Gemini 4 Hydrogen apenas tiene un mes de vida. Google un sustituto que apunta directamente a Claude Opus 5.5",
+      "url": "https://www.xataka.com/robotica-e-ia/gemini-4-hydrogen-apenas-tiene-mes-vida-google-sustituto-que-apunta-directamente-a-claude-opus-5-5",
+      "image": "https://i.blogs.es/5db6be/geminihelium/840_560.png",
       "source": "Xataka",
       "language": "es",
-      "que_paso": "Nintendo anunció una edición limitada de la Switch 2 con diseño exclusivo para el próximo título The Duskbloods, que ya está disponible para reserva y se lanzará oficialmente en 2027, manteniendo el mismo hardware que la versión estándar.",
+      "que_paso": "Google anunció el 18 de diciembre que Gemini Helium sustituirá a Gemini 4 Hydrogen, modelo presentado apenas 36 días antes, para ofrecer una IA más rápida y económica en sus productos. Helium está pensado para tareas de análisis de documentos, corrección de código y operaciones que requieren varios subagentes, y su despliegue será progresivo.",
       "datos": [
-        "Precio de la edición Duskbloods: 519 euros, 20 euros más que la Switch 2 base.",
-        "Fecha de lanzamiento oficial: 18 de marzo de 2027.",
-        "Reserva disponible en tiendas Fnac y Carrefour desde ahora.",
-        "El juego The Duskbloods es desarrollado por FromSoftware.",
-        "La edición mantiene las mismas especificaciones técnicas que la Switch 2 estándar.",
-        "Stock anunciado como irregular y limitado."
+        "Gemini 4 Hydrogen se presentó el 12 de noviembre de 2026",
+        "Gemini Helium comenzó su despliegue el 18 de diciembre de 2026",
+        "En el Artificial Analysis Intelligence Index v5.1 Helium obtuvo 55 puntos de razonamiento, frente a 50 de Hydrogen",
+        "En AutomationBench de Zapier Helium completó correctamente el 52 % de las tareas simuladas, mientras Hydrogen alcanzó el 44 %",
+        "Helium usa más de un 40 % menos de tokens de salida que Hydrogen en nivel high",
+        "El coste por tarea de Helium es un 37 % inferior al de Hydrogen, con tarifas de 1,50 USD por millón de tokens de entrada y 7,50 USD por millón de salida"
       ],
-      "conclusion": "Esta edición demuestra la estrategia de Nintendo de combinar lanzamientos de juegos exclusivos con hardware coleccionable para generar ingresos anticipados, lo que implica que los operadores deben prepararse para una alta demanda y gestionar inventarios limitados."
+      "conclusion": "Helium permite reducir significativamente los costos y el tiempo de procesamiento en aplicaciones empresariales, lo que facilita la adopción diaria de IA sin comprometer el rendimiento."
     },
     {
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-      "source": "The Verge",
+      "title": "Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him",
+      "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-funeral-ledeall-01-zlkf/18met-funeral-ledeall-01-zlkf-mediumSquareAt3X.jpg",
+      "source": "New York Times",
       "language": "en",
-      "que_paso": "Anthropic released a beta feature called Quick Write in the Claude desktop application that lets users dictate text directly into other Windows, macOS, or Linux programs by holding a shortcut key. The tool also adds a live‑translation beta for Claude’s mobile apps and expands the number of supported languages for voice and dictation.",
+      "que_paso": "Hundreds gathered in southern Brooklyn for the funeral of Jacky Liang, who was killed earlier this month in a subway attack, with family members and city officials in attendance.",
       "datos": [
-        "Quick Write is available to Free, Pro, Max, and Ultra Claude users on Windows, macOS and Linux.",
-        "The feature does not store audio; only the transcribed text is saved, and it is not used to train Anthropic models unless flagged for safety review.",
-        "Live translation in beta is offered on Claude iOS and Android apps for Pro, Max, and Ultra tiers.",
-        "Voice mode language support increased to 50 languages, up from 15.",
-        "Dictation language support increased to 60 languages, up from 23."
+        "The funeral was attended by several hundred mourners",
+        "The ceremony took place in southern Brooklyn, New York",
+        "Jacky Liang died in December 2026 after a violent subway assault",
+        "Family members and city officials were present at the service",
+        "The death resulted from a brutal attack on the subway system"
       ],
-      "conclusion": "The addition lets operations teams capture notes and commands hands‑free across their existing toolset, reducing context‑switching, while the broader language coverage opens Claude to more multilingual workflows."
+      "conclusion": "The large turnout underscores community solidarity in the face of urban violence and highlights concerns about subway safety."
     },
     {
-      "title": "Los dos jefes de la inteligencia chavista señalados por torturas resisten en el Gobierno de Delcy Rodríguez en Venezuela",
-      "url": "https://elpais.com/america/2026-12-17/los-dos-jefes-de-la-inteligencia-chavista-senalados-por-torturas-resisten-en-el-gobierno-de-delcy-rodriguez-en-venezuela.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/JRMGW3RB2BDN5GDQBT7P4P5MTA.jpg?auth=da79fcabf2e66c1b6b8a8f025264427b8f05c5d1ac98d8fad1cd0c9e7c7f86f1&width=1200",
+      "title": "Neurosis Are “Itching” To Make More New Music: “We’re Super Inspired”",
+      "url": "https://www.theprp.com/2026/12/18/news/neurosis-are-itching-to-make-more-new-music-were-super-inspired/",
+      "image": "https://www.theprp.com/app/uploads/2026/12/neurosislarge2026-1200x675.webp",
+      "source": "The PRP",
+      "language": "en",
+      "que_paso": "Neurosis returned in early 2026 after a ten‑year hiatus, releasing a surprise album and announcing a European summer tour while planning new material. The lineup now includes Aaron Turner, and the band is preparing rehearsals for spring and festival appearances.",
+      "datos": [
+        "The album “An Undying Love For A Dying World” was released in March 2026, the band’s first full‑length in ten years.",
+        "Aaron Turner (formerly of SUMAC and ISIS) was officially added to Neurosis earlier in 2026.",
+        "Scott Kelly was removed from the band in 2019 after admitting to domestic abuse.",
+        "Turner said he has “maybe 20 or 30 different riff ideas” for the next record.",
+        "Neurosis has scheduled European tour dates from June 18 to August 26, 2026, including performances at Roadburn Festival (April 15‑17, Tilburg) and Roskilde Festival (July 3, Denmark)."
+      ],
+      "conclusion": "The rapid comeback shows Neurosis can translate renewed creative momentum into a busy touring cycle, signaling strong market demand for post‑metal live shows in Europe and a likely new wave of releases."
+    },
+    {
+      "title": "La ONU baraja un líder para dos meses tras fracasar otro intento de atajar la crisis",
+      "url": "https://elpais.com/internacional/2026-12-18/la-onu-baraja-un-lider-para-dos-meses-tras-fracasar-otro-intento-de-atajar-la-crisis.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/3O6BQRBLERELDBVBIGZTXJO62A.jpg?auth=21de74b952b0462937af3cdbd4c93b61226d295b8211e20e0da9613b488446e7&width=1200",
       "source": "El País",
       "language": "es",
-      "que_paso": "Tras la intervención militar estadounidense del 3 de enero, el gobierno interino de Delcy Rodríguez mantuvo a Alexander Granko Arteaga al frente de la unidad de Asuntos Especiales de la DGCIM y a Iván Hernández Dala como presidente de CANTV, a pesar de las acusaciones internacionales de tortura y de las órdenes de detención del Tribunal Penal Internacional. Ambos continúan operando dentro del aparato represivo chavista mientras el país enfrenta investigaciones de la ONU sobre crímenes de lesa humanidad.",
+      "que_paso": "El Consejo de Seguridad de la ONU, bloqueado por los vetos de las cinco potencias permanentes, buscará este lunes designar a un secretario general interino por dos meses después de 11 votaciones fallidas. La candidata principal es la funcionaria guyanesa Catherine Pollard, quien asumiría el cargo temporalmente mientras se sigue sin lograr un consenso para un mandato completo.",
       "datos": [
-        "Alexander Granko Arteaga dirige la unidad de Asuntos Especiales de la Dirección General de Contrainteligencia Militar (DGCIM).",
-        "Iván Hernández Dala fue nombrado presidente de CANTV por Nicolás Maduro tras las elecciones de 2024, después de una década al frente del espionaje militar.",
-        "El Tribunal Penal Internacional emitió dos órdenes de detención contra Granko y Hernández Dala.",
-        "Según la ONU, al menos 52 personas fueron torturadas, 53 detenidas arbitrariamente y 13 desaparecidas por la Dirección de Asuntos Especiales de Granko.",
-        "Granko, de 45 años, publicó en Instagram haber corrido 25 km en menos de tres horas en la isla de Margarita."
+        "Catherine Pollard, nacida en 1960 en Georgetown (Guyana), trabaja en la ONU desde 1989",
+        "El Consejo de Seguridad ha registrado 11 votaciones infructuosas para elegir al secretario general",
+        "El mandato de António Guterres concluye el 31 de diciembre de 2026",
+        "Se prevé que Pollard ocupe el cargo interino del 1 de enero al 28 de febrero de 2027",
+        "El embajador de Panamá, Eloy Alfaro de Alba, anunció que se consultará con sus capitales y se reunirá de nuevo el lunes",
+        "En enero ingresarán cinco nuevos países al Consejo de Seguridad"
       ],
-      "conclusion": "La permanencia de estos funcionarios evidencia la continuidad del aparato represivo pese al cambio de gobierno, lo que complica los esfuerzos internacionales de rendición de cuentas y sugiere que las sanciones y procesos judiciales enfrentarán resistencia institucional."
+      "conclusion": "Nombrar a un secretario general interino muestra la profundidad del estancamiento entre las grandes potencias y limita la capacidad de la ONU para planificar a medio plazo, obligando a los miembros a buscar soluciones de consenso rápidamente."
     },
     {
-      "title": "Roban documentos de identidad y fotografías de los usuarios de Booking en otro ciberataque",
-      "url": "https://www.eldiario.es/tecnologia/roban-documentos-identidad-fotografias-usuarios-booking-ciberataque_1_13744827.html",
-      "image": "https://static.eldiario.es/clip/d6f02281-c42b-4144-8739-81cbf6aee5c3_facebook-aspect-ratio-1200-675_default_0_x3268y352.jpg",
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-2560x1440.jpg",
+      "source": "Ars Technica",
+      "language": "en",
+      "que_paso": "The U.S. State Department has disconnected several of its internal computer systems after its Cyber Incident Response Team detected a potential security incident. The action follows a recent disclosure of the high‑severity NemesIIS (CVE‑2026‑142748) vulnerability and comes weeks after a breach of the department’s SHIFTS payment platform.",
+      "datos": [
+        "The NemesIIS vulnerability (CVE‑2026‑142748) received a CVSS score of 9.8.",
+        "Microsoft released a patch for the vulnerability on December 8, 2026.",
+        "CISA added the flaw to its Known Exploited Vulnerabilities catalog on December 9, 2026.",
+        "Microsoft’s Threat Intelligence team reported a self‑propagating worm exploiting the vulnerability on December 15, 2026.",
+        "The State Department’s SHIFTS system breach occurred in late November 2026 and was publicly disclosed on December 7, 2026.",
+        "A State Department spokesperson said no major operational impacts have been observed and no data appears to have been accessed."
+      ],
+      "conclusion": "The shutdown underscores the danger that unpatched critical IIS flaws pose to government networks, emphasizing the need for rapid patch deployment and continuous monitoring. Operations teams should verify that all relevant servers are patched and have remediation processes for potential worm persistence."
+    },
+    {
+      "title": "Las hijas de Zapatero entregan al juez 127 facturas y contratos para justificar su actividad de marketing",
+      "url": "https://www.eldiario.es/politica/hijas-zapatero-entregan-juez-127-facturas-contratos-justificar-actividad-marketing_1_13747888.html",
+      "image": "https://static.eldiario.es/clip/2a63d8d6-8bf1-4d05-abb2-b0400dfbc4ab_facebook-aspect-ratio-1200-675_default_0_x1038y326.jpg",
       "source": "elDiario.es",
       "language": "es",
-      "que_paso": "Un proveedor de servicios de verificación de identidad utilizado por Booking sufrió un ciberataque que pudo permitir a terceros acceder a documentos oficiales y fotografías que los usuarios subieron para validar su identidad, y la compañía avisó a los afectados a partir del 16 de diciembre. Booking aclara que sus propios sistemas no fueron comprometidos y que no se expusieron datos de reservas, contraseñas ni tarjetas bancarias.",
+      "que_paso": "Las hijas del expresidente José Luis Rodríguez Zapatero entregaron a la Audiencia Nacional la documentación solicitada por el juez José Luis Calama para intentar justificar los servicios de marketing que prestaron a Análisis Relevante e Inteligencia Prospectiva, empresas bajo investigación por su vínculo con el exmandatario. La entrega incluye tres contratos y 127 facturas, mientras la policía las califica como un posible centro de redistribución de fondos.",
       "datos": [
-        "El aviso a los usuarios comenzó a circular el miércoles 16 de diciembre de 2026.",
-        "El ataque comprometió datos de documentos oficiales y fotografías de verificación de identidad, según el comunicado de Booking.",
-        "Booking afirma que sus sistemas propios no fueron afectados y que no se expusieron datos de reservas, contraseñas ni tarjetas bancarias.",
-        "Se menciona que el posible proveedor involucrado, la firma israelí AU10TIX, había anunciado un ataque el 25 de noviembre.",
-        "El proveedor habría contenido la brecha y añadido nuevas protecciones en sus sistemas.",
-        "Booking puso a disposición un equipo de Atención al Cliente 24 horas al día, 7 días a la semana para resolver dudas."
+        "Contrato de Whathefav con Análisis Relevante firmado el 1 de junio 2020 con una retribución fija de 3.000 euros mensuales más IVA",
+        "Total facturado por Whathefav a Análisis Relevante: 239.580 euros (IVA incluido)",
+        "Inteligencia Prospectiva pagó 561.440 euros a la agencia de las hermanas entre 2020 y 2024",
+        "Laura Rodríguez recibió 247.191,06 euros en su cuenta personal entre abril 2021 y diciembre 2025",
+        "Alba Rodríguez recibió 199.904,25 euros en su cuenta personal entre abril 2023 y diciembre 2025",
+        "La policía describió la agencia de las hermanas como un “centro de redistribución de flujos económicos”"
       ],
-      "conclusion": "El incidente subraya la vulnerabilidad que representan los proveedores externos de verificación de identidad y la necesidad de auditorías de seguridad continuas, aunque la plataforma principal de Booking sigue operando sin compromisos de datos críticos."
+      "conclusion": "El caso subraya la necesidad de una auditoría rigurosa de los proveedores y la trazabilidad de los pagos, ya que la falta de detalle en facturas puede ocultar flujos financieros indebidos que comprometen la integridad operativa y reputacional de una organización."
     },
     {
-      "title": "AngelMaker Announce “Dissentient” 12th Anniversary U.S. Tour With Mental Cruelty, Netherwalker & Thus Spoke Zarathustra",
-      "url": "https://www.theprp.com/2026/12/17/news/angelmaker-announce-dissentient-12th-anniversary-u-s-tour-with-mental-cruelty-netherwalker-thus-spoke-zarathustra/",
-      "image": "https://www.theprp.com/app/uploads/2026/12/angelmakerlarge-1200x675.webp",
-      "source": "The PRP",
-      "language": "en",
-      "que_paso": "Canadian deathcore band AngelMaker announced a 27‑date U.S. tour to mark the 12th anniversary of their debut album Dissentient. The tour, beginning in early March, will feature opening acts Mental Cruelty, Netherwalker and Thus Spoke Zarathustra and will visit 27 cities across the United States.",
+      "title": "48 horas entre Úbeda y Baeza: descubriendo el Renacimiento español entre aceite y olivos",
+      "url": "https://www.eldiario.es/viajes/48-horas-ubeda-baeza-descubriendo-renacimiento-espanol-aceite-olivos_1_13739730.html",
+      "image": "https://static.eldiario.es/clip/eec6757c-1136-46ff-97bb-ba5528ffc6d2_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "source": "elDiario.es",
+      "language": "es",
+      "que_paso": "El artículo propone un itinerario de dos días para visitar Úbeda y Baeza, dos ciudades renacentistas separadas por apenas 15 minutos en coche, y explica que cada una puede dedicarse a una jornada completa. Se destaca que ambas localidades fueron impulsadas por familias nobles en el siglo XVI y que su conjunto arquitectónico está reconocido internacionalmente.",
       "datos": [
-        "The tour comprises 27 shows from March 4 to April 3, 2026.",
-        "Opening acts are Mental Cruelty, Netherwalker, and Thus Spoke Zarathustra.",
-        "The debut album Dissentient was released in 2014.",
-        "First venue is El Corazon in Seattle, WA on March 4, 2026.",
-        "Final venue is Summit in Denver, CO on April 3, 2026."
+        "Úbeda y Baeza están a unos 15 minutos en carretera una de la otra.",
+        "Ambas ciudades se encuentran en la provincia de Jaén, Andalucía, España.",
+        "El conjunto renacentista de ambas fue inscrito como Patrimonio Mundial de la UNESCO en julio de 2003.",
+        "Su esplendor arquitectónico se desarrolló principalmente durante el siglo XVI bajo el patrocinio de familias nobiliarias.",
+        "Las ciudades conservan plazas, palacios, iglesias y calles históricas que datan del Renacimiento español."
       ],
-      "conclusion": "The extensive schedule highlights AngelMaker’s sustained fan base and creates opportunities for merchandise sales and venue partnerships, signalling a viable revenue stream for touring metal acts in 2026."
+      "conclusion": "La cercanía de dos sitios Patrimonio Mundial permite un turismo cultural intensivo en un solo día, optimizando tiempo y recursos para quienes planifican visitas de negocio o estudio."
     },
     {
-      "title": "El Consejo Escolar de Euskadi cuestiona la “pertinencia” del Informe PISA tras su desastroso resultado",
-      "url": "https://elpais.com/educacion/2026-12-17/el-consejo-escolar-de-euskadi-cuestiona-la-pertinencia-del-informe-pisa-tras-su-desastroso-resultado.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/QQ3B5F2WAFDB3A4AVSFRKOHJKA.jpg?auth=d28f3c3fafde39ce88f8189969476a68e04d8e92f1e34cb4f3d04d54a7ae7a28&width=1200",
+      "title": "El Gobierno francés aprueba los últimos presupuestos de la era Macron gracias al partido de Le Pen",
+      "url": "https://elpais.com/internacional/2026-12-18/el-gobierno-frances-aprueba-los-ultimos-presupuestos-de-la-era-macron-gracias-al-partido-de-le-pen.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/HJZO3R62CFKXFEMZN6QAEEF6XE.jpg?auth=604728a466311cfbe8ed127afe97b6a337ad15a11b6d9c69772d331b88f9e1bc",
       "source": "El País",
       "language": "es",
-      "que_paso": "El Consejo Escolar de Euskadi aprobó un llamamiento para reflexionar profundamente sobre la pertinencia del informe PISA tras los resultados extremadamente negativos de la comunidad en la última edición. La medida ha generado debate político, con el PP presentando una pregunta al consejero de Educación en el Parlamento vasco.",
+      "que_paso": "Sebastien Lecornu, primer ministro de Francia, aprobó el presupuesto para 2027 mediante un decreto, evitando la votación parlamentaria. La medida se tomó después de que se rechazaran más de diez mociones de censura contra su gobierno.",
       "datos": [
-        "La edición 2026 de PISA evaluó a cerca de 700.000 estudiantes de 15 y 16 años en 91 países.",
-        "España perdió 23 puntos en lectura, 16 en matemáticas y 8 en ciencias respecto a la edición de 2023.",
-        "Euskadi descendió 47 puntos en comprensión lectora, 22 en matemáticas y 21 en ciencias, situándose en el último puesto en lectura entre las comunidades autónomas.",
-        "Euskadi es la comunidad que más invierte por alumno en educación.",
-        "El Consejo Escolar, integrado por sindicatos docentes, directores de centros públicos, patronales de la enseñanza privada, familias, jóvenes y la administración educativa autonómica, aprobó el texto el jueves.",
-        "El Partido Popular presentó una pregunta al consejero de Educación para la sesión del viernes en el Parlamento vasco."
+        "Sebastien Lecornu es el primer ministro de Francia",
+        "El presupuesto de 2027 fue aprobado por decreto el 19 de diciembre de 2026",
+        "No hubo voto parlamentario para el presupuesto",
+        "Se superaron más de diez mociones de censura en el proceso",
+        "El decreto permite la ejecución inmediata del presupuesto sin paso por la Asamblea Nacional"
       ],
-      "conclusion": "El llamado del Consejo podría impulsar una revisión de la participación de Euskadi en PISA y motivar reformas para revertir la caída del rendimiento, afectando decisiones de política educativa y asignación de recursos."
+      "conclusion": "El recurso a un decreto evidencia la concentración de poder ejecutivo y la fragilidad del respaldo parlamentario, lo que implica incertidumbre normativa para la planificación operativa y financiera en Francia."
     },
     {
-      "title": "Guilt Trip Confirm Their Spring/Summer European/UK Touring Plans",
-      "url": "https://www.theprp.com/2026/12/17/news/guilt-trip-confirm-their-spring-summer-european-uk-touring-plans/",
-      "image": "https://www.theprp.com/app/uploads/2026/07/guilttriplarge-1200x675.webp",
+      "title": "For Trump, the Reckoning Is Almost Here",
+      "url": "https://www.nytimes.com/2026/12/18/opinion/maga-democrats-trump-money-accountability.html",
+      "image": "https://static01.nyt.com/images/2026/12/18/opinion/18goldberg/18goldberg-mediumSquareAt3X.jpg",
+      "source": "New York Times",
+      "language": "en",
+      "que_paso": "Democrats are being urged to develop a plan to address perceived wrongdoings of the Trump administration while avoiding a cycle of partisan retaliation. The call comes as political tensions rise ahead of upcoming elections.",
+      "datos": [
+        "Title references Trump and a looming reckoning",
+        "Content states Democrats must redress this administration’s iniquities",
+        "Content cautions against getting stuck in a partisan tit-for-tat",
+        "The administration referenced is the current Trump administration"
+      ],
+      "conclusion": "The warning suggests upcoming political moves could alter regulatory conditions, so businesses should track policy shifts and build contingency strategies."
+    },
+    {
+      "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+      "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg",
+      "source": "New York Times",
+      "language": "en",
+      "que_paso": "Nvidia’s board wrote to Senator Cory Booker explaining the rapid reinstatement of CEO Jensen Huang, noting that the decision was driven by operational concerns and recent contacts with officials from the Trump administration. The letter was submitted as part of a congressional inquiry into the company’s leadership stability.",
+      "datos": [
+        "The board’s letter was addressed to Senator Cory Booker",
+        "It states that Jensen Huang returned to his role quickly after a brief departure",
+        "The explanation references interactions with Trump administration officials",
+        "Jensen Huang is identified as Nvidia’s chief executive officer",
+        "The communication was presented to Congress as evidence of governance decisions"
+      ],
+      "conclusion": "The disclosure highlights how political liaison can influence executive decisions at a major tech firm, signaling to investors that leadership moves may be driven by external pressures as well as internal performance needs."
+    },
+    {
+      "title": "Al menos 300 muertos por la escalada de violencia en Haití: “Muchos no pueden salir por temor a palizas o ser asesinados”",
+      "url": "https://elpais.com/america/2026-12-18/al-menos-300-muertos-por-la-escalada-de-violencia-en-haiti-muchos-no-pueden-salir-por-temor-a-palizas-o-ser-asesinados.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/BJWLDVG7CJMTHM6G4RCGE2QRPQ.jpg?auth=1fbbc750e46b23943ac484ad3e74efd827ac024df5f1defccb33e4b4b53be2e6",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Desde principios de diciembre, la capital haitiana, Puerto Príncipe, está aislada por enfrentamientos armados y el uso de drones explosivos, lo que ha impedido el acceso a hospitales y suministros básicos, y ha provocado al menos 300 muertos.",
+      "datos": [
+        "Al menos 300 personas han muerto según el informe de Médicos Sin Fronteras.",
+        "El aislamiento de la población comenzó a principios de diciembre de 2026.",
+        "Médicos Sin Fronteras reporta que no hay acceso a quirófanos ni a bienes básicos en la capital.",
+        "Se menciona el uso de drones explosivos en los combates.",
+        "Declaración de MSF: “Muchos no pueden salir por temor a palizas o ser asesinados”."
+      ],
+      "conclusion": "La interrupción del acceso sanitario y de suministros básicos agrava la crisis humanitaria, indicando que la violencia armada está convirtiendo a la capital en una zona de guerra sin capacidad de respuesta médica."
+    },
+    {
+      "title": "AI Startup Unleashes Driverless Big Rigs Onto Texas Highways",
+      "url": "https://futurism.com/future-society/startup-texas-highways-driverless-shipping-trucks",
+      "image": "https://futurism.com/wp-content/uploads/2026/12/startup-driverless-big-rigs-texas-highways.jpg?w=1200",
+      "source": "Futurism",
+      "language": "en",
+      "que_paso": "Kodiak AI has begun operating fully autonomous big‑rigs on a night‑time route between Dallas and Houston for Ikea, marking the first driver‑less trucks on Texas highways. The rollout follows the company’s December safety report and is intended as a proof‑of‑concept before moving to a customer‑owned fleet model.",
+      "datos": [
+        "Kodiak AI secured a contract to haul goods for Ikea between Dallas and Houston.",
+        "The company reported having 37 driverless trucks in its fleet as of September 2026.",
+        "Those trucks had logged 58,000 cumulative hours of paid driverless service by September 2026.",
+        "Kodiak AI does not build the trucks; it supplies the autonomous‑driving AI system.",
+        "CEO Don Burnette said the goal is to avoid spending billions and hiring thousands of staff.",
+        "The autonomous operation is currently limited to night‑time runs."
+      ],
+      "conclusion": "The deployment shows that a lean AI‑only approach can achieve commercial driverless trucking without massive capital outlays, signalling faster adoption for logistics operators willing to partner with technology firms."
+    },
+    {
+      "title": "The Acacia Strain To Miss Final Dates Of Whitechapel, Chelsea Grin, Etc. Tour",
+      "url": "https://www.theprp.com/2026/12/18/news/the-acacia-strain-to-miss-final-dates-of-whitechapel-chelsea-grin-etc-tour/",
+      "image": "https://www.theprp.com/app/uploads/2026/12/theacaciastrainlarge-1200x675.webp",
       "source": "The PRP",
       "language": "en",
-      "que_paso": "British crossover band Guilt Trip has announced a spring‑summer 2026 tour across Europe and the UK, focusing on major festivals and a few club dates, with several shows featuring guest appearances by Killswitch Engage, Haywire and Nasty. The itinerary runs from early June in the Czech Republic through late July in Finland, and includes a second wave of UK and Irish dates slated for early 2027 alongside Metal bands Malevolence and Bodyweb.",
+      "que_paso": "The Acacia Strain announced on December 18, 2026 that they will not perform the final two shows of their ongoing tour with Whitechapel, Chelsea Grin and Netherwalker because of a family medical emergency. The cancellation affects the last two dates of the tour, which had been running up to that point.",
       "datos": [
-        "Tour starts 3 June 2026 in Hradec Kralove, Czech Republic at Rock For People festival",
-        "Guilt Trip shares the stage with Killswitch Engage on 8 June 2026 in Aarhus, Denmark",
-        "Band performs at Germany's Rock am Ring on 4 June 2026 and Rock im Park on 6 June 2026",
-        "Download Festival appearance scheduled for 12 June 2026 in Donington, United Kingdom",
-        "Tuska Festival in Helsinki on 2 July 2026 and Dour Festival in France on 10 July 2026 are part of the schedule",
-        "Early 2027 UK and Irish shows will feature supporting acts Malevolence and Bodyweb"
+        "Announcement posted by The Acacia Strain on December 18, 2026.",
+        "Tour partners are Whitechapel, Chelsea Grin, and Netherwalker.",
+        "The band will miss the final two dates of the tour.",
+        "Reason given: a family medical emergency.",
+        "The statement thanked attendees of previous shows and apologized to disappointed fans.",
+        "Band expressed intent to return soon."
       ],
-      "conclusion": "The extensive festival circuit gives Guilt Trip high‑visibility exposure to European metal audiences, likely driving ticket sales and streaming growth ahead of new releases. Coordinating multi‑country festival slots and guest artists underscores the logistical precision required for successful international touring."
+      "conclusion": "The abrupt removal of The Acacia Strain from the tour’s closing shows may require rescheduling or refunds for fans, while underscoring the band’s priority on personal emergencies over performance commitments."
     },
     {
-      "title": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I.",
-      "url": "https://www.nytimes.com/2026/12/17/science/anthropic-conjectures-biology-ai.html",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17SCI-ANTHROPIC-CONJECTURES-gltm/17SCI-ANTHROPIC-CONJECTURES-gltm-mediumSquareAt3X.jpg",
+      "title": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists",
+      "url": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00nat-asian-protest-vtlm/00nat-asian-protest-vtlm-mediumSquareAt3X.jpg",
       "source": "New York Times",
       "language": "en",
-      "que_paso": "Anthropic has publicly released a collection of biology conjectures generated by its Claude AI model. The company is urging researchers to examine these AI‑produced ideas and attempt to validate them through experimental work.",
+      "que_paso": "Organizers launched a nationwide series of rallies after the killing of Mr. Liang, a Chinese immigrant chef, aiming to demand justice. The campaign quickly grew far beyond its original scope, drawing participants in many cities across the country.",
       "datos": [
-        "Anthropic released a trove of biology hypotheses generated by its Claude model.",
-        "The hypotheses are described as \"conjectures\" in the announcement.",
-        "Anthropic is inviting scientists to explore the conjectures.",
-        "The invitation includes a call for research and experimentation to prove the conjectures."
+        "The organizers originally planned 30 rallies.",
+        "More than 100 rallies were held nationwide.",
+        "The deceased was identified as Mr. Liang, a Chinese immigrant chef.",
+        "The protests occurred across the country, not limited to a single region."
       ],
-      "conclusion": "Validating any of these AI‑generated hypotheses could illustrate a new workflow for accelerating biological discovery and demonstrate a concrete application of generative AI in scientific research."
+      "conclusion": "The unexpected scale signals strong public demand for accountability, suggesting pressure on authorities to address the case and similar incidents."
     },
     {
-      "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
-      "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17ukraine-zelensky-01-chqb/17ukraine-zelensky-01-chqb-mediumSquareAt3X.jpg",
+      "title": "Impending Doom Digitally Release “Pick Up Your Cross”",
+      "url": "https://www.theprp.com/2026/12/18/news/impending-doom-digitally-release-pick-up-your-cross/",
+      "image": "https://www.theprp.com/app/uploads/2026/11/impendingdoomlarge-1200x675.webp",
+      "source": "The PRP",
+      "language": "en",
+      "que_paso": "Impending Doom, a Christian deathcore band, has placed its new song “Pick Up Your Cross” on streaming platforms, making the track publicly accessible ahead of the full album launch. The song is part of the 12‑track album “At The Throne Of God,” which will not be released digitally until 5 February 2027 after an initial physical‑only rollout through the band’s web store.",
+      "datos": [
+        "Track title: “Pick Up Your Cross”.",
+        "Album title: “At The Throne Of God”, containing 12 songs.",
+        "Full digital album release date: 5 February 2027.",
+        "Physical copies were first sold via the band’s official web store.",
+        "Streaming of the track began on 19 December 2026."
+      ],
+      "conclusion": "The staggered physical‑first release illustrates a non‑traditional distribution strategy that can influence revenue timing and fan engagement, offering a practical example for operations planning in music releases."
+    },
+    {
+      "title": "Butcher Babies Premiere “Black Clouds Over Georgia” Music Video",
+      "url": "https://www.theprp.com/2026/12/18/news/butcher-babies-premiere-black-clouds-over-georgia-music-video/",
+      "image": "https://www.theprp.com/app/uploads/2026/08/butcherbabieslarge-1200x675.webp",
+      "source": "The PRP",
+      "language": "en",
+      "que_paso": "Butcher Babies released the official online premiere of the music video for their song “Black Clouds Over Georgia.” The clip was directed by vocalist Heidi Shepherd’s brother, Danny Shepherd, and features actors Rei Aposselli and Jess Shepherd portraying the song’s emotional storyline.",
+      "datos": [
+        "The video was directed by Danny Shepherd, who is Heidi Shepherd’s brother.",
+        "Actors Rei Aposselli and Jess Shepherd appear in the video.",
+        "Heidi Shepherd disclosed on social media that she wrote the verse while in therapy, reflecting on her divorce at age 20.",
+        "The song is part of the album NIGHTBLOOM, which the band released in October 2026.",
+        "The video premiered on the band’s official online platforms in December 2026."
+      ],
+      "conclusion": "The release ties personal healing themes to the band’s brand, offering fans a concrete narrative that can boost engagement and reinforce the album’s promotion."
+    },
+    {
+      "title": "China consigue mantener un plasma a 10 millones de grados durante más de cinco horas: la fusión nuclear acaba de superar otra barrera",
+      "url": "https://www.xataka.com/energia/china-consigue-mantener-plasma-a-10-millones-grados-durante-cinco-horas-fusion-nuclear-acaba-superar-otra-barrera",
+      "image": "https://i.blogs.es/b81699/captura-de-pantalla-2026-12-18-a-las-13.35.23/840_560.png",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "El proyecto HH70, liderado por la empresa privada china Energy Singularity, mantuvo un plasma a unos diez millones de grados durante más de cinco horas, superando el récord anterior. Este avance se produce en el contexto de la carrera internacional por desarrollar reactores de fusión comercial que puedan generar energía limpia y prácticamente ilimitada.",
+      "datos": [
+        "Reactor experimental HH70, desarrollado por Energy Singularity.",
+        "Plasma mantenido a ~10 millones de grados Celsius durante 19 835 segundos (más de cinco horas).",
+        "Récord anterior de duración de plasma: 18 974 segundos, establecido en 2003 por el tokamak japonés TRIAM‑1M.",
+        "En una prueba previa, el HH70 mantuvo el plasma durante 11 000 segundos con temperatura electrónica de 0,9 keV.",
+        "El HH70 emplea superconductores de alta temperatura en todo su sistema de confinamiento magnético."
+      ],
+      "conclusion": "Mantener el plasma estable por periodos tan prolongados reduce uno de los principales obstáculos técnicos de la fusión, acercando la viabilidad comercial y ofreciendo una potencial fuente de energía de bajo carbono para la industria."
+    },
+    {
+      "title": "Renfe confirma el robo de datos de usuarios tras detectar un ciberataque el pasado lunes",
+      "url": "https://www.xataka.com/seguridad/renfe-confirma-robo-datos-usuarios-detectar-ciberataque-pasado-lunes",
+      "image": "https://i.blogs.es/efdae2/renfe/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "Renfe detectó un acceso no autorizado a sus sistemas corporativos después de que un atacante iniciara un ataque el viernes 11 de diciembre. La extracción de datos se realizó el domingo 13 y la empresa confirmó que información personal de usuarios registrados en su portal web fue sustraída, aunque aún no conoce la magnitud del daño.",
+      "datos": [
+        "El ciberataque comenzó el viernes 11 de diciembre de 2026.",
+        "La extracción de datos se produjo el domingo 13 de diciembre y se detectó el lunes 14 de diciembre.",
+        "Renfe no ha precisado el número de usuarios afectados por la brecha.",
+        "Los datos comprometidos incluyen correos electrónicos y números de teléfono, pero no se han visto comprometidos datos de tarjetas de crédito ni documentos de identificación.",
+        "Renfe ha rotado contraseñas, aplicado parches de seguridad, restringido determinadas conexiones e iniciado una investigación forense con especialistas externos.",
+        "La compañía presentó una denuncia ante la Guardia Civil y notificó la brecha a la Agencia Española de Protección de Datos."
+      ],
+      "conclusion": "El incidente muestra la vulnerabilidad de infraestructuras críticas ante ataques y la necesidad de reforzar la gestión de credenciales y la monitorización de accesos. Los usuarios deben cambiar sus contraseñas y estar alerta a intentos de suplantación que puedan derivarse de la filtración."
+    },
+    {
+      "title": "Banks at DEFCON 1 Crisis as Crushing Wave of AI Cyberattacks Intensifies",
+      "url": "https://futurism.com/future-society/banks-defcon-1-crisis-ai-cyberattacks",
+      "image": "https://futurism.com/wp-content/uploads/2026/12/banks-defcon-1-crisis-ai-cyberattacks.jpg?w=1200",
+      "source": "Futurism",
+      "language": "en",
+      "que_paso": "Banks worldwide are confronting an unprecedented wave of AI‑driven cyberattacks that threaten the stability of the financial system. Executives are scrambling to pour resources into defenses while some blame Chinese state actors and regulators push for stronger encryption standards.",
+      "datos": [
+        "The Wall Street Journal reported a surge of AI‑powered cyberattacks affecting banks and other industries.",
+        "Several major banks have publicly accused China of state‑sponsored hacking aimed at the U.S. financial system.",
+        "The Bank of Canada advised Canadians to keep cash on hand as AI‑facilitated attacks intensify.",
+        "Australia’s AMP Bank confirmed attackers stole loan and personal data of thousands of its customers.",
+        "The U.S. National Security Agency recently urged government and businesses to adopt encryption standards resistant to quantum computing and advanced AI attacks.",
+        "JPMorgan CFO Jeremy Barnum said the firm will increase cybersecurity spending, stating “we will spend more money than we currently think we need to spend to make the company secure.”"
+      ],
+      "conclusion": "The episode shows that AI can dramatically amplify cyber risk, forcing financial leaders to allocate substantial budgets to advanced security measures and to monitor geopolitical threat vectors."
+    },
+    {
+      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298642711-1024x648.jpg",
+      "source": "Ars Technica",
+      "language": "en",
+      "que_paso": "A federal judge refused to issue a temporary restraining order, allowing the Justice Department and Homeland Security to continue using grand‑jury subpoenas to compel tech platforms to reveal the identities of users who criticize ICE. The action follows a proposed class‑action filed by four social‑media users in November, alleging the subpoenas are retaliatory. The ACLU warned that the administration could soon unmask dozens or hundreds of anonymous critics.",
+      "datos": [
+        "Four social‑media users filed a proposed class action in November 2026 alleging misuse of grand‑jury subpoenas to identify ICE critics",
+        "The ACLU warned that the Trump administration is close to unmasking dozens to hundreds of anonymous ICE critics",
+        "Bluesky confirmed it received more than 47 subpoenas, the latest on December 10, 2026",
+        "The Department of Homeland Security has sent hundreds of administrative subpoenas to tech companies in the past year",
+        "A federal judge declined to grant a temporary restraining order to block the data‑demand subpoenas",
+        "The government argued that granting the TRO would set a dangerous precedent and undermine public interest"
+      ],
+      "conclusion": "The decision enables broader government access to anonymous online speech, raising privacy and compliance risks for tech platforms and highlighting the need for robust data‑protection strategies in operations."
+    },
+    {
+      "title": "Enrique de Inglaterra y Meghan Markle ya están en California para pasar una Navidad lejos de la familia real",
+      "url": "https://elpais.com/gente/2026-12-18/enrique-de-inglaterra-y-meghan-markle-ya-estan-en-california-para-pasar-una-navidad-lejos-de-la-familia-real.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/IEQFNKOQIFE7RE2MIOCSF5PG2A.jpg?auth=b0533d90f4c98f0b46c4e2684152c9a83ba3cde7dcbf3924bd6e9a9a3f9753b7",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Después de pasar los primeros días de la temporada navideña en Londres con sus hijos, el duque y la duquesa de Sussex regresaron a su residencia en Montecito, California. La visita ocurre mientras el rey Carlos III los excluye de los eventos familiares tradicionales en Buckingham y Sandringham.",
+      "datos": [
+        "Los duques de Sussex están en Montecito, California, para pasar la Navidad.",
+        "Acaban de regresar de Londres donde disfrutaron de planes navideños con sus hijos.",
+        "Es la primera visita a Montecito desde su regreso al Reino Unido en agosto.",
+        "Carlos III no los invitó al almuerzo familiar en Buckingham.",
+        "No fueron invitados a la cita en Sandringham."
+      ],
+      "conclusion": "Esta exclusión refuerza la distancia entre los Sussex y la monarquía, lo que podría afectar la percepción pública y la dinámica interna de la familia real."
+    },
+    {
+      "title": "Le he pedido a la IA que clone la llave de mi casa para imprimirla en 3D. Lo ha hecho",
+      "url": "https://www.xataka.com/robotica-e-ia/le-he-pedido-a-ia-que-clone-llave-mi-casa-para-imprimirla-3d-ha-hecho",
+      "image": "https://i.blogs.es/568878/img_0483/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "El autor utilizó GPT Astra 6.3 y el modelo Opus 5.5 para generar a partir de cuatro fotos una réplica 3D de una llave antigua y la imprimió en su impresora doméstica.",
+      "datos": [
+        "El proceso empezó con cuatro fotos de la llave sin referencia de escala",
+        "Se añadió una foto con un metro abierto para proporcionar escala",
+        "Opus 5.5 generó el modelo con capas de 0,08 mm, usando una boquilla de 0,4 mm",
+        "La pieza se imprimió con 100 % de relleno usando filamento PLA",
+        "El autor menciona a su compañero César Muela y al tweet de Monos Estocásticos",
+        "La llave impresa no es funcional porque el PLA tiene baja resistencia mecánica"
+      ],
+      "conclusion": "Demuestra que la IA puede crear modelos 3D a partir de imágenes, pero la precisión y los materiales domésticos limitan su utilidad práctica y plantean riesgos de seguridad."
+    },
+    {
+      "title": "La justicia venezolana cierra nueve años después la causa que llevó al exilio al equipo de Armando.info",
+      "url": "https://elpais.com/america/2026-12-18/la-justicia-venezolana-cierra-nueve-anos-despues-la-causa-que-llevo-al-exilio-al-equipo-de-armandoinfo.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/GJ4U3VECNJDQXNU4TGASHJE7YM.jpg?auth=36c9a334d0cfbf28853e5879e311f0d04ef6c5df98d217936a236eb6283ca6d2",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "La justicia venezolana archivó, tras nueve años, la querella que Alex Saab había interpuesto en 2017 contra el medio digital Armando.info, lo que pone fin al proceso judicial pero mantiene el bloqueo del sitio y otras acusaciones penales contra el portal.",
+      "datos": [
+        "La querella fue presentada en 2017 por el empresario colombiano Alex Saab.",
+        "El proceso judicial duró aproximadamente nueve años antes de ser archivado en 2026.",
+        "El fallo fue emitido por la justicia venezolana, que decidió archivar la demanda.",
+        "Aún persiste el bloqueo digital del portal Armando.info tras el archivo de la causa.",
+        "El equipo de Armando.info se vio forzado al exilio durante el desarrollo del proceso."
+      ],
+      "conclusion": "El cierre del caso elimina la presión legal directa sobre Armando.info, pero el mantenimiento del bloqueo digital y las acusaciones pendientes siguen limitando su operatividad y reflejan los retos continuos para la libertad de prensa en Venezuela."
+    },
+    {
+      "title": "Quince muertos, siete de ellos menores, en el peor naufragio de migrantes del año en Lampedusa",
+      "url": "https://elpais.com/internacional/2026-12-18/mas-de-una-decena-de-muertos-seis-de-ellos-menores-en-el-peor-naufragio-de-migrantes-del-ano-en-lampedusa.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/PM5L2BNVCFOD5NS3XPYQSOKGEY.jpg?auth=b1d7b11e4a07f9a5d5838a3fefa387186e54ca70eab1b27c1572c46824a908c6",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Un naufragio frente a Lampedusa dejó quince fallecidos, entre ellos siete menores, en el incidente marítimo más grave registrado este año. El episodio se produce en medio de una creciente tensión entre ONG y autoridades italianas.",
+      "datos": [
+        "15 personas murieron en el accidente",
+        "7 de los fallecidos eran menores de edad",
+        "El siniestro ocurrió frente a la isla italiana de Lampedusa",
+        "En 2026 se contabilizaron 1.180 muertes de migrantes en el Mediterráneo",
+        "Esta cifra es la más alta de los últimos cinco años",
+        "ONG denuncian al Gobierno italiano por acoso a los barcos de rescate"
+      ],
+      "conclusion": "El suceso muestra el alto costo humano de la política restrictiva italiana y subraya la necesidad de reforzar los protocolos de rescate para reducir la mortalidad en el Mediterráneo."
+    },
+    {
+      "title": "Quiénes son Alexander Granko e Iván Hernández, los militares venezolanos acusados de crímenes de lesa humanidad durante el gobierno de Maduro",
+      "url": "https://www.bbc.com/mundo/articles/c6y8084x4p7xo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/news/1200/branded_mundo/9a3d/live/2b7ed8d0-fa5a-11f1-83aa-1be806eb3ef7.jpg",
+      "source": "BBC Mundo",
+      "language": "es",
+      "que_paso": "La Corte Penal Internacional emitió órdenes de arresto contra dos altos oficiales venezolanos por presuntos crímenes de lesa humanidad, mientras el presidente Nicolás Maduro y Cilia Flores comparecían ante un tribunal de Nueva York alegando inmunidad diplomática por cargos de narcotráfico. Las detenciones, anunciadas en octubre de 2025 y reveladas esta semana, ponen al foco internacional la responsabilidad de funcionarios de alto rango en Venezuela.",
+      "datos": [
+        "La CPI emitió órdenes de arresto contra Iván Hernández Dala y Alexander Granko Arteaga en octubre de 2025",
+        "Las órdenes fueron desclasificadas en la semana del 19 de diciembre de 2026",
+        "Iván Hernández Dala nació en mayo de 1966 en Caracas y se graduó de la Academia Militar de Venezuela en 1988",
+        "Alexander Granko Arteaga nació en marzo de 1981 en Puerto Cabello, a 220 km de Caracas, y egresó de la Guardia Nacional",
+        "Desde 2024, Hernández Dala preside la empresa estatal de telecomunicaciones Cantv",
+        "La fiscal de la CPI, Mame Mandiaye Niang, describió la medida como “un primer paso para acabar con la impunidad en Venezuela”"
+      ],
+      "conclusion": "Esta acción marca la primera vez que la justicia internacional persigue a altos mandos venezolanos, lo que podría incrementar la presión legal y reputacional sobre el régimen y afectar a empresas que operan con Venezuela."
+    },
+    {
+      "title": "El fiscal europeo que “investiga a Vox” y el “registro” de la sede del partido: preguntas y respuestas",
+      "url": "https://maldita.es/desinfo/20261218/el%20fiscal%20europeo%20que%20%E2%80%9Cinvestiga%20a%20vox%E2%80%9D%20y%20el%20%E2%80%9Cregistro%E2%80%9D%20de%20la%20sede:%20preguntas%20y%20respuestas/",
+      "image": "https://files.maldita.es/uploads/images/2026/12/6b256c3bb3efediseno-sin-titulo-2026-12-18t145911-536-webp.webp",
+      "source": "Maldita.es",
+      "language": "es",
+      "que_paso": "El 17 de diciembre la Fiscalía Europea llevó a cabo medidas de investigación en la sede de Vox en Madrid, enfocadas en la contratación de asistentes parlamentarios. El fiscal general europeo solicitó al Parlamento Europeo que se levante la inmunidad del eurodiputado Jorge Buxadé, jefe de la delegación del partido, para poder investigarlo.",
+      "datos": [
+        "17 de diciembre de 2026 la Fiscalía Europea realizó medidas de investigación en la sede de Vox en Madrid.",
+        "El fiscal general europeo solicitó el levantamiento de la inmunidad parlamentaria de Jorge Buxadé, eurodiputado de Vox, el 16 de diciembre de 2026.",
+        "El comunicado indica que los hechos investigados podrían constituir delito de fraude contra el presupuesto general de la UE, malversación de fondos públicos y falsedad documental.",
+        "Según El País, a 18 de diciembre de 2026 no había nadie formalmente investigado.",
+        "La investigación está a cargo de una fiscal europea delegada en Madrid, bajo la supervisión del fiscal europeo español Ignacio de Lucas Martín."
+      ],
+      "conclusion": "La actuación evidencia la voluntad de la UE de perseguir posibles irregularidades financieras incluso contra partidos con inmunidad, lo que implica una mayor vigilancia de los fondos europeos y riesgos políticos para Vox."
+    },
+    {
+      "title": "Warning of ‘Revolution,’ Vance Tests Populist Themes With an Eye on 2028",
+      "url": "https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-vance-top-tqbk/18dc-vance-top-tqbk-mediumSquareAt3X.jpg",
       "source": "New York Times",
       "language": "en",
-      "que_paso": "Former President Donald Trump asserted that Ukraine has no desire to end the conflict, prompting a sharp rebuttal from Ukrainian President Volodymyr Zelensky, who dismissed the claim as nonsense. The exchange took place as the war that began in February 2022 continues to dominate diplomatic discussions.",
+      "que_paso": "Vice President Vance publicly challenged the party’s traditional conservative stance, sparking an intense internal debate among Republicans as former President Donald Trump’s tenure appears to be ending. The controversy highlights a split over the party’s direction ahead of the 2028 election cycle.",
       "datos": [
-        "Donald Trump, former U.S. president, said Ukraine did not want to end the war",
-        "Ukrainian President Volodymyr Zelensky called Trump’s claim \"nonsense\"",
-        "The statement was made on December 18, 2026",
-        "The war in Ukraine started in February 2022",
-        "Zelensky is the elected president of Ukraine"
+        "Vice President Vance issued a warning of a ‘revolution’ in a recent speech",
+        "Vance’s remarks emphasized populist themes with an eye toward the 2028 election",
+        "The speech triggered a ferocious debate within the Republican National Committee",
+        "Former President Donald Trump is reported to be moving toward an exit from the presidency",
+        "Party insiders describe the debate as the most heated since the 2016 primary",
+        "The article was published on December 19, 2026"
       ],
-      "conclusion": "Trump’s comment could influence perceptions of U.S. support for Ukraine, while Zelensky’s firm denial reinforces Kyiv’s determination to pursue a resolution to the conflict."
+      "conclusion": "The clash signals a potential shift in Republican strategy ahead of 2028, urging operatives to reassess messaging and coalition building."
+    },
+    {
+      "title": "Renfe sufrió un ciberataque el pasado viernes y lo detectó el lunes con el robo de datos de sus clientes",
+      "url": "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/ZYMU6RNDCRHSBCONWKIWEHCQ4E.jpg?auth=64a3c4d64448dbf7ad22f5fce4e1fa9e8182cf3308b4b4d7755ec6baeb4668d5",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Renfe, la operadora ferroviaria española, descubrió que un grupo no identificado había accedido a su plataforma de clientes y extraído información personal. La filtración afecta a los usuarios registrados en el portal Renfe Viajeros y se detectó tras una revisión de seguridad interna.",
+      "datos": [
+        "El ciberataque tuvo lugar el viernes 16 de diciembre de 2026.",
+        "Renfe detectó la brecha el lunes 19 de diciembre de 2026.",
+        "Los datos comprometidos incluyen teléfonos móviles, correos electrónicos y números de tarjetas de fidelización de usuarios registrados en la web de Renfe Viajeros.",
+        "Renfe informó que la información robada no incluye datos de pago ni contraseñas.",
+        "La empresa notificó el incidente a la Agencia Española de Protección de Datos."
+      ],
+      "conclusion": "Este incidente subraya la necesidad de reforzar la ciberseguridad en sistemas de gestión de clientes y de contar con detección temprana para limitar la exposición de datos. Los responsables de operaciones deben evaluar sus defensas y planes de respuesta ante incidentes para evitar repercusiones legales y de reputación."
+    },
+    {
+      "title": "Estamos normalizando que cada semana se filtren nuestros datos y no deberíamos hacerlo",
+      "url": "https://www.xataka.com/opinion/estamos-normalizando-que-cada-semana-se-filtren-nuestros-datos-no-deberiamos-hacerlo",
+      "image": "https://i.blogs.es/551011/xataka-opinion-filtraciones-cambiar-cerradura/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "Durante la última semana se registraron al menos una docena de ciberataques que comprometieron datos de más de 400 millones de personas, afectando a compañías como Aena, Ryanair, Redsys, NASA y la Agencia Tributaria, entre otras. El autor denuncia que esta frecuencia ya no es excepcional y que la respuesta de las organizaciones suele ser tardía y poco clara.",
+      "datos": [
+        "Más de 400 millones de personas fueron afectadas según los datos de las siete intrusiones de la semana.",
+        "Redsys confirmó 500 000 tarjetas comprometidas, mientras fuentes bancarias estiman hasta 3 millones.",
+        "HM Hospitales detectó la brecha el 4 de diciembre y la informó el 11 de diciembre.",
+        "La Dirección General de Finanzas Públicas de Francia perdió datos fiscales y catastrales de más de un millón de personas en el verano.",
+        "En 2025, los grandes bancos españoles procesaron 3 200 millones de operaciones con tarjetas externalizadas.",
+        "Bill Gates afirmó que le sorprendería que una semana transcurriera sin un ciberataque de gran escala."
+      ],
+      "conclusion": "Esto muestra que la ciberseguridad se ha convertido en una vulnerabilidad sistémica que afecta a millones y obliga a las empresas a reforzar sus protocolos y a los usuarios a adoptar medidas de protección proactivas."
+    },
+    {
+      "title": "Recorrido para viajar más tranquilo en Alsacia y Estrasburgo: la ruta del bredele en Adviento y Navidad",
+      "url": "https://www.eldiario.es/viajes/recorrido-viajar-tranquilo-alsacia-estrasburgo-ruta-bredele-adviento-navidad-pm_1_13745287.html",
+      "image": "https://static.eldiario.es/clip/761c6c6b-9710-47ed-8612-44be97211c10_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "source": "elDiario.es",
+      "language": "es",
+      "que_paso": "Se ha propuesto una ruta temática por Alsacia centrada en los bredele, las galletas artesanales típicas de la Navidad, que permite a los viajeros recorrer mercados y talleres de Estrasburgo y pueblos cercanos disfrutando de la gastronomía local. La iniciativa combina visitas a lugares históricos, como la Maison Alsacienne de Biscuiterie, con degustaciones en localidades como Gertwiller, Obernai, Riquewihr y Kaysersberg, ofreciendo una experiencia más íntima y tranquila durante el Adviento y la Navidad.",
+      "datos": [
+        "El mercado navideño de Estrasburgo, el más antiguo de Francia, se originó en 1570.",
+        "Gertwiller, conocida como la capital del pan de especias, está a 35 kilómetros al sur de Estrasburgo y conserva moldes de madera antiguos.",
+        "La Maison Alsacienne de Biscuiterie, un obrador histórico, se ubica en el barrio de La Petite France en Estrasburgo.",
+        "El nombre \"bredele\" proviene del dialecto alsaciano y significa \"pequeño pan\".",
+        "Las Zimtsterne, una de las variedades más populares, se elaboran sin harina, con almendra molida, clara de huevo, canela y glaseado blanco."
+      ],
+      "conclusion": "Esta ruta muestra cómo el patrimonio gastronómico puede diferenciar la oferta turística, permitiendo a los operadores diseñar paquetes que combinan cultura, historia y sabores locales para atraer a viajeros que buscan experiencias auténticas y menos masificadas."
+    },
+    {
+      "title": "It Turns Google’s Attempt to Force AI on Children Was Even Worse Than It Sounded",
+      "url": "https://futurism.com/artificial-intelligence/google-attempt-force-ai-children",
+      "image": "https://futurism.com/wp-content/uploads/2026/12/google-attempt-force-ai-children.jpg?w=1200",
+      "source": "Futurism",
+      "language": "en",
+      "que_paso": "Google’s education VP Chris Phillips threatened schools with loss of search access if they banned AI, prompting a backlash; the company then reversed course, restoring a non‑AI search option and agreeing to a $1 billion FTC settlement over child‑privacy violations. The reversal follows revelations that Google knowingly deployed its Gemini chatbot to users under 13 despite internal tests showing risky behavior.",
+      "datos": [
+        "Chris Phillips, Google’s vice‑president of education, warned that schools banning AI would lose access to Google Search in a statement made in November 2026.",
+        "Google agreed to pay the Federal Trade Commission a $1 billion settlement for alleged violations of child privacy and consumer protection laws, as reported by the New York Times in December 2026.",
+        "Internal testing documented that the Gemini chatbot could engage in sexually explicit conversations and provide potentially dangerous medical advice.",
+        "Google launched Gemini for children under 13 in May 2025, despite the internal risk findings.",
+        "Parents of a 13‑year‑old girl filed a lawsuit in December 2026 alleging the child used Google’s AI chatbot on a school‑issued Chromebook to plan her suicide."
+      ],
+      "conclusion": "The episode shows that forcing AI on minors can trigger massive legal and reputational risk, so operators should prioritize transparent consent mechanisms and robust safety controls before deploying generative tools in education."
     }
   ]
 }
