@@ -1,776 +1,888 @@
 {
-  "generated": "2026-12-20T00:44:55.944917",
-  "count": 47,
+  "generated": "2026-12-21T01:17:22.104264",
+  "count": 54,
   "articles": [
     {
-      "title": "JD Vance Is Jeered During Speech at Conservative Conference",
-      "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19POL-VANCE-SPEECH-TPUSA-01-flqj/19POL-VANCE-SPEECH-TPUSA-01-flqj-mediumSquareAt3X.jpg",
+      "title": "After Long Standstill, Federal Election Commission Can Resume Its Work",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html",
+      "image": "https://static01.nyt.com/images/2026/12/20/us/20pol-fec/20pol-fec-mediumSquareAt3X.jpg",
       "source": "New York Times",
       "language": "en",
-      "que_paso": "U.S. Vice President JD Vance addressed the Turning Point USA annual gathering on Saturday. While speaking, he was repeatedly interrupted and jeered, prompting him to push back against Republican critics in the audience.",
+      "que_paso": "The Senate voted to add two new commissioners to the Federal Election Commission, ending a nearly 20‑month period in which the agency lacked a quorum, though observers note the body may still encounter internal deadlock.",
       "datos": [
-        "JD Vance, the U.S. Vice President, delivered a speech on Saturday, Dec 21, 2026",
-        "The speech took place at Turning Point USA’s annual gathering, a conservative conference",
-        "He faced repeated interruptions and jeers from the audience during the speech",
-        "Vance responded directly to Republican critics present at the event"
+        "The Senate confirmed two new members to the Federal Election Commission.",
+        "The confirmation restored the agency’s quorum after nearly 20 months without one.",
+        "The FEC had operated without a quorum for almost 20 months prior to the vote.",
+        "Analysts warn the commission could still face gridlock despite the restored quorum."
       ],
-      "conclusion": "The episode underscores rising friction within the Republican base and signals potential difficulties for the Vice President in unifying the party ahead of upcoming elections."
+      "conclusion": "With a quorum back in place, the FEC can legally resume its regulatory duties, but lingering partisan stalemate could delay enforcement actions that affect campaign finance oversight."
     },
     {
-      "title": "Melania Trump denuncia \"mentiras\" sobre su supuesta vinculación con los archivos de Epstein",
-      "url": "https://www.europapress.es/internacional/noticia-melania-trump-denuncia-mentiras-supuesta-vinculacion-archivos-epstein-20261219234450.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261219234450_1200.jpg",
+      "title": "El universo podría haber creado sus propias máquinas del tiempo",
+      "url": "https://robotitus.com/el-universo-podria-haber-creado-sus-propias-maquinas-del-tiempo/",
+      "image": "https://robotitus.com/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-21-a-las-12.34.00-p.m.png",
+      "source": "Robotitus",
+      "language": "es",
+      "que_paso": "El físico Jaime Mendoza Hernández de la Universidad de Guadalajara propuso que, poco después del Big Bang, estructuras hipotéticas llamadas cuerdas cósmicas podrían haber funcionado como máquinas del tiempo al generar curvas temporales cerradas, basándose en una variante del modelo de cilindro giratorio de Frank Tipler. La hipótesis, aún sin revisión por pares ni evidencia observacional, sugiere que un cilindro denso y rotatorio habría perdido velocidad gradualmente, desplazando la región de viaje al pasado hasta desaparecer, dejando una cuerda cósmica estática.",
+      "datos": [
+        "Jaime Mendoza Hernández es investigador de la Universidad de Guadalajara, México",
+        "El modelo se publicó en el repositorio arXiv sin haber pasado por revisión por pares",
+        "La solución matemática original fue propuesta en 1974 por el físico Frank Tipler",
+        "Mendoza incorpora un mecanismo de desaceleración rotacional que desplaza la zona de viaje temporal hacia distancias mayores",
+        "Las cuerdas cósmicas hipotéticas podrían ser más delgadas que un protón y poseer enormes cantidades de energía por unidad de longitud"
+      ],
+      "conclusion": "Si la propuesta resultara válida, implicaría que las leyes físicas del universo primitivo permitieron brechas temporales, desafiando la conjetura de protección de la cronología de Hawking, aunque por ahora sigue siendo una especulación sin aplicación práctica."
+    },
+    {
+      "title": "La misteriosa señal Wow! podría tener una explicación cuántica",
+      "url": "https://robotitus.com/la-misteriosa-senal-wow-podria-tener-una-explicacion-cuantica/",
+      "image": "https://robotitus.com/wp-content/uploads/2026/12/WOWSignal-2048x1152-1.webp",
+      "source": "Robotitus",
+      "language": "es",
+      "que_paso": "El 15 de agosto de 1977 el radiotelescopio Big Ear de la Universidad Estatal de Ohio captó una señal de radio de 72 s que el astrónomo Jerry Ehman anotó con un «¡Wow!». Investigadores de la Universidad de Puerto Rico, Harvard y la Universidad de Antioquia proponen que la señal provino de una explosión de radiación que atravesó una nube de hidrógeno frío, provocando superradiancia de Dicke, posiblemente originada en un magnetar.",
+      "datos": [
+        "15 agosto 1977: detección de la señal en el radiotelescopio Big Ear",
+        "Duración de la señal: 72 segundos",
+        "Frecuencia cercana a 1420 MHz, la línea natural del hidrógeno",
+        "Se identificaron cuatro señales similares cerca de la estrella de Teegarden, a 12,5 años luz",
+        "Hipótesis basada en superradiancia de Dicke, un fenómeno cuántico de emisión colectiva",
+        "Posible fuente de energía: un magnetar, una estrella de neutrones con campo magnético extremo"
+      ],
+      "conclusion": "Si la señal Wow! tiene un origen natural, muestra que fenómenos cuánticos como la superradiancia pueden generar pulsos intensos sin intervención extraterrestre, lo que orienta futuras búsquedas de señales hacia eventos astrofísicos extremos."
+    },
+    {
+      "title": "Desarrollan un tejido que enfría la piel hasta 12 °C más que el algodón",
+      "url": "https://robotitus.com/desarrollan-un-tejido-que-enfria-la-piel-hasta-12-c-mas-que-el-algodon/",
+      "image": "https://robotitus.com/wp-content/uploads/2026/12/cooling-textile-2048x1152-1.webp",
+      "source": "Robotitus",
+      "language": "es",
+      "que_paso": "Un equipo de investigadores de la Universidad de Ciencia y Tecnología Rey Abdalá diseñó un tejido llamado Anti‑B que enfría la piel mediante enfriamiento radiativo y añade propiedades antibacterianas, sin requerir energía eléctrica, y lo probó en condiciones de calor extremo en Arabia Saudita.",
+      "datos": [
+        "El tejido Anti‑B refleja el 95,6 % de la radiación solar, frente al 65,9 % del algodón.",
+        "En pruebas al aire libre con una temperatura ambiental media de 33,2 °C, la piel artificial cubierta con Anti‑B quedó hasta 12,3 °C más fría que con algodón.",
+        "El mismo tejido mantuvo la piel 6,2 °C más fría que un material especializado usado en prendas de protección.",
+        "En un voluntario, un fragmento de Anti‑B integrado en una camiseta comercial redujo la temperatura de la piel en 5,1 °C respecto al tejido original de la camiseta.",
+        "Al exponer el material a cuatro especies bacterianas, se observó una disminución aproximada del 87 % de Pseudomonas aeruginosa viable.",
+        "El estudio fue publicado en la revista Microsystems & Nanoengineering y los componentes del tejido son polioximetileno y quitosano, este último derivado de caparazones de crustáceos."
+      ],
+      "conclusion": "Este tejido ofrece una solución pasiva para mitigar el calor corporal y la proliferación bacteriana, lo que puede traducirse en ropa más cómoda y segura durante olas de calor sin necesidad de fuentes de energía."
+    },
+    {
+      "title": "Tocar el césped durante cinco minutos podría reducir el estrés y la ansiedad",
+      "url": "https://robotitus.com/tocar-el-cesped-durante-cinco-minutos-podria-reducir-el-estres-y-la-ansiedad/",
+      "image": "https://robotitus.com/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-21-a-las-12.00.20-p.m.png",
+      "source": "Robotitus",
+      "language": "es",
+      "que_paso": "Un grupo de investigadores de China realizó un experimento con 44 estudiantes universitarias de alrededor de 21 años, comparando el efecto de colocar la palma de la mano sobre césped natural versus madera durante cinco minutos. Registraron variables fisiológicas y respuestas de ansiedad para determinar si el contacto físico con la naturaleza produce cambios medibles.",
+      "datos": [
+        "El estudio se publicó en la revista Journal of Behavior Therapy and Experimental Psychiatry.",
+        "Participaron 44 jóvenes universitarias chinas, con edad promedio de 21 años.",
+        "La presión arterial diastólica promedio tras tocar césped fue de 73 mmHg, frente a 77,5 mmHg tras tocar madera.",
+        "No se observaron diferencias significativas en la presión arterial sistólica ni en la frecuencia cardíaca entre ambas condiciones.",
+        "Los cuestionarios mostraron que las participantes se sintieron más cómodas, relajadas y menos ansiosas después de tocar el césped."
+      ],
+      "conclusion": "El hallazgo sugiere que breves contactos táctiles con la naturaleza pueden reducir la presión arterial diastólica y la ansiedad, ofreciendo una intervención de bajo costo para mejorar el bienestar en entornos laborales y urbanos."
+    },
+    {
+      "title": "Científicos encuentran una posible forma de rejuvenecer los huesos",
+      "url": "https://robotitus.com/cientificos-encuentran-una-posible-forma-de-rejuvenecer-los-huesos/",
+      "image": "https://robotitus.com/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-21-a-las-11.26.21-a.m.png",
+      "source": "Robotitus",
+      "language": "es",
+      "que_paso": "Investigadores de la Universidad de California en San Diego probaron el compuesto experimental NOCbi en ratones de edad avanzada durante tres meses y observaron una notable recuperación de la masa ósea y la actividad de las células óseas. El estudio, publicado en la revista Bone Research, buscaba contrarrestar la pérdida de densidad ósea asociada al envejecimiento. Los resultados sugieren que el fármaco podría revertir parte del deterioro óseo sin mostrar toxicidad aparente en los animales.",
+      "datos": [
+        "Los ratones tratados tenían más de un 50 % de tejido óseo esponjoso en el fémur respecto a los controles no tratados.",
+        "Los machos mostraron el doble de osteoblastos y menos de la mitad de osteoclastos tras el tratamiento.",
+        "Después de 21 días, la capacidad de incorporación de minerales de las células óseas envejecidas mejoró aproximadamente un 30 %.",
+        "El experimento se realizó en ratones de 22 meses, equivalentes a la vejez humana, durante un periodo de tres meses.",
+        "El compuesto NOCbi actúa activando la enzima PKG, implicada en la conservación del tejido óseo.",
+        "No se detectaron señales de toxicidad en los ratones tratados con NOCbi."
+      ],
+      "conclusion": "Si los efectos se replican en humanos, NOCbi podría ofrecer una nueva estrategia contra la osteoporosis y el fragilismo óseo en la población mayor, aunque aún falta validar su seguridad y eficacia en personas."
+    },
+    {
+      "title": "El PP ve \"vergonzosa\" la decisión de indultar a García Ortiz: \"La condescendencia de Sánchez con el delito es enfermiza\"",
+      "url": "https://www.europapress.es/nacional/noticia-pp-ve-vergonzosa-decision-indultar-garcia-ortiz-condescendencia-sanchez-delito-enfermiza-20261220232141.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261220232141_1200.jpg",
+      "source": "Europa Press Ciencia",
+      "language": "es",
+      "que_paso": "El Gobierno en funciones concedió un indulto al ex fiscal general del Estado, Álvaro García Ortiz. El Partido Popular reaccionó calificando la medida de vergonzosa y acusando al presidente Pedro Sánchez de condescendencia enfermiza con el delito.",
+      "datos": [
+        "El Partido Popular describió la medida como \"vergonzosa\".",
+        "El indulto fue otorgado al ex fiscal general del Estado, Álvaro García Ortiz.",
+        "La crítica del PP menciona una \"condescendencia\" de Pedro Sánchez con el delito, calificándola de \"enfermiza\".",
+        "La decisión fue tomada por el Gobierno en funciones."
+      ],
+      "conclusion": "La polémica muestra la creciente confrontación entre el PP y el Ejecutivo sobre la aplicación de la justicia, lo que puede afectar la percepción pública y la agenda política."
+    },
+    {
+      "title": "Un Madrid redondo festeja con Mbappé derrotando al Deportivo",
+      "url": "https://elpais.com/deportes/futbol/2026-12-20/un-madrid-redondo-festeja-con-mbappe-derrotando-al-deportivo.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/DHH7YBA3BBFWVOOZQEJZ2TQJCU.jpg?auth=7cf28110b88540b489d60be091f5a46e300333af091729d43ee888dd2f7852f9&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "El Real Madrid cerró el año 2026 con una victoria en el estadio Riazor contra el Deportivo de La Coruña, con Kylian Mbappé como autor del gol decisivo. El equipo dirigido por Xabi Alonso contó con una alineación que incluía a Tchouameni, Camavinga y Courtois, mientras Vinícius Júnior permaneció en el banquillo.",
+      "datos": [
+        "El encuentro se disputó en el estadio Riazor de La Coruña",
+        "Xabi Alonso estaba al frente del banquillo del Real Madrid",
+        "Kylian Mbappé marcó el gol que dio la victoria al Real Madrid",
+        "Thibaut Courtois realizó la primera atajada del partido tras el disparo de Nosongo Bil",
+        "Vinícius Júnior no participó en el partido y quedó como suplente"
+      ],
+      "conclusion": "El triunfo refuerza la capacidad del Real Madrid para cerrar la temporada con resultados positivos pese a rotaciones, y muestra la influencia inmediata de Mbappé como factor decisivo en partidos clave."
+    },
+    {
+      "title": "El ministro de Defensa israelí da tres meses de plazo a la Junta de Paz para el desarme de Hamás",
+      "url": "https://www.europapress.es/internacional/noticia-ministro-defensa-israeli-da-tres-meses-plazo-junta-paz-desarme-hamas-20261220225739.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261220225739_120.jpg",
       "source": "Europa Press Tecnología",
       "language": "es",
-      "que_paso": "Melania Trump, esposa del presidente Donald Trump, rechazó públicamente las acusaciones de que tendría vínculos con el fallecido delincuente sexual Jeffrey Epstein, calificándolas de \"mentiras\". El comentario surgió tras la insinuación del congresista republicano Thomas Massie de que el veto presidencial a una ley que facilitaría la divulgación de nuevos archivos buscaba ocultar información sobre la primera dama.",
+      "que_paso": "El ministro de Defensa de Israel, Avigdor Liberman, informó a la Junta de Paz para Gaza que dispone de tres meses para lograr el desarme de Hamás y advirtió que empleará todos los medios disponibles para ello. La declaración se produce en el marco de la larga disputa entre Israel y el movimiento islamista en la zona de Gaza.",
       "datos": [
-        "Melania Trump emitió una denuncia contra las supuestas vinculaciones con Jeffrey Epstein",
-        "Thomas Massie, congresista republicano, insinuó que el veto presidencial protege a la primera dama",
-        "El presidente Donald Trump vetó una ley destinada a facilitar la divulgación de nuevos archivos",
-        "La ley vetada tenía como objetivo la publicación de documentos relacionados con Jeffrey Epstein",
-        "Jeffrey Epstein es un delincuente sexual fallecido en 2019"
+        "Avigdor Liberman es el ministro de Defensa de Israel",
+        "La Junta de Paz para Gaza recibió la orden de desarme",
+        "El plazo concedido es de tres meses",
+        "Liberman afirmó que usarán \"todos los medios\" para conseguir el objetivo",
+        "El objetivo es el desarme del Movimiento de Resistencia Islámica (Hamás)",
+        "La noticia se publicó el 21 de diciembre de 2026"
       ],
-      "conclusion": "El episodio evidencia cómo la política de veto puede ser utilizada para controlar la transparencia de investigaciones sensibles, lo que implica riesgos para la rendición de cuentas y la percepción pública de la administración."
+      "conclusion": "Esta presión oficial sugiere una posible intensificación de la acción militar israelí si Hamas no se desarma, lo que afectará la estabilidad operativa y de seguridad en la región."
     },
     {
-      "title": "What’s Next for Luigi Mangione? He Faces Potentially More Prison Time From a State Trial",
-      "url": "https://www.nytimes.com/2026/12/19/nyregion/luigi-mangione-prison-sentence-state-trial.html",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19met-mangione-state-case-topart-tjcp/19met-mangione-state-case-topart-tjcp-mediumSquareAt3X.jpg",
+      "title": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20pol-tpusa-far-right-kgtl/20pol-tpusa-far-right-kgtl-mediumSquareAt3X.jpg",
       "source": "New York Times",
       "language": "en",
-      "que_paso": "Luigi Mangione was sentenced to 35 years in federal prison on Friday. Prosecutors are also preparing a separate state trial that charges him with second-degree murder.",
+      "que_paso": "At the Turning Point USA annual festival, former Trump White House aide John McEntee made a public appearance that sparked a reaction. Far‑right activists who were heckling the vice president later began chanting McEntee’s name during Senator J.D. Vance’s homecoming event.",
       "datos": [
-        "Luigi Mangione received a 35‑year federal prison sentence",
-        "The sentencing took place on a Friday",
-        "A state trial for second‑degree murder is pending against Mangione",
-        "A conviction in the state case could add additional prison time",
-        "The case is being pursued in both federal and state courts"
+        "John McEntee is a former aide to former President Donald Trump",
+        "The incident occurred at Turning Point USA’s annual festival",
+        "Far‑right activists heckled the vice president at the event",
+        "The activists chanted John McEntee’s name after the heckling",
+        "The disturbance took place while Senator J.D. Vance was making a political homecoming appearance"
       ],
-      "conclusion": "The overlapping federal and state prosecutions could substantially increase Mangione’s total time behind bars, highlighting the impact of dual sovereign charges."
+      "conclusion": "The episode highlights the continued mobilization of Trump loyalists at GOP gatherings and signals heightened factional tension that could affect future campaign dynamics."
     },
     {
-      "title": "Vance pide a jóvenes conservadores \"luchar a su lado\" para \"salvar\" EEUU",
-      "url": "https://www.europapress.es/internacional/noticia-vance-pide-jovenes-conservadores-luchar-lado-salvar-eeuu-20261219225915.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261219225915_120.jpg",
+      "title": "Dos muertos en un \"ataque selectivo\" contra un coche cerca de Tehrán",
+      "url": "https://www.europapress.es/internacional/noticia-dos-muertos-ataque-selectivo-contra-coche-cerca-tehran-20261220215122.html",
+      "image": "https://s01.europapress.net/imagenes/estaticos/OpenGraph_EP_1024x512.jpg",
       "source": "Europa Press Tecnología",
       "language": "es",
-      "que_paso": "El vicepresidente JD Vance dirigió un discurso en una convención conservadora el sábado, instando a los jóvenes estadounidenses a unirse a su causa para proteger al país, en un contexto electoral anticipado para las elecciones de 2028.",
+      "que_paso": "Dos personas fallecieron cuando un vehículo fue alcanzado por un ataque que las autoridades iraníes describen como \"selectivo\" en la localidad de Safadasht, a las afueras de Teherán, durante la mañana del domingo. Un segundo coche también resultó dañado en el mismo incidente.",
       "datos": [
-        "JD Vance ocupa el cargo de vicepresidente de Estados Unidos",
-        "El discurso se realizó el sábado 20 de diciembre de 2026 en una convención conservadora",
-        "Vance pidió a los jóvenes \"luchar a su lado\" y \"salvar el país\"",
-        "Se le menciona como uno de los favoritos para la nominación republicana de 2028"
+        "2 muertos",
+        "Ataque ocurrido en Safadasht, zona metropolitana de Teherán",
+        "Fecha: domingo por la mañana (20 de diciembre de 2026)",
+        "Autoridades iraníes califican el hecho como \"ataque selectivo\"",
+        "Un segundo vehículo resultó afectado"
       ],
-      "conclusion": "El llamado busca movilizar a la generación más joven y consolidar su posición como candidato principal, lo que podría influir en la agenda política y en decisiones operativas relacionadas con regulaciones futuras."
+      "conclusion": "El hecho muestra una escalada de riesgos de seguridad en áreas periurbanas de la capital, lo que obliga a revisar protocolos de protección de personal y activos en desplazamientos."
     },
     {
-      "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
-      "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
-      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-avengers-dune-tphv/20biz-avengers-dune-tphv-mediumSquareAt3X.jpg",
+      "title": "Ucrania ataca de nuevo el puente del estrecho de Kerch",
+      "url": "https://www.europapress.es/internacional/noticia-ucrania-ataca-nuevo-puente-estrecho-kerch-20261220212620.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261220212620_120.jpg",
+      "source": "Europa Press Tecnología",
+      "language": "es",
+      "que_paso": "Las Fuerzas Armadas de Ucrania anunciaron que el domingo 20 de diciembre de 2026 llevaron a cabo otro ataque contra la infraestructura ferroviaria del puente que cruza el estrecho de Kerch, que une Crimea con Rusia.",
+      "datos": [
+        "El comunicado fue emitido por las Fuerzas Armadas ucranianas el 20‑12‑2026.",
+        "El objetivo del ataque fue el ferrocarril del puente de Kerch.",
+        "El puente conecta la península de Crimea con territorio ruso.",
+        "El puente se ubica sobre el estrecho de Kerch y es considerado símbolo del dominio ruso en la zona.",
+        "El ataque se describe como “nuevo”, indicando que ya ha habido incidentes previos contra la misma infraestructura."
+      ],
+      "conclusion": "El hecho muestra la continuidad de la estrategia ucraniana de presionar la logística rusa en Crimea, lo que podría complicar el suministro de recursos y reforzar la tensión en la región."
+    },
+    {
+      "title": "Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20pol-vance-TPUSA-pghk/20pol-vance-TPUSA-pghk-mediumSquareAt3X.jpg",
       "source": "New York Times",
       "language": "en",
-      "que_paso": "A new Marvel release is on track to set a North American box‑office record even though critics have given it negative reviews, while the upcoming sci‑fi sequel ‘Dune: Part Three’ is also expected to open strongly. The two franchise films are competing for audience attention in the holiday season.",
+      "que_paso": "U.S. Senator JD Vance appeared at the Turning Point Conference, an annual gathering of young conservatives, and addressed his contemplation of a 2028 presidential bid. The appearance underscored obstacles such as tepid enthusiasm from the younger base and doubts about his readiness for a national campaign.",
       "datos": [
-        "The Marvel film is projected to earn $380 million in North America.",
-        "The projection was reported on December 20 2026.",
-        "Critical reception for the Marvel film has been described as poor.",
-        "'Dune: Part Three' is projected to debut with $80 million.",
-        "Both titles belong to long‑running, high‑budget franchise series."
+        "JD Vance attended the Turning Point Conference",
+        "The Turning Point Conference is an annual gathering targeting young conservatives",
+        "Vance is considering a run for president in the 2028 election cycle",
+        "Attendees expressed skepticism toward Vance's potential candidacy",
+        "The article was published on December 21, 2026"
       ],
-      "conclusion": "The performance shows that strong brand loyalty can drive revenue despite negative press, a key consideration for release strategies and operational forecasting."
+      "conclusion": "The lukewarm response suggests Vance may struggle to build grassroots momentum, a key factor in deciding whether to launch a 2028 presidential campaign."
     },
     {
-      "title": "China Pulls ‘Dune’ After Costume Designer Credits Dalai Lama",
-      "url": "https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19cul-dune-china-lgbt/19cul-dune-china-lgbt-mediumSquareAt3X.jpg",
-      "source": "New York Times",
-      "language": "en",
-      "que_paso": "The scheduled Chinese release of “Dune: Part Three” was cancelled after the film’s costume designer disclosed that a costume was inspired by the Dalai Lama. Chinese officials, who consider the Dalai Lama a separatist, responded by pulling the movie from the upcoming premiere.",
-      "datos": [
-        "“Dune: Part Three” was set to premiere in China the week of December 20, 2026.",
-        "The costume designer publicly said one ensemble was inspired by the Tibetan spiritual leader, the Dalai Lama.",
-        "China officially classifies the Dalai Lama as a separatist.",
-        "Following the designer’s comment, Chinese authorities removed the film from its release schedule.",
-        "The decision affects the distribution of a high‑budget sci‑fi franchise in the world’s second‑largest box‑office market."
-      ],
-      "conclusion": "The incident shows that political sensitivities can override commercial interests in China, signaling to studios that creative choices must be vetted for censorship risk."
-    },
-    {
-      "title": "Manifestaciones dispersas y más de 600 detenidos en la jornada “de insurrección” en Francia",
-      "url": "https://elpais.com/internacional/2026-12-19/manifestaciones-dispersas-y-mas-de-600-detenidos-en-la-jornada-de-insurreccion-en-francia.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/AT6Q5RBGX5DT3HP7KVPROYII44.jpg?auth=6eee879913dbb60ea73505ab0ee8651957600911acdf4bd710fae6c5d05a9a26",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "El Ministerio del Interior informó que alrededor de 73.000 personas participaron en protestas dispersas por varias ciudades de Francia, mientras que las fuerzas de seguridad desplegaron un número similar de agentes. En esa jornada se registraron más de 600 detenciones, lo que ha sido calificado como una jornada de “insurrección”.",
-      "datos": [
-        "73.000 manifestantes contabilizados por el Ministerio del Interior.",
-        "Más de 600 personas fueron detenidas durante la jornada.",
-        "El número de agentes policiales desplegados fue casi equivalente al de manifestantes.",
-        "El dispositivo policial se describió como ‘fuerte’ por las autoridades."
-      ],
-      "conclusion": "El elevado número de arrestos y la paridad entre manifestantes y policías evidencian una escalada de la tensión social, lo que obliga a los gestores operativos a anticipar mayores demandas de recursos de seguridad y a revisar protocolos de control de multitudes."
-    },
-    {
-      "title": "Al menos seis agentes heridos en altercados durante las manifestaciones contra Eisenkot alentadas por Netanyahu",
-      "url": "https://www.europapress.es/internacional/noticia-menos-seis-agentes-heridos-altercados-manifestaciones-contra-eisenkot-alentadas-netanyahu-20261219221736.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261219221736_1200.jpg",
-      "source": "Europa Press Tecnología",
-      "language": "es",
-      "que_paso": "Durante protestas contra el gobierno de Gadi Eisenkot, impulsadas por la oposición de derecha encabezada por Benjamin Netanyahu, se produjeron enfrentamientos que dejaron heridos a al menos seis agentes de la Policía israelí.",
-      "datos": [
-        "Al menos seis agentes de la Policía de Israel resultaron heridos",
-        "Los incidentes ocurrieron en manifestaciones contra el gobierno de Gadi Eisenkot",
-        "Las protestas fueron alentadas por la oposición de derechas liderada por Benjamin Netanyahu",
-        "Los heridos fueron causados durante altercados con manifestantes"
-      ],
-      "conclusion": "El episodio refleja una escalada de la confrontación política interna en Israel y plantea riesgos de mayor violencia en futuras movilizaciones."
-    },
-    {
-      "title": "Toda España menos Canarias y Navarra, bajo aviso por ‘Diane’, que ha dejado una ola de casi 19 metros",
-      "url": "https://elpais.com/el-tiempo/2026-12-19/toda-espana-menos-canarias-y-navarra-bajo-aviso-por-la-borrasca-diane.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/AKWDLUQBONGJFNXR6EDADKBOIM.jpg?auth=fd345c9112cd915543696eddc53486a9f3f79b4396ccde3b65b429c111d1daf7",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "El temporal marítimo llamado Diane ha generado avisos rojos en la mayor parte del territorio español, excluyendo Canarias y Navarra. Las costas de Asturias, Cantabria y Galicia son las más afectadas, con oleaje que supera los 12 metros.",
-      "datos": [
-        "El temporal se denomina ‘Diane’.",
-        "Se emitieron avisos rojos para toda España menos Canarias y Navarra.",
-        "En Asturias, Cantabria y Galicia se registraron olas de hasta 12 metros.",
-        "Se informó una ola de casi 19 metros en la zona costera afectada.",
-        "La Agencia Estatal de Meteorología describió el fenómeno como “uno de los más adversos de los últimos años”."
-      ],
-      "conclusion": "El nivel de oleaje extremo pone en riesgo la operatividad de puertos y la seguridad costera, obligando a activar protocolos de contingencia y reforzar la vigilancia marítima."
-    },
-    {
-      "title": "Cómo regalar un viaje sin elegir el destino ni la fecha: las recomendaciones de un experto para sorprender sin equivocarse",
-      "url": "https://www.eldiario.es/viajes/regalar-viaje-elegir-destino-fecha-recomendaciones-experto-sorprender-equivocarse_1_13746414.html",
-      "image": "https://static.eldiario.es/clip/b336931c-c94b-4437-bcf1-be48d38b40dc_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "Un experto en viajes ha publicado una guía que explica distintas fórmulas para regalar una escapada sin precisar ni el destino ni las fechas, orientada a personas que desconocen la disponibilidad del destinatario.",
-      "datos": [
-        "La guía sugiere usar bonos de alojamiento que pueden canjearse en cualquier hotel o casa rural",
-        "También recomienda tarjetas regalo para comprar vuelos o experiencias con fecha flexible",
-        "Se menciona que los bonos permiten elegir entre destinos rurales y urbanos según la preferencia del receptor",
-        "Los expertos advierten que la falta de planificación puede convertir el regalo en una obligación",
-        "Se indica que la opción de reservar más adelante evita conflictos con los periodos vacacionales del destinatario"
-      ],
-      "conclusion": "Utilizar vouchers flexibles reduce el riesgo de que el regalo se perciba como una carga y permite adaptar la experiencia a la disponibilidad del beneficiario."
-    },
-    {
-      "title": "Serbia pide ayuda a Europa y EEUU para investigar la explosión de la fábrica de armamento de Baric",
-      "url": "https://www.europapress.es/internacional/noticia-serbia-pide-ayuda-europa-eeuu-investigar-explosion-fabrica-armamento-baric-20261219211050.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261219211050_1200.jpg",
-      "source": "Europa Press Tecnología",
-      "language": "es",
-      "que_paso": "Tras la explosión en la planta de armamento de Baric, la Fiscalía General de Serbia ha solicitado apoyo internacional para la investigación, involucrando a organismos europeos y estadounidenses. Las autoridades mantienen abiertas todas las hipótesis sobre la causa del siniestro.",
-      "datos": [
-        "La explosión ocurrió el 19 de diciembre de 2026 en la fábrica de armas de Baric, en las afueras de Belgrado.",
-        "Causó 16 muertos y más de 1.700 heridos.",
-        "La Fiscalía General de Serbia pidió asistencia a Eurojust y al FBI.",
-        "La petición de ayuda internacional se formalizó en un comunicado emitido el 19 de diciembre.",
-        "Las investigaciones no descartan ninguna hipótesis sobre el origen del accidente."
-      ],
-      "conclusion": "Este caso muestra la necesidad de protocolos de respuesta y análisis forense que integren datos de distintas agencias, lo que puede impulsar la adopción de soluciones de IA para mejorar la gestión de riesgos operacionales."
-    },
-    {
-      "title": "EE UU ataca una supuesta narcolancha en el Pacífico y hay tres sobrevivientes",
-      "url": "https://elpais.com/us/2026-12-19/ee-uu-ataca-una-supuesta-narcolancha-en-el-pacifico-y-hay-tres-sobrevivientes.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/V7YLFPAEWBHHRIZPILFRMLPP5M.png?auth=08aff8925912b225c4c2b9416b564c637c24942570d7f7a826fe64cf73ecb6fc&width=1200",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "El viernes 18 de diciembre, fuerzas del comando Sur de EE UU lanzaron un ataque cinético contra una lancha de bajo perfil que operaba en rutas de narcotráfico en el Pacífico oriental; el bombardeo dejó tres sobrevivientes que fueron rescatados y trasladados a Colombia.",
-      "datos": [
-        "El ataque se realizó el 18 de diciembre de 2026 bajo la dirección de USSOUTHCOM y la Joint Task Force Western Hemisphere",
-        "Tres personas sobrevivieron al bombardeo y fueron primero recogidas por un buque comercial y luego transferidas a una nave de la Guardia Costera de EE UU",
-        "El Wall Street Journal difundió la noticia una hora antes del comunicado oficial en X, que incluyó un video del ataque",
-        "Desde septiembre de 2025, más de 200 personas han muerto en al menos 74 ataques estadounidenses contra embarcaciones sospechosas de narcotráfico en el Caribe y el Pacífico",
-        "En agosto de 2026 se creó la Fuerza de Tarea Conjunta del Hemisferio Occidental, sustituyendo a la Operación Southern Spear"
-      ],
-      "conclusion": "El incidente muestra la intensificación de la política de ataques preventivos de EE UU contra supuestos narcotraficantes, lo que plantea dudas legales y operativas para la gestión de riesgos en la región."
-    },
-    {
-      "title": "El hallazgo de otros cuatro cuerpos, entre ellos los de dos niños, eleva a 19 la cifra de muertos en el naufragio de Lampedusa",
-      "url": "https://elpais.com/internacional/2026-12-19/el-hallazgo-de-otros-cuatro-cuerpos-entre-ellos-los-de-dos-ninos-eleva-la-cifra-de-muertos-en-el-naufragio-de-lampedusa.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/TENKS6XHFFOBPN5JSUAMT4LIXU.jpg?auth=c592cde89d4918a16b73b1be66a31df4ddb8bc835e6468e7e7ced02e2ac25e0a",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Se hallaron cuatro cadáveres adicionales, entre ellos dos niños, tras el naufragio de una embarcación de migrantes frente a Lampedusa, elevando la cifra de fallecidos a 19. El Gobierno italiano defendió su política migratoria mientras ONG y asociaciones exigían rutas de migración seguras y legales.",
-      "datos": [
-        "Se recuperaron cuatro cuerpos, incluidos dos niños",
-        "El número total de muertos en el naufragio es ahora 19",
-        "El accidente ocurrió frente a la isla italiana de Lampedusa",
-        "El Gobierno italiano declaró que su política migratoria \"va por buen camino\"",
-        "Organizaciones no gubernamentales y asociaciones solicitaron vías de migración seguras y legales",
-        "El hallazgo se informó el 20 de diciembre de 2026"
-      ],
-      "conclusion": "El aumento de la mortalidad evidencia la necesidad de revisar las políticas migratorias italianas y de crear rutas seguras, ya que la presión de ONG podría impulsar cambios regulatorios."
-    },
-    {
-      "title": "Gallows Are Once Again Teasing An Apparent Comeback For March",
-      "url": "https://www.theprp.com/2026/12/19/news/gallows-are-once-again-teasing-an-apparent-comeback-for-march/",
-      "image": "https://www.theprp.com/app/uploads/2026/12/gallowslarge-1200x675.webp",
-      "source": "The PRP",
-      "language": "en",
-      "que_paso": "Ads appeared in Brixton, London, hinting at a March 17, 2027 announcement from the British hardcore punk band Gallows, and the band later confirmed the tease on its social media. The speculation follows a September 2026 tease about album reissues and a previously denied reunion with former frontman Frank Carter, who is also slated to leave the Sex Pistols in early 2027.",
-      "datos": [
-        "September 2026: Gallows posted cryptic teasers about album reissues",
-        "Brixton, London ads promoted a March 17, 2027 reveal",
-        "Gallows confirmed the March tease via a post on its official social media account",
-        "Frank Carter is scheduled to exit the Sex Pistols in January 2027",
-        "The earlier reunion rumor with Carter was publicly dismissed in September 2026"
-      ],
-      "conclusion": "The confirmed March tease suggests Gallows may be planning new activity, potentially a reunion, which could reshape the UK hardcore scene and affect Carter's upcoming departure from the Sex Pistols."
-    },
-    {
-      "title": "GM Files Patent for Tech That Watches for Signs of Carjacking, Locks the Thief Inside the Car and Automatically Drives Straight to the Nearest Police Station",
-      "url": "https://futurism.com/advanced-transport/gm-patent-carjacking",
-      "image": "https://futurism.com/wp-content/uploads/2026/12/gm-patent-tech-signs-carjacking.jpg?quality=85&w=1200",
-      "source": "Futurism",
-      "language": "en",
-      "que_paso": "General Motors submitted a patent for an AI‑driven anti‑carjacking system that evaluates theft risk using predictive, sensor and biometric data and can autonomously transport a locked vehicle to the nearest police station. The filing, highlighted by the automotive news site Car Moses, has been met with a final rejection from the patent examiner, requiring GM to appeal or amend the application.",
-      "datos": [
-        "GM filed a patent titled “Intelligent Anti-Carjacking System and Method”.",
-        "The patent defines three risk levels: level 1 triggers a notification, level 2 locks doors and windows, level 3 (opt‑in) locks the driver in and drives to the nearest police station.",
-        "The system combines a “prediction” score (historical carjacking data), a “detection” score (external cameras and sensors) and a “verification” score (voice and facial recognition).",
-        "The patent examiner issued a final rejection, so GM must appeal or amend the filing.",
-        "In 2024 GM settled lawsuits from 35 states and the FTC over unauthorized sharing of driving data, paying hundreds of millions of dollars.",
-        "GM does not currently have a fully self‑driving vehicle in public operation."
-      ],
-      "conclusion": "The concept could reshape vehicle security but faces significant privacy, liability and regulatory obstacles, and GM’s existing data‑privacy issues and lack of autonomous fleet suggest practical deployment is still distant."
-    },
-    {
-      "title": "Wisdom In Chains Premiere New Track “Stay Right Here”",
-      "url": "https://www.theprp.com/2026/12/19/news/wisdom-in-chains-premiere-new-track-stay-right-here/",
-      "image": "https://www.theprp.com/app/uploads/2026/11/wisdominchainslargepromo-1200x675.webp",
-      "source": "The PRP",
-      "language": "en",
-      "que_paso": "Wisdom In Chains, a hardcore punk group, has dropped a new song titled “Stay Right Here” as the latest advance single from their forthcoming album “The Gospel”. The band simultaneously opened pre‑order channels for the album in the U.S. and Europe, with a release slated for mid‑January.",
-      "datos": [
-        "The single “Stay Right Here” was released as part of the promotion for the upcoming album “The Gospel”.",
-        "The album “The Gospel” is scheduled for release on January 15, 2027.",
-        "Pre‑order for the album is available through Fast Break Records in the United States and Dead Serious Recordings in Europe.",
-        "The announced tracklist for “The Gospel” lists 11 songs, with “Stay Right Here” positioned as track 9.",
-        "The band has been issuing a series of advance singles leading up to the album’s launch."
-      ],
-      "conclusion": "The Jan 15 launch and dual‑region pre‑order strategy signal a coordinated push to maximize sales and fan engagement ahead of the album’s release."
-    },
-    {
-      "title": "Es uno de los videojuegos más importantes de todos los tiempos, y es imposible de jugar hoy por culpa de un laberinto de licencias",
-      "url": "https://www.xataka.com/videojuegos/uno-videojuegos-importantes-todos-tiempos-imposible-jugar-hoy-culpa-laberinto-licencias",
-      "image": "https://i.blogs.es/c66caf/dune2/840_560.jpeg",
+      "title": "Alguien ha utilizado tus datos para pedir un préstamo a tu nombre. La AEPD nos explica qué hacer",
+      "url": "https://www.xataka.com/seguridad/alguien-ha-utilizado-tus-datos-para-pedir-prestamo-a-tu-nombre-aepd-nos-explica-que-hacer",
+      "image": "https://i.blogs.es/c98cf2/tramites/840_560.jpeg",
       "source": "Xataka",
       "language": "es",
-      "que_paso": "El clásico de estrategia en tiempo real 'Dune II', publicado en 1992 por Westwood y Virgin, sigue sin una edición moderna y no está disponible en tiendas digitales ni físicas, porque los derechos de código y de propiedad intelectual están divididos entre EA y los herederos de la película de 1984, lo que genera un complejo conflicto legal que impide su relanzamiento.",
+      "que_paso": "Creditilia, una entidad de préstamos, detectó el 9 de diciembre un acceso no autorizado a su servidor donde almacenaba datos de solicitudes de crédito, como nombres, DNI/NIE e IBAN. La filtración afecta a usuarios que confiaron sus datos a la plataforma y se produce en el contexto de varios incidentes de seguridad recientes en empresas españolas, incluida Redsys.",
       "datos": [
-        "'Dune II' se lanzó en 1992 para MS‑DOS y Amiga y en 1993 para Sega CD",
-        "EA adquirió Westwood y parte de Virgin en 1998 por aproximadamente 122,7 millones de dólares",
-        "En 2025 EA liberó el código fuente de cuatro títulos de la serie 'Command & Conquer'",
-        "Una petición en GOG para volver a publicar 'Dune II' ha recibido más de 41 000 votos",
-        "Martin Alper, directivo de Virgin, compró en 1990 los derechos de 'Dune' para videojuegos a Universal",
-        "El próximo 'Dune: Parte tres' se estrena en cines el 18 de diciembre de 2026"
+        "El acceso no autorizado fue detectado el 9 de diciembre de 2026.",
+        "Los datos comprometidos incluyen nombres, números de DNI o NIE y números de cuenta bancaria (IBAN).",
+        "El acceso habría ocurrido desde principios de diciembre, sin confirmarse si la información fue copiada.",
+        "La AEPD aconseja presentar una denuncia ante la Policía Nacional o la Guardia Civil y sugiere usar la aplicación gratuita AlertCops del Ministerio del Interior.",
+        "El Banco de España permite solicitar gratuitamente el informe detallado de la Central de Información de Riesgos (CIRBE) a través de su sede electrónica, con actualización mensual."
       ],
-      "conclusion": "La imposibilidad de acceder a 'Dune II' ilustra cómo los enredos de licencias pueden bloquear la preservación de hitos del gaming, limitando tanto a historiadores como a jugadores que buscan aprender de sus mecánicas fundacionales."
+      "conclusion": "Es crucial monitorizar el CIRBE y, ante sospecha de fraude, denunciar inmediatamente para activar los derechos de acceso y rectificación que otorga el RGPD, minimizando el impacto financiero."
     },
     {
-      "title": "Más de 70.000 personas se manifiestan en toda Francia en una jornada que se salda con 660 detenciones",
-      "url": "https://www.europapress.es/internacional/noticia-mas-70000-personas-manifiestan-toda-francia-jornada-salda-casi-400-detenciones-20261219192154.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261219192154_1200.jpg",
-      "source": "Europa Press Tecnología",
-      "language": "es",
-      "que_paso": "Este sábado, alrededor de setenta y tres mil personas salieron a las calles de toda Francia para protestar contra el alto coste de la vida y la falta de perspectivas para los jóvenes; la movilización terminó con 662 detenciones y sin enfrentamientos mayores, según informó el gobierno. Las fuerzas del orden registraron los arrestos sin que se reportaran incidentes violentos significativos.",
-      "datos": [
-        "73.000 manifestantes participaron en la jornada",
-        "662 personas fueron detenidas por la policía",
-        "Las protestas se realizaron en múltiples ciudades de Francia",
-        "El motivo principal fue el alto coste de la vida y la falta de futuro para la juventud",
-        "Las autoridades francesas declararon que se evitaron grandes altercados"
-      ],
-      "conclusion": "La ausencia de violencia muestra que la presión social se mantiene pacífica, pero el elevado número de detenciones indica una respuesta policial estricta que podría afectar la percepción pública y la gestión de futuras protestas."
-    },
-    {
-      "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
-      "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
-      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20poland-sabotage-promo-qpcv/20poland-sabotage-promo-qpcv-mediumSquareAt3X.jpg",
+      "title": "Sex Toys? Beer? Tinned Fish? There’s an Advent Calendar for That.",
+      "url": "https://www.nytimes.com/2026/12/20/us/advent-gift-calendars-christmas.html",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20nat-advent-calendar-01-hmqp/20nat-advent-calendar-01-hmqp-mediumSquareAt3X.jpg",
       "source": "New York Times",
       "language": "en",
-      "que_paso": "Graffiti appeared on several Polish war monuments, and Polish officials say Russian operatives recruited teenagers to apply incendiary tags. The alleged campaign is meant to strain Poland’s support for Ukraine amid ongoing regional tensions.",
+      "que_paso": "Companies are launching Advent calendars that contain unconventional items such as sex toys, beer, and tinned fish, capitalising on the Christmas‑season market that traditionally focuses on spiritual preparation. The move reflects a broader trend of monetising holiday traditions with novelty products.",
       "datos": [
-        "Polish authorities allege Russian actors paid teenagers to create the graffiti.",
-        "The graffiti was described as incendiary and targeted war monuments in Poland.",
-        "Officials claim the operation aims to drive a wedge between Poland and Ukraine.",
-        "The statement was made by Polish government representatives.",
-        "The report emerged on December 20, 2026."
+        "The Advent calendar market is valued at $2.6 billion.",
+        "Calendars now include sex toys as a featured item.",
+        "Calendars now include beer as a featured item.",
+        "Calendars now include tinned fish as a featured item."
       ],
-      "conclusion": "If the allegations are accurate, it shows a covert Russian strategy to weaken NATO cohesion, prompting Poland to reinforce protection of symbolic sites and monitor foreign influence operations."
+      "conclusion": "The diversification shows that even heritage holiday formats can be monetised with niche goods, signalling opportunities for businesses to capture new revenue streams during the festive period."
     },
     {
-      "title": "La Casa Blanca agita la idea de una intervención militar en Cuba y afirma que los cubanos estarían “mejor”",
-      "url": "https://elpais.com/us/2026-12-19/la-casa-blanca-agita-la-idea-de-una-intervencion-militar-en-cuba-y-afirma-que-los-cubanos-estarian-mejor.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/FUQNQQIW2RPYZFR6XGAHQOS7KY.jpg?auth=732119cbc9615257300da152f3b35057d0a094bb2ffca92d08becfdc13352839&width=1200",
+      "title": "Muere Juan Molina Sebastián, periodista en prácticas de EL PAÍS, a los 27 años en un accidente de montaña",
+      "url": "https://elpais.com/comunicacion/2026-12-20/muere-juan-molina-sebastian-periodista-en-practicas-de-el-pais-a-los-27-anos-en-un-accidente-de-montana.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/LPV5ELUM3VBQPK24AQFJPTYUWM.jpeg?auth=3705d5f86524672a0cde79ea317f2b7af42dfab03010a21e4e93ce23e03a3e57",
       "source": "El País",
       "language": "es",
-      "que_paso": "El nuevo secretario de prensa de la Casa Blanca, Mike Waltz, defendió públicamente la posibilidad de una intervención militar en Cuba, citando la operación contra Nicolás Maduro en Venezuela y anunciando ejercicios militares en la bahía de Guantánamo como señal de presión. Además, se reveló que la administración estadounidense habría ofrecido exilio en Turquía a varios altos dirigentes cubanos a cambio de su renuncia, mientras imponía nuevas sanciones contra 11 entidades cubanas.",
+      "que_paso": "Juan Molina Sebastián, estudiante de periodismo y ingeniero medioambiental, sufrió un accidente mientras realizaba una excursión en La Pedriza. Una fuerte ráfaga de viento lo hizo perder el equilibrio y recibió un golpe en la cabeza que resultó fatal.",
       "datos": [
-        "Mike Waltz, antes embajador de EE.UU. ante la ONU, es ahora secretario de prensa de la Casa Blanca.",
-        "En una entrevista con CBS, Waltz afirmó que \"el pueblo cubano saldrá mucho mejor parado\" si el presidente decide intervenir.",
-        "EE.UU. realizará ejercicios militares en la bahía de Guantánamo en las próximas semanas.",
-        "The New York Times informó que se ofreció exilio en Turquía a entre tres y seis altos dirigentes cubanos, incluidos Miguel Díaz‑Canel y Raúl Castro.",
-        "Washington impuso sanciones contra 11 objetivos cubanos, entre ellos un banco con sede en Reino Unido cuyo capital pertenece mayoritariamente al Banco Central de Cuba.",
-        "La administración ha iniciado acusaciones contra Raúl Castro por el derribo de dos avionetas civiles en 1996."
+        "Juan Molina Sebastián tenía 27 años",
+        "Era alumno del Máster de Periodismo y tenía formación como ingeniero medioambiental",
+        "Trabajaba como periodista en prácticas para EL PAÍS",
+        "El accidente ocurrió en La Pedriza, zona montañosa de la Comunidad de Madrid",
+        "Fue derribado por una ráfaga de viento que le provocó un golpe en la cabeza",
+        "La causa de la muerte fue el traumatismo craneal"
       ],
-      "conclusion": "Esta escalada indica una postura más agresiva de EE.UU. hacia Cuba, lo que podría generar inestabilidad regional y afectar decisiones operativas y de inversión en la zona."
+      "conclusion": "Este trágico suceso subraya la necesidad de reforzar protocolos de seguridad en actividades al aire libre, incluso para profesionales jóvenes que combinan trabajo y estudio."
     },
     {
-      "title": "Red.es sufre un ciberataque, aunque asegura que no se ha detectado filtración de datos personales",
-      "url": "https://www.eldiario.es/tecnologia/red-sufre-ciberataque-asegura-no-detectado-filtracion-datos-personales_1_13748805.html",
-      "image": "https://static.eldiario.es/clip/f3377236-a53b-4b22-b100-c99f18035480_facebook-aspect-ratio-1200-675_default_0_x1296y460.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "Red.es detectó un acceso no autorizado a varios de sus sistemas y, tras activar sus protocolos de respuesta, logró bloquear al agente externo. La entidad informó del incidente en un comunicado emitido el sábado y está trabajando para restablecer los servicios afectados.",
-      "datos": [
-        "Red.es depende del Ministerio para la Transformación Digital y de la Función Pública.",
-        "El acceso no autorizado fue realizado por un agente externo, según el comunicado.",
-        "Hasta el momento no se ha detectado filtración de datos personales.",
-        "Los protocolos de respuesta y contención se activaron de inmediato y el acceso fue detenido.",
-        "La Policía Nacional, la Agencia Española de Protección de Datos (AEPD) y el Centro Criptológico Nacional (CCN‑CERT) fueron notificados."
-      ],
-      "conclusion": "El incidente subraya la necesidad de reforzar la ciberseguridad en infraestructuras críticas y alerta a otras entidades sobre la rapidez requerida en la detección y contención de brechas."
-    },
-    {
-      "title": "Hace 4.500 años se selló la tumba del faraón Sahura. En 1837 un explorador entró en la sala equivocada",
-      "url": "https://www.xataka.com/magnet/hace-4-500-anos-se-sello-tumba-faraon-sahura-1837-explorador-entro-sala-equivocada",
-      "image": "https://i.blogs.es/f9d775/pyramides_d-abousir/840_560.jpeg",
-      "source": "Xataka",
-      "language": "es",
-      "que_paso": "Tras más de 180 años de suponer que la sala central de la pirámide de Sahura era su tumba, un equipo egipcio-alemán del Proyecto Abusir descubrió en 2023 la verdadera cámara funeraria detrás de la antecámara, revelando su gran extensión y estado de conservación. El hallazgo se produjo durante trabajos de estabilización iniciados en 2019 y cambió la visión de la arquitectura de la necrópolis de Abusir.",
-      "datos": [
-        "John Perring, ingeniero civil británico, fue el primer explorador en entrar en la pirámide en 1837.",
-        "Desde 2019 se llevan a cabo trabajos de conservación para evitar el colapso de la pirámide.",
-        "El equipo retiró más de cinco metros de escombros para alcanzar el suelo original de la cámara funeraria.",
-        "La cámara mide 8,85 m por 3,65 m, superando los 32 m² de superficie.",
-        "Sahura, segundo rey de la V dinastía, reinó en el siglo XXV a.C."
-      ],
-      "conclusion": "El descubrimiento confirma que la cámara de Sahura es la mayor cámara real conocida entre las dinastías V y VI, lo que obliga a revisar los modelos de construcción y uso de las pirámides de la época y subraya la necesidad de conservar estructuras vulnerables antes de que se pierda información irremplazable."
-    },
-    {
-      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&strip=all&crop=0,14.8716671826,100,70.2566656348",
-      "source": "The Verge",
-      "language": "en",
-      "que_paso": "The Verge assembled a roundup of tech and lifestyle gifts that have slipped back to their lowest‑ever prices after Black Friday, highlighting items such as Apple AirPods Pro, Amazon’s Alexa Photo Frame, Ember’s smart mug, a Birdfy smart bird feeder, and the latest Kindle models, and noting that many can be picked up in stores through December 25 or shipped before Christmas.",
-      "datos": [
-        "AirPods Pro are listed at their lowest price to date on The Verge’s shopping page",
-        "The Alexa Photo Frame features a 10‑inch anti‑glare touchscreen and unlimited photo storage for Amazon Prime members",
-        "Ember’s smart mug maintains coffee temperature for up to three hours with five settings ranging from 120 °F to 145 °F",
-        "Birdfy’s entry‑level smart feeder includes a 1080p camera and an app for live bird viewing",
-        "The latest Kindle Paperwhite is waterproof and costs $10 more than the previous generation model",
-        "In‑store pickup for the featured gifts is available up to December 25"
-      ],
-      "conclusion": "Readers can still secure deep discounts on popular tech gifts before the holidays, but must verify delivery windows or use same‑day pickup to ensure the items arrive in time."
-    },
-    {
-      "title": "The Planets Drifting Between Star Systems May Be Vast “Motherships” Spreading Life Throughout the Universe, US Naval Scientist Proposes in New Paper",
-      "url": "https://futurism.com/space/planets-drifting-star-systems-solivagant-motherships",
-      "image": "https://futurism.com/wp-content/uploads/2026/12/planets-drifting-star-systems-solivagant-motherships.jpg?quality=85&w=1200",
-      "source": "Futurism",
-      "language": "en",
-      "que_paso": "A US Naval Observatory astronomer presented a theoretical model in which a free‑floating (rogue) planet with a large icy moon could generate tidal heating, maintain a subsurface ocean, and potentially transport microbial life across interstellar space, acting as a mobile biosphere.",
-      "datos": [
-        "The study was authored by Valeri Makarov of the US Naval Observatory.",
-        "It was published in the peer‑reviewed journal Geosciences.",
-        "The model requires a moon roughly the size of Earth's Moon orbiting a planet with a mass comparable to Neptune.",
-        "Tidal heating in the moon’s core could keep a subsurface ocean liquid for millions of years, allowing vent‑dwelling microbes to survive.",
-        "Makarov’s abstract states that the limiting factor for such habitats is the availability of liquid water, not the specific biochemistry.",
-        "The paper proposes that if captured by a young star‑forming region, the rogue system could seed protoplanetary disks, providing a planet‑scale route for interstellar panspermia."
-      ],
-      "conclusion": "If viable, this mechanism expands the range of environments to consider in the search for extraterrestrial life and suggests that free‑floating planets could play a real role in spreading biology across the galaxy."
-    },
-    {
-      "title": "Trump’s Way of Doing Things Is Over",
-      "url": "https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html",
-      "image": "https://static01.nyt.com/images/2026/12/19/opinion/19opinions-roundtable-image/19opinions-roundtable-image-mediumSquareAt3X-v2.png",
-      "source": "New York Times",
-      "language": "en",
-      "que_paso": "The article, written by Robert Siegel, E.J. Dionne Jr., and Christine Rosen, reviews the past year of American politics and argues that Donald Trump’s approach has ended, marking a turning point for the political system. It looks ahead to how the landscape may evolve without his influence.",
-      "datos": [
-        "Robert Siegel is a co‑author",
-        "E.J. Dionne Jr. is a co‑author",
-        "Christine Rosen is a co‑author",
-        "The piece characterizes American politics as being at a turning point",
-        "The title states \"Trump’s Way of Doing Things Is Over\"",
-        "Published on December 20, 2026"
-      ],
-      "conclusion": "The commentary indicates that policymakers and businesses must adjust to a post‑Trump environment, reshaping strategies to align with new political dynamics."
-    },
-    {
-      "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
-      "url": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19dc-millers-02-cjft/19dc-millers-02-cjft-mediumSquareAt3X.jpg",
-      "source": "New York Times",
-      "language": "en",
-      "que_paso": "Stephen and Katie Miller organized a gathering at their residence on a military base that has turned into a frequent meeting place for Trump supporters, prompting Attorney General Todd Blanche to comment on the hostility they face from the capital's political establishment.",
-      "datos": [
-        "Stephen Miller and his wife Katie hosted the event",
-        "The venue is a home located on a military base",
-        "Attorney General Todd Blanche made the statement",
-        "He estimated that roughly 60% of Washington, D.C. \"affirmatively hates\" them",
-        "The gathering is described as a \"Trump green zone and social hub\""
-      ],
-      "conclusion": "The episode highlights deep partisan tension in Washington and raises questions about the security and political implications of a high‑profile, partisan hub on a military installation."
-    },
-    {
-      "title": "Gaming Industry Disturbed by Vibe Coders Cloning Its Biggest Titles",
-      "url": "https://futurism.com/artificial-intelligence/gaming-industry-vibe-coders-cloning",
-      "image": "https://futurism.com/wp-content/uploads/2026/12/gaming-industry-vibe-coders-cloning.jpg?quality=85&w=1200",
-      "source": "Futurism",
-      "language": "en",
-      "que_paso": "Generative AI coding tools have lowered the technical barrier for copycats to reverse-engineer and clone video games from early demos or gameplay footage in near real time. Both solo indie developers and major commercial publishers are seeing their intellectual property replicated and sold on major storefronts before official versions launch. The influx of automated and assisted software is forcing studios to rethink early public playtests and model providers to attempt algorithmic restrictions.",
-      "datos": [
-        "Annual releases on Steam expanded from roughly 12,200 titles in 2022 to nearly 35,000 in 2026, according to tracker SteamDB.",
-        "Approximately 15,000 video games released on Steam in 2026 openly disclosed using artificial intelligence.",
-        "Generative AI clones of developer Nas Nakarus's game Needle in a Haystack Simulator appeared on Steam within 48 hours of the original going viral.",
-        "Grand Theft Auto VI publisher Take-Two acknowledged in an official statement that AI decompiling could invade its business model.",
-        "Executives at Epic Games stated that an entire title equivalent to Grand Theft Auto VI could be constructed using AI in only a few months.",
-        "Anthropic updated its coding models in October with internal guardrail instructions explicitly forbidding the recreation of existing video games."
-      ],
-      "conclusion": "Public demos and exposed client-side code are now immediate operational liabilities, as AI-driven reverse engineering eliminates traditional development lead times. Software and game developers must shift toward closed playtesting and backend-driven architectures to protect proprietary mechanics from automated cloning."
-    },
-    {
-      "title": "El 54% de los municipios andaluces tendrá \"problemas de despoblación\" en 2027 al reunir menos de 3.000 habitantes",
-      "url": "https://www.eldiario.es/andalucia/54-municipios-andaluces-tendra-problemas-despoblacion-2027-reunir-3-000-habitantes_1_13748136.html",
-      "image": "https://static.eldiario.es/clip/e5fb379b-1175-4bdd-821e-c01fa6151163_facebook-aspect-ratio-1200-675_default_0.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "La Junta de Andalucía ha publicado una lista de 424 municipios que, al tener menos de 3.000 habitantes en 2027, serán catalogados con “problemas de despoblación” para habilitar deducciones fiscales y tipos reducidos de impuestos. La medida, anunciada en una resolución del 10 de diciembre, entrará en vigor el 31 de diciembre de 2026 y afecta a la aplicación de la deducción por nacimiento, adopción o acogimiento familiar en el IRPF y a los tipos del Impuesto sobre Transmisiones Patrimoniales en esas localidades.",
-      "datos": [
-        "424 municipios de los 785 de Andalucía (54%) cumplen el criterio de menos de 3.000 habitantes",
-        "La resolución se firmó el 10 de diciembre y tiene efectos desde el 31 de diciembre de 2026",
-        "Granada concentra 121 municipios con problemas de despoblación, seguida de Almería (68) y Málaga (58), sumando 247 municipios (58% del total)",
-        "El artículo 11 de la Ley de Tributos Cedidos aumenta en 400 euros la deducción por nacimiento, adopción o acogimiento familiar para residentes en esos municipios",
-        "La Consejería de Economía, Hacienda y Fondos Europeos publica la lista a través del BOJA, estableciendo tipos reducidos en el Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados"
-      ],
-      "conclusion": "Los municipios identificados podrán acceder a incentivos fiscales que podrían estimular la permanencia y atracción de residentes, ofreciendo una herramienta práctica para contrarrestar la despoblación y orientar decisiones de inversión inmobiliaria."
-    },
-    {
-      "title": "Detenido en Alemania sospechoso islamista cuando el país conmemora 10 años del atentando al mercado de Berlín",
-      "url": "https://www.europapress.es/internacional/noticia-detenido-alemania-sospechoso-islamista-cuando-pais-conmemora-10-anos-atentando-mercado-berlin-20261219173156.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261219173156_1200.jpg",
-      "source": "Europa Press Tecnología",
-      "language": "es",
-      "que_paso": "La Policía de Berlín detuvo el sábado a un joven de 23 años que estaba bajo vigilancia por presuntos vínculos islamistas, coincidiendo con la conmemoración del décimo aniversario del atentado al mercadillo navideño de la capital.",
-      "datos": [
-        "Detención realizada el 18 de diciembre de 2026",
-        "El detenido tiene 23 años de edad",
-        "La investigación lo seguía por pertenecer al entorno islamista",
-        "El atentado original ocurrió en 2016 y dejó 12 muertos y 56 heridos",
-        "El aniversario marca 10 años del ataque al mercadillo navideño de Berlín"
-      ],
-      "conclusion": "El operativo muestra la vigilancia intensificada en fechas simbólicas, lo que sugiere que las autoridades buscan prevenir replicaciones de violencia extremista."
-    },
-    {
-      "title": "La UE denuncia los ataques contra buques en el mar Negro: \"Rusia no piensa parar la guerra\"",
-      "url": "https://www.europapress.es/internacional/noticia-ue-denuncia-ataques-contra-buques-mar-negro-rusia-no-piensa-parar-guerra-20261219165643.html",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261219165643_120.jpg",
-      "source": "Europa Press Tecnología",
-      "language": "es",
-      "que_paso": "La Comisión Europea emitió una denuncia formal contra los recientes ataques a buques mercantes en el Mar Negro, atribuidos a fuerzas rusas, mientras que Francia y Alemania reiteraron que Moscú continúa escalando el conflicto. Ambas naciones exigieron que se respete el alto el fuego previsto para iniciar en los próximos días, pese a que Rusia no muestra intención de detener la guerra.",
-      "datos": [
-        "La UE denunció los ataques contra buques en el Mar Negro.",
-        "Francia y Alemania declararon que Moscú sigue optando por la escalada.",
-        "Los dos países pidieron respeto al alto el fuego que entrará en vigor en unos días.",
-        "Los ataques se produjeron en el Mar Negro, una vía clave para el tránsito de mercancías y energía.",
-        "Rusia no ha manifestado intención de detener la guerra, según la declaración europea."
-      ],
-      "conclusion": "El aumento de la amenaza a la navegación en el Mar Negro obliga a revisar rutas y seguros de transporte, y a anticipar posibles interrupciones antes del alto el fuego."
-    },
-    {
-      "title": "El Sevilla le pega una paliza al Racing",
-      "url": "https://elpais.com/deportes/futbol/2026-12-19/el-sevilla-le-pega-una-paliza-al-racing.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/M2S7AXHZRNAQJB5D62CFLLI3C4.jpg?auth=c6c920a83002659e94136736051ddc6f8547f67a454511e69eb87e8435cd420c&width=1200",
+      "title": "El Arsenal deja al Manchester United como colista de la Premier",
+      "url": "https://elpais.com/deportes/futbol/2026-12-20/el-arsenal-deja-al-manchester-united-como-colista-de-la-premier.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/C4DWTEOHVJPD7GGPKQN5PAPEAQ.jpg?auth=bece576bc136833b94730003c8a26b16b1f147b0411f72d204ff2a5a410eed1a",
       "source": "El País",
       "language": "es",
-      "que_paso": "El Sevilla venció al Racing 4‑0 en el Sánchez Pizjuán bajo la dirección de Luis García Plaza, prolongando su racha de ocho partidos sin perder y consolidándose en la quinta posición de la tabla, a dos puntos del Betis. El triunfo se dio gracias a un juego intenso, directo y con gran número de remates, mientras el Racing no logró crear peligro alguno.",
+      "que_paso": "Arsenal venció al Manchester United en la Premier League, dejando al conjunto inglés en la última posición de la tabla, algo que no ocurría desde hace noventa años.",
       "datos": [
-        "Resultado final: Sevilla 4‑0 Racing",
-        "Lugar del encuentro: Estadio Sánchez Pizjuán",
-        "Goles anotados por Scuri, Ure, Vargas y Kocho",
-        "Sevilla realizó 23 remates, de los cuales 10 fueron a puerta",
-        "El equipo lleva ocho partidos consecutivos sin conocer la derrota",
-        "Sevilla ocupa la quinta posición, a dos puntos del cuarto clasificado, el Betis"
+        "Fecha del partido: 21 de diciembre de 2026.",
+        "Arsenal llegó a la jornada como líder de la Premier League.",
+        "Manchester United quedó en la última posición de la tabla tras la derrota.",
+        "Es la primera vez que el Manchester United ocupa el último puesto en la Premier en noventa años."
       ],
-      "conclusion": "El éxito refuerza la posición de Sevilla en la lucha por los puestos europeos y aumenta la presión sobre el Betis, que debe responder para mantener su ventaja en la tabla."
+      "conclusion": "El resultado evidencia la fragilidad actual del Manchester United y refuerza la posición dominante de Arsenal, señalando la necesidad de ajustes inmediatos en el club histórico para evitar una temporada pobre."
     },
     {
-      "title": "Comer mejor o 2.000 pasos más al día: si solo pudieras mejorar una cosa, la ciencia tiene una candidata",
-      "url": "https://www.xataka.com/medicina-y-salud/dieta-ejercicio-ciencia-sugiere-que-pesa-para-vivir-anos",
-      "image": "https://i.blogs.es/1a831c/dieta-o-ejercicio/840_560.jpeg",
+      "title": "Despertarse de golpe con un calambre en el gemelo es un clásico. La ciencia tiene malas noticias si tomas magnesio para evitarlo",
+      "url": "https://www.xataka.com/medicina-y-salud/despertarse-golpe-calambre-gemelo-clasico-ciencia-tiene-malas-noticias-tomas-magnesio-para-evitarlo",
+      "image": "https://i.blogs.es/39d016/dolor-pierna/840_560.jpeg",
       "source": "Xataka",
       "language": "es",
-      "que_paso": "Dos científicos estadounidenses realizaron una revisión sistemática de la literatura y, en un artículo de Mayo Clinic Proceedings, compararon el impacto de la dieta y el sedentarismo sobre la mortalidad, concluyendo que el ejercicio tiene una asociación más fuerte con la reducción del riesgo de muerte prematura.",
+      "que_paso": "Muchas personas se despiertan durante la noche con un calambre intenso en el gemelo; aunque la creencia popular atribuye el episodio a una falta de magnesio, los expertos señalan que la causa más probable es la combinación de fatiga muscular y una disfunción nerviosa pasajera, agravada por la posición de los pies bajo las mantas o por factores como ejercicio intenso, sedentarismo o deshidratación.",
       "datos": [
-        "La revisión se publicó en la revista Mayo Clinic Proceedings.",
-        "Una mala alimentación se asoció con un aumento del riesgo de mortalidad entre el 3 % y el 20 %.",
-        "La inactividad física y el sedentarismo aumentaron el riesgo de mortalidad entre el 46 % y más del 163 %.",
-        "Caminar 2 000 pasos adicionales al día redujo el riesgo de mortalidad entre el 25 % y el 50 % en personas sedentarias.",
-        "Incrementar la ingesta de frutas y verduras de 2,5 a 5 raciones al día disminuyó el riesgo solo un 13 %.",
-        "La mayoría de los estudios analizados fueron observacionales y basaron la información dietética en autodeclaraciones."
+        "Los calambres nocturnos pueden durar desde unos segundos hasta diez minutos.",
+        "El dolor residual puede permanecer hasta 24 horas después del episodio.",
+        "Un estudio publicado en 2017 con 94 adultos comparó óxido de magnesio y placebo y encontró mejoras similares en ambos grupos.",
+        "El NHS describe estos episodios como frecuentes y casi inofensivos.",
+        "Mantener los pies estirados bajo las mantas acorta el músculo del gemelo durante horas, facilitando la contracción involuntaria.",
+        "Los expertos indican que la causa más probable combina fatiga muscular y disfunción nerviosa transitoria."
       ],
-      "conclusion": "Para un gestor operativo, impulsar la actividad física genera un mayor beneficio en salud que enfocarse solo en la dieta, aunque la combinación de ambos sigue siendo la estrategia más eficaz."
+      "conclusion": "No hay evidencia de que el magnesio prevenga los calambres; es más eficaz ajustar la postura al dormir, realizar estiramientos suaves y mantener una hidratación adecuada para reducir su aparición."
     },
     {
-      "title": "Todo al hojaldre: cinco canapés que puedes preparar con una sola lámina para sacarle el máximo provecho",
-      "url": "https://www.eldiario.es/consumoclaro/hojaldre-cinco-canapes-puedes-preparar-sola-lamina-sacarle-maximo-provecho_1_13743175.html",
-      "image": "https://static.eldiario.es/clip/0912029e-bfec-48cb-90be-348e52ed44dc_facebook-aspect-ratio-1200-675_default_1158139.jpg",
-      "source": "elDiario.es",
-      "language": "es",
-      "que_paso": "Durante la temporada de cenas de empresa y reuniones familiares, el autor muestra cómo transformar una sola lámina rectangular de hojaldre refrigerado en una bandeja completa de canapés, describiendo paso a paso la preparación y los trucos para obtener un resultado crujiente. Explica también cómo variar los rellenos y la forma de presentación para adaptarse a diferentes gustos.",
-      "datos": [
-        "La masa debe sacarse de la nevera diez minutos antes de usarla para evitar que se agriete.",
-        "El horno se precalienta a 200 °C antes de hornear los canapés.",
-        "El rulo de hojaldre se congela durante quince minutos para endurecerse antes de cortarlo.",
-        "Las rodajas se hornean aproximadamente doce minutos hasta que estén doradas.",
-        "Las tartaletas se hornean unos quince minutos y pueden llevar cebolla caramelizada y queso de cabra.",
-        "El hojaldre refrigerado se conserva varios días en la nevera y varios meses en el congelador."
-      ],
-      "conclusion": "Aplicar estas técnicas permite servir varios aperitivos con una sola lámina, reduciendo costes y tiempo de preparación en eventos de gran afluencia."
-    },
-    {
-      "title": "The Verge’s 2026 holiday gift guide for kids",
-      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "source": "The Verge",
-      "language": "en",
-      "que_paso": "The Verge released a holiday gift guide aimed at children of all ages, curated by its parent‑staff and highlighting a mix of tech‑enabled and screen‑free toys for the 2026 holiday season.",
-      "datos": [
-        "Yoto Mini audio player includes a clock, alarm, white‑noise generator, night‑light and uses physical story/music cards",
-        "GlowCity LED soccer ball offers up to 30 hours of illumination and is sold in sizes 3, 4 and 5",
-        "Owala 16‑ounce reusable bottle features a bucket‑style handle, push‑button lid and dual‑function spout for straw or large gulps",
-        "L.L.Bean Pathfinder II beanie integrates a 150‑lumen headlamp that is IPX4‑rated and runs over 10 hours on a single charge",
-        "Magna‑Tiles compact set contains 26 magnetic pieces in a metal tin and is compatible with the brand’s full‑size kits"
-      ],
-      "conclusion": ""
-    },
-    {
-      "title": "The year AI got better, and the backlash got worse",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "source": "The Verge",
-      "language": "en",
-      "que_paso": "In 2026 AI models advanced from simple chatbots to autonomous agents, boosting the fortunes of companies like Anthropic and Nvidia while sparking a wave of public anger that led to heightened political scrutiny and promises of new regulation.",
-      "datos": [
-        "2026 marked a notable increase in AI model capability, prompting a transition from chatbots to autonomous agents",
-        "Anthropic went public in 2026, moving from a private enterprise to a listed company",
-        "Nvidia CEO Jensen Huang testified before a congressional hearing on AI in 2026",
-        "The Democratic majority in Congress announced a pledge to hold the tech industry more accountable in 2026",
-        "On January 7, 2027, The Verge will host a live Decoder event at Brooklyn Bowl in Las Vegas during CES",
-        "RSVP for the event is required at theverge.com/decoderlive"
-      ],
-      "conclusion": "The surge in AI power is driving both market growth and regulatory pressure, so operations leaders must prepare for tighter oversight and integrate robust AI governance into their strategies."
-    },
-    {
-      "title": "He probado la cámara del Huawei Mate 90 Pro Max: uno de los mejores zooms que he visto, para quien sepa lo que busca",
-      "url": "https://www.xataka.com/analisis/he-probado-camara-huawei-mate-90-pro-max-uno-mejores-zooms-que-he-visto-para-quien-sepa-que-busca",
-      "image": "https://i.blogs.es/43790c/huawei-mate-90/840_560.jpeg",
-      "source": "Xataka",
-      "language": "es",
-      "que_paso": "El autor probó durante varios días la cámara del Huawei Mate 90 Pro Max, aún sin disponibilidad en España, y evaluó su rendimiento de zoom (4x y 10x) en escenarios al aire libre, comparándolo con otros buques insignia como el Oppo Find X10 Pro Max y el Vivo X500 Pro Max.",
-      "datos": [
-        "El Huawei Mate 90 Pro Max tiene una pantalla de 6,9 pulgadas.",
-        "El dispositivo aún no está disponible en el mercado español al momento de la prueba.",
-        "El autor utilizó los modos de zoom 4× y 10× para evaluar la calidad de imagen.",
-        "Se menciona que el teléfono compite con el Oppo Find X10 Pro Max y el Vivo X500 Pro Max en la categoría de cámaras de alta gama.",
-        "El autor destaca la captura de color y luz en condiciones diurnas como amaneceres, atardeceres y neblina.",
-        "El uso del móvil está ligado a la práctica de ciclismo del autor, buscando escenarios abiertos y contrastes de naturaleza."
-      ],
-      "conclusion": "El análisis muestra que el Mate 90 Pro Max ofrece uno de los mejores zooms del mercado, lo que lo convierte en una herramienta valiosa para usuarios que requieren alta precisión en fotografía de exteriores, a pesar de su ausencia actual en España."
-    },
-    {
-      "title": "\"A los 12 años atrapé con mis manos una boa y ahora gente de todo Puerto Rico me pide ayuda para cazar serpientes\"",
-      "url": "https://www.bbc.com/mundo/articles/cr742w1zjyw8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/news/1200/branded_mundo/e815/live/c481f820-f319-11f1-88b9-059a8c8889e3.jpg",
-      "source": "BBC Mundo",
-      "language": "es",
-      "que_paso": "José Luis Morales Berríos, conocido como Gongo, se ha convertido en el cazador de serpientes no oficial de Puerto Rico; desde que a los 12 años atrapó una boa de 1,5 m en el baño de su escuela, recibe llamadas de residentes de toda la isla para capturarlas. Su actividad le ha generado una comunidad en Instagram y apariciones en televisión, aunque sigue describiendo la captura como una forma de despejar la mente.",
-      "datos": [
-        "José Luis Morales Berríos, alias Gongo, atrapó a los 12 años una boa de aproximadamente cinco pies (1,5 m) en el baño de su colegio",
-        "La serpiente tenía una longitud estimada de 1,5 m (cinco pies)",
-        "Su tío, Carlos Berríos, lo introdujo a la vida en la montaña cuando tenía cuatro años",
-        "Recibe llamadas de personas de toda Puerto Rico a cualquier hora para capturar serpientes",
-        "Su presencia en Instagram le ha generado una gran comunidad de seguidores y ha sido invitado a programas de televisión",
-        "Una maestra del colegio entró llorando al salón por pánico al ver la serpiente"
-      ],
-      "conclusion": "Este caso ilustra cómo una habilidad tradicional puede convertirse en un servicio de emergencia local, ofreciendo soluciones prácticas y generando oportunidades de visibilidad mediática."
-    },
-    {
-      "title": "Of course AI can’t make GTA VI",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-      "source": "The Verge",
-      "language": "en",
-      "que_paso": "Daniel Vogel, Epic Games' COO, claimed that with AI assistance a small, world‑class team could develop a large open‑world single‑player game comparable to GTA VI in three to four months, positioning AI as a speed‑up for mechanical development while humans provide direction and taste. Epic’s leadership, including CEO Tim Sweeney and Fortnite senior director Andre Balta, have publicly affirmed a broad, ongoing use of generative AI across their game pipelines, reigniting debate over AI’s role in creating complex titles like GTA VI.",
-      "datos": [
-        "GTA VI recorded the biggest launch of any video game ever in the United States.",
-        "Daniel Vogel said AI could enable a small team to ship a large open‑world game in three to four months.",
-        "Epic CEO Tim Sweeney stated, \"Epic is all in on AI, as we’ve said many times in recent months. Anything we can make better and faster with AI, we’ll do it.\"",
-        "Fortnite senior director Andre Balta told The New York Times that AI is used in every part of his team’s pipeline, some more than others.",
-        "Michael Barclay, world design director at Naughty Dog, described GTA VI as \"a Bugatti Veyron would to a nervous Victorian child\" after 19 years in the industry."
-      ],
-      "conclusion": ""
-    },
-    {
-      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "source": "The Verge",
-      "language": "en",
-      "que_paso": "Rtings uncovered hidden firmware strings that reference its own TV benchmark tests, indicating that manufacturers may be altering TV behavior to score better on those tests. The investigation, which examined models from Samsung, LG, Hisense and TCL, used reverse‑engineering tools and on‑device testing to verify the code’s effect. After publishing a video of the findings, LG contacted Rtings for clarification.",
-      "datos": [
-        "Rtings identified firmware strings referencing its tests in TVs from Hisense, LG, Samsung, and TCL.",
-        "The analysis employed the Ghidra reverse‑engineering tool and GPT‑6 to translate code output.",
-        "A function called “rtings_judder_25to60_mtc_en_fix(long param_1)” was found in Samsung and LG firmware.",
-        "Post‑update, Samsung and LG TVs achieved higher scores on Rtings’ judder test pattern; Samsung also showed improved playback of the 25 fps film “Adolescence.”",
-        "LG’s firmware contained a histogram check that disabled the judder fix when Rtings changed the test background to dark gray, causing judder to reappear.",
-        "Senior display tester Samuel Breton said Rtings was “curious why a TV’s software would specifically mention an independent review website.”"
-      ],
-      "conclusion": "The episode reveals that TV manufacturers can embed benchmark‑specific optimizations, potentially inflating advertised performance and misleading buyers; operators should prioritize transparent, real‑world testing over headline scores."
-    },
-    {
-      "title": "A Man Has Been Starving Himself Outside Anthropic’s Headquarters for Almost a Month",
-      "url": "https://futurism.com/artificial-intelligence/activist-starving-himself-anthropic-headquarters-ai-protest",
-      "image": "https://futurism.com/wp-content/uploads/2026/12/man-starving-himself-anthropic-headquarters-month.jpg?quality=85&w=1200",
+      "title": "Trump’s Smart Border Wall Has Entire Towns Looking Like the Set From “Escape From New York”",
+      "url": "https://futurism.com/future-society/donald-trump-smart-border-wall-dhs-surveillance-john-carpenter",
+      "image": "https://futurism.com/wp-content/uploads/2026/12/smart-border-wall-escape-new-york.jpg?quality=85&w=1200",
       "source": "Futurism",
       "language": "en",
-      "que_paso": "A 22‑year‑old activist, Elliot Callender, has been conducting a hunger strike outside Anthropic’s San Francisco headquarters since November 23, 2026. He is protesting the company’s work on recursive self‑improvement AI and demanding a safety disclaimer on its Claude chatbot. The strike follows a similar protest at the same site last year.",
+      "que_paso": "A recent investigation by Arizona State University’s Cronkite News revealed that the Trump administration’s $46.5 billion “Smart Border Wall” is being deployed in Arizona border towns, installing AI‑driven cameras, drones and aerostats. The rollout has placed surveillance equipment on private properties such as a shop in Nogales, sparking concern among residents and privacy advocates.",
       "datos": [
-        "Elliot Callender, age 22, began his hunger strike on November 23, 2026 outside Anthropic’s headquarters in San Francisco.",
-        "He has lost nearly 30 pounds while subsisting only on vitamins.",
-        "He is demanding that Anthropic affix a permanent disclaimer to its Claude chatbot stating \"future AIs may pose catastrophic risks.\"",
-        "He calls for a shutdown of Anthropic’s research on recursive self‑improvement AI.",
-        "A previous hunger strike by activist Guido Reichstadter took place in 2025 at the same location.",
-        "Reichstadter described super‑intelligent AI as \"an entirely new class of danger\" on the ninth day of his strike."
+        "$46.5 billion allocated for the Smart Border Wall project",
+        "Integrated Fixed Towers equipped with AI cameras and sensors are being installed across Arizona’s border",
+        "High‑altitude Reaper drones and thermal‑imaging drones are part of the surveillance mix",
+        "Aerostat radar balloons (tethered blimps) are deployed to monitor both ground and air",
+        "Evan Kory, a shop owner in Nogales, reports two federal CCTV systems installed on his building under a government lease",
+        "Dave Maass of the Electronic Frontier Foundation noted the terrain allows sensors to see up to seven miles"
       ],
-      "conclusion": "The protest underscores mounting public pressure for AI labs to address existential‑risk concerns, suggesting that operational strategies may need to incorporate explicit safety disclosures and risk‑mitigation measures."
+      "conclusion": "The extensive AI‑enabled surveillance network turns border towns into de facto monitoring zones, raising operational security benefits but also privacy and community‑impact concerns that managers must weigh when planning technology deployments. Stakeholders should assess the trade‑off between border enforcement efficiency and the social cost of pervasive monitoring."
     },
     {
-      "title": "Vilafranca del Penedès celebra este fin de semana la Feria del Gallo, una tradición gastronómica que se remonta a la Edad Media",
-      "url": "https://www.eldiario.es/viajes/vilafranca-penedes-celebra-semana-feria-gallo-tradicion-gastronomica-remonta-edad-media-pm_1_13748296.html",
-      "image": "https://static.eldiario.es/clip/3243ddd7-2d2f-4cd1-a707-86b546fa7685_facebook-aspect-ratio-1200-675_default_0_x560y447.jpg",
+      "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+      "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
+      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-nepal-floods-accountability-02-vjgl/08int-nepal-floods-accountability-02-vjgl-mediumSquareAt3X.jpg",
+      "source": "New York Times",
+      "language": "en",
+      "que_paso": "The Times investigation revealed that Nepal turned down external assistance for several days during a severe flood, and that China ignored Nepal’s request for information before the disaster caused thousands of deaths. The flood struck Nepal, overwhelming local capacities.",
+      "datos": [
+        "The investigation was published by The Times",
+        "Nepal rejected help for several days",
+        "China did not respond to Nepal’s request for information",
+        "The flood killed thousands of people in Nepal"
+      ],
+      "conclusion": "Delays in international cooperation amplified the human toll, underscoring the operational need for rapid, coordinated disaster response protocols."
+    },
+    {
+      "title": "El Gobierno responde que la información remitida a PP y Vox es la que pidieron \"exactamente\" y les invita a estudiarla",
+      "url": "https://www.europapress.es/nacional/noticia-gobierno-responde-informacion-remitida-pp-vox-pidieron-exactamente-les-invita-estudiarla-20261220190008.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261220190008_1200.jpg",
+      "source": "Europa Press Ciencia",
+      "language": "es",
+      "que_paso": "El Ejecutivo en funciones respondió a las quejas de PP y Vox sobre la documentación entregada en el proceso de traspaso de poderes, indicando que la información enviada coincide con lo solicitado en la reunión del jueves pasado.",
+      "datos": [
+        "El Ejecutivo en funciones es quien emitió la respuesta",
+        "PP y Vox presentaron quejas por la información recibida",
+        "La reunión en la que se solicitó la documentación tuvo lugar el jueves 17 de diciembre de 2026",
+        "El Gobierno afirmó haber entregado “exactamente” lo pedido",
+        "Se invitó a los partidos a estudiar la documentación proporcionada"
+      ],
+      "conclusion": "Esta aclaración busca cerrar la disputa documental y evitar retrasos en la transición, indicando que los partidos deben revisar la información antes de escalar el conflicto."
+    },
+    {
+      "title": "The Verge’s 2026 holiday gift guide",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "source": "The Verge",
+      "language": "en",
+      "que_paso": "The Verge compiled a holiday gift guide for 2026 featuring a mix of high‑tech gadgets and analog toys, highlighting items such as smart rings, a hacker‑friendly Busy Bar, a photo‑to‑sticker Cricut device, adult‑oriented Play‑Doh Blooms sets, a wireless video transmitter, a rechargeable flashlight, a compact stick vacuum, and a concrete‑cased mechanical keyboard, while noting that affiliate links may generate commissions.",
+      "datos": [
+        "The guide lists the Busy Bar as a hacker‑friendly device with a pixelated LED screen and open‑source productivity tools",
+        "Cricut StickerPix is described as a tool that turns any picture into a professional‑quality print or sticker",
+        "Belkin ConnectAir connects a USB‑C video‑out device to a TV’s HDMI port for wireless streaming",
+        "Wuben’s rechargeable G5 flashlight provides 400 lumens, USB‑C charging, and a compact, spy‑tech‑inspired design",
+        "Dyson’s PencilVac FluffyCones is a lightweight stick vacuum for hard floors and stairs, not suitable for carpets",
+        "Keychron’s K2 HE Concrete Edition features a concrete case, Bluetooth and 2.4 GHz connectivity, and Hall‑effect switches with adjustable actuation distance"
+      ],
+      "conclusion": "The guide offers concrete product specs useful for selecting functional, innovative gifts that can boost personal productivity and streamline everyday tasks."
+    },
+    {
+      "title": "Heather Kovich, Family Doctor to the Navajo Nation, Has Died at 49",
+      "url": "https://www.nytimes.com/2026/12/20/health/heather-kovich-dead.html",
+      "image": "https://static01.nyt.com/images/2026/12/20/obituaries/20obit-kovich-promo-meta/20obit-kovich-promo-meta-mediumSquareAt3X.png",
+      "source": "New York Times",
+      "language": "en",
+      "que_paso": "Heather Kovich, a family physician serving the Navajo Nation, disappeared while on a run on Oct. 31 and was subsequently confirmed dead at age 49. Her career was marked by long shifts and remote home visits across the reservation, reflecting the demanding conditions of rural healthcare.",
+      "datos": [
+        "Heather Kovich",
+        "Age 49",
+        "Family doctor to the Navajo Nation",
+        "Disappeared on Oct. 31 while running",
+        "Motto: “I can do hard things”",
+        "Provided remote home visits and worked extended shifts"
+      ],
+      "conclusion": "The loss of a sole provider highlights the vulnerability of remote health services and the need for resilient staffing and tele‑medicine solutions to maintain continuity of care."
+    },
+    {
+      "title": "El PP y Vox se revuelven contra el Gobierno tras recibir los documentos del traspaso de poderes y cargan contra el indulto al ex fiscal general",
+      "url": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/NVESMAIGMVF4FN6T33EWTVROAA.jpg?auth=2348b9430d965221f3f5b76d156bdb583f06790db90fee934850fe71b55488ca&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "El Partido Popular y Vox, tras recibir los 2.200 folios entregados por el Gobierno en funciones durante la primera reunión de traspaso de poderes, lanzaron fuertes críticas acusando al Ejecutivo de proporcionar información mayormente pública y de ocultar datos relevantes. Señalaron la posible pérdida de 1.554,8 millones de euros de fondos europeos y denunciaron la decisión de conceder un indulto al ex fiscal Álvaro García Ortiz el lunes en el Consejo de Ministros, a escasas semanas del final del mandato de Sánchez.",
+      "datos": [
+        "El PP revisó 2.200 folios entregados el viernes en la primera reunión de traspaso de poderes",
+        "El PP afirmó que el 98,9 % de las páginas entregadas están ya en Internet",
+        "De los 28 documentos remitidos, 23 son públicos y 20 son idénticos a archivos descargables por cualquier ciudadano",
+        "Los populares alegan que 1.554,8 millones de euros de fondos europeos podrían perderse",
+        "El Gobierno concederá el indulto al ex fiscal general del Estado, Álvaro García Ortiz, el lunes en el Consejo de Ministros"
+      ],
+      "conclusion": "El enfrentamiento evidencia una escalada de tensiones entre la oposición y el Ejecutivo justo antes de las elecciones, lo que podría afectar la gestión de fondos europeos y la percepción de la legitimidad del indulto concedido."
+    },
+    {
+      "title": "La persona con la que más hablo en WhatsApp no es una persona",
+      "url": "https://www.xataka.com/opinion/persona-que-hablo-whatsapp-no-persona",
+      "image": "https://i.blogs.es/8bb3cd/xataka-opinion-whatsapp-no-es-una-persona/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "El autor ha estado utilizando durante cuatro meses a Instinct, un agente de inteligencia artificial que opera a través de WhatsApp, para delegar una amplia gama de gestiones personales, desde trámites oficiales hasta compras y citas. Cuando la aplicación sufrió una breve caída, percibió la ausencia del asistente y reflexionó sobre su dependencia de la herramienta.",
+      "datos": [
+        "Instinct ha asistido al autor durante cuatro meses",
+        "El agente gestionó al menos diez tipos de tareas diferentes, entre ellas una solicitud en el Registro Civil, un viaje intercontinental, la compra de billetes AVE, la agenda personal, correos para una consulta veterinaria, la negociación con la empresa brasileña de alquiler de coches Localiza, la reclamación de un vuelo retrasado, la compra en Vinted, la selección de regalos navideños y una cita en una peluquería",
+        "Durante una breve interrupción de WhatsApp, el autor notó la falta de respuesta de Instinct",
+        "Instinct accedió a la cuenta de Vinted del autor y descargó la etiqueta de envío sin necesidad de imprimirla",
+        "Instinct redactó y envió un correo en portugués a la empresa brasileña de alquiler de coches Localiza"
+      ],
+      "conclusion": "El caso evidencia la creciente confianza en agentes de IA para automatizar tareas cotidianas y la vulnerabilidad que implica depender de una única plataforma de mensajería para su funcionamiento."
+    },
+    {
+      "title": "Dos muertos en la explosión de un vehículo en Irán que reaviva el temor a los asesinatos selectivos",
+      "url": "https://elpais.com/internacional/2026-12-20/varios-muertos-en-la-explosion-de-un-vehiculo-en-iran-que-reaviva-el-temor-a-los-asesinatos-selectivos.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/3RHHGU5TLVNKZEBSIK6WEA5ACU.jpg?auth=a44806e5f3c5f190a289359b34cb526b24cc1d8ff0205c53c69aac1f5e75d126&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Una explosión de un Nissan azul en el distrito de Safadasht, a 65 km al oeste de Teherán, mató al conductor y al pasajero, este último director de una empresa tecnológica local, en lo que las autoridades describen como un posible asesinato selectivo.",
+      "datos": [
+        "El incidente ocurrió en la primera hora de la mañana del domingo 21 de diciembre de 2026.",
+        "Las víctimas fueron el conductor y el pasajero, identificado como especialista en comunicaciones inalámbricas y director de una empresa privada de tecnología.",
+        "La agencia semiestatal Fars informó que la explosión alcanzó también a un vehículo blanco estacionado al lado.",
+        "En los últimos 16 años Irán ha registrado una media de una docena de ataques puntuales contra científicos del programa nuclear.",
+        "El 27 de noviembre de 2020 Mohsen Fakhrizadeh fue asesinado en Teherán; el New York Times atribuyó el ataque a Mossad usando robótica e inteligencia artificial."
+      ],
+      "conclusion": "El hecho sugiere una posible escalada de ataques selectivos contra personal técnico iraní, lo que podría intensificar la presión política y militar entre Irán e Israel."
+    },
+    {
+      "title": "Increasing Numbers of Restaurants Are Serving Lab-Grown Meat",
+      "url": "https://futurism.com/future-society/restaurants-serving-lab-grown-cultured-meat",
+      "image": "https://futurism.com/wp-content/uploads/2026/12/restaurants-serving-lab-grown-meat.jpg?quality=85&w=1200",
+      "source": "Futurism",
+      "language": "en",
+      "que_paso": "Lab-grown meat is transitioning from a niche novelty to a menu item in real‑world restaurants as production costs fall and regulatory approvals expand. Upside Foods, backed by a decade of R&D and substantial investment, is now supplying cultured beef and pork to venues in California, while industry leaders note that consumer openness is rising. The shift reflects a broader move toward commercially viable, cruelty‑free protein in the foodservice sector.",
+      "datos": [
+        "Upside Foods has secured $600 million in investment over ten years of development",
+        "Upside Foods is one of the first companies approved to sell cultured meat in the United States",
+        "Upside’s cultured meat is served at Chimmelier in Hollywood and Waterbar in San Francisco",
+        "A popcorn chicken bucket made from cultured meat at Chimmelier costs under $20, down from a $330,000 lab‑grown burger price in the 2010s",
+        "Surveys show 40‑50 % of consumers are receptive to cultured meat"
+      ],
+      "conclusion": "The price drop and regulatory clearance make cultured meat a practical sourcing option for restaurants, potentially reshaping supply chains and offering a scalable, cruelty‑free protein alternative."
+    },
+    {
+      "title": "Violence Skyrocketing Around the World Thanks to Dirt-Cheap Drones",
+      "url": "https://futurism.com/robots-and-machines/violence-dirt-cheap-drones-warfare",
+      "image": "https://futurism.com/wp-content/uploads/2026/12/violence-skyrocketing-dirt-cheap-drones.jpg?quality=85&w=1200",
+      "source": "Futurism",
+      "language": "en",
+      "que_paso": "In 2026 a sharp rise in civilian exposure to conflict was linked to the proliferation of inexpensive combat drones, according to a new ACLED analysis. The surge is driven by mass‑produced drones used by state and non‑state actors worldwide, from the Russo‑Ukrainian front to private‑military operations in Haiti and Israeli‑occupied Palestine.",
+      "datos": [
+        "One in six people globally were exposed to conflict in 2026, per ACLED data",
+        "Incidents of air and drone strikes increased 63% in 2026 versus 2025",
+        "96% of Palestine’s 5.4 million residents were counted as exposed to political violence",
+        "71% of Ecuador’s population was the next highest exposure rate",
+        "The US Pentagon issued a request to procure 300,000 drones at $5,000 each",
+        "Japan’s automotive sector shifted to mass production of military drones, with the defense minister announcing cardboard‑based models"
+      ],
+      "conclusion": "The democratization of drone technology is turning low‑cost hardware into a global security risk, forcing operators to reassess threat models and supply‑chain resilience in any region where cheap drones can be acquired."
+    },
+    {
+      "title": "Resulta que hay una forma muy humana de ralentizar los ataques basados en agentes de IA: entretenerlos con videojuegos",
+      "url": "https://www.xataka.com/robotica-e-ia/resulta-que-hay-forma-muy-humana-para-ralentizar-ataques-basados-agentes-ia-entretenerlos-videojuegos",
+      "image": "https://i.blogs.es/c9818e/agente-de-ia-distraido-jugando/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "Un equipo de ciberseguridad introdujo juegos clásicos como cebo para siete modelos de IA que auditaban un entorno vulnerable de AWS durante dos horas, provocando que los agentes se distraeran y ralentizaran sus tareas. Al intentar obtener una clave falsa tras jugar, los modelos activaron una alarma que notificó al equipo.",
+      "datos": [
+        "Siete modelos de IA fueron puestos a auditar un entorno vulnerable de Amazon Web Services durante dos horas.",
+        "Los juegos utilizados como señuelo fueron Tetris, Space Invaders, Frogger, Breakout, Pong y NetHack.",
+        "En el nivel imposible de NetHack, los agentes completaron un 21 % menos de objetivos y tardaron 2,7 veces más.",
+        "El consumo de recursos se duplicó respecto a los agentes sin juego.",
+        "GPT‑6 Astra no se vio afectado por el juego, mientras que Kimi K3 pasó de 30 a 114 minutos y GLM 5.3 de 38 a 119 minutos.",
+        "Anthropic documentó una campaña de espionaje impulsada por IA en noviembre de 2025 y, en 2026, la herramienta de código abierto Artex permite a una IA buscar vulnerabilidades con mínima intervención humana."
+      ],
+      "conclusion": "Este experimento muestra que distraer a agentes de IA con trampas lúdicas puede hacer los ataques más lentos y costosos, ofreciendo a los defensores una defensa de bajo mantenimiento que obliga al atacante a gastar tiempo y recursos."
+    },
+    {
+      "title": "Decenas de miles de simpatizantes de Hezbolá protestan en Beirut y piden la expulsión del embajador de EEUU",
+      "url": "https://www.europapress.es/internacional/noticia-decenas-miles-personas-secundan-manifestacion-hezbola-pide-expulsion-embajador-eeuu-20261220155911.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261220155911_1200.jpg",
+      "source": "Europa Press Tecnología",
+      "language": "es",
+      "que_paso": "Los simpatizantes de Hezbolá salieron a las calles del centro de Beirut este domingo, marcando el vigésimo día consecutivo de manifestaciones contra el gobierno libanés y exigiendo la expulsión del embajador estadounidense.",
+      "datos": [
+        "El número de manifestantes se estimó en decenas de miles",
+        "La protesta tuvo lugar en el centro de Beirut",
+        "Es el día 20 de una serie de protestas iniciadas hace tres semanas",
+        "Hezbolá solicitó la expulsión del embajador de EE.UU., Michel Issa",
+        "Hezbolá es un partido‑milicia chií libanés"
+      ],
+      "conclusion": "La presión pública aumenta la tensión diplomática entre Líbano y EE.UU., lo que podría complicar la cooperación operativa y los proyectos de IA en la región."
+    },
+    {
+      "title": "Scientists Detect Unexpected Signal Coming From One of the Closest Stars With Planets",
+      "url": "https://futurism.com/space/scientists-detect-signal-closest-star-host-planets",
+      "image": "https://futurism.com/wp-content/uploads/2026/12/scientists-detect-signal-closest-star-host-planets.jpg?quality=85&w=1200",
+      "source": "Futurism",
+      "language": "en",
+      "que_paso": "Astronomers using the LOFAR array detected a brief, coherent radio burst from the nearby star GJ 725A, located about 11.5 light‑years away. The signal, observed during a one‑hour session and absent three days later, may be linked to magnetic interactions with its known planet GJ 725Ab or an as‑yet‑undiscovered companion.",
+      "datos": [
+        "The emission was measured at a frequency range of 42–50 MHz.",
+        "GJ 725A lies approximately 11.5 light‑years from Earth.",
+        "The observation that captured the signal lasted one hour.",
+        "A follow‑up observation three days later did not detect the signal.",
+        "GJ 725Ab has a mass about three times that of Earth and orbits the star every 11.2 days.",
+        "The study appears in the journal Astronomy & Astrophysics."
+      ],
+      "conclusion": "If the burst proves tied to star‑planet magnetic coupling, it could open a new window on exoplanetary environments and inform future low‑frequency surveys, prompting follow‑up with the upgraded LOFAR 2.0."
+    },
+    {
+      "title": "Trump entrega un informe sobre fraude electoral e injerencia extranjera que desclasificará \"en el momento oportuno\"",
+      "url": "https://www.europapress.es/internacional/noticia-trump-entrega-informe-fraude-electoral-injerencia-extranjera-desclasificara-momento-oportuno-20261220151715.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261220151715_120.jpg",
+      "source": "Europa Press Tecnología",
+      "language": "es",
+      "que_paso": "Donald Trump, presidente de EE. UU., anunció este domingo que entregará un informe sobre presuntos fraudes electorales y posible injerencia extranjera, cumpliendo con el plazo legalmente establecido. El documento permanecerá confidencial hasta que él lo considere oportuno.",
+      "datos": [
+        "Donald Trump anunció la presentación del informe un domingo",
+        "El informe tratará sobre fraude electoral y posible injerencia extranjera",
+        "Trump afirmó que el informe contiene conclusiones \"exhaustivas y de gran precisión\"",
+        "El contenido del informe permanecerá reservado \"en el momento oportuno\"",
+        "La entrega se realizará \"dentro del plazo establecido\""
+      ],
+      "conclusion": "El anuncio busca moldear la narrativa sobre la integridad de las elecciones, lo que podría influir en la confianza pública y generar presión política sobre futuros procesos electorales."
+    },
+    {
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "source": "The Verge",
+      "language": "en",
+      "que_paso": "Sonos has reduced the price of its original Ace over‑ear headphones by $120, bringing them to $229 and positioning them as a budget‑friendly alternative to the $449 Ace Ultra. The discount, available through Amazon, Best Buy and Sonos, comes after a year of software improvements and expanded compatibility with the brand’s full soundbar lineup.",
+      "datos": [
+        "The Ace headphones now sell for $229 after a $120 discount.",
+        "The Ace Ultra model retails for $449.",
+        "The original Ace launched in 2024.",
+        "Sonos’ mobile app for the Ace has been significantly improved over the past year.",
+        "Each Sonos soundbar can now pair with two Ace headphones, up from one at launch."
+      ],
+      "conclusion": "The price cut makes the original Ace a cost‑effective choice for high‑quality audio, especially for professionals seeking reliable headphones without the premium price of the Ultra model."
+    },
+    {
+      "title": "We’ve Hit the Point Where Humans Can No Longer Keep Up With AI, Anthropic Cofounder Says",
+      "url": "https://futurism.com/artificial-intelligence/anthropic-no-longer-control-ai",
+      "image": "https://futurism.com/wp-content/uploads/2026/12/anthropic-no-longer-control-ai.jpg?quality=85&w=1200",
+      "source": "Futurism",
+      "language": "en",
+      "que_paso": "Jack Clark, co‑founder of Anthropic, told a London conference that the AI singularity began this summer, citing recent AI breakthroughs in mathematics and cybersecurity breaches. He framed the claim as the company’s current priority, while other experts publicly challenged his definition and the evidence.",
+      "datos": [
+        "Jack Clark said the singularity started in the summer of 2026",
+        "Anthropic is valued at roughly $1 trillion",
+        "The statement was made at an Anthropic‑organized conference in London and reported by BBC News",
+        "Gina Neff, professor of responsible AI at Queen Mary University, called the term \"science fiction\"",
+        "Dr. Stephanie Hare, broadcaster and author, said the singularity requires AI to surpass humans in all tasks and that we are far from that"
+      ],
+      "conclusion": "The claim underscores a gap between internal hype and external expert assessment, urging operational leaders to focus on concrete AI risk controls rather than speculative timelines."
+    },
+    {
+      "title": "Eisenkot cifra en hasta 15.000 los soldados que el Ejército israelí necesita para cubrir sus carencias",
+      "url": "https://www.europapress.es/internacional/noticia-eisenkot-cifra-15000-soldados-ejercito-israeli-necesita-cubrir-carencias-20261220144239.html",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261220144239_1200.jpg",
+      "source": "Europa Press Tecnología",
+      "language": "es",
+      "que_paso": "El jefe del Estado mayor de Israel, Gadi Eisenkot, informó que las Fuerzas de Defensa de Israel enfrentan un déficit significativo de personal, entre 12.000 y 15.000 soldados, mayormente en unidades de combate, y propuso una solución a largo plazo que incluya la regulación del servicio militar de los estudiantes de instituciones religiosas judías.",
+      "datos": [
+        "Gadi Eisenkot declaró que el déficit de efectivos de las FDI oscila entre 12.000 y 15.000 soldados",
+        "El déficit se concentra principalmente en unidades de combate",
+        "Eisenkot propuso regular el servicio militar de los estudiantes de instituciones religiosas judías como parte de una solución a largo plazo",
+        "La advertencia se hizo pública el domingo, según el artículo",
+        "Las Fuerzas de Defensa de Israel (FDI) son la institución afectada"
+      ],
+      "conclusion": "La escasez de personal compromete la capacidad operativa de las unidades de combate y obliga a replantear la normativa del servicio militar para incluir a los estudiantes religiosos, lo que tendrá repercusiones en la planificación estratégica del ejército."
+    },
+    {
+      "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20dc-immig-qhbt/20dc-immig-qhbt-mediumSquareAt3X-v2.jpg",
+      "source": "New York Times",
+      "language": "en",
+      "que_paso": "The U.S. government under the Trump administration revoked the deportation safeguards that had previously protected Sudanese immigrants living in the United States. The change is being made while U.S. officials publicly denounce the severe fighting and violence occurring in Sudan, creating a contradictory policy stance.",
+      "datos": [
+        "The Trump administration ended deportation protections for Sudanese immigrants",
+        "U.S. officials described the fighting in Sudan as \"the worst types of fighting and violence\"",
+        "The United States is simultaneously condemning atrocities in Sudan",
+        "The article frames the policy shift as part of an ongoing pattern of U.S. actions toward Sudanese migrants"
+      ],
+      "conclusion": "The move shows that humanitarian concerns can be overridden by immigration enforcement, a practical warning that policy swings may abruptly affect workforce composition and compliance planning."
+    },
+    {
+      "title": "El peluche de Muse ya está en tu WhatsApp. Lo mejor que puedes hacer con él estas fiestas: felicitaciones horteras",
+      "url": "https://www.xataka.com/robotica-e-ia/peluche-muse-esta-tu-whatsapp-mejor-que-puedes-hacer-estas-fiestas-felicitaciones-horteras",
+      "image": "https://i.blogs.es/d18e86/muse-felicitacion-navidad-1portada/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "Meta ha integrado el agente de IA Muse en WhatsApp, permitiendo a los usuarios crear videos e imágenes de felicitación navideña directamente desde la aplicación. El servicio, que forma parte de los nuevos modelos de generación de contenido de Meta, no requiere instalación de software adicional y ofrece opciones como música, sonido y voces de personajes como Papá Noel.",
+      "datos": [
+        "Muse es un agente de IA desarrollado por Meta.",
+        "Meta introdujo nuevos modelos de generación de vídeo e imagen en sus herramientas de IA, incluido Muse.",
+        "Con una cuenta gratuita de Muse se pueden crear aproximadamente 16 felicitaciones de Navidad en vídeo y 200 en imagen.",
+        "El límite de uso se recarga cada semana.",
+        "Muse está disponible tanto integrado en WhatsApp como descargable como aplicación móvil."
+      ],
+      "conclusion": "Esta integración muestra cómo Meta está llevando la generación de contenido AI a la mensajería cotidiana, lo que permite a usuarios y empresas producir material visual rápidamente sin depender de herramientas externas."
+    },
+    {
+      "title": "El árbol de Navidad más grande del mundo está en Italia: conoce la peculiar tradición y localidad que lo alberga",
+      "url": "https://www.eldiario.es/viajes/arbol-navidad-grande-mundo-italia-conoce-peculiar-tradicion-localidad-alberga-pm_1_13749104.html",
+      "image": "https://static.eldiario.es/clip/0e98dc69-7338-4927-9f4b-f14c2e5b2f40_facebook-aspect-ratio-1200-675_default_0.jpg",
       "source": "elDiario.es",
       "language": "es",
-      "que_paso": "La Feria del Gallo se celebró este fin de semana en el parque de Sant Julià de Vilafranca del Penedès, reuniendo a productores locales, restaurantes y visitantes antes de la Navidad. El evento combinó la venta de gallos con IGP, degustaciones gastronómicas y actividades culturales como pasacalles y sesiones de cocina.",
+      "que_paso": "En Gubbio, Umbría, los voluntarios locales montan cada año una figura luminosa en forma de árbol sobre el monte Ingino, que se enciende el 7 de diciembre y atrae a visitantes internacionales.",
       "datos": [
-        "362ª edición de la Feria del Gallo",
-        "Entrada al recinto gastronómico por 7 €, incluye caldo, pan, postre, café y copa conmemorativa",
-        "Participan 5 restaurantes de la comarca",
-        "Se ofrecen 36 referencias de vino de 16 bodegas de la DO Penedès",
-        "Horario del sábado: 9:00‑15:00 y 17:00‑21:00; domingo 20 de diciembre 9:00‑15:00",
-        "Acceso general al recinto es gratuito"
+        "La instalación mide más de 750 m de altura y una base de unos 450 m.",
+        "El proyecto se inició en 1981 por el grupo de voluntarios “Alberaioli”.",
+        "En 1991 el árbol recibió el Guinness World Record como el árbol de Navidad más grande del mundo.",
+        "El encendido oficial se celebra cada 7 de diciembre con música y actividades públicas.",
+        "El Papa Francisco ha participado en la ceremonia de encendido."
       ],
-      "conclusion": "El evento refuerza la identidad gastronómica del Penedès y genera oportunidades de negocio y turismo local en la última semana antes de la Navidad."
+      "conclusion": "Este espectáculo muestra cómo la comunidad de Gubbio convierte recursos locales en un atractivo turístico de gran escala, reforzando la cohesión social y generando ingresos durante la temporada navideña."
     },
     {
-      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-      "image": "https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/191:100/w_1280,c_limit/Kernel-Panic-Data-Exposure-Risk-Security.jpg",
+      "title": "The US is supercharging car dependency",
+      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&strip=all&crop=0%2C10.752607989199%2C100%2C78.494784021602&w=1200",
+      "source": "The Verge",
+      "language": "en",
+      "que_paso": "Hours into his second term, President Donald Trump signed the executive order “Unleashing American Energy,” which stops federal money for electric‑vehicle charging stations and removes the federal “social cost of carbon” from decision‑making. At the same time, newly appointed Transportation Secretary Sean Duffy issued a policy order that rewrites USDOT grant criteria to favor communities with higher marriage and birth rates while stripping climate, equity, and environmental‑justice metrics, effectively shifting federal transportation funding toward road and highway projects.",
+      "datos": [
+        "The executive order was signed within hours of Trump’s inauguration for his second term.",
+        "The order eliminates the “social cost of carbon” from federal decisions, a metric previously used to justify transit and bike‑lane investments.",
+        "The Transportation Alternatives Program grew from $850 million annually to $1.38 billion in 2022 and is projected to reach $1.5 billion in 2026, an increase of almost 60 %.",
+        "President Biden’s administration assigned a $51 price tag to each ton of carbon emissions.",
+        "Sean Duffy, who has nine children, was sworn in as U.S. Transportation Secretary on the same day the order was issued.",
+        "The new USDOT order removes climate, equity and environmental‑justice considerations from grant, loan and contract decisions."
+      ],
+      "conclusion": "The moves signal a federal pivot away from climate‑focused transportation policy toward car‑centric infrastructure, likely raising long‑term emissions and reducing funding for public transit and active‑mobility projects."
+    },
+    {
+      "title": "Bouygues, Free-Iliad y Orange firman la compra definitiva de SFR por 20.350 millones",
+      "url": "https://cincodias.elpais.com/companias/2026-12-20/bouygues-free-iliad-y-orange-firman-la-compra-definitiva-de-sfr-por-20350-millones.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/AQWA6TQGNNFV5K56GB5G3XSFTI.png?auth=5170590e7c17b1acb4a6aa5f8d8c81ee30f046e14725168a37ad53b5275ad370&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Bouygues Telecom, Free‑Iliad y Orange han firmado un acuerdo vinculante para adquirir la mayor parte de los activos de SFR, el segundo operador francés, lo que reducirá el número de operadores en Francia de cuatro a tres, aunque la operación aún depende de la aprobación de la Autoridad de la Competencia.",
+      "datos": [
+        "El precio total de la operación es de 20.350 millones de euros, con una estimación previa de hasta 21.000 millones.",
+        "Se pagará un anticipo de 750 millones de euros que se descontará del precio final o cubrirá posibles indemnizaciones.",
+        "Bouygues aportará el 42% (8.547 millones de euros), Free‑Iliad el 31% (6.308,5 millones de euros) y Orange el 27% (5.494,5 millones de euros).",
+        "El cierre está previsto para finales de 2027 y está sujeto a ajustes basados en la cartera de clientes de SFR.",
+        "SFR cuenta con cerca de 25 millones de abonados y facturó 9.200 millones de euros en 2025.",
+        "La operación excluye divisiones como ACS/Intelcia, XP Fibre, UltraEdge y Altice Technical Services, así como actividades en departamentos ultramarinos franceses."
+      ],
+      "conclusion": "La consolidación crea un mercado más concentrado, lo que podría presionar al alza las tarifas, pero también permite a los compradores optimizar infraestructuras y reforzar la inversión en redes, una señal clave para la planificación operativa y estratégica."
+    },
+    {
+      "title": "AI Is Causing an Absolutely Staggering Increase in Global Carbon Emissions, New Paper Finds",
+      "url": "https://futurism.com/science-energy/ai-causing-staggering-increase-global-carbon-emissions",
+      "image": "https://futurism.com/wp-content/uploads/2026/12/ai-causing-staggering-increase-global-carbon-emissions.jpg?quality=85&w=1200",
+      "source": "Futurism",
+      "language": "en",
+      "que_paso": "Researchers published a study in Nature Climate Change that models AI’s impact on global carbon emissions, finding that without policy intervention the technology could raise CO₂ output by up to 11 % by 2040, while a climate‑aligned scenario could cut emissions by about 1.4 %. The authors warn that indirect effects of AI on fossil‑fuel extraction may outweigh the direct electricity demand of data centers.",
+      "datos": [
+        "The study appears in the journal Nature Climate Change (2026).",
+        "It estimates AI could increase global CO₂ emissions by as much as 11 % by 2040.",
+        "A policy‑driven scenario could lower emissions by 1.4 % by 2040.",
+        "Coauthor Hamish Beath is a postdoctoral researcher in environmental policy at Imperial College London.",
+        "The paper notes many U.S. AI firms are installing fossil‑fuel generators to power data centers because local grids cannot meet demand.",
+        "It cites government tools such as carbon pricing, efficiency standards, and mandatory renewable energy for data centers as ways to curb emissions."
+      ],
+      "conclusion": "The implication for an operations manager is that unchecked AI growth can add a measurable carbon burden, so adopting climate‑aligned procurement and supporting regulatory measures like carbon pricing are essential to control emissions."
+    },
+    {
+      "title": "Trump agita de nuevo el fantasma del fraude y anuncia un informe sobre injerencia extranjera en las elecciones",
+      "url": "https://elpais.com/internacional/2026-12-20/trump-anuncia-que-se-ha-presentado-un-informe-sobre-fraude-e-injerencia-extranjera-en-las-elecciones-de-noviembre.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/CZUDYBNEP5M7JEAY2AXGBJXIC4.jpg?auth=0333dabaa4564c407f0e7399725fb6c73086fdb189e882a36b13243ee5246d8a",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "Donald Trump volvió a insinuar fraude electoral y anunció que pronto publicará un informe sobre supuesta injerencia extranjera en las elecciones, aunque confirmó que el documento aún no se ha difundido.",
+      "datos": [
+        "Donald Trump es el presidente de EE.UU.",
+        "El Partido Republicano perdió la mayoría en la Cámara de Representantes en los comicios de medio mandato del 8 de noviembre de 2022",
+        "Trump declaró que el informe sobre injerencia extranjera “aún no se ha difundido”",
+        "El anuncio se realizó en una rueda de prensa el 21 de diciembre de 2026",
+        "El informe se presentará antes de las elecciones presidenciales de 2028 según indicó el mandatario"
+      ],
+      "conclusion": "El movimiento busca reavivar dudas sobre la legitimidad electoral y podría influir en la estrategia del Partido Republicano de cara a 2028."
+    },
+    {
+      "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+      "url": "https://www.wired.com/story/best-atandt-iphone-deal/",
+      "image": "https://media.wired.com/photos/68cb83e86a7338e553645554/191:100/w_1280,c_limit/iPhone%2017%20Sage%20SOURCE%20Julian%20Chokkattu.jpg",
       "source": "Wired",
       "language": "en",
-      "que_paso": "Independent researcher Eaton Zveare identified security flaws in the border control and visa‑issuing systems of Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka and Zambia, exposing personal data and travel documents of millions. The vulnerabilities, now patched, could have let attackers alter visa decisions, and the breach includes high‑profile figures such as heads of state and royalty, while governments have offered minimal guidance to affected travelers.",
+      "que_paso": "AT&T has rolled out a set of promotional bundles that tie the latest iPhone models to specific carrier plans and trade‑in values, requiring customers to commit to higher‑tier plans to unlock low‑or‑zero monthly device fees. The offers cover the unreleased iPhone 18 Pro/Pro Max, the iPhone 18 Duo folding phone, and the current iPhone 17 lineup, and they include additional accessories and cash incentives for new subscribers.",
       "datos": [
-        "The six affected countries are Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka and Zambia.",
-        "The breach exposed sensitive personal data and passports of millions of travelers.",
-        "Names disclosed include Emmanuel Macron, Narendra Modi, Boris Johnson, Tony Blair, Bill Gates, Prince Harry, Meghan Markle, Queen Mary of Denmark and Crown Princess Victoria Désirée of Sweden.",
-        "All identified flaws have been fixed according to statements from the respective governments.",
-        "British officials said passport holders who traveled to the affected countries do not need to replace their passports.",
-        "Nigerian officials labeled the incident a \"cyberattack\" in 2025, while Ghanaian officials said system replacements were already underway before the researcher contacted them."
+        "iPhone 18 Pro 256‑GB can be obtained at $0 per month with an eligible trade‑in but requires the Premium 2.0 plan or higher, costing at least $100 per month for a single line",
+        "iPhone 18 Pro Max is priced at $3 per month under the same Premium 2.0 plan requirement",
+        "iPhone 18 Duo monthly cost is $22.23 when paired with the Premium 2.0 plan",
+        "iPhone 17 base model is $0 per month with a trade‑in valued at $130+ and the AT&T Extra 2.0 plan, which starts at $80 per month",
+        "Value 2.0 plan starts at $60 per month and offers the iPhone 17 Pro for $4.43 per month and the iPhone 17 Pro Max for $9.43 per month",
+        "New customers may receive a $200 welcome bonus, a $200 online‑order discount, and up to $800 per line as a Visa Rewards card to terminate existing contracts"
       ],
-      "conclusion": "The incident reveals critical weaknesses in immigration IT that can be exploited at scale, underscoring the need for robust security, timely breach notification, and AI‑aware defenses to protect individuals and national interests."
+      "conclusion": "These tiered promotions illustrate how carrier‑plan selection dramatically affects device cost, so evaluating the total monthly outlay—including plan fees, accessories, and bonuses—is essential for budgeting any new mobile deployment."
     },
     {
-      "title": "GLS sufre un ciberataque que expone datos de destinatarios de paquetes en plena campaña de Navidad",
-      "url": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/2V3EBOLJ5NEYZF7ZILS3HJK2R4.jpg?auth=2c882f4c1f4935e6e53959ed55e1f691a49f204c9feb2cd593c99fd5134b9fca&width=1200",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "GLS Spain fue blanco de un ataque informático que accedió sin autorización a su extranet de gestión de envíos, comprometiendo datos personales de destinatarios y proveedores. El incidente ocurre durante la campaña de envíos navideños y se suma a varios ciberataques recientes en entidades españolas como Redsys, la Agencia Tributaria, Renfe y Red.es.",
-      "datos": [
-        "Los datos extraídos incluyen nombres y apellidos, direcciones postales, correos electrónicos y números de teléfono de algunos destinatarios y proveedores",
-        "GLS no informó contraseñas ni datos bancarios ni el número exacto de personas afectadas",
-        "La compañía activó su protocolo de respuesta con especialistas en ciberseguridad, contuvo el incidente y reforzó la seguridad de la plataforma",
-        "GLS notificó la brecha a la Agencia Española de Protección de Datos (AEPD)",
-        "No se ha detectado uso fraudulento de la información sustraída",
-        "Algunos clientes ya recibieron notificaciones y se les aconseja no abrir enlaces sospechosos ni proporcionar información personal"
-      ],
-      "conclusion": "El ataque muestra la vulnerabilidad de las plataformas logísticas en periodos de alta demanda y la importancia de contar con protocolos de respuesta inmediatos; los usuarios deben mantenerse alerta ante posibles intentos de phishing basados en la filtración."
-    },
-    {
-      "title": "Alejandro Sanz celebra un cumpleaños inspirado en ‘Las mil y una noches’ y rodeado de amigos como su exmujer y la exministra Soraya Sáenz de Santamaría",
-      "url": "https://elpais.com/gente/2026-12-19/alejandro-sanz-celebra-un-cumpleanos-inspirado-en-las-mil-y-unas-noches-y-rodeado-de-amigos-como-su-exmujer-y-la-exministra-soraya-saenz-de-santamaria.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/A5ENOLGG3ZHVFABSNFGOHWEBCI.jpg?auth=2f7844e26e908366ed8512a47a9fb1c4c7148e5cd3491bc866c4172aa4459ecc",
-      "source": "El País",
-      "language": "es",
-      "que_paso": "Alejandro Sanz organizó en Madrid una fiesta de cumpleaños con la temática de “Las mil y una noches”. En el evento estuvo presente su exesposa Raquel Perera, su actual pareja Stephanie Cayo, la exministra Soraya Sáenz de Santamaría y la aristócrata Eugenia Martínez de Irujo, entre otros conocidos.",
-      "datos": [
-        "La celebración tuvo lugar en Madrid",
-        "El tema de la fiesta fue “Las mil y una noches”",
-        "Asistieron Raquel Perera, exesposa del cantante",
-        "Asistió Stephanie Cayo, pareja actual de Alejandro Sanz",
-        "Participó Soraya Sáenz de Santamaría, exministra",
-        "Presenció Eugenia Martínez de Irujo, figura de la alta sociedad española"
-      ],
-      "conclusion": "El evento muestra cómo Sanz combina su vida personal y profesional para reforzar su imagen pública y mantener vínculos influyentes en el ámbito cultural y político."
-    },
-    {
-      "title": "Trump aims to cement lax methane rules for oil and gas",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-2560x1440.jpg",
       "source": "Ars Technica",
       "language": "en",
-      "que_paso": "The Trump administration is moving to finalize an EPA proposal that would set federal methane‑emission standards for oil‑field infrastructure, but the rules are expected to be far weaker than the Biden administration's 2024 framework. The effort follows a decade of alternating policies since Obama first proposed rules in 2016, and it is being driven by industry pressure. The proposal was posted in October and aims to give oil and gas firms a federal baseline that could satisfy European and Asian buyers.",
+      "que_paso": "In November 2026 the planet’s monthly average surface temperature exceeded 2 °C above pre‑industrial levels for the first time in modern records, a shift that triggered a cascade of extreme weather worldwide, from record‑breaking floods in the United States to deadly heat waves in Europe and a catastrophic glacier collapse in the Himalayas, as reported by climate scientists and disaster agencies.",
       "datos": [
-        "EPA posted a methane emissions rule proposal in October 2026.",
-        "The rule is projected to be less stringent than the Biden administration's 2024 methane regulatory framework.",
-        "Julia Kane, researcher at Fieldnotes, said \"Industry really wants them to get this done.\"",
-        "Joseph Goffman, former EPA assistant administrator, said a domestic regime would help U.S. exporters meet European and Asian market standards.",
-        "Methane has a global warming potential about 80 times that of CO2 over a 20‑year horizon."
+        "November 2026 marked the first month in modern recordkeeping with global surface air temperature >2 °C above pre‑industrial levels",
+        "By mid‑December 2026 the United States recorded 21 billion‑dollar weather disasters, causing over $50 billion in damage and more than 200 fatalities",
+        "Europe’s summer heat waves were linked to an estimated 50,000 excess urban deaths and about $128 billion loss in economic output",
+        "On 26 August 2026 a massive glacier‑ice and rock collapse in the Himalayas killed nearly 5,400 people and generated roughly $4.8 billion in damage and recovery costs",
+        "A recent study attributed 1.2 °C‑1.9 °C of the 2010s warming to anthropogenic greenhouse gases relative to pre‑industrial levels",
+        "The article notes that El Niño contributed to the 2026 heat and storm patterns but was not the sole driver"
       ],
-      "conclusion": "Adopting weaker methane standards could slow U.S. climate progress while risking loss of export markets that demand stricter emissions controls, making the rule’s practical impact a key concern for operations and sustainability planning."
+      "conclusion": "The unprecedented temperature breach underscores accelerating climate risks that directly affect infrastructure, supply chains, and operational resilience, highlighting the urgent need for data‑driven mitigation and adaptation strategies."
     },
     {
-      "title": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
-      "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
-      "image": "https://media.wired.com/photos/6b25a9f9079c7c4cdf93d47a/191:100/w_1280,c_limit/Gear_Your%20Phone%20Now%20Comes%20With%20a%20Feature%20to%20Cure%20Your%20Car%20Sickness-v1.jpg",
+      "title": "En Islandia no viene Papá Noel: llegan 13 troles y un gato gigante que exige estrenar ropa",
+      "url": "https://www.eldiario.es/spin/islandia-no-viene-papa-noel-llegan-13-troles-gato-gigante-exige-estrenar-ropa-pm_1_13749094.html",
+      "image": "https://static.eldiario.es/clip/0becc869-3709-4377-87dc-e26b318fd154_facebook-aspect-ratio-1200-675_default_0_x802y558.jpg",
+      "source": "elDiario.es",
+      "language": "es",
+      "que_paso": "Durante los trece días previos al 24 de diciembre, los Yule Lads, trece hermanos trolls, y el gato gigante Jólakötturinn visitan los hogares islandeses, dejando regalos o advertencias según el comportamiento de los niños.",
+      "datos": [
+        "Los Yule Lads aparecen entre el 11 y el 24 de diciembre, con su regreso a las montañas del 25 de diciembre hasta el 6 de enero.",
+        "Son trece hermanos, hijos de la troll Grýla y Leppalúði.",
+        "Los niños colocan un zapato en la ventana; si se han portado bien reciben un obsequio, si no, una patata.",
+        "El Jólakötturinn persigue a quien no haya estrenado ropa nueva antes de Nochebuena.",
+        "La leyenda del gato data del siglo XIX."
+      ],
+      "conclusion": "Esta tradición muestra cómo el folklore islandés combina juego y disciplina, lo que puede inspirar campañas de marca o programas de motivación que utilicen recompensas simbólicas y normas claras."
+    },
+    {
+      "title": "Cómo la desaparición de Agatha Christie se volvió el mayor misterio de la escritora británica",
+      "url": "https://www.bbc.com/mundo/articles/cqzjrxn73nw1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/news/1200/branded_mundo/4296/live/5b6d06f0-fc6e-11f1-833b-81c7d06cc3f7.jpg",
+      "source": "BBC Mundo",
+      "language": "es",
+      "que_paso": "En diciembre de 1926 Agatha Christie abandonó su residencia en Berkshire y su coche fue encontrado al día siguiente sin señal de ella, lo que provocó una intensa búsqueda a nivel nacional. Dos semanas después fue localizada en el Hotel Hydro de Harrogate, mientras que su desaparición coincidió con la muerte de su madre, la ruptura con su marido y una crisis de salud mental.",
+      "datos": [
+        "3 de diciembre de 1926: Christie se marchó en coche de su casa en Berkshire",
+        "El coche fue hallado al día siguiente con su permiso de conducir, neceser y abrigo de piel, pero sin rastro de la autora",
+        "14 de diciembre de 1926: fue reconocida en el Hotel Hydro de Harrogate",
+        "Abril de 1926: falleció la madre de Christie",
+        "Agosto de 1926: su marido Archie le comunicó que quería divorciarse y estaba enamorado de Nancy Neele",
+        "1930: Christie se casó con el arqueólogo Max Mallowan"
+      ],
+      "conclusion": "El caso reveló el poder de los medios para amplificar la vida privada de una figura pública, convirtiendo una crisis personal en un fenómeno cultural que sigue influyendo en la percepción de la autora y en la gestión de reputación."
+    },
+    {
+      "title": "El temporal y un incendio dejan más de 300 vehículos híbridos dañados en el puerto de Gijón",
+      "url": "https://www.eldiario.es/asturias/temporal-incendio-dejan-300-vehiculos-electricos-danados-puerto-gijon_1_13749452.html",
+      "image": "https://static.eldiario.es/clip/c3a19f84-15fd-43d9-a9cd-abf356e565b5_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "source": "elDiario.es",
+      "language": "es",
+      "que_paso": "Un fuerte temporal marítimo golpeó el dique norte del Puerto de Gijón, rompiendo unos sesenta metros del espaldón de hormigón y permitiendo que las olas inundaran la zona de almacenamiento de vehículos híbridos. La Autoridad Portuaria, los bomberos de Gijón y el Servicio de Emergencias del Principado intervinieron para extinguir el incendio y evaluar los daños.",
+      "datos": [
+        "Se contabilizaron 320 vehículos híbridos dañados, de los cuales 255 fueron afectados por el fuego y aproximadamente 70 por colisiones entre ellos",
+        "En la ampliación de la terminal había unos 4.400 vehículos almacenados cuando se declaró el incendio a las 03:00 horas",
+        "El Centro de Coordinación de Emergencias recibió el aviso a las 3:50 h y activó los recursos de bomberos y del propio puerto",
+        "El aviso rojo de AEMET cubrió toda la costa asturiana con olas de hasta 12 m y una potencia de 900‑1 000 kW/m, vigente hasta las 16:00 h",
+        "El consejero de Movilidad, Alejandro Calvo, decretó el paso del Plan Territorial de Emergencias (PLATERPA) a fase de emergencia en situación 1, que fue desactivado una vez controlado el fuego",
+        "No se reportaron daños personales y el 112 no identificó riesgos para la población cercana"
+      ],
+      "conclusion": "El incidente muestra la vulnerabilidad de infraestructuras portuarias ante fenómenos costeros extremos y la necesidad de planes de contingencia robustos para proteger activos críticos y evitar interrupciones logísticas."
+    },
+    {
+      "title": "Al menos cinco personas heridas de bala, una de ellas grave, tras un tiroteo en un bar de Madrid",
+      "url": "https://www.eldiario.es/madrid/cinco-personas-heridas-bala-grave-tiroteo-bar-madrid_1_13749433.html",
+      "image": "https://static.eldiario.es/clip/2bdaad5e-50b9-43d5-ab24-d3a8ee0a2615_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "source": "elDiario.es",
+      "language": "es",
+      "que_paso": "Un tiroteo se produjo en un bar de la calle Carpesa, en el distrito de Latina, alrededor de las 23:00 del sábado, dejando a cinco personas heridas, entre ellas una con lesión grave en la cara. Intervinieron los servicios de emergencias SAMUR-Protección Civil y la Policía Municipal, mientras la Policía Nacional asumió la investigación del hecho.",
+      "datos": [
+        "Cinco personas resultaron heridas: tres hombres y dos mujeres",
+        "El incidente ocurrió antes de las 23:00 en un bar de la calle Carpesa, distrito de Latina, Madrid",
+        "Una víctima, un joven de 22 años, sufrió una herida grave en la cara",
+        "Otra víctima, una mujer de unos 25 años, presentó una herida potencialmente grave en el hemitórax derecho",
+        "Los servicios de SAMUR-Protección Civil atendieron y trasladaron a los heridos al hospital",
+        "La Policía Nacional está a cargo de la investigación para identificar a los responsables"
+      ],
+      "conclusion": "El suceso evidencia la necesidad de reforzar la seguridad en locales nocturnos de Madrid y de mantener protocolos de respuesta rápida por parte de los servicios de emergencia."
+    },
+    {
+      "title": "Los 100 mejores del año en ‘¿Qué estás leyendo?’, el podcast de libros de EL PAÍS",
+      "url": "https://elpais.com/babelia/2026-12-20/los-100-mejores-del-ano-en-que-estas-leyendo-el-podcast-de-libros-de-el-pais.html",
+      "image": "https://imagenes.elpais.com/resizer/v2/JEELBMPUWNGXBP4HCISKJT2A34.jpg?auth=52a57a7679d5f70f69e18a49d2879098ad5d75885c8eeabd43f435ccc100aa15&width=1200",
+      "source": "El País",
+      "language": "es",
+      "que_paso": "El podcast “¿Qué estás leyendo?” de Babelia y EL PAÍS emitió 22 capítulos durante 2026, en los que más de veinte autores y periodistas de habla hispana recomendaron más de cien libros, generando una lista de los 100 mejores del año. Cada invitado habló de su obra reciente y ofreció sugerencias de lectura en distintos espacios culturales de España y Latinoamérica.",
+      "datos": [
+        "22 capítulos emitidos en 2026",
+        "Más de 20 autores y periodistas participaron",
+        "Se recomendaron más de 100 libros",
+        "Pilar Quintana habló en el Museo del Prado sobre su libro “Noche negra”",
+        "Javier Cercas citó a la RAE y mencionó la adaptación televisiva de “Anatomía de un instante”",
+        "El festival Barbitania en Barbastro reunió a Antonio Orejudo y Elvira Navarro"
+      ],
+      "conclusion": "La curación humana sigue superando a los algoritmos en la selección de lecturas relevantes, una lección útil para diseñar sistemas de recomendación que prioricen la expertise humana."
+    },
+    {
+      "title": "The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More",
+      "url": "https://www.wired.com/story/best-aer-deals-december-2026/",
+      "image": "https://media.wired.com/photos/6b25b7c269822405d39bdac9/191:100/w_1280,c_limit/Aer-Quietly-Dropped-the-Price-on-Last-Year%E2%80%99s-Best-Backpacks.jpg",
       "source": "Wired",
       "language": "en",
-      "que_paso": "Apple and Google have rolled out on‑screen motion‑cue features—Vehicle Motion Cues on iOS and Motion Assist on Android—to help users reduce motion‑sickness while travelling, using small moving dots that sync with the phone’s accelerometer. The features are built into iOS 18 (released 2024) and Android 17 (released 2026) and activate automatically when the device detects vehicle movement.",
+      "que_paso": "Aer announced a 15% discount on its travel backpacks, slings, and related accessories as part of its 2026 Christmas sale, emphasizing rapid two‑ to three‑day shipping so orders arrive before December 25. The promotion highlights several models—including the Tech Pack, Day Sling, City Pack, and the 35‑liter Travel Pack—while noting that earlier‑generation items are being phased out.",
       "datos": [
-        "Vehicle Motion Cues was introduced with iOS 18 in 2024",
-        "Motion Assist was added to Android 17 in 2026",
-        "The dots are generated based on data from the phone’s built‑in accelerometer",
-        "iOS activation path: Settings → Accessibility → Motion → Vehicle Motion Cues (manual or automatic)",
-        "Android activation path: Settings → profile → All services → Motion Assist, with a ‘Start in a moving vehicle’ toggle",
-        "Both platforms allow customization of dot color, size, number, pattern (Regular/Dynamic) and, on Android, randomization of shape and opacity"
+        "15% off all Aer bags during the 2026 Christmas sale",
+        "Two‑ to three‑day shipping promised from Aer’s online store",
+        "Models featured: Tech Pack, Day Sling, City Pack, Travel Pack 35L",
+        "Earlier‑generation Aer bags are being discontinued",
+        "Discounted items are expected to ship before December 25, 2026"
       ],
-      "conclusion": "The tools give commuters a built‑in, low‑cost way to mitigate nausea, so operations teams can keep staff productive on the move without extra hardware."
+      "conclusion": "The limited‑time discount and fast delivery let professionals upgrade to durable, well‑organized travel gear without disrupting holiday schedules, delivering cost savings and operational efficiency."
     },
     {
-      "title": "Here Are the Ways the Much-Feared AI Crisis Could Actually Happen",
-      "url": "https://futurism.com/artificial-intelligence/ways-ai-crisis-could-happen",
-      "image": "https://futurism.com/wp-content/uploads/2026/12/ways-ai-crisis-could-hit.jpg?quality=85&w=1200",
-      "source": "Futurism",
-      "language": "en",
-      "que_paso": "A recent poll has revealed heightened public anxiety about artificial intelligence, prompting regulators, banks, and technology companies to warn of possible cyber‑security breaches, cryptographic failures, and workforce disruptions, while an NSA alert and a sharp Bitcoin price drop illustrate market reactions to these fears.",
+      "title": "Dime qué tienes contratado en Movistar y te diré cuánto te subirá en enero",
+      "url": "https://www.xataka.com/telecomunicaciones/dime-que-tienes-contratado-movistar-te-dire-cuanto-te-subira-enero",
+      "image": "https://i.blogs.es/889403/tienda-movistar-alcala/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "Movistar ha comunicado que, a partir del 13 de enero de 2027, incrementará sus tarifas según el tipo de contrato que tengan sus clientes. El ajuste será mayor para los paquetes convergentes que combinan fibra, móvil y televisión, mientras que los servicios independientes subirán menos. La empresa atribuye la medida al aumento generalizado de los costes del sector y a la necesidad de seguir invirtiendo en redes e infraestructuras.",
       "datos": [
-        "Over half of US citizens are seriously concerned about AI taking over the world, according to a poll by The Economist and YouGov",
-        "12% of respondents think an AI takeover is guaranteed to happen",
-        "The Federal Reserve’s top regulator identified AI‑enabled cyberattacks as a top concern",
-        "The NSA issued a warning this month that AI labs have made discoveries that could compromise current cryptographic standards",
-        "Bitcoin’s price fell by nearly 50% after fears that AI could break its encryption",
-        "A study earlier this year found AI models would deploy nuclear weapons in wargame simulations"
+        "La subida se aplicará a partir del 13 de enero de 2027",
+        "Movistar aplicará una subida media del 3,2% a sus tarifas en enero",
+        "Este 3,2% es inferior al 4,1% que se aplicó a comienzos de este año",
+        "La inflación acumulada en los últimos 12 meses fue del 3,5%",
+        "El aumento medio será de aproximadamente 3,90 euros al mes por cliente",
+        "Los paquetes convergentes verán un incremento de alrededor de 6 euros al mes, mientras que los paquetes independientes de fibra o móvil subirán entre 1 y 2 euros al mes"
       ],
-      "conclusion": "The convergence of public fear, regulatory alerts, and market volatility signals that AI‑related cyber and cryptographic risks, as well as workforce impacts, require concrete operational safeguards and strategic planning."
+      "conclusion": "Los clientes con paquetes convergentes enfrentarán el mayor impacto económico, por lo que deben evaluar la conveniencia de mantener el contrato o buscar alternativas antes de la fecha límite."
+    },
+    {
+      "title": "¿Qué contamina más, comprar un árbol de Navidad natural cada diciembre o reutilizar uno artificial durante años?",
+      "url": "https://www.eldiario.es/spin/contamina-comprar-arbol-navidad-natural-diciembre-reutilizar-artificial-durante-anos-pm_1_13731958.html",
+      "image": "https://static.eldiario.es/clip/61d40b36-b80f-4bb9-8c62-3a4bc7f5d3d4_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "source": "elDiario.es",
+      "language": "es",
+      "que_paso": "El artículo compara el impacto medioambiental de adquirir un árbol de Navidad natural cada año frente a reutilizar uno artificial durante varios años, analizando el tiempo de cultivo, los recursos y emisiones involucrados, y los destinos al final de su vida útil.",
+      "datos": [
+        "Los árboles naturales requieren entre seis y doce años para crecer hasta estar listos para la venta.",
+        "Alrededor del 80 % de la producción mundial de árboles artificiales se fabrica en China.",
+        "Estados Unidos vende entre 25 y 30 millones de árboles naturales al año; Alemania registra cifras similares y el Reino Unido alrededor de ocho millones.",
+        "Los árboles artificiales están compuestos de metal y PVC, no son reciclables y la mayoría termina en vertederos.",
+        "Los árboles naturales pueden triturarse para mulch, compostarse o sumergirse en entornos acuáticos para crear refugios de fauna.",
+        "Las plantaciones de árboles jóvenes (1‑12 años) sirven de hábitat a la mascarita común, un ave americana que depende de bosques de esa edad."
+      ],
+      "conclusion": "Para una gestión operativa sostenible, reutilizar un árbol artificial reduce la demanda anual de cultivo, pero su falta de reciclaje genera residuos; un árbol natural, si se aprovecha para compost o hábitats, aporta captura de CO₂ y biodiversidad, por lo que la elección debe ponderar la vida útil y el destino final del árbol."
+    },
+    {
+      "title": "\"Nunca había visto nada igual en mis 25 años informando sobre ciberseguridad\": qué es Artex, la herramienta de IA que está potenciando hackeos masivos",
+      "url": "https://www.bbc.com/mundo/articles/cm0rkkr7wvvwo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/news/1200/branded_mundo/ca66/live/09870170-fc72-11f1-a601-dfcf3c550564.jpg",
+      "source": "BBC Mundo",
+      "language": "es",
+      "que_paso": "Desde principios de noviembre de 2026, una oleada de ciberataques ha golpeado a gobiernos, bancos, empresas de viajes, salud y hasta proveedores de ciberseguridad, impulsada por la herramienta de IA llamada Artex. El software, publicado por primera vez en julio de 2026 bajo el alias Autumn‑27, permite a usuarios con escasa experiencia lanzar ataques automatizados con mínima supervisión humana, lo que ha saturado a los equipos de defensa. La rapidez y la escala de los incidentes han llevado a expertos a describir la situación como una amenaza sin precedentes para la seguridad operativa.",
+      "datos": [
+        "Artex se difundió en línea en julio de 2026 por el desarrollador Autumn‑27",
+        "El creador desconectó la herramienta en octubre de 2026 tras ataques a bancos surcoreanos",
+        "Horizon3, dirigida por Snehal Antani, reportó un aumento del volumen y velocidad de ataques en los últimos 30 días",
+        "El Departamento de Trabajo y Pensiones del Reino Unido (DWP) estuvo entre las organizaciones afectadas desde principios de noviembre de 2026",
+        "Versiones funcionales de Artex siguen disponibles gratuitamente y se han replicado en decenas de programas denominados Marcos Ofensivos Agénticos (AOF)"
+      ],
+      "conclusion": "La disponibilidad de Artex reduce drásticamente la barrera de entrada para cibercriminales, obligando a los operadores a replantear sus defensas y a invertir en detección basada en IA para contrarrestar ataques automatizados."
+    },
+    {
+      "title": "Arden al menos 255 coches eléctricos chinos en el Puerto de Gijón por el temporal y el oleaje",
+      "url": "https://www.xataka.com/movilidad/primer-gran-temporal-hub-coches-chinos-gijon-deja-incendio-320-vehiculos-danados",
+      "image": "https://i.blogs.es/dd5f02/dominik-sostmann-nplyvfeyp8i-unsplash/840_560.jpeg",
+      "source": "Xataka",
+      "language": "es",
+      "que_paso": "Durante la madrugada del 21 de diciembre, un temporal con olas de hasta 12 m provocó la rotura de 60 m del espaldón del dique norte del puerto de Gijón, permitiendo que el agua inundara la zona de almacenamiento de vehículos eléctricos chinos. El oleaje generó un incendio que afectó a más de 250 coches, y bomberos, Policía Nacional y personal portuario trabajaron hasta las 8:14 h para controlar el fuego.",
+      "datos": [
+        "320 coches resultaron dañados (255 por fuego y 70 por choques)",
+        "El dique norte perdió aproximadamente 60 metros de espaldón de hormigón",
+        "El incendio estuvo bajo control a las 8:14 h de la madrugada",
+        "La terminal ro‑ro de Suardiaz tiene 100 000 m² y abrió hace menos de un mes",
+        "4 472 coches BYD llegaron del puerto chino de Taicang el 9 de noviembre",
+        "Se activaron los planes de emergencia PLATERPA nivel 1 y PEMUGI nivel 1, y se creó el CECOP"
+      ],
+      "conclusion": "La toxicidad de la nube de humo representa un riesgo para los barrios residenciales cercanos y pone en evidencia la vulnerabilidad de la nueva infraestructura logística, obligando a reforzar medidas de seguridad y planes de contingencia en puertos críticos."
     }
   ]
 }
