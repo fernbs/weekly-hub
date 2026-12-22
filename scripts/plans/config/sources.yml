@@ -1,4 +1,7 @@
 sources:
+  - name: "Ayuntamiento de Madrid"
+    type: "municipal"
+    url: "https://datos.madrid.es/dataset/206974-0-agenda-eventos-culturales-100/resource/206974-0-agenda-eventos-culturales-100-json/download/206974-0-agenda-eventos-culturales-100-json.json"
 
   # ── WORKING: link_selector (card-based listings) ──────────────────────────
 

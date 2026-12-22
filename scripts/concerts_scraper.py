@@ -1,4 +1,6 @@
 import requests
+import unicodedata
+from urllib.parse import urljoin, urlparse
 import re
 import os
 import json
@@ -9,12 +11,13 @@ import time
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
 from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
 from difflib import SequenceMatcher
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
 DAYS_AHEAD = 56
-TODAY  = datetime.now().replace(hour=0, minute=0, second=0, microsecond=0)
+TODAY  = datetime.now(ZoneInfo('Europe/Madrid')).replace(tzinfo=None, hour=0, minute=0, second=0, microsecond=0)
 CUTOFF = TODAY + timedelta(days=DAYS_AHEAD)
 
 MONTHS_ES = {
@@ -132,7 +135,7 @@ def to_title_case(text: str) -> str:
     words = text.split()
     result = []
     for i, word in enumerate(words):
-        if word.upper() in _KEEP_UPPER:
+        if word.upper() in _KEEP_UPPER or re.fullmatch(r'(?:[A-Z]\.){2,}', word):
             result.append(word.upper())
         elif re.match(r'^[A-Z0-9]{1,2}/[A-Z0-9]{1,2}$', word):
             result.append(word)
@@ -168,25 +171,18 @@ def _norm(artist: str) -> str:
     a = re.sub(r'^detalles\s+de\s+concierto\s+de\s+', '', a)
     a = re.sub(r'^concierto\s+de\s+', '', a)
     a = re.sub(r'^entradas\s+para\s+', '', a)
-    a = re.sub(r'\s*([\-–]\s*)?(tour\b|gira\b|en\s+concierto|presenta(ci[oó]n)?|live\b|show\b).*$', '', a)
+    a = re.sub(r'\s+([\-–]\s*)?(tour\b|gira\b|en\s+concierto|presenta(ci[oó]n)?|live\b|show\b).*$', '', a)
     a = re.sub(r'\s*\(.*?\)\s*$', '', a)
     a = re.sub(r'\s+en\s*$', '', a)
     # Keep only the headliner (first act). Split on comma / slash too, so
     # "Godsmack, Nothing More y Thundermother" -> "godsmack" and dedups against
     # a source that listed just "Godsmack".
-    a = re.split(r'\s*[,/+&]\s*|\s+con\s+|\s+with\s+|\s+y\s+', a)[0]
-    return a.strip()
-
-def _bands_match(nc: str, nu: str) -> bool:
-    if nc == nu: return True
-    if sim(nc, nu) > 0.85: return True
-    short, long = (nc, nu) if len(nc) <= len(nu) else (nu, nc)
-    if len(short) > 4 and short in long and len(short) / len(long) >= 0.70: return True
-    return False
-
-def _dates_close(d1, d2, tolerance: int = 3) -> bool:
-    if d1 is None or d2 is None: return d1 is None and d2 is None
-    return abs((d1.date() - d2.date()).days) <= tolerance
+    a = re.sub(r'\s+en\s+.*\bmadrid\b.*$', '', a)
+    a = re.split(r'\s*[,+]\s*|\s+[/&]\s+|\s+con\s+|\s+with\s+|\s+y\s+', a)[0]
+    a = re.sub(r'^conciertos? (?:triple )?aniversario de ', '', a)
+    a = unicodedata.normalize("NFKD", a)
+    key = ''.join(c for c in a if c.isalnum())
+    return {'theoceancollective': 'theocean', 'dinedain': 'dunedain'}.get(key, key)
 
 def _is_non_madrid(concert: dict) -> bool:
     venue = (concert.get('venue') or '').lower().strip()
@@ -197,34 +193,57 @@ def _is_non_madrid(concert: dict) -> bool:
     if cities_in_raw and not re.search(r'\bmadrid\b', raw): return True
     return False
 
-def _is_better(c: dict, existing: dict) -> bool:
-    c_venue = c.get('venue', '').lower()
-    e_venue = existing.get('venue', '').lower()
-    if c_venue not in ('madrid', '') and e_venue in ('madrid', ''): return True
-    if c.get('buy_link') and not existing.get('buy_link'): return True
-    return False
+def _venue_key(v):
+    v = re.sub(r"\b(?:sala|madrid|entradas)\b", "", v.lower()).split(" (")[0]
+    key = ''.join(c for c in unicodedata.normalize("NFKD", v) if c.isalnum())
+    return {
+        "palaciovistalegrearena":"palaciovistalegre", "lapaqui":"but",
+        "revirock":"revilive", "wagon":"labwagon", "monlive":"mon",
+        "tnvelresconvaldemoro":"thenewvaldemoro",
+    }.get(key, key)
+
 
 def dedup(lst):
+    """Match one performance only. Filter location before choosing the best data."""
     unique = []
     for c in lst:
-        nc = _norm(c['artist'])
-        found = False
-        for j, u in enumerate(unique):
-            if _bands_match(nc, _norm(u['artist'])) and _dates_close(c.get('date_obj'), u.get('date_obj'), 3):
-                if _is_better(c, u): unique[j] = c
-                found = True; break
-        if not found: unique.append(c)
-    return [c for c in unique if not _is_non_madrid(c)]
+        if _is_non_madrid(c) or not c.get("date_obj"):
+            continue
+        artist, venue = _norm(c["artist"]), _venue_key(c["venue"])
+        if not artist:
+            unique.append(c.copy())
+            continue
+        matches = [u for u in unique if u["date_obj"].date() == c["date_obj"].date()
+                   and _norm(u["artist"]) == artist
+                   and (not venue or not _venue_key(u["venue"]) or venue == _venue_key(u["venue"]))]
+        if len(matches) != 1:
+            unique.append(c.copy())
+            continue
+        u = matches[0]
+        official = c["source"] in ("MadnessLive", "Sala Nazca")
+        for field in ("price", "address", "notes", "buy_link", "genre", "venue"):
+            if c.get(field) not in ("", "Madrid", "Consultar", None) and (
+                    official or u.get(field) in ("", "Madrid", "Consultar", None)):
+                u[field] = c[field]
+        if len(c["lineup"]) > len(u["lineup"]) or official and '+' in c["lineup"]:
+            u["lineup"] = c["lineup"]
+        if official:
+            u["artist"] = c["artist"]
+            u["source"] = c["source"]
+    return unique
 
 def clean_venue(v: str) -> str:
     """Strip date patterns that sometimes leak into venue strings."""
     if not v: return v
     v = re.sub(r'\s+\d{1,2}[/\-]\d{1,2}[/\-]\d{4}\s*$', '', v).strip()
     v = re.sub(r'\s+\d{4}-\d{2}-\d{2}\s*$', '', v).strip()
-    return v
+    v = re.sub(r'^gira\s+.*?\s+(?=Movistar Arena\b)', '', v, flags=re.I)
+    return v.split(';')[0].strip()
 
 def mk(artist, date_obj, venue='Madrid', address='', price='Consultar',
        buy_link='', source='', lineup='', notes='', genre=''):
+    if urlparse(buy_link or '').hostname in ('calendar.google.com', 'www.google.com'):
+        buy_link = ''
     return {
         'artist': artist, '_artist_raw': artist,
         'date_obj': date_obj, 'date_str': fmt(date_obj),
@@ -378,14 +397,17 @@ def scrape_todoheavymetal():
     content = soup.select_one('.entry-content,.post-content,article,main,#content')
     if not content: content = soup
     current_artist, current_lineup = '', ''
-    for el in content.find_all(['strong','li','p']):
+    for el in content.find_all(['li','p']):
         text = clean(el.get_text())
         if not text: continue
-        if el.name in ('strong','p') and not re.search(r'\d{4}', text) and len(text) > 1:
-            looks_like_band = (re.match(r'^[A-ZÁÉÍÓÚÜÑ\s\+\-\/\(\)&\.\'0-9]+$', text) or text == text.upper())
-            if looks_like_band and is_real_band_name(text):
-                current_lineup = text
-                current_artist = re.split(r'\s*\+\s*|\bcon\b', text, flags=re.IGNORECASE)[0].strip()
+        if el.name == 'p' and not el.find_parent('li'):
+            # Never carry a previous headliner into a new list with mixed case.
+            current_artist, current_lineup = '', ''
+            if el.find('strong') or text.isupper():
+                current_lineup = clean(el.get_text(" ", strip=True))
+                current_artist = re.split(r'\s*\+\s*|\bcon\b', current_lineup, flags=re.I)[0].strip()
+                if not is_real_band_name(current_artist):
+                    current_artist = ''
         elif el.name == 'li' and current_artist:
             notes = ''
             if re.search(r'entradas\s+agotadas|sold\s*out', text, re.IGNORECASE):
@@ -626,36 +648,37 @@ def scrape_concerts_metal():
     print(f"  {len(results)} conciertos"); return results
 
 def scrape_tntradiorock():
-    print("  [TNT Radio Rock]")
+    url = "https://tntradiorock.com/agenda-de-conciertos/"
+    soup = BeautifulSoup(fetch(url) or pw_fetch(url) or "", "lxml")
     results = []
-    html_text = fetch("https://tntradiorock.com/agenda-de-conciertos/")
-    if not html_text: html_text = pw_fetch("https://tntradiorock.com/agenda-de-conciertos/")
-    if not html_text: return results
-    soup = BeautifulSoup(html_text, 'lxml')
-    content = soup.select_one('.entry-content,.post-content,article,main')
-    if not content: content = soup
-    for heading in content.find_all(['h2','h3']):
-        artist_full = clean(heading.get_text())
-        if not artist_full or len(artist_full) < 2: continue
-        if any(x in artist_full.lower() for x in ['agenda','listado','conciertos de rock','conciertos de metal','banda']): continue
-        artist_main = re.split(r'\s*\+\s*|\s*-\s*', artist_full)[0].strip()
-        nxt = heading.find_next_sibling()
-        while nxt and nxt.name not in ('h2','h3'):
-            for el in ([nxt] + nxt.find_all(['p','li'])):
-                text = clean(el.get_text(' '))
-                if not text or len(text) < 5: continue
-                if 'madrid' not in text.lower(): break
-                date_obj = parse_date(text)
-                if not future(date_obj): break
-                parts = [p.strip() for p in re.split(r'\s*[-–]\s*', text)]
-                venue = parts[2] if len(parts) >= 3 else (parts[1] if len(parts) >= 2 else 'Madrid')
-                venue = re.sub(r'\bMadrid\b', '', venue, flags=re.IGNORECASE).strip().strip('-').strip()
-                a_tag = el.find('a', href=True) if hasattr(el,'find') else None
-                results.append(mk(artist=artist_main, date_obj=date_obj, venue=venue or 'Madrid',
-                                   buy_link=a_tag['href'] if a_tag else '', source='TNT Radio Rock', lineup=artist_full))
-                break
-            if nxt: nxt = nxt.find_next_sibling()
-    print(f"  {len(results)} conciertos"); return results
+    for heading in soup.select("h3.ct-headline"):
+        dates = heading.find_next_sibling("div")
+        if not dates or "oxy-dynamic-list" not in dates.get("class", []):
+            continue
+        lineup = clean(heading.get_text(" "))
+        for row in dates.find_all("div", recursive=False):
+            # One tour can contain several cities. Never parse the combined text.
+            parts = re.split(r"\s+[–—-]\s+", clean(row.get_text(" ")), maxsplit=2)
+            if len(parts) != 3 or not re.search(r"\bmadrid\b", parts[1], re.I):
+                continue
+            date = parse_date(parts[0])
+            if not future(date):
+                continue
+            venue = re.sub(r"\s+Entradas$", "", parts[2], flags=re.I)
+            if " + " in venue:
+                venue, extra = venue.split(" + ", 1)
+                row_lineup = lineup + " + " + extra
+            else:
+                row_lineup = lineup
+            if parts[1].lower() != "madrid":
+                venue += " · " + parts[1]
+            link = row.select_one("a[href]")
+            href = urljoin(url, link["href"]) if link else ""
+            if urlparse(href).path.strip("/") in ("", "es", "en"):
+                href = ""
+            results.append(mk(lineup.split(" + ")[0], date, venue, source="TNT Radio Rock",
+                              lineup=row_lineup, buy_link=href))
+    return results
 
 def scrape_conciertospormadrid():
     print("  [ConciertosPorMadrid]")
@@ -769,34 +792,39 @@ def scrape_directoriorock():
     print(f"  {len(results)} conciertos"); return results
 
 def scrape_madnesslive():
-    print("  [MadnessLive]")
+    url = "https://www.madnesslive.es/es/12-entradas"
+    soup = BeautifulSoup(fetch(url) or pw_fetch(url) or "", "lxml")
     results = []
-    html_text = pw_fetch("https://www.madnesslive.es/es/", wait_ms=5000)
-    if not html_text: return results
-    soup = BeautifulSoup(html_text, 'lxml')
-    for item in soup.select('article,.event,.event-item,.show,.product,.concierto'):
-        try:
-            text = clean(item.get_text(' '))
-            if 'madrid' not in text.lower(): continue
-            title_tag = item.select_one('h1,h2,h3,h4,.title,.name,.product-title')
-            artist = clean(title_tag.get_text()) if title_tag else ''
-            if not artist: continue
-            date_tag = item.select_one('time,.date,.fecha,.event-date')
-            date_str_val = (date_tag.get('datetime','') or clean(date_tag.get_text())) if date_tag else ''
-            date_obj = parse_date(date_str_val) or parse_date(text)
-            if not future(date_obj): continue
-            venue_tag = item.select_one('.venue,.sala,.place,.location')
-            venue = clean(venue_tag.get_text()) if venue_tag else 'Madrid'
-            price_tag = item.select_one('.price,.precio,.amount')
-            price = clean(price_tag.get_text()) if price_tag else 'Consultar'
-            link_tag = item.select_one('a[href]')
-            buy_link = ''
-            if link_tag:
-                href = link_tag['href']
-                buy_link = href if href.startswith('http') else 'https://www.madnesslive.es' + href
-            results.append(mk(artist=artist, date_obj=date_obj, venue=venue, price=price, buy_link=buy_link, source='MadnessLive'))
-        except: pass
-    print(f"  {len(results)} conciertos"); return results
+    for item in soup.select("article.product-miniature"):
+        title = item.select_one('a.product-title[href*="/conciertos-en-madrid/"]')
+        info = item.select_one(".product-description-short")
+        if not title or not info:
+            continue
+        date = parse_date(info.get_text(" ", strip=True))
+        if not future(date):
+            continue
+        lineup = re.sub(r"\s*\(Madrid\)$", "", clean(title.text), flags=re.I)
+        location = info.select_one("strong")
+        price = item.select_one(".product-price-and-shipping")
+        results.append(mk(lineup.split(" + ")[0], date,
+                          clean(location.text) if location else "Madrid",
+                          price=clean(price.get_text(" ")) if price else "Consultar",
+                          buy_link=urljoin(url, title["href"]), source="MadnessLive", lineup=lineup))
+    return results
+
+
+def scrape_nazca():
+    url = "https://www.salanazcaconciertos.com/conciertos"
+    soup = BeautifulSoup(fetch(url) or "", "lxml")
+    results = []
+    for title in soup.select(".info-element-title"):
+        match = re.match(r"(.+?)\s*[-–]\s*(\d{1,2} de \w+(?: de \d{4})?)$", clean(title.text), re.I)
+        if not match:
+            continue
+        date = parse_date(match[2])
+        if future(date):
+            results.append(mk(match[1].strip(), date, "Sala Nazca", source="Sala Nazca"))
+    return results
 
 def scrape_taquilla():
     print("  [Taquilla.com]")
@@ -1030,33 +1058,27 @@ def scrape_ticketmaster():
     print(f"  {len(deduped)} conciertos"); return deduped
 
 def scrape_songkick():
-    print("  [Songkick]")
+    url = "https://www.songkick.com/metro-areas/28755-spain-madrid/genre/metal"
+    soup = BeautifulSoup(fetch(url) or pw_fetch(url) or "", "lxml")
     results = []
-    html_text = pw_fetch("https://www.songkick.com/metro-areas/28754-spain-madrid", wait_ms=6000)
-    if not html_text: return results
-    soup = BeautifulSoup(html_text, 'lxml')
-    events = soup.select('li[class*="event"],article[class*="event"],.event-listings li,ul.event-listings > li,.concerts-summary li,[itemtype*="Event"]')
-    for ev in events:
-        try:
-            title_tag = ev.select_one('.summary strong,[itemprop="name"],h3,h4,.event-title,strong,[class*="title"]')
-            artist = clean(title_tag.get_text()) if title_tag else ''
-            if not artist or len(artist) < 2 or not is_real_band_name(artist): continue
-            date_obj = None
-            time_tag = ev.select_one('time[datetime]')
-            if time_tag: date_obj = parse_date(time_tag.get('datetime',''))
-            if not date_obj: date_obj = parse_date(clean(ev.get_text(' ')))
-            if not future(date_obj): continue
-            venue_tag = ev.select_one('[itemprop="location"] [itemprop="name"],.venue-name,.location strong')
-            venue = clean(venue_tag.get_text()) if venue_tag else 'Madrid'
-            if not venue or len(venue) < 2: venue = 'Madrid'
-            buy_link = ''
-            for a in ev.find_all('a', href=True):
-                href = a['href']
-                if 'songkick.com' in href and '/concerts/' in href:
-                    buy_link = href if href.startswith('http') else 'https://www.songkick.com' + href; break
-            results.append(mk(artist=artist, date_obj=date_obj, venue=venue, buy_link=buy_link, source='Songkick'))
-        except: pass
-    print(f"  {len(results)} conciertos"); return results
+    for row in soup.select("li.event-listings-element"):
+        city = row.select_one(".city-name")
+        title = row.select_one(".artists .event-link[href]")
+        when = row.select_one("time[datetime]")
+        venue = row.select_one(".venue-link")
+        if not (city and title and when and venue):
+            continue
+        if clean(city.text).split(",")[0].casefold() != "madrid":
+            continue
+        date = parse_date(when["datetime"])
+        main = title.select_one("strong")
+        if not future(date) or not main:
+            continue
+        acts = [clean(x.text) for x in title.select("strong, .support")]
+        headliner = re.split(r'\s+and\s+', acts[0], flags=re.I)[0]
+        results.append(mk(headliner, date, clean(venue.text), lineup=" + ".join(acts),
+                          buy_link=urljoin(url, title["href"]), source="Songkick"))
+    return results
 
 
 # ── GENRE LOOKUP ──────────────────────────────────────────────────────────────
@@ -1217,22 +1239,22 @@ def fetch_genre_groq_fallback(artist: str, api_key: str) -> str:
             f"Reply with ONLY the genre name, nothing else. Examples: Death Metal, Black Metal, "
             f"Thrash Metal, Power Metal, Doom Metal, Heavy Metal, Hard Rock, Progressive Metal, "
             f"Sludge Metal, Stoner Rock, Metalcore, Punk, Gothic Metal, Folk Metal, Symphonic Metal.\n"
-            f"If completely unknown, reply: Rock"
+            f"If unknown, reply: Unknown"
         )
         r = requests.post(
             "https://api.groq.com/openai/v1/chat/completions",
             headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
-            json={"model": "llama-3.3-70b-versatile", "messages": [{"role": "user", "content": prompt}],
-                  "max_tokens": 20, "temperature": 0.05},
+            json={"model": os.getenv("GENRE_MODEL", "openai/gpt-oss-20b"), "messages": [{"role": "user", "content": prompt}],
+                  "max_completion_tokens": 180, "reasoning_effort": "low", "temperature": 0.05},
             timeout=15
         )
         if r.status_code == 200:
             genre = r.json()['choices'][0]['message']['content'].strip()
             genre = re.sub(r'^["\']|["\']$', '', genre)
-            return _clean_genre_string(genre) or 'Rock'
+            return '' if genre.lower() in ('unknown', 'desconocido') or len(genre)>50 else _clean_genre_string(genre)
     except Exception:
         pass
-    return 'Rock'
+    return ''
 
 def lookup_genre(artist: str, groq_key: str = '') -> str:
     """
@@ -1268,46 +1290,9 @@ def lookup_genre(artist: str, groq_key: str = '') -> str:
     if groq_key:
         genre = fetch_genre_groq_fallback(artist, groq_key)
         print(f"    AI: {artist} → {genre}")
-    else:
-        genre = 'Rock'
 
     _genre_cache[key] = genre
     return genre
-
-def groq_enrich(c):
-    api_key = os.getenv('GROQ_API_KEY')
-    if not api_key: return c
-    if c.get('address') and c.get('price','') not in ('','Consultar') and c.get('buy_link') and c.get('genre'): return c
-    prompt = (
-        f"Madrid metal concert — fill ONLY missing fields. DO NOT invent. Empty string if unknown.\n"
-        f"Artist: {c.get('artist','')} | Date: {c.get('date_str','')} | Venue: {c.get('venue','')}\n"
-        f'Respond ONLY with JSON (no markdown):\n'
-        f'{{"address":"full street address in Madrid or empty","price":"e.g. 18€ + 2€ gastos or Consultar",'
-        f'"buy_link":"direct ticket URL or empty","notes":"e.g. SOLD OUT or empty",'
-        f'"genre":"REQUIRED — specific metal/rock subgenre, e.g. Death Metal, Power Metal, Doom Metal, '
-        f'Black Metal, Heavy Metal, Thrash Metal, Hard Rock, Punk, Metalcore, Groove Metal, '
-        f'Progressive Metal, Alternative Rock, Indie Rock, Nu-Metal, Stoner Rock, Sludge Metal — '
-        f'never leave empty, always pick the most accurate one"}}'
-    )
-    try:
-        r = requests.post(
-            "https://api.groq.com/openai/v1/chat/completions",
-            headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
-            json={"model":"llama-3.3-70b-versatile","messages":[{"role":"user","content":prompt}],"max_tokens":200,"temperature":0.05},
-            timeout=20)
-        if r.status_code == 200:
-            raw = r.json()['choices'][0]['message']['content'].strip()
-            raw = re.sub(r'^```json\s*', '', raw); raw = re.sub(r'\s*```$', '', raw)
-            d = json.loads(raw)
-            if d.get('address')  and not c.get('address'):                  c['address']  = d['address']
-            if d.get('price')    and c.get('price','') in ('','Consultar'): c['price']    = d['price']
-            if d.get('buy_link') and not c.get('buy_link'):                 c['buy_link'] = d['buy_link']
-            if d.get('notes')    and not c.get('notes'):                    c['notes']    = d['notes']
-            # Genre: use real lookup instead of Groq's guess
-            if not c.get('genre'):
-                c['genre'] = lookup_genre(c.get('artist',''), api_key)
-    except: pass
-    return c
 
 def fill_missing_genres(concerts: list) -> list:
     """
@@ -1425,11 +1410,12 @@ def export_json(concerts: list):
     """Write concerts.json for the weekly-hub GitHub Pages site."""
     os.makedirs('data', exist_ok=True)
     payload = {
-        'generated': datetime.now().isoformat(),
+        'generated': datetime.now(ZoneInfo('Europe/Madrid')).isoformat(),
         'from_date': TODAY.strftime('%Y-%m-%d'),
         'to_date':   CUTOFF.strftime('%Y-%m-%d'),
         'concerts': [
             {
+                'source':    c.get('source', ''),
                 'artist':    c.get('artist', ''),
                 'lineup':    c.get('lineup', ''),
                 'date_str':  c.get('date_str', ''),
@@ -1438,6 +1424,7 @@ def export_json(concerts: list):
                 'address':   c.get('address', ''),
                 'price':     c.get('price', ''),
                 'buy_link':  c.get('buy_link', ''),
+                'listing_url': c.get('listing_url', ''),
                 'genre':     c.get('genre', ''),
                 'taste_score': c.get('taste_score', 0),
                 'notes':     c.get('notes', ''),
@@ -1470,33 +1457,43 @@ def main():
     print("=" * 65)
     print("\n📡 PASO 1: Scraping...")
     all_c = []
+    active_sources = 0
     for fn in [
         scrape_todoheavymetal, scrape_hellpress, scrape_mariskalrock,
         scrape_metalcry, scrape_metaltrip, scrape_metalhammer,
         scrape_concerts_metal, scrape_tntradiorock, scrape_conciertospormadrid,
         scrape_rafabasa, scrape_rockandblog, scrape_directoriorock,
-        scrape_madnesslive, scrape_taquilla,
+        scrape_madnesslive, scrape_nazca, scrape_taquilla,
         scrape_lariviera, scrape_salacaracol, scrape_warlitzer,
         scrape_elsol, scrape_copernico, scrape_ticketmaster, scrape_songkick,
     ]:
-        try: all_c.extend(fn())
+        try:
+            rows = fn()
+            print(f"  {fn.__name__}: {len(rows)}")
+            all_c.extend(rows)
+            active_sources += bool(rows)
         except Exception as e: print(f"  ✗ {fn.__name__}: {e}")
         time.sleep(1)
     print(f"\n  Total bruto: {len(all_c)}")
+    if active_sources < 4:
+        print(f"::warning::Solo {active_sources} fuentes aportaron conciertos")
     valid  = [c for c in all_c if future(c.get('date_obj'))]
     unique = dedup(valid)
     print(f"  Tras dedup: {len(unique)} (eliminados {len(valid)-len(unique)})")
+    if not unique:
+        raise SystemExit("No usable concerts. Keeping previous data.")
     unique.sort(key=lambda x: x.get('date_obj') or datetime.max)
+    listing_urls = {
+        'Sala Nazca': 'https://www.salanazcaconciertos.com/conciertos',
+        'TodoHeavyMetal': 'https://www.todoheavymetal.com/index.php/agenda',
+        'HellPress': 'https://www.hellpress.com/agenda-conciertos/',
+    }
     for c in unique:
+        c['listing_url'] = listing_urls.get(c['source'], '')
         c['artist'] = clean_artist(c.get('artist', ''))
         c['lineup'] = clean_artist(c.get('lineup', ''))
-    print(f"\n✨ PASO 2: Groq AI ({len(unique)} conciertos)...")
-    enriched = []
-    for i, c in enumerate(unique, 1):
-        enriched.append(groq_enrich(c))
-        if i % 10 == 0: time.sleep(1)
-    print(f"\n🎸 PASO 3: Géneros faltantes...")
-    enriched = fill_missing_genres(enriched)
+    # Locations, prices and links must come from listings.
+    enriched = fill_missing_genres(unique)
     # Order taste-first: preferred subgenres up top, chronological within a tier.
     for c in enriched:
         c['taste_score'] = taste_score(c.get('genre', ''))

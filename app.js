@@ -1,0 +1,297 @@
+'use strict';
+const $ = selector => document.querySelector(selector);
+const paths = {
+  news:'M4 4h13v16H5a2 2 0 0 1-2-2V4zM17 8h4v10a2 2 0 0 1-2 2h-2M7 8h6M7 12h6M7 16h3',
+  plans:'M12 22S4 15 4 9a8 8 0 0 1 16 0c0 6-8 13-8 13z M15 9a3 3 0 1 1-6 0 3 3 0 0 1 6 0',
+  concerts:'M3 10v4m4-8v12m5-16v20m5-15v10m4-7v4',
+  saved:'M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z',
+  search:'M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0M16 16l5 5',
+  sun:'M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4',
+  moon:'M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10z',
+  close:'M6 6l12 12M6 18L18 6', up:'M5 11l7-7 7 7M12 4v16',
+  arrow:'M5 19L19 5M6 5h13v13', down:'M6 9l6 6 6-6',
+  calendar:'M3 5h18v16H3zM7 3v4m10-4v4M3 10h18',
+  list:'M4 6h16M4 12h16M4 18h16', expand:'M3 3h18v7H3zM3 14h18v7H3z'
+};
+const icon = name => `<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[name]}"/></svg>`;
+const esc = s => String(s ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const fold = s => String(s || '').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().trim();
+const safe = url => /^https?:\/\/[^/\s]+/i.test(url || '');
+const link = (url, text, cls='') => safe(url) ? `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${text}${cls ? icon('arrow') : ''}</a>` : cls ? '' : text;
+const pretty = (date, options) => date.toLocaleDateString('es-ES', {timeZone:'Europe/Madrid',...options});
+const dayKey = date => date.toLocaleDateString('sv-SE',{timeZone:'Europe/Madrid'});
+const parsed = key => new Date(key+'T12:00:00Z');
+const iso = s => /^\d{2}\/\d{2}\/\d{4}$/.test(s) ? s.split('/').reverse().join('-') : /^\d{4}-\d\d-\d\d/.test(s) ? s.slice(0,10) : '';
+const short = key => key ? pretty(parsed(key),{day:'numeric',month:'short'}) : '';
+const time = date => date.toLocaleTimeString('es-ES',{timeZone:'Europe/Madrid', hour:'2-digit', minute:'2-digit'});
+const sections = {news:'Noticias', plans:'Planes', concerts:'Conciertos', saved:'Guardados'};
+const hints = {news:'Titular, tema o medio', plans:'Plan, barrio o espacio', concerts:'Artista, sala o género', saved:'Buscar en guardados'};
+const choices = {
+  news:{all:'Todas',details:'Con datos',short:'Breves',es:'Español',en:'Inglés'},
+  plans:{all:'Todos',weekend:'Fin de semana',free:'Gratis',new:'Nuevos',ending_soon:'Últimos días',ongoing:'En curso'},
+  concerts:{all:'Por fecha',taste:'Por afinidad',weekend:'Fin de semana'},
+  saved:{all:'Todo',news:'Noticias',plans:'Planes',concerts:'Conciertos'}
+};
+function read(key, fallback){
+  try {return JSON.parse(localStorage.getItem('ferlin.'+key)) ?? fallback} catch {return fallback}
+}
+function persist(key, value){
+  try {localStorage.setItem('ferlin.'+key,JSON.stringify(value)); return true}
+  catch {message('No se pudo guardar en este dispositivo'); return false}
+}
+let timer;
+function message(text){
+  clearTimeout(timer);
+  $('#toast').textContent=text;
+  timer=setTimeout(()=>$('#toast').textContent='',2300);
+}
+const saved = new Map(read('bookmarks',[]));
+const states = Object.fromEntries(Object.keys(sections).map(k=>[k,{filter:'all',select:'',q:'',limit:24,y:0,expanded:new Set(),dense:read(k+'.dense',false)}]));
+let tab, state, rows=[], today=dayKey(new Date());
+function setTheme(light){
+  document.documentElement.classList.toggle('light',light);
+  $('#theme').innerHTML=icon(light?'moon':'sun');
+  $('#theme').setAttribute('aria-label',light?'Tema oscuro':'Tema claro');
+  $('meta[name=theme-color]').content=light?'#f4f4ef':'#101212';
+}
+setTheme(read('light',false));
+$('#theme').onclick=()=>{const light=!document.documentElement.classList.contains('light'); setTheme(light); persist('light',light)};
+$('nav').innerHTML=Object.entries(sections).map(([id,name])=>`<a href="#${id}">${icon(id)}${name}</a>`).join('');
+for(const id of ['search','close','up']) $('#'+id).innerHTML=icon(id);
+
+function normalize(kind,item,bucket=''){
+  const start = iso(item.date_iso || item.date_start_raw);
+  const end = iso(item.date_end_raw) || start;
+  const key = kind+'|'+(kind==='concerts' ? [start,fold(item.artist),fold(item.venue)].join('|') : (item.url || item.title)+(kind==='plans'?'|'+fold(item.title):'')+(start?'|'+start:''));
+  return {...item,kind,key,bucket,start,end};
+}
+async function load(kind){
+  const s=states[kind];
+  s.error=false;
+  try{
+    const response=await fetch('./data/'+kind+'.json',{cache:'no-cache'});
+    if(!response.ok) throw Error();
+    const data=await response.json();
+    s.generated=new Date(data.generated.replace(/(\.\d{3})\d+/,'$1')+(/(?:Z|[+-]\d\d:\d\d)$/.test(data.generated)?'':'Z'));
+    const items=kind==='plans' ? ['new','ending_soon','ongoing'].flatMap(b=>(data[b]||[]).map(x=>normalize(kind,x,b)))
+      : data[kind==='news'?'articles':'concerts'].map(x=>normalize(kind,x));
+    s.items=[...new Map(items.map(x=>[x.key,x])).values()];
+  }catch{s.error=true}
+  if(tab===kind){controls(); paint()}
+}
+function weekend(x){
+  if(!x.start) return false;
+  const d=parsed(today);
+  const offset=(7-d.getUTCDay())%7;
+  d.setUTCDate(d.getUTCDate()+offset);
+  const sunday=dayKey(d);
+  d.setUTCDate(d.getUTCDate()-1);
+  return x.start<=sunday && x.end>=dayKey(d);
+}
+function range(x){
+  if(!x.start) return x.end?'Hasta el '+short(x.end):x.date_start||'Fecha por confirmar';
+  if(x.start===x.end) return short(x.start);
+  if(x.start<today) return 'Hasta el '+short(x.end);
+  return short(x.start)+' – '+short(x.end);
+}
+function match(x){
+  if(state.select && state.select!==x.category && state.select!==x.source && state.select!==x.date_iso?.slice(0,7)) return false;
+  if(state.q && !fold([x.title,x.source,x.que_paso,...(x.datos||[]),x.artist,x.genre,x.lineup,x.category,x.topic,x.venue,x.address,...(x.bullets||[])].join(' ')).includes(fold(state.q))) return false;
+  const f=state.filter;
+  if(f==='all'||f==='taste') return true;
+  if(tab==='saved') return f===x.kind;
+  if(tab==='news') return f==='details'?x.datos?.length:f==='short'?!x.datos?.length:x.language===f;
+  if(f==='weekend') return weekend(x);
+  if(f==='free') return /gratis|gratuit|^0\s*€/.test(fold(x.price));
+  return f===x.bucket;
+}
+function controls(){
+  const s=state;
+  const select=$('#filters');
+  select.replaceChildren();
+  const options={plans:'Categoría',news:'Medio',concerts:'Mes'};
+  if(options[tab] && s.items){
+    const selectBox=document.createElement('select');
+    selectBox.setAttribute('aria-label',options[tab]);
+    selectBox.add(new Option(options[tab],''));
+    const values=s.items.filter(x=>!x.end||x.end>=today).map(x=>tab==='news'?x.source:tab==='plans'?x.category:x.date_iso?.slice(0,7));
+    for(const v of [...new Set(values.filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es'))){
+      selectBox.add(new Option(tab==='concerts'?pretty(parsed(v+'-01'),{month:'long',year:'numeric'}):v,v));
+    }
+    selectBox.value=s.select;
+    selectBox.classList.toggle('chosen',!!s.select);
+    selectBox.onchange=()=>{s.select=selectBox.value;selectBox.classList.toggle('chosen',!!s.select);refresh()};
+    select.append(selectBox);
+  }
+  for(const [id,title] of Object.entries(choices[tab])){
+    const button=document.createElement('button');
+    button.className='pill';
+    button.textContent=title;
+    button.dataset.id=id;
+    button.onclick=()=>{s.filter=id;refresh()};
+    select.append(button);
+  }
+}
+function refresh(){state.limit=24;paint()}
+function picture(url,main=false){
+  if(!safe(url) || /default-exposiciones/.test(url) || state.dense) return '';
+  return `<div class="photo"><img alt="" decoding="async" ${main?'fetchpriority="high"':'loading="lazy"'} referrerpolicy="no-referrer" src="${esc(url)}"></div>`;
+}
+$('#list').addEventListener('error',event=>{if(event.target.tagName==='IMG') event.target.parentElement.remove()},true);
+function saveButton(x){
+  const on=saved.has(x.key);
+  return `<button class="icon save" aria-pressed="${on}" aria-label="${on?'Quitar de guardados':'Guardar'} · ${esc(x.title||x.artist)}">${icon('saved')}</button>`;
+}
+function details(x,lines,title){
+  return lines.length?`<details ${state.expanded.has(x.key)?'open':''}><summary>${title} ${icon('down')}</summary><ul>${lines.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></details>`:'';
+}
+function story(x,i){
+  const cover=i===0 && tab==='news' && !state.dense;
+  const img=picture(x.image,cover);
+  const date=x.published && new Date(x.published);
+  const when=date ? (dayKey(date)===today ? time(date) : short(dayKey(date))) : '';
+  const count=x.datos?.length||0;
+  const lines=state.dense?[x.que_paso,...(x.datos||[])]:x.datos||[];
+  return `<article class="news ${cover?'cover':''}" data-row="${i}" lang="${x.language==='en'?'en':'es'}">
+    ${cover?img:''}<div class="content">
+      <div class="line"><div class="meta"><span class="num">${String(i+1).padStart(2,'0')}</span><strong>${esc(x.source)}</strong>${when}${x.language==='en'?' · EN':''}</div>${saveButton(x)}</div>
+      <div>${cover?'':img}<h2>${link(x.url,esc(x.title))}</h2></div>
+      <p class="lead">${esc(x.que_paso)}</p>
+      <div class="bottom" lang="es">${details(x,lines,state.dense?'Resumen':count===1?'1 dato más':count+' datos más')}${link(x.url,'Leer original','link')}</div>
+    </div></article>`;
+}
+function venue(x){
+  return x.venue?`<p class="place">${icon('plans')}${esc(x.venue)}</p>`:'';
+}
+function plan(x,i){
+  const lines=[...new Set([x.why_go,...(x.bullets||[])].filter(Boolean))];
+  const photo=picture(x.image_url);
+  return `<article class="plan" data-row="${i}"><div class="content">
+    <div class="line"><div class="label">${esc(x.category||'Madrid')}${x.price?`<span class="price">${esc(x.price)}</span>`:''}</div>${saveButton(x)}</div>
+    <div>${photo}<h2>${link(x.url,esc(x.title))}</h2><p class="range">${icon('calendar')}${esc(range(x))}</p>${venue(x)}</div>
+    ${lines.length?`<p class="lead">${esc(lines[0])}</p>`:''}
+    <div class="meta">${esc([x.topic && x.topic!==x.category?x.topic:"",x.source].filter(Boolean).join(" · "))}</div>
+    <div class="bottom">${details(x,state.dense?lines:lines.slice(1),'Detalles')}${link(x.url,'Ver plan','link')}</div>
+  </div></article>`;
+}
+function gig(x,i){
+  const date=x.start && parsed(x.start);
+  const month=x.start.slice(0,7);
+  const group=tab==='concerts' && state.filter==='all' && date && (!i||month!==rows[i-1].start.slice(0,7));
+  const price=x.price && x.price!=='Consultar'?x.price:'';
+  return `${group?`<h2 class="month">${pretty(date,{month:'long',year:'numeric'})}</h2>`:''}
+  <article class="gig" data-row="${i}">
+    <div class="day">${date?`${pretty(date,{weekday:'short'})}<b>${date.getUTCDate()}</b>${pretty(date,{month:'short'})}<span>${date.getUTCFullYear()}</span>`:'—'}</div>
+    <div class="content">
+      <div class="line"><span class="label">${esc(x.genre||'En directo')}</span>${saveButton(x)}</div>
+      <div>${picture(x.image_url)}<h2>${link(x.buy_link,esc(x.artist))}</h2>
+      ${x.lineup && x.lineup!==x.artist?`<p class="meta">${esc(x.lineup)}</p>`:''}${venue(x)}</div>
+      ${x.notes?`<p class="meta">${esc(x.notes)}</p>`:''}
+      <div class="bottom"><span>${esc(x.source)}</span><strong class="price">${esc(price)}</strong>${link(x.buy_link || x.listing_url,x.buy_link?'Ver ficha':'Agenda','link')}</div>
+    </div>
+  </article>`;
+}
+
+function paint(){
+  const s=state;
+  document.body.classList.toggle('dense',s.dense);
+  $('#density').innerHTML=icon(s.dense?'expand':'list')+(s.dense?'Ampliar':'Compactar');
+  $('#density').setAttribute('aria-label',s.dense?'Ampliar tarjetas':'Compactar tarjetas');
+  for(const button of document.querySelectorAll('#filters button')) button.setAttribute('aria-pressed',String(button.dataset.id===s.filter));
+  const when=s.generated;
+  $('#stamp').textContent=when?'Actualizado '+(dayKey(when)===today?'a las '+time(when):'el '+short(dayKey(when))):'';
+  const items=tab==='saved'?[...saved.values()].reverse():s.items;
+  rows=(items||[]).filter(x=>(tab==='saved'||!x.end||x.end>=today)&&match(x));
+  if(tab==='plans') rows.sort((a,b)=>s.filter==='ending_soon' ? a.end.localeCompare(b.end) :
+    (b.relevance||0)-(a.relevance||0) || Number(a.start>today)-Number(b.start>today) || a.end.localeCompare(b.end));
+  if(tab==='concerts') rows.sort((a,b)=>(s.filter==='taste'&&b.taste_score-a.taste_score)||a.start.localeCompare(b.start));
+  const noun=sections[tab].toLowerCase();
+  $('#results').textContent=items?rows.length+' '+(rows.length===1?(tab==='plans'?'plan':noun.slice(0,-1)):noun):'';
+  let html='';
+  if(!items || !rows.length){
+    const empty=tab==='saved'&&!saved.size;
+    const label=s.error?'No hay conexión con la guía':!items?'Cargando…':empty?'Guarda lo que te interesa':'Sin coincidencias';
+    const follow=s.error?'Reintentar':items&&!empty?'Quitar filtros':'';
+    html=`<div class="empty">${icon(tab)}<h2>${label}</h2>${empty?'Toca el marcador de una tarjeta para volver a verla aquí, en este dispositivo.':''}${follow?`<button class="pill" id="reset">${follow}</button>`:''}</div>`;
+  }else{
+    html=rows.slice(0,s.limit).map((x,i)=>({news:story,plans:plan,concerts:gig})[x.kind](x,i)).join('');
+    if(rows.length>s.limit) html+=`<button id="more" class="pill">Ver ${Math.min(24,rows.length-s.limit)} más ${icon('down')}</button>`;
+  }
+  $('#list').innerHTML=html;
+}
+$('#list').addEventListener('toggle',event=>{
+  const details=event.target;
+  if(details.tagName!=='DETAILS'||!details.isConnected) return;
+  const item=rows[details.closest('article').dataset.row];
+  if(details.open) state.expanded.add(item.key);
+  else state.expanded.delete(item.key);
+},true);
+$('#list').onclick=event=>{
+  const button=event.target.closest('button');
+  if(!button) return;
+  if(button.id==='more'){
+    const firstNew=state.limit;
+    state.limit+=24; paint();
+    const item=$(`[data-row="${firstNew}"]`);
+    if(item){item.tabIndex=-1;item.focus({preventScroll:true})}
+  }else if(button.id==='reset'){
+    if(state.error){load(tab);paint();return}
+    state.q='';state.select='';state.filter='all';$('#query').value='';controls();refresh();
+  }else if(button.classList.contains('save')){
+    const x=rows[button.closest('article').dataset.row];
+    const had=saved.has(x.key);
+    if(had) saved.delete(x.key);
+    else saved.set(x.key,x);
+    if(!persist('bookmarks',[...saved])){
+      if(had) saved.set(x.key,x); else saved.delete(x.key);
+      return;
+    }
+    message(had?'Eliminado de guardados':'Guardado en este dispositivo');
+    if(tab==='saved') paint();
+    else button.outerHTML=saveButton(x);
+  }
+};
+$('#density').onclick=()=>{state.dense=!state.dense;persist(tab+'.dense',state.dense);paint()};
+function search(open){
+  $('#finder').hidden=!open;
+  $('#search').setAttribute('aria-expanded',String(open));
+  if(open){window.scrollTo(0,0);$('#query').focus()}
+  else {state.q='';$('#query').value='';refresh();$('#search').focus()}
+}
+$('#search').onclick=()=>search($('#finder').hidden);
+$('#close').onclick=()=>search(false);
+$('#query').onkeydown=event=>{if(event.key==='Escape') search(false)};
+$('#query').oninput=event=>{state.q=event.target.value;refresh()};
+$('#up').onclick=()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+addEventListener('scroll',()=>$('#up').hidden=scrollY<600,{passive:true});
+function show(){
+  if(state) state.y=scrollY;
+  const key=location.hash.slice(1);
+  tab=Object.hasOwn(sections,key)?key:'news';
+  state=states[tab];
+  document.body.dataset.view=tab;
+  for(const a of document.querySelectorAll('nav a')){
+    if(a.hash==='#'+tab) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
+  }
+  $('h1').textContent=sections[tab];
+  document.title=sections[tab]+' · La Guía Ferlín';
+  $('#kicker').textContent=({news:pretty(new Date(),{weekday:'long',day:'numeric',month:'long'}),plans:'Madrid · Agenda cultural',concerts:'Madrid · Metal y rock',saved:'En este dispositivo'})[tab];
+  $('#query').placeholder=hints[tab];
+  $('#query').value=state.q;
+  $('#finder').hidden=!state.q;
+  $('#search').setAttribute('aria-expanded',String(!!state.q));
+  controls();paint();
+  $('#filters').scrollLeft=0;
+  window.scrollTo(0,state.y);
+}
+history.scrollRestoration='manual';
+addEventListener('hashchange',show);
+document.addEventListener('visibilitychange',()=>{
+  if(!document.hidden && today!==dayKey(new Date())){
+    today=dayKey(new Date());
+    show();['news','plans','concerts'].forEach(load);
+  }
+});
+show();
+['news','plans','concerts'].forEach(load);
+if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(()=>{});

@@ -1,6 +1,7 @@
 import time
 import re
 import requests
+from urllib.parse import urlparse
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 from src.utils import setup_logging, load_config, normalize_url, clean_text
@@ -99,6 +100,10 @@ class EventScraper:
         source_name = source['name']
         selectors = source.get('selectors', {})
 
+        if source.get('type') == 'municipal':
+            response = self.session.get(url, timeout=25)
+            response.raise_for_status()
+            return self._municipal_events(response.json().get('@graph', []))
         if source.get('type') == 'dynamic':
             html = self._fetch_dynamic(url)
         else:
@@ -152,6 +157,12 @@ class EventScraper:
                         seen_links.add(href)
                         event_links.append(href)
 
+        # Skip share widgets, external adverts and category navigation.
+        host = urlparse(url).hostname.removeprefix('www.')
+        event_links = [u for u in event_links
+                       if urlparse(u).scheme in ('https', 'http')
+                       and (urlparse(u).hostname or '').removeprefix('www.') == host
+                       and not re.search(r'/(?:tag|category|autor|author|page|planes/nuevo)/', u)]
         logger.info(f"  Enlaces únicos a visitar: {len(event_links)}")
 
         for i, link in enumerate(event_links[:max_links], 1):
@@ -168,6 +179,36 @@ class EventScraper:
 
         return all_events
 
+    def _municipal_events(self, rows):
+        categories = {
+            'Exposiciones': 'Exposición', 'Arte': 'Exposición',
+            'CursosTalleres': 'Taller', 'TeatroPerformance': 'Teatro',
+            'CineActividadesAudiovisuales': 'Cine', 'ExcursionesItinerariosVisitas': 'Ruta',
+            'ConferenciasColoquios': 'Conferencia', 'ActividadesCalleArteUrbano': 'Arte urbano',
+            'ItinerariosOtrasActividadesAmbientales': 'Ruta',
+        }
+        events = []
+        for row in rows:
+            kind = (row.get('@type') or '').split('/')[-1]
+            category = categories.get(kind)
+            if not category or re.search(r'niños|familias|jovenes', row.get('audience') or '', re.I):
+                continue
+            start = self._iso_to_display(row.get('dtstart'))
+            end = self._iso_to_display(row.get('dtend'))
+            venue = clean_text(row.get('event-location'))
+            link = row.get('link') or ''
+            if not (start and venue and row.get('title') and link.startswith(('https://', 'http://'))):
+                continue
+            events.append({
+                'titulo': row['title'], 'categoria': category,
+                'descripcion': clean_text(BeautifulSoup(row.get('description') or '', 'html.parser').get_text(' ')),
+                'precio': 'Gratis' if str(row.get('free')) == '1' else clean_text(row.get('price')),
+                'fecha_inicio': start, 'fecha_fin': end or '', 'venue': venue,
+                'enlace': link.replace('http://www.madrid.es/', 'https://www.madrid.es/'),
+                'fuente': 'Ayuntamiento de Madrid',
+            })
+        return events
+
     def _extract_from_page(self, url: str, source_name: str) -> list:
         html = self._fetch_static(url)
         if not html:
@@ -178,19 +219,14 @@ class EventScraper:
 
         events = self._extract_multiple_events(soup, url, source_name)
         if events and len(events) > 1:
-            for e in events:
-                if not e.get('fecha_inicio') and structured_start:
-                    e['fecha_inicio'] = structured_start
-                if not e.get('fecha_fin') and structured_end:
-                    e['fecha_fin'] = structured_end
             logger.info(f"  Extraídos {len(events)} eventos del artículo")
             return events
 
         event = self._extract_single_event(soup, url, source_name)
         if event and event.get('titulo'):
-            if not event.get('fecha_inicio') and structured_start:
+            if structured_start:
                 event['fecha_inicio'] = structured_start
-            if not event.get('fecha_fin') and structured_end:
+            if structured_end:
                 event['fecha_fin'] = structured_end
             return [event]
 
@@ -238,9 +274,11 @@ class EventScraper:
 
             descripcion = self._clean_description_aggressive(' '.join(desc_parts)[:600])
             if descripcion and len(descripcion) >= 50:
-                context_text = heading.parent.get_text() if heading.parent else ''
+                context_text = ' '.join([titulo, *desc_parts])
                 categoria, titulo_limpio = self._categorize_title(titulo, context_text)
                 fecha_inicio, fecha_fin = self._extract_dates(context_text)
+                if not (fecha_inicio or fecha_fin):
+                    continue
                 event = {
                     'titulo': titulo_limpio,
                     'categoria': categoria,
@@ -319,7 +357,8 @@ class EventScraper:
             if re.search(pattern, raw_title.lower()):
                 return None
 
-        full_text = soup.get_text()
+        content = soup.select_one('.entry-content, .event-description, article, main') or soup
+        full_text = content.get_text(' ', strip=True)
         full_text = self._fix_encoding(full_text)
         categoria, titulo_limpio = self._categorize_title(raw_title, full_text)
         fecha_inicio, fecha_fin = self._extract_dates(full_text[:2000])
@@ -423,7 +462,7 @@ class EventScraper:
                 data = _json.loads(script.string or '')
                 if isinstance(data, list):
                     data = data[0]
-                start = data.get('startDate') or data.get('datePublished') or data.get('dateCreated')
+                start = data.get('startDate')
                 end = data.get('endDate')
                 if start or end:
                     return self._iso_to_display(start), self._iso_to_display(end)
@@ -440,12 +479,6 @@ class EventScraper:
             s = meta_start.get('content', '') if meta_start else ''
             e = meta_end.get('content', '') if meta_end else ''
             return self._iso_to_display(s) or None, self._iso_to_display(e) or None
-
-        time_tags = soup.find_all('time', datetime=True)
-        if len(time_tags) >= 2:
-            return self._iso_to_display(time_tags[0]['datetime']), self._iso_to_display(time_tags[-1]['datetime'])
-        elif len(time_tags) == 1:
-            return self._iso_to_display(time_tags[0]['datetime']), None
 
         return None, None
 
@@ -472,8 +505,9 @@ class EventScraper:
             text, re.IGNORECASE)
         if m:
             d1, m1, y1, d2, m2, y2 = m.groups()
-            y1 = y1 or current_year
-            y2 = y2 or y1
+            rollover = int(MONTHS_ES[m2.lower()] < MONTHS_ES[m1.lower()])
+            y1 = y1 or (str(int(y2) - rollover) if y2 else current_year)
+            y2 = y2 or str(int(y1) + rollover)
             return fmt(d1, m1, y1), fmt(d2, m2, y2)
 
         # "desde el X de MES ... hasta el Y de MES"
@@ -483,8 +517,9 @@ class EventScraper:
             text, re.IGNORECASE)
         if m:
             d1, m1, y1, d2, m2, y2 = m.groups()
-            y1 = y1 or current_year
-            y2 = y2 or y1
+            rollover = int(MONTHS_ES[m2.lower()] < MONTHS_ES[m1.lower()])
+            y1 = y1 or (str(int(y2) - rollover) if y2 else current_year)
+            y2 = y2 or str(int(y1) + rollover)
             return fmt(d1, m1, y1), fmt(d2, m2, y2)
 
         # "X de MES al Y de MES"
@@ -493,8 +528,9 @@ class EventScraper:
             text, re.IGNORECASE)
         if m:
             d1, m1, y1, d2, m2, y2 = m.groups()
-            y1 = y1 or current_year
-            y2 = y2 or y1
+            rollover = int(MONTHS_ES[m2.lower()] < MONTHS_ES[m1.lower()])
+            y1 = y1 or (str(int(y2) - rollover) if y2 else current_year)
+            y2 = y2 or str(int(y1) + rollover)
             return fmt(d1, m1, y1), fmt(d2, m2, y2)
 
         # "hasta el X de MES"
@@ -583,7 +619,7 @@ class EventScraper:
             return 'Gastronomía', title
         elif any(w in cl for w in ['inmersiv', 'experiencia interactiva', 'escape room']):
             return 'Experiencia', title
-        elif any(w in cl for w in ['teatro', 'obra', 'escena', 'actores']):
+        elif any(w in cl for w in ['obra teatral', 'obra de teatro', 'puesta en escena', 'reparto teatral']):
             return 'Teatro', title
         elif any(w in cl for w in ['exposición', 'galería', 'pintura', 'escultura', 'arte']):
             return 'Exposición', title

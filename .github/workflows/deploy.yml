@@ -11,6 +11,8 @@ on:
     branches: [main]
     paths:
       - 'index.html'
+      - 'app.js'
+      - 'styles.css'
       - 'manifest.json'
       - 'sw.js'
       - 'favicon.ico'

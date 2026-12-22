@@ -150,6 +150,7 @@ class EventNormalizer:
             'fecha_fin': fecha_fin,
             'enlace': event.get('enlace', ''),
             'fuente': fuente,
+            'venue': clean_text(event.get('venue', '')),
             'url_fuente': event.get('url_fuente', ''),
             '_extracted_at': datetime.now(MADRID_TZ).isoformat(),
         }

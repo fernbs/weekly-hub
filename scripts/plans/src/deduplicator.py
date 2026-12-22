@@ -61,6 +61,9 @@ class EventDeduplicator:
             # Check for fuzzy duplicate within this batch
             dup_key = None
             for seen_title in seen_titles:
+                prev = deduplicated[seen_titles[seen_title]]
+                if prev.get('venue') and event.get('venue') and prev['venue'] != event['venue']:
+                    continue
                 is_fuzzy = fuzz.ratio(titulo_clean, seen_title) >= 85
                 is_substring = (
                     len(titulo_clean) > 8 and len(seen_title) > 8 and
@@ -121,11 +124,13 @@ class EventDeduplicator:
         url = event.get('enlace')
         if url:
             for h in self.history.values():
-                if h.get('enlace') == url:
+                if h.get('enlace') == url and _clean_title(h.get('titulo', '')) == _clean_title(event.get('titulo', '')):
                     return False, h
         # 3. Fuzzy title match
         title_clean = _clean_title(event.get('titulo', ''))
         for h in self.history.values():
+            if h.get('venue') and event.get('venue') and h['venue'] != event['venue']:
+                continue
             h_clean = _clean_title(h.get('titulo', ''))
             if fuzz.ratio(title_clean, h_clean) >= 90:
                 return False, h

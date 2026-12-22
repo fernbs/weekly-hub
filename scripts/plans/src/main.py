@@ -37,7 +37,13 @@ def main():
 
         logger.info("\n[5/7] ENRIQUECIMIENTO CON AI")
         enricher = AIEnricher()
-        enriched = enricher.enrich_events(deduplicated)
+        # Structured municipal records already include a category, dates and venue.
+        municipal = [e for e in deduplicated if e.get('fuente') == 'Ayuntamiento de Madrid']
+        other = [e for e in deduplicated if e.get('fuente') != 'Ayuntamiento de Madrid']
+        enriched = municipal + enricher.enrich_events(other)
+        if not enriched:
+            logger.error("No hay planes válidos. Se conserva la edición anterior.")
+            return 1
 
         logger.info("\n[6/7] GUARDANDO")
         now = get_madrid_now()

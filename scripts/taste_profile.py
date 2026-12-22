@@ -23,10 +23,10 @@ NEGATIVE = {
         "penalty": 6,
         "keywords": [
             "futbol", "football", "soccer", "fifa", "uefa", "laliga", "la liga",
-            "champions league", "real madrid", "barcelona", "atletico",
+            "champions league", "real madrid", "fc barcelona", "atletico de madrid",
             "baloncesto", "basketball", "nba", "tenis", "tennis", "golf",
             "motogp", "formula 1", "formula uno", "boxeo", "boxing", "ufc",
-            "olimpic", "olympic", "mundial de", "world cup", "premier league",
+            "olimpic", "olympic", "mundial de futbol", "world cup", "premier league",
             "goleador", "gol de", "penalti", "penalty kick",
         ],
     },
@@ -34,7 +34,7 @@ NEGATIVE = {
         "penalty": 6,
         "keywords": [
             "celebrity", "celebridad", "famoso", "famosa", "royal", "realeza",
-            "kardashian", "influencer", "gossip", "cotilleo", "corazon",
+            "kardashian", "influencer", "gossip", "cotilleo", "prensa del corazon",
             "reality show", "gran hermano", "operacion triunfo", "horoscopo",
             "horoscope", "zodiac", "signo del zodiaco", "loteria", "lottery",
             "boda de", "divorcio de", "romance", "novia de", "novio de",
@@ -44,7 +44,7 @@ NEGATIVE = {
         "penalty": 6,
         "keywords": [
             "coupon", "coupons", "promo code", "promo codes", "discount code",
-            "discount codes", "promocode", "voucher code", "deals this",
+            "discount codes", "promocode", "voucher code", "deals this", "código descuento", "descuento exclusivo", "contenido patrocinado",
         ],
     },
 }

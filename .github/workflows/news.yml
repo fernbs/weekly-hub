@@ -2,8 +2,13 @@ name: News (daily)
 
 on:
   schedule:
-    - cron: '0 22 * * *'  # Targets delivery before 07:00 CEST. GitHub Actions typically delays 4-6h on public repos, so scheduling at 22:00 UTC (midnight CEST) lands the email around 04:00-06:00 CEST. In winter (CET=UTC+1), midnight local time = 23:00 UTC -- adjust then.
-  workflow_dispatch:
+    # Multiple chances to start despite queue delays. morning.py handles DST.
+    - cron: '37 0,2,4,6 * * *'
+  workflow_dispatch:  # web only
+
+concurrency:
+  group: daily-madrid
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -13,24 +18,31 @@ permissions:
 jobs:
   news:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 355
+    outputs:
+      mode: ${{ steps.clock.outputs.mode }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Check edition and Madrid clock
+        id: clock
+        run: python -u scripts/morning.py gate
       - name: Install deps
+        if: steps.clock.outputs.mode != 'skip'
         run: pip install feedparser requests python-dateutil beautifulsoup4 pytz
       - name: Run news aggregator
+        if: steps.clock.outputs.mode != 'skip'
+        timeout-minutes: 30
         env:
           GROQ_API_KEY:    ${{ secrets.GROQ_API_KEY }}
-          GEMINI_API_KEY:  ${{ secrets.GEMINI_API_KEY }}
-          GMAIL_EMAIL:     ${{ secrets.GMAIL_EMAIL }}
-          GMAIL_PASSWORD:  ${{ secrets.GMAIL_PASSWORD }}
-          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
-          HUB_URL:         ${{ secrets.HUB_URL }}
-        run: python -u scripts/news_aggregator.py   # scripts/ is on sys.path, writes data/news.json at repo root
+        run: python -u scripts/news_aggregator.py
       - name: Commit data
+        if: steps.clock.outputs.mode != 'skip'
         run: |
           git config user.email "action@github.com"
           git config user.name  "GitHub Action"
@@ -44,6 +56,16 @@ jobs:
           done
           exit 1
 
+      - name: Send at 07:00 Europe/Madrid
+        if: steps.clock.outputs.mode == 'morning'
+        env:
+          GMAIL_EMAIL:     ${{ secrets.GMAIL_EMAIL }}
+          GMAIL_PASSWORD:  ${{ secrets.GMAIL_PASSWORD }}
+          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
+          HUB_URL:         ${{ secrets.HUB_URL }}
+        run: python -u scripts/morning.py deliver
+
   deploy:
+    if: always() && needs.news.outputs.mode != 'skip' && needs.news.outputs.mode != ''
     needs: news
     uses: ./.github/workflows/deploy.yml

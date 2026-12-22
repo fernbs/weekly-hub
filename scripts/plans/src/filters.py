@@ -33,6 +33,8 @@ def _strip_accents(text: str) -> str:
 # legal/cookie notices, brand chrome, bare years, etc. Matched on an
 # accent-stripped, lowercased title.
 _JUNK_EXACT = {
+    'exposicion', 'cursos trimestrales', 'exposicion de pintura', 'exposicion escultura',
+    'share on whatsapp', 'para fechas especiales', 'agendas municipales',
     'cartel', 'fechas', 'fecha', 'descripcion', 'precios', 'precio',
     'horario', 'horarios', 'programa', 'programacion', 'contenido',
     'resumen', 'indice', 'contacto', 'ubicacion', 'direccion', 'telefono',
@@ -57,6 +59,8 @@ _JUNK_PATTERNS = [re.compile(p) for p in [
     r'^las?\s+exposiciones\b',
     r'^los?\s+mercadillos\b',
     r'\bque\s+puedes\s+ver\b',
+    r'^(?:servicio de atencion|programa de navidad de educacion)\b',
+    r'^(?:mas planes|consejos para|otras pruebas|despues de reyes: planes)\b',
     r'^planes?\s+para\b',
     r'^que\s+(ver|hacer|visitar)\b',
     r'^\d+\s+(planes|cosas|lugares|sitios|razones|motivos)\b',
@@ -107,7 +111,7 @@ def _is_within_window(fecha_inicio: str, fecha_fin: str, now: datetime,
         return True
 
     if start is None and end is not None:
-        return end >= now
+        return end.date() >= now.date()
 
     if start is not None and end is None:
         if start > horizon:
@@ -117,7 +121,7 @@ def _is_within_window(fecha_inicio: str, fecha_fin: str, now: datetime,
             return open_ended or (now - start).days <= 56
         return True
 
-    return start <= horizon and end >= now
+    return start <= horizon and end.date() >= now.date() and start <= end
 
 
 class EventFilter:
@@ -179,7 +183,7 @@ class EventFilter:
 
         filtered.sort(key=lambda x: x['_score'], reverse=True)
         logger.info(
-            f"\u2713 {len(filtered)} eventos en las pr\u00f3ximas 4 semanas "
+            f"\u2713 {len(filtered)} eventos en las pr\u00f3ximas 8 semanas "
             f"(excluidos: {excluded_junk} basura, {excluded_kw} por keywords, "
             f"{excluded_date} fuera de ventana)"
         )
@@ -192,17 +196,21 @@ class EventFilter:
         event; the returned score adds small free/new tie-breakers for ordering.
         """
         if tp is not None:
-            relevance = tp.score_event(
+            profile = tp.score_event(
                 event.get('titulo', ''),
                 event.get('descripcion', ''),
                 event.get('categoria', ''),
-            )['score']
+            )
+            relevance = profile['score']
+            event['_topic_label'] = profile['label']
         else:
             text = (f"{event.get('titulo', '')} {event.get('descripcion', '')} "
                     f"{event.get('categoria', '')}").lower()
             relevance = (sum(4 for kw in self.include_high if kw in text)
                          + sum(2 for kw in self.include_medium if kw in text))
 
+        if event.get('fuente') == 'Ayuntamiento de Madrid' and event.get('categoria') in ('Ruta', 'Teatro'):
+            relevance = max(relevance, 3)
         event['_relevance'] = relevance
 
         score = relevance
@@ -223,6 +231,6 @@ class EventFilter:
         desc_lead = event.get('descripcion', '')[:300].lower()
         text = titulo + ' ' + desc_lead
         for kw in self.exclude_strict:
-            if kw in text:
+            if re.search(r'\b' + re.escape(kw) + r'\b', text):
                 return False
         return event.get('_relevance', 0) >= self._min_relevance()

@@ -16,6 +16,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -35,7 +37,7 @@ jobs:
           cp scripts/plans/data/plans.json data/plans.json
           git config user.email "action@github.com"
           git config user.name  "GitHub Action"
-          git add data/plans.json scripts/plans/data/events_*.json scripts/plans/data/events.json 2>/dev/null || true
+          git add data/plans.json scripts/plans/data/events_*.json scripts/plans/data/events.json
           git diff --staged --quiet && { echo "No changes"; exit 0; }
           git commit -m "Update plans.json [$(date -u +%Y-%m-%d)]"
           # Plans runs long; news/concerts likely pushed meanwhile. Rebase then push.

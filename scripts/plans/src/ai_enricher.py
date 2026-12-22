@@ -73,9 +73,7 @@ _JSON_SHAPE = """{
     "Por qué es interesante o qué lo hace especial (1 frase)",
     "Detalle práctico clave: lugar, precio, formato o dato concreto"
   ],
-  "why_go": "razón concreta y específica para ir, máximo 12 palabras",
-  "fecha_inicio": "DD de MES de YYYY si aparece claramente en el texto, si no cadena vacía",
-  "fecha_fin": "DD de MES de YYYY si aparece claramente en el texto, si no cadena vacía"
+  "why_go": "razón concreta y específica para ir, máximo 12 palabras"
 }"""
 
 # Note: _JSON_SHAPE has literal { } braces, so it must NOT go through
@@ -105,7 +103,7 @@ EVENTOS:
 Responde SOLO con un array JSON de EXACTAMENTE {n} objetos, en el MISMO orden que
 los eventos de arriba (el objeto i corresponde al Evento i). Sin markdown, sin
 texto extra. Cada objeto tiene esta forma exacta, añadiendo el campo "index":
-{{"index": <número de evento>, "is_real_event": true, "reject_reason": "", "category": "...", "clean_title": "...", "points": ["...", "...", "..."], "why_go": "...", "fecha_inicio": "", "fecha_fin": ""}}"""
+{{"index": <número de evento>, "is_real_event": true, "reject_reason": "", "category": "...", "clean_title": "...", "points": ["...", "...", "..."], "why_go": "..."}}"""
 
 
 class AIEnricher:
@@ -155,7 +153,7 @@ class AIEnricher:
                         logger.warning(
                             f"    Lote devolvió {len(results)}/{len(batch)} — "
                             f"fallback por evento")
-                    results = [self._call_groq(e) for e in batch]
+                    results = [None if self._budget_exhausted else self._call_groq(e) for e in batch]
 
             for event, result in zip(batch, results):
                 kept, was_rejected = self._apply_result(event, result)
@@ -168,8 +166,8 @@ class AIEnricher:
                 time.sleep(2)  # stay comfortably under 30 req/min
 
         if self._budget_exhausted:
-            logger.warning("Presupuesto de Groq agotado durante el enriquecimiento; "
-                           "eventos restantes conservados sin why_go/categoría AI")
+            logger.warning("Groq no disponible durante el enriquecimiento, "
+                           "se conservan los eventos con datos de origen")
 
         logger.info(f"✓ Resultado AI: {len(enriched)} válidos, {rejected} rechazados")
         return enriched
@@ -182,7 +180,7 @@ class AIEnricher:
           - (False, True): AI said not a real event, drop it
           - (True, False) with defaults: API failed, keep with defaults
         """
-        if result is None:
+        if not isinstance(result, dict) or type(result.get('is_real_event')) is not bool:
             # API failed — keep with defaults so we don't lose events.
             event['emoji']  = CATEGORY_EMOJIS.get(event.get('categoria', 'Evento'), '📌')
             event.setdefault('points', [])
@@ -194,9 +192,11 @@ class AIEnricher:
                         f"({result.get('reject_reason', '')})")
             return False, True
 
-        if result.get('clean_title', '').strip():
+        if isinstance(result.get('clean_title'), str) and result['clean_title'].strip():
             event['titulo'] = result['clean_title'].strip()
-        cat = result.get('category', '').strip() or event.get('categoria', 'Evento')
+        cat = str(result.get('category') or '').strip()
+        if cat not in CATEGORY_EMOJIS:
+            cat = event.get('categoria', 'Evento')
         event['categoria'] = cat
         event['emoji']     = CATEGORY_EMOJIS.get(cat, '📌')
 
@@ -208,11 +208,7 @@ class AIEnricher:
 
         event['why_go'] = str(result.get('why_go', '')).strip()
 
-        if not event.get('fecha_inicio') and str(result.get('fecha_inicio', '')).strip():
-            event['fecha_inicio'] = result['fecha_inicio'].strip()
-        if not event.get('fecha_fin') and str(result.get('fecha_fin', '')).strip():
-            event['fecha_fin'] = result['fecha_fin'].strip()
-
+        # Dates must come from the listing.
         return True, False
 
     def _call_groq_batch(self, events: list):
@@ -233,9 +229,9 @@ class AIEnricher:
             events_block="\n\n".join(blocks),
         )
         data = self._post({
-            "model": "llama-3.3-70b-versatile",
+            "model": os.getenv("PLANS_MODEL", "openai/gpt-oss-20b"),
             "messages": [{"role": "user", "content": prompt}],
-            "max_tokens": min(2200, 300 * len(events)),
+            "max_completion_tokens": 3000, "reasoning_effort": "low",
             "temperature": 0.1,
         })
         if data is None:
@@ -256,9 +252,9 @@ class AIEnricher:
         for obj in parsed:
             if isinstance(obj, dict) and isinstance(obj.get('index'), int):
                 by_index[obj['index']] = obj
-        if len(by_index) == len(events):
+        if set(by_index) == set(range(1, len(events) + 1)):
             return [by_index.get(i) for i in range(1, len(events) + 1)]
-        return parsed
+        return None
 
     def _call_groq(self, event: dict):
         """Single-event scoring — used as a fallback when a batch fails."""
@@ -270,9 +266,9 @@ class AIEnricher:
             source=event.get('fuente', ''),
         ) + _JSON_SHAPE
         data = self._post({
-            "model": "llama-3.3-70b-versatile",
+            "model": os.getenv("PLANS_MODEL", "openai/gpt-oss-20b"),
             "messages": [{"role": "user", "content": prompt}],
-            "max_tokens": 450,
+            "max_completion_tokens": 800, "reasoning_effort": "low",
             "temperature": 0.1,
         })
         if data is None:
@@ -303,6 +299,10 @@ class AIEnricher:
                     logger.warning(f"    Respuesta inesperada: {e}")
                     return None
 
+            if resp.status_code in (400, 401, 403, 404):
+                self._budget_exhausted = True
+                logger.warning(f"::warning::Groq {resp.status_code}. Se conserva la selección local.")
+                return None
             if resp.status_code == 429:
                 wait = self._retry_after(resp, attempt)
                 # A long wait means the daily budget is spent (not a per-minute

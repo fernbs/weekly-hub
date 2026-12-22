@@ -336,7 +336,7 @@ def export_plans_json(events: list):
     to split events into the three sections the web hub expects.
     """
     os.makedirs('data', exist_ok=True)
-    now = datetime.now()
+    now = get_madrid_now().replace(tzinfo=None)
 
     # Bucket first, keeping the event dicts so we can order by taste relevance
     # (set by the filter as '_relevance') before serializing — plans are shown
@@ -358,7 +358,7 @@ def export_plans_json(events: list):
 
     # Fetch images for events that have a URL but no image yet
     all_serialized = new_events + ending_soon + ongoing
-    missing_img = [s for s in all_serialized if not s.get('image_url') and s.get('url')]
+    missing_img = [s for s in all_serialized if not s.get('image_url') and s.get('url') and s.get('source') != 'Ayuntamiento de Madrid']
     if missing_img:
         logger.info(f"Fetching images for {len(missing_img)} events...")
         for i, s in enumerate(missing_img, 1):
@@ -375,7 +375,7 @@ def export_plans_json(events: list):
         logger.info(f"  Images found: {found}/{len(missing_img)}")
 
     payload = {
-        'generated':   now.isoformat(),
+        'generated':   get_madrid_now().isoformat(),
         'new':         new_events,
         'ending_soon': ending_soon,
         'ongoing':     ongoing,
@@ -411,7 +411,10 @@ def _serialize_event(e: dict, section: str) -> dict:
         'date_end':        e.get('fecha_fin_es')    or date_end_raw,
         'date_start_raw':  date_start_raw,
         'date_end_raw':    date_end_raw,
-        'venue':           '',
+        'venue':           e.get('venue', ''),
+        'source':          e.get('fuente', ''),
+        'relevance':       e.get('_relevance', 0),
+        'topic':           e.get('_topic_label', ''),
         'url':             e.get('enlace') or e.get('url', ''),
         'image_url':       '',
         'bullets':         points,
