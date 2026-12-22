@@ -3,13 +3,17 @@ from datetime import datetime
 import json
 from pathlib import Path
 import os
+import shutil
+import subprocess
 import sys
+import tempfile
 import time
 from zoneinfo import ZoneInfo
 
 MADRID = ZoneInfo("Europe/Madrid")
 EDITION = Path("data/news.json")
 RECEIPT = Path("state/mail-date.txt")
+COVERAGE = Path("coverage.json")
 
 
 def now():
@@ -53,8 +57,74 @@ def gate():
         print(f"mode={mode}", file=out)
     if mode == "morning":
         wait_until(target(start, 5, 30))
+        # Leave time for a second pass even when GitHub starts late.
+        first_seconds = max(180, min(1800, int(target(start, 6, 32).timestamp() - now().timestamp())))
+        with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+            print(f"first_seconds={first_seconds}", file=out)
         if now() >= target(start):
             print("::warning::Late start. Deliver as soon as the edition is ready.")
+
+
+def verified_gain(first, candidate, report, day):
+    """Only promote a larger same-day edition preserving every accepted article."""
+    if datetime.fromisoformat(candidate["generated"]).astimezone(MADRID).date() != day:
+        raise ValueError("Wrong recovery date")
+    saved = {x["url"]: x for x in first["articles"] if x.get("conclusion")}
+    refreshed = {x["url"]: x for x in candidate["articles"]}
+    if not refreshed or len(refreshed) != len(candidate["articles"]) or candidate["count"] != len(refreshed):
+        raise ValueError("Duplicate or incomplete recovery")
+    if any(not x.get(k) for x in refreshed.values() for k in ("title","que_paso","lectura","conclusion")):
+        raise ValueError("Incomplete briefing")
+    if any(refreshed.get(url) != item for url,item in saved.items()):
+        raise ValueError("Existing briefing changed")
+    if set(refreshed) != {x["url"] for x in report if x["status"]=="complete"}:
+        raise ValueError("Coverage does not match the recovery")
+    return len(refreshed) - len(saved)
+
+
+def recover():
+    """Run the same retry engine in isolation, bounded by the Madrid send window."""
+    start = now()
+    day = start.date()
+    if not authorized() or RECEIPT.read_text().strip()==day.isoformat():
+        print("No recovery due")
+        return
+    cutoff = target(start, 6, 45)
+    if start >= cutoff:
+        print("Late start, prioritizing first edition")
+        return
+    first = json.loads(EDITION.read_text())
+    if not first["articles"] or datetime.fromisoformat(first["generated"]).astimezone(MADRID).date()!=day:
+        raise ValueError("Missing or stale initial edition")
+    wait_until(target(start, 6, 10))
+    remaining = int(cutoff.timestamp() - now().timestamp())
+    if remaining < 120:
+        print("Insufficient time before publication, keeping first edition")
+        return
+    # The child can write only its staged edition. A timeout, a partial write
+    # or a provider failure cannot corrupt the first pass.
+    with tempfile.TemporaryDirectory(dir=EDITION.parent) as tmp:
+        work = Path(tmp).resolve()
+        source = work / "reference"
+        source.mkdir()
+        (work / "data").mkdir()
+        shutil.copyfile(EDITION, source / "news.json")
+        shutil.copyfile(COVERAGE, source / "coverage.json")
+        env = dict(os.environ, RETRY_FOLDER=str(source), COVERAGE_PATH="coverage.json",
+                   ONLY_ROUTER="false", INCLUDE_FRESH="true",
+                   NEWS_BUDGET_SECONDS=str(min(1800, remaining-75)))
+        script = Path(__file__).resolve().with_name("news_aggregator.py")
+        subprocess.run([sys.executable, "-u", str(script)], cwd=work, env=env,
+                       timeout=remaining, check=True)
+        updated = work / "data/news.json"
+        report = work / "coverage.json"
+        gain = verified_gain(first, json.loads(updated.read_text()), json.loads(report.read_text()), day)
+        if gain and now() < cutoff:
+            report.replace(COVERAGE)
+            updated.replace(EDITION)
+            print(f"Recovered {gain} additional briefings before publication")
+        else:
+            print("Keeping first edition")
 
 
 def deliver(preview=False):
@@ -91,4 +161,4 @@ def deliver(preview=False):
 
 
 if __name__ == "__main__":
-    {"gate": gate, "deliver": deliver, "preview": lambda: deliver(True)}[sys.argv[1]]()
+    {"gate": gate, "recover": recover, "deliver": deliver, "preview": lambda: deliver(True)}[sys.argv[1]]()

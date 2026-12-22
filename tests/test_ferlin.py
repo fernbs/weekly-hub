@@ -309,6 +309,32 @@ class News(unittest.TestCase):
                 self.assertEqual(stories[0],fixed)
                 self.assertEqual(stories[1]["conclusion"],self.end)
 
+    def test_morning_prioritizes_pending_then_recent_and_avoids_duplicates(self):
+        import tempfile
+        from contextlib import chdir
+        with tempfile.TemporaryDirectory() as folder, chdir(folder):
+            Path("data").mkdir()
+            fixed = dict(self.item,conclusion=self.end,que_paso=self.fact,lectura=self.reading)
+            pending = dict(self.item,url="https://example.org/2",title="Los horarios de la red",language="es")
+            newest = dict(pending,url="https://example.org/3",title="Inversión en centros de salud",date=datetime(2026,1,1,5,45))
+            old = dict(newest,url="https://example.org/4",title="Cambios en la tasa de desempleo",date=datetime(2026,1,1,3,10))
+            duplicate = dict(newest,url="https://example.org/5",title=fixed["title"])
+            Path("news.json").write_text(json.dumps({"generated":datetime.now(news.ZoneInfo("Europe/Madrid")).isoformat(),
+                                                    "articles":[fixed]}))
+            Path("coverage.json").write_text(json.dumps([dict(fixed,status="complete",published="2026-01-01T04:30:00Z"),
+                                                        dict(pending,status="validation")]))
+            def process(articles):
+                Path("report.json").write_text(json.dumps([dict(url=x["url"],status="complete") for x in articles]))
+                return [dict(x,published="2026-01-01T05:45:00Z",image_url="",summary=dict(
+                    origin="rss",que_paso=self.fact,datos=[],lectura=self.reading,conclusion=self.end)) for x in articles]
+            with patch.dict(os.environ, {"COVERAGE_PATH":"report.json","INCLUDE_FRESH":"true"},clear=True), \
+                 patch.object(news,'desk',editor.Editor()), patch.object(news,'process_batch',side_effect=process) as run:
+                news.retry_pending([newest,old,duplicate,pending,self.item],folder)
+                run.assert_called_once_with([pending,newest])
+            result=json.loads(Path("data/news.json").read_text())
+            self.assertEqual([x["url"] for x in result["articles"]],[newest["url"],fixed["url"],pending["url"]])
+            self.assertEqual(result["articles"][1],fixed)
+
     def test_allowance_probe_handles_zero_and_missing(self):
         with patch.dict(os.environ, {"OPENROUTER_API_KEY":"test"},clear=True), \
              patch.object(requests,"get") as get:

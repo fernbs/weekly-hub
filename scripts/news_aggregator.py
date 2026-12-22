@@ -361,15 +361,16 @@ def generate_email_html(summaries, stats):
     date_es = now.strftime("%d/%m/%Y")
     c = _C
 
+    full = [x for x in summaries if all(x["summary"].get(k) for k in ("que_paso","lectura","conclusion"))]
+    link_title = f"Ver los {len(full)} resúmenes en la web" if len(full)>1 else "Ver todo en la web"
     hub_btn = (
         f'<tr><td style="background:{c["surf2"]};padding:12px 32px;text-align:center;border-bottom:1px solid {c["line"]};">'
         f'<a href="{hub_url}" target="_blank" style="display:inline-block;background:{c["sky"]};'
         f'color:{c["bg"]};text-decoration:none;font-size:12px;font-weight:800;letter-spacing:1px;'
         f'text-transform:uppercase;padding:9px 22px;border-radius:6px;font-family:Arial,Helvetica,sans-serif;">'
-        f'Ver todo en la web &#8594;</a></td></tr>'
+        f'{link_title} &#8594;</a></td></tr>'
     ) if hub_url else ""
 
-    full = [x for x in summaries if all(x["summary"].get(k) for k in ("que_paso","lectura","conclusion"))]
     summaries = full or summaries
     cards = ""
     included = 0
@@ -555,7 +556,7 @@ def process_batch(articles):
 
 
 def retry_pending(feed, folder):
-    """Retry unresolved links in an automatic preview without overwriting accepted stories."""
+    """Retry unresolved links without overwriting accepted stories."""
     folder = Path(folder)
     original = json.loads((folder/"news.json").read_text())
     zone = ZoneInfo("Europe/Madrid")
@@ -570,6 +571,18 @@ def retry_pending(feed, folder):
     current = {x["url"]:x for x in feed}
     pending = [current[x["url"]] for x in coverage if x["url"] in current and
                x["status"] in ("validation","unavailable","thin input","breve")]
+    fresh = []
+    if os.getenv("INCLUDE_FRESH")=="true":
+        # Priority goes to unresolved stories. Only add genuinely newer RSS
+        # entries, not older stories that missed the initial volume cap.
+        dates = [x["published"] for x in coverage if x.get("published")]
+        since = datetime.fromisoformat(max(dates) if dates else original["generated"])
+        since = since.astimezone(ZoneInfo("UTC")).replace(tzinfo=None)
+        fresh = [x for x in feed if x["url"] not in by_url and x.get("date") and x["date"]>since
+                 and not any(similar(x["title"],row["title"])>0.72 for row in coverage)]
+        fresh = fresh[:max(0,tp.MAX_ARTICLES-len(pending))]
+        print("Fresh candidates:",len(fresh))
+        pending.extend(fresh)
     if pending:
         print("Retry candidates:",len(pending))
         if os.getenv("ONLY_ROUTER")=="true":
@@ -587,8 +600,10 @@ def retry_pending(feed, folder):
                  language=item["language"],image=item["image_url"],published=item["published"],
                  **{k:s[k] for k in ("origin","que_paso","datos","lectura","conclusion")})
         for row in revisions:
-            if row["status"]!="unavailable":
+            if row["status"]!="unavailable" or row["url"] not in by_url:
                 by_url[row["url"]] = row
+    if fresh:
+        by_url = {**{x["url"]:by_url[x["url"]] for x in fresh}, **by_url}
     if not accepted:
         raise ValueError("Recovery produced no validated summaries")
     original.update(articles=[accepted[url] for url in by_url if url in accepted],
