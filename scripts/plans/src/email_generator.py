@@ -329,6 +329,48 @@ def _fetch_event_image(event_url: str, source_url: str, title: str) -> str:
     return ''
 
 
+def match_photos(items, index):
+    import unicodedata
+    def slug(text):
+        ascii_text = unicodedata.normalize("NFKD", text).encode("ascii","ignore").decode()
+        return re.sub(r"[^a-z0-9]+", "-", ascii_text.lower()).strip("-")
+
+    listings = set(re.findall(r'<loc>https://www\.hoymadrid\.app/planes/([a-z0-9-]+)/</loc>', index))
+    for item in items:
+        if item.get('image_url') or item.get('source') != 'Ayuntamiento de Madrid':
+            continue
+        title, venue = slug(item['title']), slug(item.get('venue') or '')
+        if not title or not venue:
+            continue
+        key = title + '-' + venue
+        matches = [s for s in listings if s == key or s == key+'-madrid']
+        if len(matches) == 1:
+            yield item, 'https://www.hoymadrid.app/planes/' + matches[0] + '/'
+
+
+def add_municipal_photos(items):
+    import time
+    try:
+        index = requests.get('https://www.hoymadrid.app/sitemap-eventos.xml',timeout=15)
+        index.raise_for_status()
+    except requests.RequestException:
+        logger.warning('No se pudo consultar el índice de fotografías')
+        return
+    start = time.monotonic()
+    count = 0
+    for item, url in match_photos(items, index.text):
+        if time.monotonic() - start > 240:
+            break
+        img = _og_image_from_url(url)
+        if img and not re.search(r'default|logo|placeholder', img, re.I):
+            item['image_url'] = img
+            item['image_source'] = url
+            count += 1
+        time.sleep(0.55)
+    logger.info('Imágenes municipales verificadas por título y recinto: %d', count)
+
+
+
 def export_plans_json(events: list):
     """
     Write data/plans.json for the weekly-hub GitHub Pages site.
@@ -358,6 +400,7 @@ def export_plans_json(events: list):
 
     # Fetch images for events that have a URL but no image yet
     all_serialized = new_events + ending_soon + ongoing
+    add_municipal_photos(all_serialized)
     missing_img = [s for s in all_serialized if not s.get('image_url') and s.get('url') and s.get('source') != 'Ayuntamiento de Madrid']
     if missing_img:
         logger.info(f"Fetching images for {len(missing_img)} events...")

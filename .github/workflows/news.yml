@@ -1,10 +1,19 @@
 name: News (daily)
+run-name: ${{ (github.event_name == 'schedule' || inputs.delivery) && 'Madrid morning delivery' || 'News preview' }}
 
 on:
   schedule:
     # Multiple chances to start despite queue delays. morning.py handles DST.
-    - cron: '37 0,2,4,6,22 * * *'
-  workflow_dispatch:  # web only
+    - cron: '23 0,1,2,3,4,5,6,7,9,12,15,18,20,22 * * *'
+  workflow_dispatch:
+    inputs:
+      delivery:
+        type: boolean
+        description: Recover today's unsent edition (Madrid)
+        default: false
+
+env:
+  DELIVERY: ${{ inputs.delivery && 'true' || 'false' }}
 
 concurrency:
   group: daily-madrid
@@ -17,6 +26,7 @@ permissions:
 
 jobs:
   news:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 355
     outputs:
@@ -36,11 +46,17 @@ jobs:
         if: steps.clock.outputs.mode != 'skip'
         run: pip install feedparser requests python-dateutil beautifulsoup4 pytz
       - name: Run news aggregator
+        id: collect
+        continue-on-error: true
         if: steps.clock.outputs.mode != 'skip'
         timeout-minutes: 30
         env:
           GROQ_API_KEY:    ${{ secrets.GROQ_API_KEY }}
         run: python -u scripts/news_aggregator.py
+      - name: Recover from publisher outages with a fresh RSS edition
+        if: steps.collect.outcome == 'failure'
+        timeout-minutes: 7
+        run: RSS_ONLY=1 python -u scripts/news_aggregator.py
       - name: Validate the morning digest without sending
         if: steps.clock.outputs.mode != 'skip'
         run: python -u scripts/morning.py preview
@@ -62,15 +78,16 @@ jobs:
   # Publish while the mail worker waits, so the link is ready at 07:00.
   mail:
     needs: news
-    if: needs.news.outputs.mode == 'morning' && github.event_name == 'schedule'
+    if: needs.news.outputs.mode == 'morning'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 130
     permissions:
-      contents: read
+      contents: write
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -82,6 +99,18 @@ jobs:
           RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
           HUB_URL:         ${{ secrets.HUB_URL }}
         run: python -u scripts/morning.py deliver
+      - name: Save receipt after Gmail accepts the message
+        run: |
+          git config user.email "action@github.com"
+          git config user.name "GitHub Action"
+          git add state/mail-date.txt
+          git diff --cached --quiet && exit 0
+          git commit -m "Record Madrid newsletter delivery"
+          for wait in 1 4 10 30 60; do
+            git pull --rebase origin main && git push && exit 0
+            sleep "$wait"
+          done
+          exit 1
 
   deploy:
     if: needs.news.outputs.mode != 'skip'

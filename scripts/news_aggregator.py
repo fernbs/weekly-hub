@@ -285,7 +285,7 @@ def choose_sentences(title, lines):
 
 def summarize_article(article):
     title = article["title"]
-    content, image = fetch_article_content_and_image(article["url"])
+    content, image = ("", "") if os.getenv("RSS_ONLY") else fetch_article_content_and_image(article["url"])
     image = image or article.get("rss_image", "")
     for origin, text in (("article", content), ("rss", article.get("description", ""))):
         lines = evidence.candidates(title, text)
@@ -491,9 +491,16 @@ def send_email(subject, html_content):
     msg.attach(MIMEText(html_content, "html", "utf-8"))
     try:
         context = ssl.create_default_context()
-        with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=context) as server:
+        server = smtplib.SMTP_SSL("smtp.gmail.com", 465, context=context, timeout=30)
+        try:
             server.login(sender, password)
             server.send_message(msg)
+        finally:
+            # A broken QUIT after a successful DATA reply must not cause another send.
+            try:
+                server.close()
+            except OSError:
+                pass
         print("Email sent")
         return True
     except Exception as e:
@@ -523,7 +530,7 @@ def main():
     summaries, failed = [], 0
     for i, art in enumerate(articles, 1):
         print(f"\n[{i}/{len(articles)}] {art['title'][:65]}")
-        if i > 1:
+        if i > 1 and not os.getenv("RSS_ONLY"):
             time.sleep(1)
         summary, image_url = summarize_article(art)
         if summary:
