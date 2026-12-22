@@ -1,5 +1,5 @@
-const CACHE = 'ferlin-v10';
-const PRECACHE = ['./', './index.html', './app.js?v=10', './styles.css?v=10', './manifest.json'];
+const CACHE = 'ferlin-v11';
+const PRECACHE = ['./', './index.html', './app.js?v=11', './styles.css?v=11', './manifest.json'];
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {

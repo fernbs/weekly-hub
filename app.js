@@ -7,6 +7,7 @@ const paths = {
   plans:'M12 22S4 15 4 9a8 8 0 0 1 16 0c0 6-8 13-8 13z M15 9a3 3 0 1 1-6 0 3 3 0 0 1 6 0',
   concerts:'M3 10v4m4-8v12m5-16v20m5-15v10m4-7v4',
   saved:'M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z',
+  menu:'M3 5h18M3 12h18M3 19h18',
   search:'M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0M16 16l5 5',
   sun:'M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4',
   moon:'M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10z',
@@ -79,6 +80,48 @@ function setTheme(light){
 setTheme(read('light',true));
 $('#theme').onclick=()=>{const light=!document.documentElement.classList.contains('light'); setTheme(light); persist('light',light)};
 $('nav').innerHTML=Object.entries(sections).map(([id,name])=>`<a href="#${id}">${icon(id)}${name}</a>`).join('');
+const menu=$('#menu'), navigation=$('#sections'), actions=$('.actions');
+const desktop=matchMedia('(min-width:820px)');
+function toggleMenu(open){
+  menu.setAttribute('aria-expanded',String(open));
+  menu.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú');
+  menu.innerHTML=icon(open?'close':'menu');
+  navigation.classList.toggle('open',open);
+}
+function layoutMenu(){
+  toggleMenu(false);
+  // Keep the tab order consistent with the header on both layouts.
+  if(desktop.matches){
+    actions.before(navigation);
+    actions.prepend($('#theme'));
+  }else{
+    actions.after(navigation);
+    navigation.append($('#theme'));
+  }
+}
+layoutMenu();
+desktop.addEventListener('change',layoutMenu);
+menu.onclick=()=>toggleMenu(!navigation.classList.contains('open'));
+navigation.addEventListener('click',event=>{
+  if(!desktop.matches && event.target.closest('a')){
+    toggleMenu(false);
+    menu.focus({preventScroll:true});
+  }
+});
+function closeOutside(event){
+  if(!navigation.classList.contains('open')) return;
+  // The button swaps its SVG before the click reaches the document.
+  const path=event.composedPath();
+  if(!path.includes(navigation) && !path.includes(menu)) toggleMenu(false);
+}
+document.addEventListener('click',closeOutside);
+document.addEventListener('focusin',closeOutside);
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape' && navigation.classList.contains('open')){
+    toggleMenu(false);
+    menu.focus({preventScroll:true});
+  }
+});
 for(const id of ['search','close','up']) $('#'+id).innerHTML=icon(id);
 
 function normalize(kind,item,bucket=''){
@@ -340,6 +383,7 @@ $('#query').oninput=event=>{state.q=event.target.value;refresh()};
 $('#up').onclick=()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
 addEventListener('scroll',()=>$('#up').hidden=scrollY<600,{passive:true});
 function show(){
+  if(navigation.classList.contains('open')) toggleMenu(false);
   if(viewer.open) viewer.close();
   if($('#taste').open) $('#taste').close('cancel');
   if(state) state.y=scrollY;

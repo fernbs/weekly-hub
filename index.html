@@ -29,8 +29,8 @@
   <link rel="apple-touch-startup-image" media="screen and (device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3)" href="splash/splash-1284x2778.png">
   <link rel="apple-touch-startup-image" media="screen and (device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3)" href="splash/splash-1179x2556.png">
   <link rel="apple-touch-startup-image" media="screen and (device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3)" href="splash/splash-1290x2796.png">
-  <link rel="stylesheet" href="./styles.css?v=10">
-  <script defer src="./app.js?v=10"></script>
+  <link rel="stylesheet" href="./styles.css?v=11">
+  <script defer src="./app.js?v=11"></script>
 </head>
 <body data-view="news">
   <header>
@@ -38,10 +38,11 @@
       <a class="brand" href="#news" aria-label="La Guía Ferlín, noticias">
         <span>La Guía <i>Ferlín</i><b>.</b></span>
       </a>
-      <nav aria-label="Secciones"></nav>
+      <nav id="sections" aria-label="Secciones"></nav>
       <div class="actions">
         <button id="theme" class="icon"></button>
         <button id="search" class="icon" aria-expanded="false" aria-controls="finder" aria-label="Buscar"></button>
+        <button id="menu" class="icon" aria-expanded="false" aria-controls="sections" aria-label="Abrir menú"></button>
       </div>
     </div>
   </header>
