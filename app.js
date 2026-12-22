@@ -1,6 +1,7 @@
 'use strict';
 const $ = selector => document.querySelector(selector);
 const paths = {
+  tune:'M3 7h3m5 0h10M3 17h10m5 0h3M11 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m7 10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0',
   news:'M4 4h13v16H5a2 2 0 0 1-2-2V4zM17 8h4v10a2 2 0 0 1-2 2h-2M7 8h6M7 12h6M7 16h3',
   plans:'M12 22S4 15 4 9a8 8 0 0 1 16 0c0 6-8 13-8 13z M15 9a3 3 0 1 1-6 0 3 3 0 0 1 6 0',
   concerts:'M3 10v4m4-8v12m5-16v20m5-15v10m4-7v4',
@@ -46,6 +47,26 @@ function message(text){
   timer=setTimeout(()=>$('#toast').textContent='',2300);
 }
 const saved = new Map(read('bookmarks',[]));
+let tastes=new Set(read('tastes',[]));
+const preferred=x=>tastes.has(x.category)||tastes.has(x.topic);
+function pickInterests(){
+  const topics=new Set([...tastes,...states.plans.items.flatMap(x=>[x.topic,x.category]).filter(Boolean)]);
+  $('#interests').innerHTML=[...topics].sort((a,b)=>a.localeCompare(b,'es')).map(t=>
+    `<label><input type="checkbox" value="${esc(t)}" ${tastes.has(t)?'checked':''}><span class="pill">${esc(t)}</span></label>`).join('');
+  $('#taste').returnValue='';
+  $('#taste').showModal();
+}
+$('#cancel').innerHTML=icon('close');
+$('#clear').onclick=()=>document.querySelectorAll('#interests input').forEach(el=>el.checked=false);
+$('#taste').onclose=()=>{
+  if($('#taste').returnValue!=='apply') return;
+  const values=[...document.querySelectorAll('#interests input:checked')].map(el=>el.value);
+  if(!persist('tastes',values)) return;
+  tastes=new Set(values);
+  controls();refresh();
+  const matches=rows.filter(preferred).length;
+  message(tastes.size?`${matches} planes afines en esta selección`:'Orden habitual restaurado');
+};
 const states = Object.fromEntries(Object.keys(sections).map(k=>[k,{filter:'all',select:'',q:'',limit:24,y:0,expanded:new Set(),dense:read(k+'.dense',false)}]));
 let tab, state, rows=[], today=dayKey(new Date());
 function setTheme(light){
@@ -102,6 +123,7 @@ function match(x){
   if(tab==='saved') return f===x.kind;
   if(tab==='news') return f==='details'?x.datos?.length:f==='short'?!x.datos?.length:x.language===f;
   if(f==='weekend') return weekend(x);
+  if(f==='ongoing') return x.start && x.start<=today && x.end>=today;
   if(f==='free') return /gratis|gratuit|^0\s*€/.test(fold(x.price));
   return f===x.bucket;
 }
@@ -110,6 +132,14 @@ function controls(){
   const select=$('#filters');
   select.replaceChildren();
   const options={plans:'Categoría',news:'Medio',concerts:'Mes'};
+  if(tab==='plans' && s.items){
+    const prefs=document.createElement('button');
+    prefs.className='pill'+(tastes.size?' custom':'');
+    prefs.innerHTML=icon('tune')+'Mis gustos'+(tastes.size?' · '+tastes.size:'');
+    prefs.setAttribute('aria-haspopup','dialog');
+    prefs.onclick=pickInterests;
+    select.append(prefs);
+  }
   if(options[tab] && s.items){
     const selectBox=document.createElement('select');
     selectBox.setAttribute('aria-label',options[tab]);
@@ -124,6 +154,7 @@ function controls(){
     select.append(selectBox);
   }
   for(const [id,title] of Object.entries(choices[tab])){
+    if(id==='weekend' && s.items && !s.items.some(weekend)) continue;
     const button=document.createElement('button');
     button.className='pill';
     button.textContent=title;
@@ -135,6 +166,7 @@ function controls(){
 function refresh(){state.limit=24;paint()}
 function picture(url,main=false){
   if(!safe(url) || /default-exposiciones/.test(url) || state.dense) return '';
+  url=url.replace(/^http:/i,'https:');
   return `<div class="photo"><img alt="" decoding="async" ${main?'fetchpriority="high"':'loading="lazy"'} referrerpolicy="no-referrer" src="${esc(url)}"></div>`;
 }
 $('#list').addEventListener('error',event=>{if(event.target.tagName==='IMG') event.target.parentElement.remove()},true);
@@ -150,29 +182,40 @@ function story(x,i){
   const img=picture(x.image,cover);
   const date=x.published && new Date(x.published);
   const when=date ? (dayKey(date)===today ? time(date) : short(dayKey(date))) : '';
-  const count=x.datos?.length||0;
-  const lines=state.dense?[x.que_paso,...(x.datos||[])]:x.datos||[];
+  const facts=x.datos||[];
+  const lines=state.dense?[x.que_paso,...facts]:facts.slice(1);
+  const count=lines.length;
   return `<article class="news ${cover?'cover':''}" data-row="${i}" lang="${x.language==='en'?'en':'es'}">
     ${cover?img:''}<div class="content">
       <div class="line"><div class="meta"><span class="num">${String(i+1).padStart(2,'0')}</span><strong>${esc(x.source)}</strong>${when}${x.language==='en'?' · EN':''}</div>${saveButton(x)}</div>
       <div>${cover?'':img}<h2>${link(x.url,esc(x.title))}</h2></div>
       <p class="lead">${esc(x.que_paso)}</p>
+      ${facts.length && !state.dense?`<p class="fact">${esc(facts[0])}</p>`:''}
       <div class="bottom" lang="es">${details(x,lines,state.dense?'Resumen':count===1?'1 dato más':count+' datos más')}${link(x.url,'Leer original','link')}</div>
     </div></article>`;
 }
 function venue(x){
-  return x.venue?`<p class="place">${icon('plans')}${esc(x.venue)}</p>`:'';
+  if(!x.venue) return '';
+  const label=esc(x.venue);
+  const map='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(x.venue+', Madrid, España');
+  return `<p class="place">${icon('plans')}${fold(x.venue)==='madrid'?label:link(map,label)}</p>`;
 }
 function plan(x,i){
   const lines=[...new Set([x.why_go,...(x.bullets||[])].filter(Boolean))];
   const photo=picture(x.image_url);
   return `<article class="plan" data-row="${i}"><div class="content">
-    <div class="line"><div class="label">${esc(x.category||'Madrid')}${x.price?`<span class="price">${esc(x.price)}</span>`:''}</div>${saveButton(x)}</div>
+    <div class="line"><div class="label">${esc(x.category||'Madrid')}${x.price && x.price!=='Consultar'?`<span class="price">${esc(x.price)}</span>`:''}</div>${saveButton(x)}</div>
     <div>${photo}<h2>${link(x.url,esc(x.title))}</h2><p class="range">${icon('calendar')}${esc(range(x))}</p>${venue(x)}</div>
     ${lines.length?`<p class="lead">${esc(lines[0])}</p>`:''}
-    <div class="meta">${esc([x.topic && x.topic!==x.category?x.topic:"",x.source].filter(Boolean).join(" · "))}</div>
+    <div class="meta">${preferred(x)?'<strong>Para ti</strong>':''}${esc([x.topic && x.topic!==x.category?x.topic:"",x.source].filter(Boolean).join(" · "))}</div>
     <div class="bottom">${details(x,state.dense?lines:lines.slice(1),'Detalles')}${link(x.url,'Ver plan','link')}</div>
   </div></article>`;
+}
+function artwork(x){
+  const img=picture(x.image_url);
+  if(img && !/logo|default|placeholder/i.test(x.image_url)) return img;
+  const initials=x.artist.split(/\s+/).slice(0,2).map(w=>w.charAt(0)).join('');
+  return `<div class="photo vinyl" aria-hidden="true"><span>${esc(initials)}</span></div>`;
 }
 function gig(x,i){
   const date=x.start && parsed(x.start);
@@ -184,7 +227,7 @@ function gig(x,i){
     <div class="day">${date?`${pretty(date,{weekday:'short'})}<b>${date.getUTCDate()}</b>${pretty(date,{month:'short'})}<span>${date.getUTCFullYear()}</span>`:'—'}</div>
     <div class="content">
       <div class="line"><span class="label">${esc(x.genre||'En directo')}</span>${saveButton(x)}</div>
-      <div>${picture(x.image_url)}<h2>${link(x.buy_link,esc(x.artist))}</h2>
+      <div>${artwork(x)}<h2>${link(x.buy_link || x.listing_url,esc(x.artist))}</h2>
       ${x.lineup && x.lineup!==x.artist?`<p class="meta">${esc(x.lineup)}</p>`:''}${venue(x)}</div>
       ${x.notes?`<p class="meta">${esc(x.notes)}</p>`:''}
       <div class="bottom"><span>${esc(x.source)}</span><strong class="price">${esc(price)}</strong>${link(x.buy_link || x.listing_url,x.buy_link?'Ver ficha':'Agenda','link')}</div>
@@ -197,13 +240,14 @@ function paint(){
   document.body.classList.toggle('dense',s.dense);
   $('#density').innerHTML=icon(s.dense?'expand':'list')+(s.dense?'Ampliar':'Compactar');
   $('#density').setAttribute('aria-label',s.dense?'Ampliar tarjetas':'Compactar tarjetas');
-  for(const button of document.querySelectorAll('#filters button')) button.setAttribute('aria-pressed',String(button.dataset.id===s.filter));
+  for(const button of document.querySelectorAll('#filters button[data-id]')) button.setAttribute('aria-pressed',String(button.dataset.id===s.filter));
   const when=s.generated;
   $('#stamp').textContent=when?'Actualizado '+(dayKey(when)===today?'a las '+time(when):'el '+short(dayKey(when))):'';
   const items=tab==='saved'?[...saved.values()].reverse():s.items;
   rows=(items||[]).filter(x=>(tab==='saved'||!x.end||x.end>=today)&&match(x));
-  if(tab==='plans') rows.sort((a,b)=>s.filter==='ending_soon' ? a.end.localeCompare(b.end) :
-    (b.relevance||0)-(a.relevance||0) || Number(a.start>today)-Number(b.start>today) || a.end.localeCompare(b.end));
+  if(tab==='plans') rows.sort((a,b)=>Number(preferred(b))-Number(preferred(a)) ||
+    Number(!a.end)-Number(!b.end) || (s.filter==='ending_soon' ? a.end.localeCompare(b.end) :
+    (b.relevance||0)-(a.relevance||0) || Number(a.start>today)-Number(b.start>today) || a.end.localeCompare(b.end)));
   if(tab==='concerts') rows.sort((a,b)=>(s.filter==='taste'&&b.taste_score-a.taste_score)||a.start.localeCompare(b.start));
   const noun=sections[tab].toLowerCase();
   $('#results').textContent=items?rows.length+' '+(rows.length===1?(tab==='plans'?'plan':noun.slice(0,-1)):noun):'';
@@ -265,6 +309,7 @@ $('#query').oninput=event=>{state.q=event.target.value;refresh()};
 $('#up').onclick=()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
 addEventListener('scroll',()=>$('#up').hidden=scrollY<600,{passive:true});
 function show(){
+  if($('#taste').open) $('#taste').close('cancel');
   if(state) state.y=scrollY;
   const key=location.hash.slice(1);
   tab=Object.hasOwn(sections,key)?key:'news';
@@ -282,6 +327,8 @@ function show(){
   $('#search').setAttribute('aria-expanded',String(!!state.q));
   controls();paint();
   $('#filters').scrollLeft=0;
+  const active=$('#filters [aria-pressed=true]');
+  if(active && active.getBoundingClientRect().right>innerWidth) $('#filters').scrollLeft=active.offsetLeft-30;
   window.scrollTo(0,state.y);
 }
 history.scrollRestoration='manual';

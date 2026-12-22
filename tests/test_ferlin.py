@@ -84,6 +84,14 @@ class News(unittest.TestCase):
 
 
 class Concerts(unittest.TestCase):
+    def test_promoter_logo_is_not_a_poster(self):
+        for name in ('metalogo1.png', 'logo-123.jpg', 'poster.png'):
+            url = 'https://example.org/' + name
+            html = f'<meta property="og:image" content="{url}">'
+            with patch.object(requests,'get',return_value=Mock(status_code=200, text=html)):
+                self.assertEqual(gigs.fetch_event_poster('https://example.org/gig'),
+                                 url if name == 'poster.png' else '')
+
     def test_venue_aliases(self):
         day = datetime(2027, 1, 24)
         for a,b in [('Palacio Vistalegre Arena','Palacio Vistalegre'),

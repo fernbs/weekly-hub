@@ -135,3 +135,21 @@ select.chosen{color:var(--accent);border-color:var(--accent)}
 .gig .bottom:not(:has(.link)):not(:has(.price:not(:empty))){padding-block:10px}
 @media(min-width:740px) and (max-width:920px){nav a{font-size:13px;padding:0 6px}nav a svg{display:none}.brand{font-size:17px}.brand i{font-size:20px}}
 @media(max-width:370px){.compact,.gig .photo{display:none}details[open]+.link{position:static}}
+.fact{margin:1px 0 18px;font-size:15px;line-height:1.55;border-left:3px solid var(--accent);padding-left:14px;color:var(--body);text-wrap:pretty}
+.place a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--dim)}
+dialog{overflow:auto;overscroll-behavior:contain;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--text);width:min(490px,100%);max-width:100%;max-height:85dvh;padding:14px 22px 22px}
+dialog::backdrop{background:#0009;backdrop-filter:blur(4px)}
+dialog p{font-size:15px;color:var(--body);margin-top:8px}
+dialog .line{margin:0}
+#interests{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+#interests label{position:relative}
+#interests input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;margin:0}
+#interests input:checked+span,#apply{background:var(--accent);color:var(--ink);border-color:var(--accent)}
+#interests input:checked+span:before{content:'✓'}
+#interests input:focus-visible+span{outline:2px solid var(--text);outline-offset:2px}
+#filters .custom{color:var(--accent);border-color:var(--accent)}
+#clear{font-size:14px;color:var(--body);min-height:44px;text-decoration:underline;text-underline-offset:4px}
+#apply{padding:0 24px;min-height:46px}
+@media(max-width:600px){dialog{margin:auto auto 0;border-radius:22px 22px 0 0;padding-bottom:calc(18px + var(--bottom))}}
+.vinyl{display:grid;place-items:center;background:repeating-radial-gradient(circle,#313331 0 1px,#181a1b 2px 4px);border:1px solid #444;border-radius:50%;box-shadow:0 3px 7px #0003}
+.vinyl span{display:grid;place-items:center;width:52%;height:52%;background:#ff997e;color:#221c18;font-size:12px;letter-spacing:-.4px;font-weight:800;border-radius:50%;text-transform:uppercase}

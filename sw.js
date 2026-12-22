@@ -1,4 +1,4 @@
-const CACHE = 'ferlin-v6';
+const CACHE = 'ferlin-v7';
 const PRECACHE = ['./', './index.html', './app.js', './styles.css', './manifest.json'];
 
 self.addEventListener('install', e => {

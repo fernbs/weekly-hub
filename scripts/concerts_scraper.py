@@ -308,7 +308,9 @@ def fetch_event_poster(url: str) -> str:
             m = re.search(pat, r.text, re.IGNORECASE)
             if m:
                 img = m.group(1).strip()
-                if img.startswith('http'): return img
+                if re.search(r'logo|placeholder|default', img, re.I):
+                    continue
+                if img.startswith('http'): return img.replace('http:', 'https:', 1)
     except Exception: pass
     return ''
 
@@ -318,6 +320,8 @@ def fetch_artist_image_deezer(artist: str) -> str:
         r = requests.get('https://api.deezer.com/search/artist', params={'q': artist, 'limit': 3}, timeout=10)
         if r.status_code == 200:
             for item in r.json().get('data', []):
+                if _norm(item.get('name','')) != _norm(artist):
+                    continue
                 pic = item.get('picture_big') or item.get('picture_medium')
                 if pic and pic.startswith('http') and 'default' not in pic and '/images/artist///' not in pic:
                     return pic
@@ -332,6 +336,8 @@ def fetch_artist_image_itunes(artist: str) -> str:
                 params={'term': query, 'entity': 'musicArtist', 'limit': 5, 'media': 'music'}, timeout=10)
             if r.status_code == 200:
                 for result in r.json().get('results', []):
+                    if _norm(result.get('artistName','')) != _norm(artist):
+                        continue
                     art = result.get('artworkUrl100') or result.get('artworkUrl60')
                     if art: return art.replace('100x100bb', '300x300bb').replace('60x60bb', '300x300bb')
         except Exception: pass
@@ -345,6 +351,9 @@ def fetch_artist_image_wikipedia(artist: str) -> str:
                 f"https://{lang}.wikipedia.org/api/rest_v1/page/summary/{requests.utils.quote(artist)}",
                 headers={'User-Agent': 'MadridMetalConcerts/1.0'}, timeout=10)
             if r.status_code == 200:
+                if not re.search(r'\b(?:band|banda|musician|musico|músico|cantante|grupo|singer)\b',
+                                 r.json().get('description', ''), re.I):
+                    continue
                 img = r.json().get('thumbnail', {}).get('source', '')
                 if img and img.startswith('http'): return re.sub(r'/\d+px-', '/300px-', img)
         except Exception: pass

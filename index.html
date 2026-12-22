@@ -59,6 +59,17 @@
     <div id="list"></div>
     <noscript>Activa JavaScript para cargar la guía.</noscript>
   </main>
+  <dialog id="taste" aria-labelledby="prefTitle">
+    <form method="dialog">
+      <div class="line"><h2 id="prefTitle">Mis gustos</h2><button class="icon" value="cancel" aria-label="Cancelar" id="cancel"></button></div>
+      <p>Los planes de estos temas aparecerán primero en este dispositivo. Podrás seguir viendo toda la agenda.</p>
+      <div id="interests"></div>
+      <div class="line">
+        <button id="clear" type="button">Quitar selección</button>
+        <button id="apply" value="apply" class="pill">Aplicar</button>
+      </div>
+    </form>
+  </dialog>
   <button class="icon" id="up" aria-label="Volver arriba" hidden></button>
   <div id="toast" role="status"></div>
 </body>
