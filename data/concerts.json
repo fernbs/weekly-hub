@@ -1,8 +1,76 @@
 {
-  "generated": "2026-12-22T10:56:37.593906+01:00",
+  "generated": "2026-12-22T11:02:14.388567+01:00",
   "from_date": "2026-12-22",
   "to_date": "2027-02-16",
   "concerts": [
+    {
+      "source": "Sala Nazca",
+      "artist": "Ignite",
+      "lineup": "Ignite en San Sebastián, Oviedo, a Coruña, Jerez, Málaga, Valencia, Madrid y Badalona",
+      "date_str": "15/01/2027 · Viernes",
+      "date_iso": "2027-01-15",
+      "venue": "Sala Nazca",
+      "address": "",
+      "price": "Consultar",
+      "buy_link": "",
+      "listing_url": "https://www.salanazcaconciertos.com/conciertos",
+      "genre": "Melodic Hardcore",
+      "genre_source": "Wikipedia",
+      "taste_score": 2,
+      "notes": "",
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/6ed48adf3a7c77a1d68111343741631a/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "source": "HellPress",
+      "artist": "Vandenberg y Tabü",
+      "lineup": "Vandenberg y Tabü",
+      "date_str": "08/01/2027 · Viernes",
+      "date_iso": "2027-01-08",
+      "venue": "Revi Live",
+      "address": "",
+      "price": "Consultar",
+      "buy_link": "",
+      "listing_url": "https://www.hellpress.com/agenda-conciertos/",
+      "genre": "Hard Rock",
+      "genre_source": "Wikipedia",
+      "taste_score": 1,
+      "notes": "",
+      "image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='65' height='65'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23374151'/><stop offset='100%25' stop-color='%231f2937'/></linearGradient></defs><rect width='65' height='65' rx='6' fill='url(%23g)'/><rect width='65' height='65' rx='6' fill='none' stroke='%234b5563' stroke-width='1'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%239ca3af'>VY</text></svg>"
+    },
+    {
+      "source": "TodoHeavyMetal",
+      "artist": "Warcry",
+      "lineup": "Warcry",
+      "date_str": "09/01/2027 · Sábado",
+      "date_iso": "2027-01-09",
+      "venue": "Movistar Arena",
+      "address": "",
+      "price": "Consultar",
+      "buy_link": "https://www.todoheavymetal.com/index.php/noticias-del-mes/warcry-celebra-su-xxv-aniversario-con-un-concierto-en-madrid",
+      "listing_url": "https://www.todoheavymetal.com/index.php/agenda",
+      "genre": "Heavy Metal",
+      "genre_source": "Wikipedia",
+      "taste_score": 1,
+      "notes": "",
+      "image_url": "https://mcusercontent.com/bc6952f7ca6a98586b672c8f1/images/edd2407f-bec0-9dff-c155-19ba04533747.jpg"
+    },
+    {
+      "source": "Sala Nazca",
+      "artist": "Samsara",
+      "lineup": "Samsara",
+      "date_str": "07/01/2027 · Jueves",
+      "date_iso": "2027-01-07",
+      "venue": "Sala Nazca",
+      "address": "",
+      "price": "Consultar",
+      "buy_link": "",
+      "listing_url": "https://www.salanazcaconciertos.com/conciertos",
+      "genre": "",
+      "genre_source": "",
+      "taste_score": 0,
+      "notes": "",
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/9a7929b63e994ad29155355f7198e476/500x500-000000-80-0-0.jpg"
+    },
     {
       "source": "TNT Radio Rock",
       "artist": "Crucifucked",
@@ -14,8 +82,9 @@
       "price": "Consultar",
       "buy_link": "",
       "listing_url": "",
-      "genre": "Death Metal",
-      "taste_score": 2,
+      "genre": "",
+      "genre_source": "",
+      "taste_score": 0,
       "notes": "",
       "image_url": "https://cdn-images.dzcdn.net/images/artist/23b2c3590c66cdc4524fac626478a0a8/500x500-000000-80-0-0.jpg"
     },
@@ -30,186 +99,11 @@
       "price": "Consultar",
       "buy_link": "",
       "listing_url": "https://www.salanazcaconciertos.com/conciertos",
-      "genre": "Death Metal",
-      "taste_score": 2,
-      "notes": "",
-      "image_url": "https://cdn-images.dzcdn.net/images/artist/b77f2f7ae64288843add495a01bd4eb4/500x500-000000-80-0-0.jpg"
-    },
-    {
-      "source": "MetalCry",
-      "artist": "Dynamite Shakers",
-      "lineup": "Dynamite Shakers",
-      "date_str": "19/01/2027 · Martes",
-      "date_iso": "2027-01-19",
-      "venue": "Sala El Sol",
-      "address": "",
-      "price": "Consultar",
-      "buy_link": "",
-      "listing_url": "",
-      "genre": "Punk",
-      "taste_score": 2,
-      "notes": "",
-      "image_url": "https://cdn-images.dzcdn.net/images/artist/13bbb931abdb73f0ed039aae82483318/500x500-000000-80-0-0.jpg"
-    },
-    {
-      "source": "TodoHeavyMetal",
-      "artist": "Orden Ogan",
-      "lineup": "Orden Ogan y Ensiferum",
-      "date_str": "22/01/2027 · Viernes",
-      "date_iso": "2027-01-22",
-      "venue": "Sala Mon",
-      "address": "",
-      "price": "Consultar",
-      "buy_link": "https://metaltrip.com/orden-ogan-tour/",
-      "listing_url": "https://www.todoheavymetal.com/index.php/agenda",
-      "genre": "Black Metal",
-      "taste_score": 2,
-      "notes": "",
-      "image_url": "https://metaltrip.com/wp-content/uploads/2014/07/metalogo1.png"
-    },
-    {
-      "source": "HellPress",
-      "artist": "Bullet for My Valentine, Pendulum y Dark Divine",
-      "lineup": "Bullet for My Valentine, Pendulum y Dark Divine",
-      "date_str": "22/01/2027 · Viernes",
-      "date_iso": "2027-01-22",
-      "venue": "Palacio Vistalegre",
-      "address": "",
-      "price": "Consultar",
-      "buy_link": "https://metaltrip.com/bullet-for-my-valentine-tour-2/",
-      "listing_url": "https://www.hellpress.com/agenda-conciertos/",
-      "genre": "Metalcore",
-      "taste_score": 2,
-      "notes": "",
-      "image_url": "https://metaltrip.com/wp-content/uploads/2014/07/metalogo1.png"
-    },
-    {
-      "source": "MetalCry",
-      "artist": "Gbh",
-      "lineup": "Gbh",
-      "date_str": "11/02/2027 · Jueves",
-      "date_iso": "2027-02-11",
-      "venue": "",
-      "address": "",
-      "price": "Consultar",
-      "buy_link": "",
-      "listing_url": "",
-      "genre": "Street Punk",
-      "taste_score": 2,
-      "notes": "",
-      "image_url": "https://cdn-images.dzcdn.net/images/artist/4e781addf28234fedfd60496ea1b24e4/500x500-000000-80-0-0.jpg"
-    },
-    {
-      "source": "MetalTrip",
-      "artist": "Cervatana",
-      "lineup": "Cervatana",
-      "date_str": "11/02/2027 · Jueves",
-      "date_iso": "2027-02-11",
-      "venue": "Sala But",
-      "address": "",
-      "price": "Consultar",
-      "buy_link": "https://metaltrip.com/cervatana-en-madrid/",
-      "listing_url": "",
-      "genre": "Death Metal",
-      "taste_score": 2,
-      "notes": "",
-      "image_url": "https://metaltrip.com/wp-content/uploads/2014/07/metalogo1.png"
-    },
-    {
-      "source": "Sala Nazca",
-      "artist": "Samsara",
-      "lineup": "Samsara",
-      "date_str": "07/01/2027 · Jueves",
-      "date_iso": "2027-01-07",
-      "venue": "Sala Nazca",
-      "address": "",
-      "price": "Consultar",
-      "buy_link": "",
-      "listing_url": "https://www.salanazcaconciertos.com/conciertos",
-      "genre": "Hard Rock",
-      "taste_score": 1,
-      "notes": "",
-      "image_url": "https://cdn-images.dzcdn.net/images/artist/9a7929b63e994ad29155355f7198e476/500x500-000000-80-0-0.jpg"
-    },
-    {
-      "source": "TodoHeavyMetal",
-      "artist": "Warcry",
-      "lineup": "Warcry",
-      "date_str": "09/01/2027 · Sábado",
-      "date_iso": "2027-01-09",
-      "venue": "Movistar Arena",
-      "address": "",
-      "price": "Consultar",
-      "buy_link": "https://www.todoheavymetal.com/index.php/noticias-del-mes/warcry-celebra-su-xxv-aniversario-con-un-concierto-en-madrid",
-      "listing_url": "https://www.todoheavymetal.com/index.php/agenda",
-      "genre": "Heavy Metal",
-      "taste_score": 1,
-      "notes": "",
-      "image_url": "https://mcusercontent.com/bc6952f7ca6a98586b672c8f1/images/edd2407f-bec0-9dff-c155-19ba04533747.jpg"
-    },
-    {
-      "source": "MadnessLive",
-      "artist": "U.D.O.",
-      "lineup": "U.D.O. + Striker",
-      "date_str": "24/01/2027 · Domingo",
-      "date_iso": "2027-01-24",
-      "venue": "Revi Live",
-      "address": "",
-      "price": "35,00 € (más gastos)",
-      "buy_link": "https://www.madnesslive.es/es/conciertos-en-madrid/1990-comprar-entrada-udo-striker-madrid.html",
-      "listing_url": "",
-      "genre": "Heavy Metal",
-      "taste_score": 1,
-      "notes": "",
-      "image_url": "https://www.madnesslive.es/img/logo-1681296370.jpg"
-    },
-    {
-      "source": "HellPress",
-      "artist": "Jared James Nichols",
-      "lineup": "Jared James Nichols",
-      "date_str": "12/02/2027 · Viernes",
-      "date_iso": "2027-02-12",
-      "venue": "sala Villanos",
-      "address": "",
-      "price": "Consultar",
-      "buy_link": "https://mutick.com/e/jared-james-nichols-en-madrid-3",
-      "listing_url": "https://www.hellpress.com/agenda-conciertos/",
-      "genre": "Hard Rock",
-      "taste_score": 1,
-      "notes": "",
-      "image_url": "https://mutick.com/img/eventos/dff9b3b6-3ab0-445e-8145-203c4599fc1a/dff9b3b6-3ab0-445e-8145-203c4599fc1a_cartel.jpg"
-    },
-    {
-      "source": "HellPress",
-      "artist": "Vandenberg y Tabü",
-      "lineup": "Vandenberg y Tabü",
-      "date_str": "08/01/2027 · Viernes",
-      "date_iso": "2027-01-08",
-      "venue": "Revi Live",
-      "address": "",
-      "price": "Consultar",
-      "buy_link": "",
-      "listing_url": "https://www.hellpress.com/agenda-conciertos/",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
-      "image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='65' height='65'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23374151'/><stop offset='100%25' stop-color='%231f2937'/></linearGradient></defs><rect width='65' height='65' rx='6' fill='url(%23g)'/><rect width='65' height='65' rx='6' fill='none' stroke='%234b5563' stroke-width='1'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%239ca3af'>VY</text></svg>"
-    },
-    {
-      "source": "Sala Nazca",
-      "artist": "Ignite",
-      "lineup": "Ignite en San Sebastián, Oviedo, a Coruña, Jerez, Málaga, Valencia, Madrid y Badalona",
-      "date_str": "15/01/2027 · Viernes",
-      "date_iso": "2027-01-15",
-      "venue": "Sala Nazca",
-      "address": "",
-      "price": "Consultar",
-      "buy_link": "",
-      "listing_url": "https://www.salanazcaconciertos.com/conciertos",
-      "genre": "",
-      "taste_score": 0,
-      "notes": "",
-      "image_url": "https://cdn-images.dzcdn.net/images/artist/6ed48adf3a7c77a1d68111343741631a/500x500-000000-80-0-0.jpg"
+      "image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='65' height='65'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23374151'/><stop offset='100%25' stop-color='%231f2937'/></linearGradient></defs><rect width='65' height='65' rx='6' fill='url(%23g)'/><rect width='65' height='65' rx='6' fill='none' stroke='%234b5563' stroke-width='1'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%239ca3af'>SC</text></svg>"
     },
     {
       "source": "MadnessLive",
@@ -222,10 +116,28 @@
       "price": "35,00 € (más gastos)",
       "buy_link": "https://www.madnesslive.es/es/conciertos-en-madrid/2002-comprar-entrada-rhapsody-of-fire-serious-black-sumasq-aeon-gods-rock-out-madrid.html",
       "listing_url": "",
-      "genre": "Symphonic Metal",
+      "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://www.madnesslive.es/img/logo-1681296370.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/adaff1400f67f21aff312198a9b50aea/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "source": "MetalCry",
+      "artist": "Dynamite Shakers",
+      "lineup": "Dynamite Shakers",
+      "date_str": "19/01/2027 · Martes",
+      "date_iso": "2027-01-19",
+      "venue": "Sala El Sol",
+      "address": "",
+      "price": "Consultar",
+      "buy_link": "",
+      "listing_url": "",
+      "genre": "",
+      "genre_source": "",
+      "taste_score": 0,
+      "notes": "",
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/13bbb931abdb73f0ed039aae82483318/500x500-000000-80-0-0.jpg"
     },
     {
       "source": "Songkick",
@@ -239,9 +151,10 @@
       "buy_link": "https://www.songkick.com/concerts/43518404-muse-at-movistar-arena",
       "listing_url": "",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
-      "image_url": "http://images.sk-static.com/images/media/img/col6/20180409-181741-249160.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/cd7c5861be0009d3b75d4d3c069317a7/500x500-000000-80-0-0.jpg"
     },
     {
       "source": "MetalCry",
@@ -254,10 +167,11 @@
       "price": "Consultar",
       "buy_link": "https://metaltrip.com/band-of-friends-tour-2/",
       "listing_url": "",
-      "genre": "Folk Metal",
+      "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://metaltrip.com/wp-content/uploads/2014/07/metalogo1.png"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/a140f948b78603426cedce120645b732/500x500-000000-80-0-0.jpg"
     },
     {
       "source": "Songkick",
@@ -271,9 +185,44 @@
       "buy_link": "https://www.songkick.com/concerts/43463074-muse-at-movistar-arena",
       "listing_url": "",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
-      "image_url": "http://images.sk-static.com/images/media/img/col6/20180409-181741-249160.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/cd7c5861be0009d3b75d4d3c069317a7/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "source": "TodoHeavyMetal",
+      "artist": "Orden Ogan",
+      "lineup": "Orden Ogan y Ensiferum",
+      "date_str": "22/01/2027 · Viernes",
+      "date_iso": "2027-01-22",
+      "venue": "Sala Mon",
+      "address": "",
+      "price": "Consultar",
+      "buy_link": "https://metaltrip.com/orden-ogan-tour/",
+      "listing_url": "https://www.todoheavymetal.com/index.php/agenda",
+      "genre": "",
+      "genre_source": "",
+      "taste_score": 0,
+      "notes": "",
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/99a4a1031faa5fb4dcc2c2293f3c0d69/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "source": "HellPress",
+      "artist": "Bullet for My Valentine, Pendulum y Dark Divine",
+      "lineup": "Bullet for My Valentine, Pendulum y Dark Divine",
+      "date_str": "22/01/2027 · Viernes",
+      "date_iso": "2027-01-22",
+      "venue": "Palacio Vistalegre",
+      "address": "",
+      "price": "Consultar",
+      "buy_link": "https://metaltrip.com/bullet-for-my-valentine-tour-2/",
+      "listing_url": "https://www.hellpress.com/agenda-conciertos/",
+      "genre": "",
+      "genre_source": "",
+      "taste_score": 0,
+      "notes": "",
+      "image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='65' height='65'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23374151'/><stop offset='100%25' stop-color='%231f2937'/></linearGradient></defs><rect width='65' height='65' rx='6' fill='url(%23g)'/><rect width='65' height='65' rx='6' fill='none' stroke='%234b5563' stroke-width='1'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%239ca3af'>BF</text></svg>"
     },
     {
       "source": "MetalCry",
@@ -287,6 +236,7 @@
       "buy_link": "",
       "listing_url": "",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
       "image_url": "https://cdn-images.dzcdn.net/images/artist/ff9799d364c2d11f30e2c6b0cea9fa80/500x500-000000-80-0-0.jpg"
@@ -303,6 +253,7 @@
       "buy_link": "",
       "listing_url": "",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
       "image_url": "https://cdn-images.dzcdn.net/images/artist/43c6d19eabcf74e407bc7b0499864f4f/500x500-000000-80-0-0.jpg"
@@ -319,6 +270,7 @@
       "buy_link": "",
       "listing_url": "https://www.salanazcaconciertos.com/conciertos",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
       "image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='65' height='65'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23374151'/><stop offset='100%25' stop-color='%231f2937'/></linearGradient></defs><rect width='65' height='65' rx='6' fill='url(%23g)'/><rect width='65' height='65' rx='6' fill='none' stroke='%234b5563' stroke-width='1'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%239ca3af'>ET</text></svg>"
@@ -335,6 +287,7 @@
       "buy_link": "",
       "listing_url": "",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
       "image_url": "https://cdn-images.dzcdn.net/images/artist/ff9799d364c2d11f30e2c6b0cea9fa80/500x500-000000-80-0-0.jpg"
@@ -351,6 +304,7 @@
       "buy_link": "",
       "listing_url": "",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
       "image_url": "https://cdn-images.dzcdn.net/images/artist/3ab943825c1593742d0f706f6b179d0e/500x500-000000-80-0-0.jpg"
@@ -367,6 +321,7 @@
       "buy_link": "",
       "listing_url": "",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
       "image_url": "https://cdn-images.dzcdn.net/images/artist/51facfb92d1fbf39af07230b5edad8b7/500x500-000000-80-0-0.jpg"
@@ -383,9 +338,27 @@
       "buy_link": "",
       "listing_url": "",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
       "image_url": "https://cdn-images.dzcdn.net/images/artist/1d09ad095aa877e8da5d0d6ec74841f2/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "source": "MadnessLive",
+      "artist": "U.D.O.",
+      "lineup": "U.D.O. + Striker",
+      "date_str": "24/01/2027 · Domingo",
+      "date_iso": "2027-01-24",
+      "venue": "Revi Live",
+      "address": "",
+      "price": "35,00 € (más gastos)",
+      "buy_link": "https://www.madnesslive.es/es/conciertos-en-madrid/1990-comprar-entrada-udo-striker-madrid.html",
+      "listing_url": "",
+      "genre": "",
+      "genre_source": "",
+      "taste_score": 0,
+      "notes": "",
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/1bc186ac2b76a3db6db9c15cef5e58b8/500x500-000000-80-0-0.jpg"
     },
     {
       "source": "MetalCry",
@@ -399,6 +372,7 @@
       "buy_link": "",
       "listing_url": "",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
       "image_url": "https://cdn-images.dzcdn.net/images/artist/ff9799d364c2d11f30e2c6b0cea9fa80/500x500-000000-80-0-0.jpg"
@@ -415,6 +389,7 @@
       "buy_link": "https://us.list-manage.com/r5gKG6PxgHr?e=1841a5de8f&c2id=cbdcb47826566de39a4423fa1e4d7de7",
       "listing_url": "https://www.hellpress.com/agenda-conciertos/",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
       "image_url": "https://cdn-images.dzcdn.net/images/artist/3113c3950e71020d0b12c0f156831778/500x500-000000-80-0-0.jpg"
@@ -431,6 +406,7 @@
       "buy_link": "",
       "listing_url": "https://www.salanazcaconciertos.com/conciertos",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
       "image_url": "https://cdn-images.dzcdn.net/images/artist/bc2bfbe1ef45ed07d0ee61c013a962d4/500x500-000000-80-0-0.jpg"
@@ -447,6 +423,7 @@
       "buy_link": "https://www.ticketmaster.es/event/ktulu-entradas/1960241368",
       "listing_url": "https://www.salanazcaconciertos.com/conciertos",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
       "image_url": "https://cdn-images.dzcdn.net/images/artist/6c3bd4c87e4f36938339f1f3b465e8bf/500x500-000000-80-0-0.jpg"
@@ -463,9 +440,10 @@
       "buy_link": "https://www.madnesslive.es/es/conciertos-en-madrid/2075-comprar-entrada-the-ocean-aa-williams-madrid.html",
       "listing_url": "",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://www.madnesslive.es/img/logo-1681296370.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/cec3f1fd643590c93be437903b990068/500x500-000000-80-0-0.jpg"
     },
     {
       "source": "TodoHeavyMetal",
@@ -479,6 +457,7 @@
       "buy_link": "",
       "listing_url": "https://www.todoheavymetal.com/index.php/agenda",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
       "image_url": "https://cdn-images.dzcdn.net/images/artist/814d660e0f2a69e91c065e9f3167e7b5/500x500-000000-80-0-0.jpg"
@@ -495,6 +474,7 @@
       "buy_link": "",
       "listing_url": "https://www.todoheavymetal.com/index.php/agenda",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
       "image_url": "https://cdn-images.dzcdn.net/images/artist/41ddba3a508bb7db4afa45cdd2307fb9/500x500-000000-80-0-0.jpg"
@@ -510,10 +490,11 @@
       "price": "20,00 € (más gastos)",
       "buy_link": "https://www.madnesslive.es/es/conciertos-en-madrid/1982-comprar-entrada-slift-madrid.html",
       "listing_url": "",
-      "genre": "Progressive Metal",
+      "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://www.madnesslive.es/img/logo-1681296370.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/a32aec665e0fd2ce12542858a9f2513f/500x500-000000-80-0-0.jpg"
     },
     {
       "source": "HellPress",
@@ -527,9 +508,10 @@
       "buy_link": "https://metaltrip.com/whitechapel-en-espana/",
       "listing_url": "https://www.hellpress.com/agenda-conciertos/",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://metaltrip.com/wp-content/uploads/2014/07/metalogo1.png"
+      "image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='65' height='65'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23374151'/><stop offset='100%25' stop-color='%231f2937'/></linearGradient></defs><rect width='65' height='65' rx='6' fill='url(%23g)'/><rect width='65' height='65' rx='6' fill='none' stroke='%234b5563' stroke-width='1'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%239ca3af'>WS</text></svg>"
     },
     {
       "source": "MetalTrip",
@@ -543,9 +525,10 @@
       "buy_link": "https://metaltrip.com/toundra-en-madrid-3/",
       "listing_url": "",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://metaltrip.com/wp-content/uploads/2014/07/metalogo1.png"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/45dcaa6311143a69c4e72253e76c93f8/500x500-000000-80-0-0.jpg"
     },
     {
       "source": "Sala Nazca",
@@ -559,6 +542,7 @@
       "buy_link": "",
       "listing_url": "https://www.salanazcaconciertos.com/conciertos",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
       "image_url": "https://cdn-images.dzcdn.net/images/artist/53cae46f1a6161e364f46b4f98fdb7bb/500x500-000000-80-0-0.jpg"
@@ -575,9 +559,10 @@
       "buy_link": "https://metaltrip.com/in-vain-madrid/",
       "listing_url": "https://www.todoheavymetal.com/index.php/agenda",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://metaltrip.com/wp-content/uploads/2014/07/metalogo1.png"
+      "image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='65' height='65'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23374151'/><stop offset='100%25' stop-color='%231f2937'/></linearGradient></defs><rect width='65' height='65' rx='6' fill='url(%23g)'/><rect width='65' height='65' rx='6' fill='none' stroke='%234b5563' stroke-width='1'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%239ca3af'>IV</text></svg>"
     },
     {
       "source": "MadnessLive",
@@ -591,9 +576,10 @@
       "buy_link": "https://www.madnesslive.es/es/conciertos-en-madrid/1986-comprar-entrada-obscura-pestilence-cryptic-shift-thus-dvrk-madrid.html",
       "listing_url": "",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://www.madnesslive.es/img/logo-1681296370.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/ea4b9d484e74d07b1029d8205ee93da6/500x500-000000-80-0-0.jpg"
     },
     {
       "source": "MetalTrip",
@@ -607,9 +593,10 @@
       "buy_link": "https://metaltrip.com/rock-con-n-en-madrid/",
       "listing_url": "",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://metaltrip.com/wp-content/uploads/2014/07/metalogo1.png"
+      "image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='65' height='65'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23374151'/><stop offset='100%25' stop-color='%231f2937'/></linearGradient></defs><rect width='65' height='65' rx='6' fill='url(%23g)'/><rect width='65' height='65' rx='6' fill='none' stroke='%234b5563' stroke-width='1'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%239ca3af'>RC</text></svg>"
     },
     {
       "source": "Sala Nazca",
@@ -623,6 +610,7 @@
       "buy_link": "",
       "listing_url": "https://www.salanazcaconciertos.com/conciertos",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
       "image_url": "https://cdn-images.dzcdn.net/images/artist/1c046fb4a3c565278714d4a9fe8dfe35/500x500-000000-80-0-0.jpg"
@@ -639,9 +627,10 @@
       "buy_link": "https://www.madnesslive.es/es/conciertos-en-madrid/1999-comprar-entrada-amorphis-insomnium-unto-others-madrid.html",
       "listing_url": "",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://www.madnesslive.es/img/logo-1681296370.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/0b8ef7d7ad8280574a8b59918d2f6b6a/500x500-000000-80-0-0.jpg"
     },
     {
       "source": "HellPress",
@@ -654,10 +643,11 @@
       "price": "Consultar",
       "buy_link": "https://metaltrip.com/eihwar-tour/",
       "listing_url": "https://www.hellpress.com/agenda-conciertos/",
-      "genre": "Rock Music",
+      "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://metaltrip.com/wp-content/uploads/2014/07/metalogo1.png"
+      "image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='65' height='65'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23374151'/><stop offset='100%25' stop-color='%231f2937'/></linearGradient></defs><rect width='65' height='65' rx='6' fill='url(%23g)'/><rect width='65' height='65' rx='6' fill='none' stroke='%234b5563' stroke-width='1'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%239ca3af'>EY</text></svg>"
     },
     {
       "source": "MadnessLive",
@@ -671,9 +661,61 @@
       "buy_link": "https://www.madnesslive.es/es/conciertos-en-madrid/2058-comprar-entrada-frozen-soul-darkest-hour-denial-of-life-dethroned-madrid.html",
       "listing_url": "",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://www.madnesslive.es/img/logo-1681296370.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/960853db751508333e53f2fe2b8a718c/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "source": "MetalCry",
+      "artist": "Gbh",
+      "lineup": "Gbh",
+      "date_str": "11/02/2027 · Jueves",
+      "date_iso": "2027-02-11",
+      "venue": "",
+      "address": "",
+      "price": "Consultar",
+      "buy_link": "",
+      "listing_url": "",
+      "genre": "",
+      "genre_source": "",
+      "taste_score": 0,
+      "notes": "",
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/4e781addf28234fedfd60496ea1b24e4/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "source": "MetalTrip",
+      "artist": "Cervatana",
+      "lineup": "Cervatana",
+      "date_str": "11/02/2027 · Jueves",
+      "date_iso": "2027-02-11",
+      "venue": "Sala But",
+      "address": "",
+      "price": "Consultar",
+      "buy_link": "https://metaltrip.com/cervatana-en-madrid/",
+      "listing_url": "",
+      "genre": "",
+      "genre_source": "",
+      "taste_score": 0,
+      "notes": "",
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/cf75ad8517bc261477116854b5feb423/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "source": "HellPress",
+      "artist": "Jared James Nichols",
+      "lineup": "Jared James Nichols",
+      "date_str": "12/02/2027 · Viernes",
+      "date_iso": "2027-02-12",
+      "venue": "sala Villanos",
+      "address": "",
+      "price": "Consultar",
+      "buy_link": "https://mutick.com/e/jared-james-nichols-en-madrid-3",
+      "listing_url": "https://www.hellpress.com/agenda-conciertos/",
+      "genre": "",
+      "genre_source": "",
+      "taste_score": 0,
+      "notes": "",
+      "image_url": "https://mutick.com/img/eventos/dff9b3b6-3ab0-445e-8145-203c4599fc1a/dff9b3b6-3ab0-445e-8145-203c4599fc1a_cartel.jpg"
     },
     {
       "source": "TNT Radio Rock",
@@ -687,6 +729,7 @@
       "buy_link": "",
       "listing_url": "",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
       "image_url": "https://cdn-images.dzcdn.net/images/artist/afecb0e56d1ecb0b93a047fa9b06a9f7/500x500-000000-80-0-0.jpg"
@@ -703,9 +746,10 @@
       "buy_link": "https://metaltrip.com/hamlet-madrid-4/",
       "listing_url": "",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://metaltrip.com/wp-content/uploads/2014/07/metalogo1.png"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/d918a706e0570eac5f0eab0d631d3248/500x500-000000-80-0-0.jpg"
     },
     {
       "source": "MetalTrip",
@@ -719,9 +763,10 @@
       "buy_link": "https://metaltrip.com/blutengel-gira/",
       "listing_url": "",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://metaltrip.com/wp-content/uploads/2014/07/metalogo1.png"
+      "image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='65' height='65'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23374151'/><stop offset='100%25' stop-color='%231f2937'/></linearGradient></defs><rect width='65' height='65' rx='6' fill='url(%23g)'/><rect width='65' height='65' rx='6' fill='none' stroke='%234b5563' stroke-width='1'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%239ca3af'>BP</text></svg>"
     },
     {
       "source": "MetalTrip",
@@ -735,9 +780,10 @@
       "buy_link": "https://metaltrip.com/sim-tour/",
       "listing_url": "",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://metaltrip.com/wp-content/uploads/2014/07/metalogo1.png"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/7820110a8b3b0180a6b0cae57b3c644b/500x500-000000-80-0-0.jpg"
     },
     {
       "source": "MetalTrip",
@@ -751,9 +797,10 @@
       "buy_link": "https://metaltrip.com/jethro-tull-madrid/",
       "listing_url": "",
       "genre": "",
+      "genre_source": "",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://metaltrip.com/wp-content/uploads/2014/07/metalogo1.png"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/61bf9f087ed07bdc4a8e52232af900c4/500x500-000000-80-0-0.jpg"
     }
   ]
 }
