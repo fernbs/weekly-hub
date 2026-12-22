@@ -34,7 +34,7 @@ def _strip_accents(text: str) -> str:
 # accent-stripped, lowercased title.
 _JUNK_EXACT = {
     'exposicion', 'cursos trimestrales', 'exposicion de pintura', 'exposicion escultura',
-    'share on whatsapp', 'para fechas especiales', 'agendas municipales',
+    'agenda madrid', 'compartir en whatsapp', 'share on whatsapp', 'para fechas especiales', 'agendas municipales',
     'cartel', 'fechas', 'fecha', 'descripcion', 'precios', 'precio',
     'horario', 'horarios', 'programa', 'programacion', 'contenido',
     'resumen', 'indice', 'contacto', 'ubicacion', 'direccion', 'telefono',
@@ -44,6 +44,7 @@ _JUNK_EXACT = {
 }
 
 _JUNK_PATTERNS = [re.compile(p) for p in [
+    r'^(?:compartir en|destaca tu plan|tarjeta regalo|tras el aviso|alerta meteorologica)\b',
     r'^cartel(\s+\d{4})?$',
     r'^fechas?(\s+\d{4})?$',
     r'^\d{4}$',                                    # bare year, e.g. "2026"
@@ -63,7 +64,7 @@ _JUNK_PATTERNS = [re.compile(p) for p in [
     r'^(?:mas planes|consejos para|otras pruebas|despues de reyes: planes)\b',
     r'^planes?\s+para\b',
     r'^que\s+(ver|hacer|visitar)\b',
-    r'^\d+\s+(planes|cosas|lugares|sitios|razones|motivos)\b',
+    r'^\d+\s+(planes|exposiciones|cosas|lugares|sitios|razones|motivos)\b',
     r'^todo\s+(lo\s+que|sobre)\b',
     r'^arte\s+en\s+madrid$',
     r'^guia\s+(de|del|para)\b',
