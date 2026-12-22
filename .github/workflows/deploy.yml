@@ -50,10 +50,20 @@ jobs:
           ref: main
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      - name: Stage public assets
+        run: |
+          mkdir -p _site/data
+          cp -R index.html styles.css app.js manifest.json sw.js icons splash favicon.ico _site/
+          cp data/news.json data/plans.json data/concerts.json _site/data/
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          name: github-pages-${{ github.run_attempt }}
+          path: '_site'
+      - name: Allow artifact metadata to propagate
+        run: sleep 8
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}

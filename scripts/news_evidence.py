@@ -23,6 +23,12 @@ DEPENDENT = re.compile(r'^(?:[¿¡]|(?:este|esta|esto|ello|él|ella|ellos|ellas|
 def words(s):
     return set(re.findall(r"\b[\wáéíóúñ]{4,}\b", s.casefold())) - {
         'para', 'como', 'desde', 'entre', 'este', 'esta', 'sobre', 'hasta',
+        'cuando','según','otro','otra','esta','esas','esos','hace','unos','unas','como',
+        'mismo','misma','pero','también','mucho','todo','toda','tiene','está','esta',
+        'antes','ayer','lunes','martes','miércoles','jueves','viernes','sábado','domingo',
+        'enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre',
+        'octubre','noviembre','diciembre','después','este','años','será','dice','dijo',
+        'primer','primera','primero','cada','solo','todos','todas','sería','parte',
         'that', 'with', 'from', 'have', 'this', 'will', 'after', 'their', 'more'}
 
 
@@ -84,6 +90,8 @@ def brief(title, lines, origin, preferred=None):
     lead = next((i for i in ids if i in leads), max(leads, key=lambda i: (
         min(len(terms & words(lines[i])), 3) + 1.5 / (i + 1))))
     selected = [lines[lead]]
+    # A number on its own often comes from a different update in a live blog.
+    focus = {word for word in terms | words(lines[lead]) if not word.isdecimal()}
     for i in dict.fromkeys(ids + local):
         s = lines[i]
         if len(selected) >= 4:
@@ -91,7 +99,7 @@ def brief(title, lines, origin, preferred=None):
         if (DEPENDENT.match(s) or any(redundant(s, prev) for prev in selected)
                 or sum(len(x.split()) for x in selected) + len(s.split()) > 108):
             continue
-        if not (words(s) & (terms | words(selected[0])) or re.search(r'\d', s)):
+        if not words(s) & focus:
             continue
         selected.append(s)
     return {"que_paso": selected[0], "datos": selected[1:], "conclusion": "",

@@ -146,7 +146,9 @@ def fetch_articles():
 
                 # Prefer the publisher's full RSS text when the web page is blocked.
                 for part in entry.get("content", []):
-                    body = clean_html(BeautifulSoup(part.get("value", ""), "html.parser").get_text(" ", strip=True))
+                    content = BeautifulSoup(part.get("value", ""), "html.parser")
+                    paragraphs = content.find_all("p")
+                    body = "\n".join(clean_html(p.get_text(" ", strip=True)) for p in paragraphs) if paragraphs else clean_html(content.get_text(" ",strip=True))
                     if len(body) > len(description):
                         description = re.sub(r" +([,.;:!?])", r"\1", body)
                 rss_image = ""
@@ -165,7 +167,7 @@ def fetch_articles():
                 title = re.sub(r"^.{0,90}\ben directo\s*\|\s*(?=.{35,})", "", title, flags=re.I)
                 url = entry.get("link", "")
                 if (title and url.startswith(("https://", "http://"))
-                        and not re.search(r"/(?:escaparate|ofertas-y-descuentos|branded|coupons|deals)/", url, re.I)):
+                        and not re.search(r"/(?:deportes|gente|sports?|escaparate|ofertas-y-descuentos|branded|coupons|deals)/", url, re.I)):
                     all_articles.append({
                         "title": title,
                         "url": url,
@@ -216,6 +218,8 @@ def fetch_article_content_and_image(url):
             extra.decompose()
         parts = []
         for p in root.find_all("p"):
+            if p.find_parent(["figure", "blockquote", "aside"]):
+                continue
             t = clean_html(p.get_text(" ", strip=True))
             # Skip short/boilerplate lines (cookie notices, share prompts...).
             if len(t) > 34 and not re.search(r"(cookie|newsletter|suscr|subscribe|©|\bshare\b)", t, re.I):

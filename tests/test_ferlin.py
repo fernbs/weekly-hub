@@ -37,6 +37,13 @@ class News(unittest.TestCase):
             self.assertEqual(len(lines), len(set(lines)))
             self.assertEqual(s['conclusion'], '')
 
+    def test_live_feed_number_alone_is_not_evidence(self):
+        title = 'El pleno debate el impuesto a la banca'
+        lines = ['La comisión abre el debate sobre la prórroga del impuesto a la banca.',
+                 'La tarifa de los autobuses se reducirá el martes un 25%.',
+                 'Los bancos abonarían el impuesto durante otros dos años.']
+        self.assertEqual(evidence.brief(title, lines, 'article', [0,1,2])['datos'],[lines[2]])
+
     def test_historical_roles_and_negation_survive(self):
         text = 'En 2019, la entonces presidenta del consejo no aprobó la venta de la fábrica.'
         self.assertEqual(evidence.candidates('El consejo debate la venta', text), [text])
