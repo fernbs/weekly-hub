@@ -273,6 +273,38 @@ class News(unittest.TestCase):
             os.environ["CLOUDFLARE_ACCOUNT_ID"]="invalid-url"
             self.assertFalse(editor.providers.configured())
 
+    def test_router_content_and_truncation(self):
+        model = editor.providers.Model("openrouter","openrouter/free",3,5)
+        for content in [self.response, [{"type":"text","text":json.dumps(self.response)}],
+                        "```json\n"+json.dumps(self.response)+"\n```"]:
+            choice = {"message":{"content":content}}
+            response = Mock(json=lambda:{"choices":[choice]})
+            self.assertEqual(editor.providers.decode(model,response),self.response)
+            choice["finish_reason"] = "length"
+            with self.assertRaisesRegex(ValueError,"truncated"):
+                editor.providers.decode(model,response)
+
+    def test_automatic_recovery_only_retries_pending(self):
+        import tempfile
+        from contextlib import chdir
+        with tempfile.TemporaryDirectory() as folder, chdir(folder):
+            Path("data").mkdir()
+            fixed = dict(self.item,conclusion="Already validated",que_paso=self.fact,lectura=self.reading)
+            pending = dict(self.item,url="https://example.org/new",language="es")
+            Path("news.json").write_text(json.dumps({"generated":datetime.now(news.ZoneInfo("Europe/Madrid")).isoformat(),
+                                                    "articles":[fixed]}))
+            Path("coverage.json").write_text(json.dumps([{"url":fixed["url"],"status":"complete"},
+                                                        {"url":pending["url"],"status":"validation"}]))
+            answer = Mock(status_code=200,json=lambda:{"choices":[{"message":{"content":json.dumps(self.response)}}]})
+            with patch.dict(os.environ, {"OPENROUTER_API_KEY":"test","COVERAGE_PATH":"report.json"},clear=True), \
+                 patch.object(news,'desk',editor.Editor()),patch.object(requests,'post',return_value=answer), \
+                 patch.object(news,'fetch_article_content_and_image',return_value=("","")) as get:
+                news.retry_pending([self.item,pending],folder)
+                get.assert_called_once_with(pending['url'])
+                stories=json.loads(Path("data/news.json").read_text())["articles"]
+                self.assertEqual(stories[0],fixed)
+                self.assertEqual(stories[1]["conclusion"],self.end)
+
     def test_proof_keeps_negations_and_signed_values(self):
         text = "La demanda no creció un 12,5 % en mayo, según el operador."
         self.assertTrue(editor.supported_quote(text.replace(", según", " según"),text))

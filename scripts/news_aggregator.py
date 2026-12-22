@@ -533,7 +533,7 @@ def process_batch(articles):
         coverage.append({"url":art["url"],"title":art["title"],"source":art["source"],
                          "status":"complete" if isinstance(result,dict) else reason,
                          "model":reason if isinstance(result,dict) else "",
-                         "origin":origin, "characters":sum(map(len,passages[1:]))})
+                         "origin":origin, "published":date, "characters":sum(map(len,passages[1:]))})
         if summary:
             summaries.append({
                 "title":art["title"], "url":art["url"], "source":art["source"],
@@ -544,6 +544,46 @@ def process_batch(articles):
         Path(os.environ["COVERAGE_PATH"]).write_text(json.dumps(coverage,ensure_ascii=False,indent=2),encoding="utf-8")
     print("Coverage:",Counter(x["status"] for x in coverage))
     return summaries
+
+
+def retry_pending(feed, folder):
+    """Retry unresolved links in an automatic preview without overwriting accepted stories."""
+    folder = Path(folder)
+    original = json.loads((folder/"news.json").read_text())
+    zone = ZoneInfo("Europe/Madrid")
+    if datetime.fromisoformat(original["generated"]).astimezone(zone).date()!=datetime.now(zone).date():
+        raise ValueError("Only same-day previews are eligible for recovery")
+    coverage = json.loads((folder/"coverage.json").read_text())
+    by_url = {x["url"]:x for x in coverage}
+    accepted = {x["url"]:x for x in original["articles"] if x.get("conclusion")}
+    if set(accepted)!={x["url"] for x in coverage if x["status"]=="complete"}:
+        raise ValueError("Coverage does not match the edition")
+    # Use current RSS metadata, without assigning today's date to undated records.
+    current = {x["url"]:x for x in feed}
+    pending = [current[x["url"]] for x in coverage if x["url"] in current and
+               x["status"] in ("validation","unavailable","thin input","breve")]
+    if pending:
+        print("Retry candidates:",len(pending))
+        desk.models.sort(key=lambda m:m.provider!="openrouter")
+        summaries = process_batch(pending)
+        revisions = json.loads(Path(os.environ["COVERAGE_PATH"]).read_text())
+        for item in summaries:
+            if not item["summary"]["conclusion"]:
+                continue
+            s = item["summary"]
+            accepted[item["url"]] = dict(title=item["title"],url=item["url"],source=item["source"],
+                 language=item["language"],image=item["image_url"],published=item["published"],
+                 **{k:s[k] for k in ("origin","que_paso","datos","lectura","conclusion")})
+        for row in revisions:
+            by_url[row["url"]] = row
+    if not accepted:
+        raise ValueError("Recovery produced no validated summaries")
+    original.update(articles=[accepted[url] for url in by_url if url in accepted],
+                    generated=datetime.now(zone).isoformat(), count=len(accepted))
+    Path("data/news.json").write_text(json.dumps(original,ensure_ascii=False,indent=2))
+    Path(os.environ["COVERAGE_PATH"]).write_text(json.dumps(list(by_url.values()),ensure_ascii=False,indent=2))
+    print("Final coverage:",Counter(x["status"] for x in by_url.values()))
+    print("Editor:",desk.stats)
 
 
 def main():
@@ -559,6 +599,8 @@ def main():
 
     print("\n[2] Filtering noise (sports/gossip)...")
     eligible = [x for x in articles if editor.eligible(x) and not tp.is_news_noise(x["title"],x.get("description",""))]
+    if os.getenv("RETRY_FOLDER") and not os.getenv("RSS_ONLY"):
+        return retry_pending(eligible,os.environ["RETRY_FOLDER"])
     if os.getenv("REFERENCE_FILE") and not os.getenv("RSS_ONLY"):
         articles = review_candidates(eligible,os.environ["REFERENCE_FILE"],datetime.now(ZoneInfo("Europe/Madrid")).date())
     else:

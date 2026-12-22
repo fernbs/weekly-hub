@@ -74,8 +74,13 @@ def request(model, prompt, story, schema, timeout):
         elif model.provider == "openrouter":
             url = "https://openrouter.ai/api/v1/chat/completions"
             key = os.environ["OPENROUTER_API_KEY"]
-            data.update(max_tokens=1450, provider={"require_parameters": True,
-                        "max_price": {"prompt": 0, "completion": 0, "request": 0}})
+            # Some free providers use the entire completion allowance for
+            # reasoning. Reserve enough output and make the shape explicit.
+            data["messages"][0]["content"] += (
+                '\nResponde únicamente con un objeto JSON según este esquema: '
+                + json.dumps(schema, ensure_ascii=False))
+            data.update(max_tokens=4500, reasoning={"effort":"low","exclude":True},
+                        provider={"max_price":{"prompt":0, "completion":0, "request":0}})
         else:
             raise ValueError("Unknown provider")
         headers = {"Authorization": f"Bearer {key.strip()}"}
@@ -88,10 +93,23 @@ def decode(model, response):
         parts = data["candidates"][0]["content"]["parts"]
         content = "".join(p["text"] for p in parts if not p.get("thought"))
     else:
-        content = data["choices"][0]["message"]["content"]
-    if model.name.startswith("gemma-"):
+        choice = data["choices"][0]
+        if choice.get("finish_reason") == "length":
+            raise ValueError("truncated")
+        content = choice["message"]["content"]
+        if isinstance(content,list):
+            content = "".join(p.get("text","") for p in content if p.get("type")=="text")
+        if isinstance(content,dict):
+            return content
+        if not content:
+            raise ValueError("empty response")
+    if model.name.startswith("gemma-") or model.provider=="openrouter":
+        content = re.sub(r"^\s*<think>.*?</think>\s*", "",content,flags=re.S)
         content = re.sub(r"^\s*```(?:json)?\s*|\s*```\s*$", "", content)
-    return json.loads(content)
+    try:
+        return json.loads(content)
+    except json.JSONDecodeError:
+        raise ValueError("malformed JSON") from None
 
 
 def backoff(response, failures):
@@ -134,7 +152,7 @@ class Pool:
         self.ready[model] = time.monotonic() + model.interval
         try:
             response = request(model, prompt, story, schema,
-                               min(35, max(1, self.deadline - time.monotonic())))
+                               min(65 if model.provider=="openrouter" else 35, max(1, self.deadline - time.monotonic())))
         except requests.RequestException:
             self.failures[model] += 1
             self.ready[model] = time.monotonic() + min(600, 40 * 2**min(4,self.failures[model]))

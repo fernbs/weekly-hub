@@ -223,6 +223,10 @@ def first_block(text):
 
 
 REPAIR = {
+    "empty response": "Devuelve únicamente el JSON, sin razonamiento.",
+    "truncated": "Responde de forma concisa en JSON sin razonamiento.",
+    "malformed JSON": "Sigue el esquema JSON sin Markdown.",
+    "format": "Devuelve un objeto tipo noticia, breve o descartar según el esquema.",
     "language": "Traduce los tres bloques al español, incluido el cierre. Solo prueba_cierre debe estar en el idioma original.",
     "size": "Escribe entre 55 y 95 palabras en total.",
     "length": "Termina cada bloque con punto. Usa al menos cinco palabras por bloque y sin saltos.",
@@ -261,9 +265,13 @@ class Editor(providers.Pool):
         except (ValueError, KeyError, TypeError, IndexError, AttributeError) as err:
             reason = str(err) if type(err) is ValueError and str(err) in REPAIR else "invalid draft"
             self.stats["rejected: "+reason] += 1
+            if model.provider=="openrouter" and reason in {"truncated","empty response","malformed JSON","format","invalid draft"}:
+                self.stats["router format failures"] += 1
+                if self.stats["router format failures"]>=4 and not self.stats[model.name]:
+                    self.ready[model] = float("inf")
             job.errors += 1
             job.story["correccion"] = REPAIR.get(reason, "Usa el esquema completo con tres bloques distintos, concisos y justificados por sus índices.")
-            print(f"  {model.name} rejected: {reason}")
+            print(f"  {model.name} rejected: {reason} ({type(err).__name__})")
             return None
         self.stats[model.name if isinstance(result,dict) else result] += 1
         if isinstance(result,dict):

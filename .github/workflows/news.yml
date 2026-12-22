@@ -11,6 +11,10 @@ on:
         type: boolean
         description: Save a draft for review without publishing or sending
         default: false
+      retry_pending:
+        description: Reprocess unresolved URLs from the comparison preview
+        type: boolean
+        default: false
       comparison:
         description: Optional previous News preview run ID from today, for URL comparison only
         type: string
@@ -59,18 +63,24 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           PRIOR: ${{ inputs.comparison }}
+          RETRY: ${{ inputs.retry_pending }}
         run: |
           [[ "$PRIOR" =~ ^[0-9]+$ ]]
           test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$PRIOR" --jq '[.path,.conclusion,.head_branch,.display_title]|join("|")')" = ".github/workflows/news.yml|success|main|News preview"
           gh run download "$PRIOR" -n edition -D "$RUNNER_TEMP/reference"
-          echo "REFERENCE_FILE=$RUNNER_TEMP/reference/news.json" >> "$GITHUB_ENV"
+          if [[ "$RETRY" == true ]]; then
+            gh run download "$PRIOR" -n coverage -D "$RUNNER_TEMP/reference"
+            echo "RETRY_FOLDER=$RUNNER_TEMP/reference" >> "$GITHUB_ENV"
+          else
+            echo "REFERENCE_FILE=$RUNNER_TEMP/reference/news.json" >> "$GITHUB_ENV"
+          fi
       - name: Run news aggregator
         id: collect
         continue-on-error: true
         if: steps.clock.outputs.mode != 'skip'
         timeout-minutes: 39
         env:
-          NEWS_BUDGET_SECONDS: '1800'
+          NEWS_BUDGET_SECONDS: ${{ inputs.review && inputs.retry_pending && '420' || '1800' }}
           COVERAGE_PATH: coverage.json
           CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
