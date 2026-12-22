@@ -22,7 +22,6 @@ from email.mime.multipart import MIMEMultipart
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 import os
-import time
 import re
 import json
 import html
@@ -30,6 +29,7 @@ from difflib import SequenceMatcher
 
 from collections import Counter
 from urllib.parse import urlparse
+from concurrent.futures import ThreadPoolExecutor
 import news_evidence as evidence
 import news_editor as editor
 from bs4 import BeautifulSoup
@@ -137,13 +137,8 @@ def fetch_articles():
                 if pub_date and (pub_date < cutoff or pub_date > datetime.utcnow() + timedelta(minutes=15)):
                     continue
 
-                description = ""
-                if hasattr(entry, "summary"):
-                    description = clean_html(entry.summary)
-                elif hasattr(entry, "description"):
-                    description = clean_html(entry.description)
-                elif getattr(entry, "content", None):
-                    description = clean_html(entry.content[0].get("value", ""))
+                description = max((clean_html(entry.get(field) or "")
+                                   for field in ("summary","description","subtitle")), key=len)
 
                 # Prefer the publisher's full RSS text when the web page is blocked.
                 for part in entry.get("content", []):
@@ -190,6 +185,36 @@ def fetch_articles():
 # ============================================================
 # ARTICLE CONTENT + IMAGE
 # ============================================================
+def structured_body(soup, url):
+    """Use a single matching story, never recommended articles or a different URL."""
+    candidates = []
+    for node in soup.select('script[type="application/ld+json"]'):
+        try:
+            obj = json.loads(node.get_text())
+        except (ValueError, RecursionError):
+            continue
+        queue = obj if isinstance(obj, list) else [obj]
+        for item in queue:
+            if not isinstance(item, dict):
+                continue
+            if isinstance(item.get('@graph'),list):
+                queue.extend(item['@graph'])
+            if not re.search(r'\b(?:NewsArticle|Article|ReportageNewsArticle|TechArticle|BlogPosting)\b', str(item.get('@type',''))):
+                continue
+            body = item.get('articleBody')
+            if not isinstance(body,str) or len(body)<180 or item.get("isAccessibleForFree") in (False, "False", "false"):
+                continue
+            page = item.get("mainEntityOfPage")
+            link = item.get("url") or (page.get("@id") if isinstance(page,dict) else page)
+            if not isinstance(link,str) or not link.startswith(("http://","https://")):
+                continue
+            parsed, expected = urlparse(link), urlparse(url)
+            if (parsed.hostname, parsed.path.rstrip('/')) != (expected.hostname, expected.path.rstrip('/')):
+                continue
+            candidates.append("\n".join(clean_html(t) for t in body.splitlines() if t.strip()))
+    return candidates[0] if len(candidates)==1 else ""
+
+
 def fetch_article_content_and_image(url):
     if not url:
         return "", ""
@@ -206,15 +231,16 @@ def fetch_article_content_and_image(url):
         if og and og.get("content"):
             image_url = og["content"].strip()
 
+        structured = structured_body(soup, url)
         # Drop boilerplate before pulling paragraphs.
         for tag in soup(["script", "style", "nav", "header", "footer", "aside", "form"]):
             tag.decompose()
 
         if len(soup.find_all("article")) > 1 and not soup.select_one('[itemprop="articleBody"], .article-body, .entry-content'):
-            return "", image_url
+            return structured, image_url
         root = soup.select_one('[itemprop="articleBody"], .article-body, .entry-content') or soup.find("article") or soup.find("main")
         if not root:
-            return "", image_url
+            return structured, image_url
         for extra in root.select("aside, .related, .recommended, .newsletter, .comments, .advertisement"):
             extra.decompose()
         parts = []
@@ -226,7 +252,8 @@ def fetch_article_content_and_image(url):
             if len(t) > 34 and not re.search(r"(cookie|newsletter|suscr|subscribe|©|\bshare\b)", t, re.I):
                 parts.append(t)
 
-        return "\n".join(parts[:35]), image_url
+        body = "\n".join(parts[:35])
+        return (structured if len(body)<450 and len(structured)>len(body) else body), image_url
     except Exception as e:
         print(f"  Could not fetch content: {e}")
         return "", ""
@@ -235,11 +262,11 @@ def fetch_article_content_and_image(url):
 desk = editor.Editor()
 
 
-def summarize_article(article):
+def summarize_article(article, fetched=None):
     title = article["title"]
     if not editor.eligible(article):
         return None, ""
-    content, image = ("", "") if os.getenv("RSS_ONLY") else fetch_article_content_and_image(article["url"])
+    content, image = ("", "") if os.getenv("RSS_ONLY") else (fetched if fetched is not None else fetch_article_content_and_image(article["url"]))
     image = image or article.get("rss_image", "")
     sources = [(origin, evidence.focus(article["url"], editor.passages(title, body))) for origin, body in
                (("article",content),("rss",article.get("description","")))]
@@ -466,11 +493,22 @@ def main():
 
     print("\n[3] Writing three-part briefings...")
     summaries, failed = [], 0
-    for i, art in enumerate(articles, 1):
+    # Overlap the next few public page reads with generation. Preserve feed order.
+    def fetch(art):
+        return ("","") if os.getenv("RSS_ONLY") else fetch_article_content_and_image(art["url"])
+
+    def pages():
+        with ThreadPoolExecutor(max_workers=3) as executor:
+            pending = [executor.submit(fetch, a) for a in articles[:3]]
+            for i, art in enumerate(articles):
+                page = pending.pop(0).result()
+                if i+3 < len(articles):
+                    pending.append(executor.submit(fetch, articles[i+3]))
+                yield art, page
+
+    for i, (art, page) in enumerate(pages(), 1):
         print(f"\n[{i}/{len(articles)}] {art['title'][:65]}")
-        if i > 1 and not os.getenv("RSS_ONLY"):
-            time.sleep(0.5)
-        summary, image_url = summarize_article(art)
+        summary, image_url = summarize_article(art, page)
         if summary:
             summaries.append({
                 "title": art["title"], "url": art["url"], "source": art["source"],

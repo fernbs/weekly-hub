@@ -125,7 +125,7 @@ class News(unittest.TestCase):
     def test_quota_or_malformed_json_does_not_make_fake_analysis(self):
         for status in (200, 400, 429, 503):
             with patch.dict(os.environ, GROQ_API_KEY='test',RSS_ONLY=''), \
-                 patch.object(news,'desk',editor.Editor()),patch.object(editor.time,'sleep'), \
+                 patch.object(news,'desk',editor.Editor()),patch.object(editor.providers.time,'sleep'), \
                  patch.object(news,'fetch_article_content_and_image',return_value=('','')), \
                  patch.object(requests,'post',return_value=Mock(status_code=status,headers={},json=lambda:{})):
                 s, _ = news.summarize_article(self.item)
@@ -148,6 +148,72 @@ class News(unittest.TestCase):
         fallback=news.generate_email_html([link],{})
         self.assertIn("Solo titulares",fallback)
         self.assertNotIn("Conclusión",fallback)
+
+    def test_closed_quota_switches_provider_without_forwarding_key(self):
+        quota = Mock(status_code=429,headers={"retry-after":"3600"},json=lambda:{})
+        google = Mock(status_code=200,json=lambda:{"candidates":[{"content":{"parts":[
+            {"text":json.dumps(self.response)}]}}]})
+        with patch.dict(os.environ, {"GROQ_API_KEY":"one","GEMINI_API_KEY":"two"}, clear=True), \
+             patch.object(requests,'post',side_effect=[quota,quota,quota,google,google]) as post, \
+             patch.object(editor.providers.time,"sleep"):
+            desk = editor.Editor()
+            for _ in range(2):
+                self.assertEqual(desk.write(self.source,"")["conclusion"],self.end)
+            self.assertEqual(post.call_count,5)
+            for args,kwargs in post.call_args_list[3:]:
+                self.assertTrue(args[0].startswith("https://generativelanguage.googleapis.com/"))
+                self.assertEqual(kwargs["headers"],{"x-goog-api-key":"two"})
+                self.assertFalse(kwargs["allow_redirects"])
+
+    def test_free_only_openrouter_and_no_api_keys(self):
+        with patch.dict(os.environ, {},clear=True),patch.object(requests,"post") as post:
+            self.assertIsNone(editor.Editor().write(self.source,""))
+            post.assert_not_called()
+            os.environ["OPENROUTER_API_KEY"]="test"
+            post.return_value = Mock(status_code=200,json=lambda:{"choices":[{"message":{
+                "content":json.dumps(self.response)}}]})
+            self.assertEqual(editor.Editor().write(self.source,"")["conclusion"],self.end)
+            self.assertEqual(post.call_args.kwargs["json"]["model"],"openrouter/free")
+            self.assertEqual(set(post.call_args.kwargs["json"]["provider"]["max_price"].values()),{0})
+
+    def test_corrective_retry_and_distinct_conclusion(self):
+        bad = dict(self.response,cierre={"texto":"El tiempo dirá si las medidas funcionan en junio.","refs":[3]})
+        def answer(data):
+            return Mock(status_code=200,json=lambda:{"choices":[{"message":{"content":json.dumps(data)}}]})
+        with patch.dict(os.environ,{"GROQ_API_KEY":"test"},clear=True), \
+             patch.object(requests,"post",side_effect=[answer(bad),answer(self.response)]) as post:
+            desk = editor.Editor()
+            self.assertEqual(desk.write(self.source,"")["conclusion"],self.end)
+            self.assertIn("correccion",post.call_args.kwargs["json"]["messages"][1]["content"])
+            self.assertEqual(desk.stats["recovered after rejection"],1)
+
+    def test_ending_needs_context_and_novelty(self):
+        for end in ("Luis Ruiz no ve realista una ruptura total con la empresa.",
+                    "La sanción sigue vigente y la decisión permanece firme.",
+                    "El tiempo dirá si la organización consigue sus objetivos."):
+            with self.assertRaises(ValueError):
+                editor.check_ending(end,"El organismo confirmó la sanción ayer.",end)
+        editor.check_ending("Luis Ruiz cree que el plazo resulta insuficiente.",
+                            "El director Luis Ruiz presentó el plan.", "El plazo resulta insuficiente.")
+        with self.assertRaises(ValueError):
+            editor.check_ending("Los viajeros esperarán en el aeropuerto.", "Los viajeros esperarán en el aeropuerto hasta mañana.", "")
+
+    def test_structured_body_same_story_only(self):
+        text = " ".join(self.sentences)
+        def page(url):
+            item = {"@type":"NewsArticle","url":url,"articleBody":text}
+            return BeautifulSoup('<script type="application/ld+json">'+json.dumps({"@graph":[item]})+'</script>',"html.parser")
+        self.assertEqual(news.structured_body(page(self.item["url"]),self.item["url"]),text)
+        self.assertFalse(news.structured_body(page("https://example.org/b"),self.item["url"]))
+
+    def test_daily_quota_backoff_and_time_limit(self):
+        daily = Mock(status_code=429,headers={},json=lambda:{"error":{"details":[
+            {"violations":[{"quotaId":"GenerateRequestsPerDayFreeTier"}]}]}})
+        self.assertEqual(editor.providers.backoff(daily,1),float('inf'))
+        with patch.dict(os.environ,{"GEMINI_API_KEY":"test","NEWS_BUDGET_SECONDS":"0"},clear=True), \
+             patch.object(requests,"post") as post:
+            self.assertIsNone(editor.Editor().write(self.source,""))
+            post.assert_not_called()
 
     def test_no_boilerplate_or_other_site(self):
         r = requests.Response()
