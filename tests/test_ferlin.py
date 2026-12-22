@@ -84,6 +84,15 @@ class News(unittest.TestCase):
 
 
 class Concerts(unittest.TestCase):
+    def test_artist_tags_need_matching_band_and_genre(self):
+        tags = {'@attr':{'artist':'Example'},'tag':[{'name':'swedish'},{'name':'doom metal'}]}
+        with patch.object(requests,'get',return_value=Mock(status_code=200,json=lambda: {'toptags':tags})):
+            self.assertEqual(gigs.fetch_genre_lastfm('Example','test'),'Doom Metal')
+            self.assertEqual(gigs.fetch_genre_lastfm('Other','test'),'')
+            tags['tag'] = [{'name':'favorites'}]
+            self.assertEqual(gigs.fetch_genre_lastfm('Example','test'),'')
+
+
     def test_promoter_logo_is_not_a_poster(self):
         for name in ('metalogo1.png', 'logo-123.jpg', 'poster.png'):
             url = 'https://example.org/' + name

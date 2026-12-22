@@ -35,6 +35,8 @@ class Morning(unittest.TestCase):
                 morning.deliver()
             send.assert_not_called()
             clock.return_value -= 61
+            morning.deliver(preview=True)
+            send.assert_not_called()
             morning.deliver()
             send.assert_called_once()
             os.environ['GITHUB_EVENT_NAME'] = 'workflow_dispatch'

@@ -56,7 +56,7 @@ def gate():
         print("::warning::Late start. Publishing on the web only.")
 
 
-def deliver():
+def deliver(preview=False):
     from news_aggregator import generate_email_html, send_email
     data = json.loads(EDITION.read_text())
     generated = datetime.fromisoformat(data['generated']).astimezone(MADRID)
@@ -65,7 +65,7 @@ def deliver():
     articles = [dict(x, summary=x, image_url=x.get('image')) for x in data['articles']]
     body = generate_email_html(articles, {'summarized': len(articles)})
     print(f"Prepared {len(articles)} stories, {len(body.encode())} bytes")
-    if os.environ.get('GITHUB_EVENT_NAME') != 'schedule':
+    if preview or os.environ.get('GITHUB_EVENT_NAME') != 'schedule':
         return
     deadline = target(generated)
     wait_until(deadline)
@@ -76,4 +76,4 @@ def deliver():
 
 
 if __name__ == '__main__':
-    {'gate': gate, 'deliver': deliver}[sys.argv[1]]()
+    {'gate': gate, 'deliver': deliver, 'preview': lambda: deliver(preview=True)}[sys.argv[1]]()

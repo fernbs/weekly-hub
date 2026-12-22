@@ -1195,7 +1195,7 @@ def fetch_genre_metal_archives(artist: str) -> str:
             if score > best_score and genre_raw:
                 best_score = score
                 best_genre = genre_raw
-        if best_score >= 0.75 and best_genre:
+        if best_score == 1 and best_genre:
             return _clean_genre_string(best_genre)
     except Exception as e:
         pass
@@ -1218,6 +1218,8 @@ def fetch_genre_wikipedia(artist: str) -> str:
         # Try the top 3 results to find a music article
         for result in results[:3]:
             page_title = result['title']
+            if _norm(page_title) != _norm(artist):
+                continue
             parse_url = (
                 "https://en.wikipedia.org/w/api.php"
                 f"?action=parse&page={requests.utils.quote(page_title)}"
@@ -1240,88 +1242,52 @@ def fetch_genre_wikipedia(artist: str) -> str:
     except Exception:
         return ''
 
-def fetch_genre_groq_fallback(artist: str, api_key: str) -> str:
-    """Last resort: ask Groq for the genre. Less accurate but covers unknowns."""
+def fetch_genre_lastfm(artist, key):
+    """Use actual artist tags, ignoring places, dates and listener labels."""
+    if not key:
+        return ''
     try:
-        prompt = (
-            f"What is the primary metal or rock subgenre of the band/artist \"{artist}\"?\n"
-            f"Reply with ONLY the genre name, nothing else. Examples: Death Metal, Black Metal, "
-            f"Thrash Metal, Power Metal, Doom Metal, Heavy Metal, Hard Rock, Progressive Metal, "
-            f"Sludge Metal, Stoner Rock, Metalcore, Punk, Gothic Metal, Folk Metal, Symphonic Metal.\n"
-            f"If unknown, reply: Unknown"
-        )
-        r = requests.post(
-            "https://api.groq.com/openai/v1/chat/completions",
-            headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
-            json={"model": os.getenv("GENRE_MODEL", "openai/gpt-oss-20b"), "messages": [{"role": "user", "content": prompt}],
-                  "max_completion_tokens": 180, "reasoning_effort": "low", "temperature": 0.05},
-            timeout=15
-        )
-        if r.status_code == 200:
-            genre = r.json()['choices'][0]['message']['content'].strip()
-            genre = re.sub(r'^["\']|["\']$', '', genre)
-            return '' if genre.lower() in ('unknown', 'desconocido') or len(genre)>50 else _clean_genre_string(genre)
-    except Exception:
+        r = requests.get('https://ws.audioscrobbler.com/2.0/', timeout=8, params={
+            'method':'artist.gettoptags', 'artist':artist, 'api_key':key, 'format':'json'})
+        if r.status_code != 200:
+            return ''
+        tags = r.json().get('toptags', {})
+        if _norm(tags.get('@attr', {}).get('artist', artist)) != _norm(artist):
+            return ''
+        for tag in tags.get('tag', [])[:12]:
+            value = str(tag.get('name', '')).strip()
+            if len(value)>42 or not re.fullmatch(r'[\w -]+', value):
+                continue
+            if re.search(r'(?:metal|rock|punk|core|grind|blues|folk|industrial|gothic|wave|shoegaze|ska|electronic|jazz|ebm)\b', value, re.I):
+                return value.title()
+    except (requests.RequestException, ValueError, TypeError, AttributeError):
         pass
     return ''
 
-def lookup_genre(artist: str, groq_key: str = '') -> str:
-    """
-    Main genre lookup. Priority:
-    1. Cache (avoid duplicate calls)
-    2. Metal Archives (most accurate for metal)
-    3. Wikipedia (broad coverage)
-    4. Groq AI (fallback for unknowns)
-    """
-    if not artist: return 'Rock'
-    key = artist.lower().strip()
-    if key in _genre_cache:
-        return _genre_cache[key]
 
-    genre = ''
-
-    # 1. Metal Archives
-    genre = fetch_genre_metal_archives(artist)
-    if genre:
-        print(f"    MA: {artist} → {genre}")
-        _genre_cache[key] = genre
-        return genre
-    time.sleep(0.5)  # polite delay between sources
-
-    # 2. Wikipedia
-    genre = fetch_genre_wikipedia(artist)
-    if genre:
-        print(f"    WP: {artist} → {genre}")
-        _genre_cache[key] = genre
-        return genre
-
-    # 3. Groq fallback
-    if groq_key:
-        genre = fetch_genre_groq_fallback(artist, groq_key)
-        print(f"    AI: {artist} → {genre}")
-
-    _genre_cache[key] = genre
-    return genre
-
-def fill_missing_genres(concerts: list) -> list:
-    """
-    For every concert without a genre, look it up in order:
-    1. Metal Archives  2. Wikipedia  3. Groq AI fallback
-    Uses a cache so each artist is only looked up once per run.
-    """
-    groq_key = os.getenv('GROQ_API_KEY', '')
-    missing = [i for i, c in enumerate(concerts) if not c.get('genre')]
-    if not missing:
-        return concerts
-    print(f"  Buscando géneros para {len(missing)} conciertos...")
-    for i in missing:
-        artist = concerts[i].get('artist', '')
-        if not artist:
-            concerts[i]['genre'] = 'Rock'
+def fill_missing_genres(concerts):
+    key = os.getenv('LASTFM_API_KEY', '')
+    sources = [('Last.fm', lambda a: fetch_genre_lastfm(a,key)),
+               ('Metal Archives', fetch_genre_metal_archives),
+               ('Wikipedia', fetch_genre_wikipedia)]
+    for c in concerts:
+        if c.get('genre'):
             continue
-        concerts[i]['genre'] = lookup_genre(artist, groq_key)
-        time.sleep(0.3)
+        artist = re.split(r'\s*[,+]\s*|\s+y\s+', c.get('artist',''))[0].strip()
+        if not artist:
+            continue
+        if artist not in _genre_cache:
+            _genre_cache[artist] = ('','')
+            for source, fetch_label in sources:
+                label = fetch_label(artist)
+                if label:
+                    _genre_cache[artist] = (label,source)
+                    break
+            time.sleep(.35)
+        c['genre'], c['genre_source'] = _genre_cache[artist]
+    print('Genres with evidence:', sum(bool(c.get('genre')) for c in concerts))
     return concerts
+
 
 def email_html(concerts):
     now = datetime.now(); total = len(concerts)
@@ -1409,7 +1375,7 @@ def email_html(concerts):
       <tbody>{rows}</tbody>
     </table>
   </div>
-  <div class="footer">Madrid Metal &amp; Rock &nbsp;&middot;&nbsp; 21 fuentes &nbsp;&middot;&nbsp; Groq AI &nbsp;&middot;&nbsp; Verifica disponibilidad antes de comprar</div>
+  <div class="footer">Madrid Metal &amp; Rock &nbsp;&middot;&nbsp; Verifica disponibilidad antes de comprar</div>
 </div>
 </body>
 </html>"""
@@ -1435,6 +1401,7 @@ def export_json(concerts: list):
                 'buy_link':  c.get('buy_link', ''),
                 'listing_url': c.get('listing_url', ''),
                 'genre':     c.get('genre', ''),
+                'genre_source': c.get('genre_source', ''),
                 'taste_score': c.get('taste_score', 0),
                 'notes':     c.get('notes', ''),
                 'image_url': c.get('image_url', ''),

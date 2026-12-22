@@ -3,7 +3,7 @@ name: News (daily)
 on:
   schedule:
     # Multiple chances to start despite queue delays. morning.py handles DST.
-    - cron: '37 0,2,4,6 * * *'
+    - cron: '37 0,2,4,6,22 * * *'
   workflow_dispatch:  # web only
 
 concurrency:
@@ -41,6 +41,9 @@ jobs:
         env:
           GROQ_API_KEY:    ${{ secrets.GROQ_API_KEY }}
         run: python -u scripts/news_aggregator.py
+      - name: Validate the morning digest without sending
+        if: steps.clock.outputs.mode != 'skip'
+        run: python -u scripts/morning.py preview
       - name: Commit data
         if: steps.clock.outputs.mode != 'skip'
         run: |
@@ -56,8 +59,23 @@ jobs:
           done
           exit 1
 
+  # Publish while the mail worker waits, so the link is ready at 07:00.
+  mail:
+    needs: news
+    if: needs.news.outputs.mode == 'morning' && github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install feedparser requests beautifulsoup4
       - name: Send at 07:00 Europe/Madrid
-        if: steps.clock.outputs.mode == 'morning'
         env:
           GMAIL_EMAIL:     ${{ secrets.GMAIL_EMAIL }}
           GMAIL_PASSWORD:  ${{ secrets.GMAIL_PASSWORD }}
@@ -66,6 +84,6 @@ jobs:
         run: python -u scripts/morning.py deliver
 
   deploy:
-    if: always() && needs.news.outputs.mode != 'skip' && needs.news.outputs.mode != ''
+    if: needs.news.outputs.mode != 'skip'
     needs: news
     uses: ./.github/workflows/deploy.yml
