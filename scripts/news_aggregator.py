@@ -262,7 +262,7 @@ def fetch_article_content_and_image(url):
 desk = editor.Editor()
 
 
-def summarize_article(article, fetched=None):
+def summarize_article(article, fetched=None, recovery=False):
     title = article["title"]
     if not editor.eligible(article):
         return None, ""
@@ -272,7 +272,7 @@ def summarize_article(article, fetched=None):
                (("article",content),("rss",article.get("description","")))]
     origin, passages = max(sources, key=lambda pair:sum(map(len,pair[1][1:])))
     date = article.get("date")
-    result = desk.write(passages, date.isoformat()+"Z" if date else "")
+    result = desk.write(passages, date.isoformat()+"Z" if date else "", recovery=recovery)
     if result == "descartar":
         return None, image
     if isinstance(result,dict):
@@ -492,7 +492,6 @@ def main():
     print(f"Kept {len(articles)} articles")
 
     print("\n[3] Writing three-part briefings...")
-    summaries, failed = [], 0
     # Overlap the next few public page reads with generation. Preserve feed order.
     def fetch(art):
         return ("","") if os.getenv("RSS_ONLY") else fetch_article_content_and_image(art["url"])
@@ -506,18 +505,32 @@ def main():
                     pending.append(executor.submit(fetch, articles[i+3]))
                 yield art, page
 
+    results = {}
+    deferred = []
+    def process(i, art, page, recovery=False):
+        summary, image_url = summarize_article(art, page, recovery)
+        if desk.retryable:
+            deferred.append((i, art, page))
+        if not summary:
+            results.pop(i,None)
+            return
+        if recovery and summary["selection"] == "editor":
+            desk.stats["recovered after cooldown"] += 1
+        results[i] = {
+            "title":art["title"], "url":art["url"], "source":art["source"],
+            "language":art.get("language","es"), "summary":summary, "image_url":image_url,
+            "published":art["date"].isoformat()+"Z" if art.get("date") else "",
+        }
+
     for i, (art, page) in enumerate(pages(), 1):
         print(f"\n[{i}/{len(articles)}] {art['title'][:65]}")
-        summary, image_url = summarize_article(art, page)
-        if summary:
-            summaries.append({
-                "title": art["title"], "url": art["url"], "source": art["source"],
-                "language": art.get("language", "es"),
-                "summary": summary, "image_url": image_url,
-                "published": art["date"].isoformat() + "Z" if art.get("date") else "",
-            })
-        else:
-            failed += 1
+        process(i,art,page)
+    for i, art, page in deferred:
+        if not desk.can_resume():
+            break
+        process(i,art,page,True)
+    summaries = [results[i] for i in sorted(results)]
+    failed = len(articles)-len(summaries)
 
     full_count = sum(bool(x["summary"]["conclusion"]) for x in summaries)
     print(f"\n{full_count} briefings, {len(summaries)-full_count} headlines, {failed} omitted")

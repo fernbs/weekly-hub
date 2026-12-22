@@ -27,7 +27,9 @@ def configured():
             models.append(Model("groq", name, 3.2 if name.startswith("qwen/") else 6.1, 95))
     if os.getenv("GEMINI_API_KEY", "").strip():
         models.extend([Model("google", "gemini-3.5-flash-lite", 4.2, 175),
-                       Model("google", "gemini-3.8-flash", 12.2, 60)])
+                       Model("google", "gemini-3.1-flash-lite", 4.2, 150),
+                       Model("google", "gemma-4-31b-it", 5, 65),
+                       Model("google", "gemini-3.8-flash", 12.2, 30)])
     if os.getenv("OPENROUTER_API_KEY", "").strip():
         models.append(Model("openrouter", "openrouter/free", 3.2, 45))
     return models
@@ -42,6 +44,13 @@ def request(model, prompt, story, schema, timeout):
                 "contents": [{"role": "user", "parts": [{"text": message}]}],
                 "generationConfig": {"maxOutputTokens": 1800, "responseMimeType": "application/json",
                                      "responseJsonSchema": schema, "thinkingConfig": {"thinkingLevel": "LOW"}}}
+        if model.name.startswith("gemma-"):
+            # Gemma does not require the Gemini structured-output extension.
+            shape = {"tipo":"noticia", **{k:{"texto":"...", "refs":[1]} for k in ("hecho","lectura","cierre")},
+                     "prueba_cierre":"fragmento literal de la fuente"}
+            guide = prompt+"\nDevuelve solo JSON con esta forma exacta. "+json.dumps(shape)
+            data = {"contents":[{"role":"user","parts":[{"text":guide},{"text":message}]}],
+                    "generationConfig":{"maxOutputTokens":1500, "temperature":0.1}}
     else:
         data = {"model": model.name, "temperature": 0,
                 "messages": [{"role": "system", "content": prompt}, {"role": "user", "content": message}],
@@ -68,6 +77,8 @@ def decode(model, response):
         content = "".join(p["text"] for p in parts if not p.get("thought"))
     else:
         content = data["choices"][0]["message"]["content"]
+    if model.name.startswith("gemma-"):
+        content = re.sub(r"^\s*```(?:json)?\s*|\s*```\s*$", "", content)
     return json.loads(content)
 
 
@@ -98,6 +109,7 @@ def backoff(response, failures):
 
 class Pool:
     def __init__(self):
+        self.retryable = False
         self.models = configured()
         self.ready = dict.fromkeys(self.models, 0)
         self.calls = Counter()
@@ -105,7 +117,12 @@ class Pool:
         self.stats = Counter()
         self.deadline = time.monotonic() + int(os.getenv("NEWS_BUDGET_SECONDS", "1200"))
 
-    def next_model(self, tried, rejected):
+    def can_resume(self, wait_limit=90):
+        now = time.monotonic()
+        return any(self.calls[m] < m.limit and self.ready[m] <= now + wait_limit
+                   and max(now,self.ready[m]) < self.deadline - 3 for m in self.models)
+
+    def next_model(self, tried, rejected, wait_limit=12):
         now = time.monotonic()
         available = [m for m in self.models if self.calls[m] < m.limit
                      and self.ready[m] < self.deadline - 2 and m not in tried]
@@ -114,7 +131,7 @@ class Pool:
         # A new provider can correct a mistake faster than a repeat from the same model.
         model = min(available, key=lambda m: (max(now, self.ready[m]), m.provider in rejected))
         delay = self.ready[model] - now
-        if delay > 15:
+        if delay > wait_limit:
             return None
         if delay > 0:
             time.sleep(delay)
@@ -125,9 +142,10 @@ class Pool:
         self.ready[model] = time.monotonic() + model.interval
         try:
             response = request(model, prompt, story, schema,
-                               min(25, max(1, self.deadline - time.monotonic())))
+                               min(16, max(1, self.deadline - time.monotonic())))
         except requests.RequestException:
-            self.ready[model] = time.monotonic() + 45
+            self.failures[model] += 1
+            self.ready[model] = time.monotonic() + min(600, 40 * 2**min(4,self.failures[model]))
             self.stats[f"{model.name} network"] += 1
             return None
         status = response.status_code

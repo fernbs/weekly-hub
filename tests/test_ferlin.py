@@ -215,6 +215,29 @@ class News(unittest.TestCase):
             self.assertIsNone(editor.Editor().write(self.source,""))
             post.assert_not_called()
 
+    def test_backlog_keeps_order_and_does_not_repeat_downloads(self):
+        quota = Mock(status_code=429,headers={"retry-after":"20"},json=lambda:{})
+        answer = Mock(status_code=200,json=lambda:{"choices":[{"message":{
+            "content":json.dumps(self.response)}}]})
+        items = [self.item,dict(self.item,url="https://example.org/2",title="Más salidas hacia el aeropuerto")]
+        with patch.dict(os.environ, {"GROQ_API_KEY":"test"},clear=True), \
+             patch.object(news,'desk',editor.Editor()), patch.object(editor.providers.time,"sleep"), \
+             patch.object(news,'fetch_articles',return_value=(items,2)), \
+             patch.object(news,'fetch_article_content_and_image',return_value=("","")) as get, \
+             patch.object(requests,'post',side_effect=[quota,quota,quota,answer,answer]), \
+             patch.object(news,'export_json') as export:
+            news.main()
+            self.assertEqual(news.desk.stats["recovered after cooldown"],2)
+            self.assertEqual(get.call_count,2)
+            self.assertEqual([x["url"] for x in export.call_args.args[0]], [a["url"] for a in items])
+
+    def test_proof_keeps_negations_and_signed_values(self):
+        text = "La demanda no creció un 12,5 % en mayo, según el operador."
+        self.assertTrue(editor.supported_quote(text.replace(", según", " según"),text))
+        self.assertFalse(editor.supported_quote(text.replace("no ",""),text))
+        self.assertFalse(editor.supported_quote(text.replace("12,5","-12,5"),text))
+        self.assertFalse(editor.supported_quote(text.replace("12,5","12.5"),text))
+
     def test_no_boilerplate_or_other_site(self):
         r = requests.Response()
         r.status_code = 200
