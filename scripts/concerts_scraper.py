@@ -221,7 +221,7 @@ def dedup(lst):
             continue
         u = matches[0]
         official = c["source"] in ("MadnessLive", "Sala Nazca")
-        for field in ("price", "address", "notes", "buy_link", "genre", "venue"):
+        for field in ("price", "address", "notes", "buy_link", "genre", "venue", "poster"):
             if c.get(field) not in ("", "Madrid", "Consultar", None) and (
                     official or u.get(field) in ("", "Madrid", "Consultar", None)):
                 u[field] = c[field]
@@ -374,13 +374,18 @@ def fetch_artist_image_lastfm(artist: str, api_key: str) -> str:
     except Exception: pass
     return ''
 
+def primary_act(name):
+    return re.split(r'\s*[+,]\s*|\s+y\s+|\s+tributo\s+a\s+',name,flags=re.I)[0].strip()
+
+
 def enrich_images(concerts: list, lastfm_key: str) -> list:
     print(f"  Fetching images ({len(concerts)} concerts)...")
     stats = {k: 0 for k in ('poster','deezer','itunes','wikipedia','lastfm','initials')}
     for i, c in enumerate(concerts, 1):
-        artist = c.get('artist', '')
+        artist = primary_act(c.get('artist', ''))
         img, src = '', 'initials'
         for fn, label in [
+            (lambda: c.get('poster'),                        'poster'),
             (lambda: fetch_event_poster(c.get('buy_link', '')), 'poster'),
             (lambda: fetch_artist_image_deezer(artist),        'deezer'),
             (lambda: fetch_artist_image_itunes(artist),        'itunes'),
@@ -832,7 +837,12 @@ def scrape_nazca():
             continue
         date = parse_date(match[2])
         if future(date):
-            results.append(mk(match[1].strip(), date, "Sala Nazca", source="Sala Nazca"))
+            concert = mk(match[1].strip(), date, "Sala Nazca", source="Sala Nazca")
+            card = title.find_parent(class_='gallery-item-container')
+            poster = card.select_one('img[src]') if card else None
+            if poster and poster['src'].startswith('https://static.wixstatic.com/media/'):
+                concert['poster'] = poster['src']
+            results.append(concert)
     return results
 
 def scrape_taquilla():

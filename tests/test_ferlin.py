@@ -14,10 +14,11 @@ sys.path[:0] = [str(ROOT / 'scripts'), str(ROOT / 'scripts/plans')]
 import news_aggregator as news
 import news_evidence as evidence
 import concerts_scraper as gigs
+import taste_profile as tp
 from src.scraper import EventScraper
 from src.filters import EventFilter, is_junk_title, _is_within_window
 from src.ai_enricher import AIEnricher
-from src.email_generator import _serialize_event
+from src.email_generator import _serialize_event, match_photos
 
 
 class News(unittest.TestCase):
@@ -150,6 +151,32 @@ class Concerts(unittest.TestCase):
         day = datetime(2027, 1, 15)
         result = gigs.dedup([gigs.mk('Ignite', day, 'Barcelona'), gigs.mk('Ignite', day, 'Sala Nazca')])
         self.assertEqual(result[0]['venue'],'Sala Nazca')
+
+
+class PhotosAndTopics(unittest.TestCase):
+    def test_multiple_performers(self):
+        self.assertEqual(gigs.primary_act("Vandenberg y Tabü"), "Vandenberg")
+        self.assertEqual(gigs.primary_act("Example + Guests"), "Example")
+
+    def test_poster_before_namesake(self):
+        poster = "https://static.wixstatic.com/media/concert.jpg"
+        gig = {"artist":"Example", "poster":poster}
+        with patch.object(gigs, "fetch_artist_image_deezer") as service:
+            gigs.enrich_images([gig], "")
+            service.assert_not_called()
+        self.assertEqual(gig["image_url"], poster)
+
+    def test_avoid_ambiguous_municipal_photos(self):
+        plan = dict(title="Café",venue="Museo",source="Ayuntamiento de Madrid")
+        def loc(key):
+            return f"<loc>https://www.hoymadrid.app/planes/{key}/</loc>"
+        index = loc("cafe-museo")
+        self.assertEqual(len(list(match_photos([plan],index))), 1)
+        self.assertFalse(list(match_photos([plan],index + loc("cafe-museo-madrid"))))
+        self.assertFalse(list(match_photos([plan],loc("cafe-teatro"))))
+
+    def test_title_over_incidental_keywords(self):
+        self.assertEqual(tp.score_event("Escena del Siglo de Oro", "Archivo digital", "Exposición")["label"], "Historia")
 
 
 class Plans(unittest.TestCase):

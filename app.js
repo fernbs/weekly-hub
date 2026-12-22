@@ -2,6 +2,7 @@
 const $ = selector => document.querySelector(selector);
 const paths = {
   tune:'M3 7h3m5 0h10M3 17h10m5 0h3M11 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m7 10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0',
+  zoom:'M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6',
   news:'M4 4h13v16H5a2 2 0 0 1-2-2V4zM17 8h4v10a2 2 0 0 1-2 2h-2M7 8h6M7 12h6M7 16h3',
   plans:'M12 22S4 15 4 9a8 8 0 0 1 16 0c0 6-8 13-8 13z M15 9a3 3 0 1 1-6 0 3 3 0 0 1 6 0',
   concerts:'M3 10v4m4-8v12m5-16v20m5-15v10m4-7v4',
@@ -67,15 +68,15 @@ $('#taste').onclose=()=>{
   const matches=rows.filter(preferred).length;
   message(tastes.size?`${matches} planes afines en esta selección`:'Orden habitual restaurado');
 };
-const states = Object.fromEntries(Object.keys(sections).map(k=>[k,{filter:'all',select:'',q:'',limit:24,y:0,expanded:new Set(),dense:read(k+'.dense',false)}]));
+const states = Object.fromEntries(Object.keys(sections).map(k=>[k,{filter:'all',select:'',q:'',limit:24,y:0,expanded:new Set(),dense:read(k+'.photoList',false)}]));
 let tab, state, rows=[], today=dayKey(new Date());
 function setTheme(light){
   document.documentElement.classList.toggle('light',light);
   $('#theme').innerHTML=icon(light?'moon':'sun');
   $('#theme').setAttribute('aria-label',light?'Tema oscuro':'Tema claro');
-  $('meta[name=theme-color]').content=light?'#f4f4ef':'#101212';
+  $('meta[name=theme-color]').content=light?'#f6f4ee':'#101213';
 }
-setTheme(read('light',false));
+setTheme(read('light',true));
 $('#theme').onclick=()=>{const light=!document.documentElement.classList.contains('light'); setTheme(light); persist('light',light)};
 $('nav').innerHTML=Object.entries(sections).map(([id,name])=>`<a href="#${id}">${icon(id)}${name}</a>`).join('');
 for(const id of ['search','close','up']) $('#'+id).innerHTML=icon(id);
@@ -169,12 +170,33 @@ function controls(){
   }
 }
 function refresh(){state.limit=24;paint()}
-function picture(url,main=false){
-  if(!safe(url) || /default-exposiciones/.test(url) || state.dense) return '';
-  url=url.replace(/^http:/i,'https:');
-  return `<div class="photo"><img alt="" decoding="async" ${main?'fetchpriority="high"':'loading="lazy"'} referrerpolicy="no-referrer" src="${esc(url)}"></div>`;
+function photoURL(x){
+  const u=x.image||x.image_url;
+  return safe(u) && !/default-exposiciones|(?:^|\/)logo[-_.]|metalogo|placeholder/i.test(u)?u.replace(/^http:/i,'https:'):'';
 }
-$('#list').addEventListener('error',event=>{if(event.target.tagName==='IMG') event.target.parentElement.remove()},true);
+function picture(x,i){
+  const url=photoURL(x);
+  if(!url) return '';
+  const title=esc(x.title||x.artist);
+  const poster=x.kind==='concerts' && url.startsWith('https://static.wixstatic.com/media/');
+  return `<button type="button" class="photo${poster?' poster':''}" aria-label="Ampliar foto · ${title}">
+    <img alt="" decoding="async" ${i===0?'fetchpriority="high"':i<3?'':'loading="lazy"'} referrerpolicy="no-referrer" src="${esc(url)}">
+    <span>${icon('zoom')}</span></button>`;
+}
+const viewer=$('#viewer');
+$('#dismiss').innerHTML=icon('close');
+$('#dismiss').onclick=()=>viewer.close();
+viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
+viewer.onclose=()=>$('#viewer img').removeAttribute('src');
+function enlarge(x){
+  $('#viewer img').referrerPolicy='no-referrer';
+  $('#viewer img').src=photoURL(x);
+  $('#viewer figcaption').textContent=[x.title||x.artist,x.image_source?'HoyMadrid':x.source].filter(Boolean).join(' · ');
+  viewer.showModal();
+}
+$('#list').addEventListener('error',event=>{
+  if(event.target.tagName==='IMG') event.target.closest('.photo')?.remove();
+},true);
 function saveButton(x){
   const on=saved.has(x.key);
   return `<button class="icon save" aria-pressed="${on}" aria-label="${on?'Quitar de guardados':'Guardar'} · ${esc(x.title||x.artist)}">${icon('saved')}</button>`;
@@ -184,16 +206,19 @@ function details(x,lines,title){
 }
 function story(x,i){
   const cover=i===0 && tab==='news' && !state.dense;
-  const img=picture(x.image,cover);
   const date=x.published && new Date(x.published);
   const when=date ? (dayKey(date)===today ? time(date) : short(dayKey(date))) : '';
   const facts=x.datos||[];
   const lines=state.dense?[x.que_paso,...facts]:facts.slice(1);
   const count=lines.length;
   return `<article class="news ${cover?'cover':''}" data-row="${i}" lang="${x.language==='en'?'en':'es'}">
-    ${cover?img:''}<div class="content">
-      <div class="line"><div class="meta"><span class="num">${String(i+1).padStart(2,'0')}</span><strong>${esc(x.source)}</strong>${when}${x.origin==='rss'?' · RSS':''}${x.language==='en'?' · EN':''}</div>${saveButton(x)}</div>
-      <div>${cover?'':img}<h2>${link(x.url,esc(x.title))}</h2></div>
+    <div class="visual">
+      ${picture(x,i)}
+      ${saveButton(x)}
+      <div class="caption"><div class="meta"><strong>${esc(x.source)}</strong>${when}${x.origin==='rss'?' · RSS':''}${x.language==='en'?' · EN':''}</div>
+      <h2>${link(x.url,esc(x.title))}</h2></div>
+    </div>
+    <div class="content">
       <p class="lead">${esc(x.que_paso)}</p>
       ${facts.length && !state.dense?`<p class="fact">${esc(facts[0])}</p>`:''}
       <div class="bottom" lang="es">${details(x,lines,state.dense?'Resumen':count===1?'1 dato más':count+' datos más')}${link(x.url,'Leer original','link')}</div>
@@ -207,20 +232,16 @@ function venue(x){
 }
 function plan(x,i){
   const lines=[...new Set([x.why_go,...(x.bullets||[])].filter(Boolean))];
-  const photo=picture(x.image_url);
-  return `<article class="plan" data-row="${i}"><div class="content">
-    <div class="line"><div class="label">${esc(x.category||'Madrid')}${x.price && x.price!=='Consultar'?`<span class="price">${esc(x.price)}</span>`:''}</div>${saveButton(x)}</div>
-    <div>${photo}<h2>${link(x.url,esc(x.title))}</h2><p class="range">${icon('calendar')}${esc(range(x))}</p>${venue(x)}</div>
+  return `<article class="plan" data-row="${i}">
+    <div class="visual">${picture(x,i)}${saveButton(x)}
+      <div class="caption"><div class="label">${esc(x.category||'Madrid')}${x.price && x.price!=='Consultar'?`<span class="price">${esc(x.price)}</span>`:''}</div>
+      <h2>${link(x.url,esc(x.title))}</h2></div></div>
+    <div class="content">
+    <p class="range">${icon('calendar')}${esc(range(x))}</p>${venue(x)}
     ${lines.length?`<p class="lead">${esc(lines[0])}</p>`:''}
     <div class="meta">${preferred(x)?'<strong>Para ti</strong>':''}${esc([x.topic && x.topic!==x.category?x.topic:"",x.source].filter(Boolean).join(" · "))}</div>
     <div class="bottom">${details(x,state.dense?lines:lines.slice(1),'Detalles')}${link(x.url,'Ver plan','link')}</div>
   </div></article>`;
-}
-function artwork(x){
-  const img=picture(x.image_url);
-  if(img && !/logo|default|placeholder/i.test(x.image_url)) return img;
-  const initials=x.artist.split(/\s+/).slice(0,2).map(w=>w.charAt(0)).join('');
-  return `<div class="photo vinyl" aria-hidden="true"><span>${esc(initials)}</span></div>`;
 }
 function gig(x,i){
   const date=x.start && parsed(x.start);
@@ -229,11 +250,14 @@ function gig(x,i){
   const price=x.price && x.price!=='Consultar'?x.price:'';
   return `${group?`<h2 class="month">${pretty(date,{month:'long',year:'numeric'})}</h2>`:''}
   <article class="gig" data-row="${i}">
-    <div class="day">${date?`${pretty(date,{weekday:'short'})}<b>${date.getUTCDate()}</b>${pretty(date,{month:'short'})}<span>${date.getUTCFullYear()}</span>`:'—'}</div>
+    <div class="visual">${picture(x,i)}${saveButton(x)}
+      <div class="day">${date?`${pretty(date,{weekday:'short'})}<b>${date.getUTCDate()}</b>${pretty(date,{month:'short'})}`:'—'}</div>
+      <div class="caption"><div class="label">${esc(x.genre||'En directo')}</div>
+      <h2>${link(x.buy_link || x.listing_url,esc(x.artist))}</h2></div>
+    </div>
     <div class="content">
-      <div class="line"><span class="label">${esc(x.genre||'En directo')}</span>${saveButton(x)}</div>
-      <div>${artwork(x)}<h2>${link(x.buy_link || x.listing_url,esc(x.artist))}</h2>
-      ${x.lineup && x.lineup!==x.artist?`<p class="meta">${esc(x.lineup)}</p>`:''}${venue(x)}</div>
+      ${venue(x)}
+      ${x.lineup && x.lineup!==x.artist?`<p class="meta">${esc(x.lineup)}</p>`:''}
       ${x.notes?`<p class="meta">${esc(x.notes)}</p>`:''}
       <div class="bottom"><span>${esc(x.source)}</span><strong class="price">${esc(price)}</strong>${link(x.buy_link || x.listing_url,x.buy_link?'Ver ficha':'Agenda','link')}</div>
     </div>
@@ -243,8 +267,8 @@ function gig(x,i){
 function paint(){
   const s=state;
   document.body.classList.toggle('dense',s.dense);
-  $('#density').innerHTML=icon(s.dense?'expand':'list')+(s.dense?'Ampliar':'Compactar');
-  $('#density').setAttribute('aria-label',s.dense?'Ampliar tarjetas':'Compactar tarjetas');
+  $('#density').innerHTML=icon(s.dense?'expand':'list')+(s.dense?'Revista':'Lista');
+  $('#density').setAttribute('aria-label',s.dense?'Ver en modo revista':'Ver en modo lista');
   for(const button of document.querySelectorAll('#filters button[data-id]')) button.setAttribute('aria-pressed',String(button.dataset.id===s.filter));
   const when=s.generated;
   $('#stamp').textContent=when?'Actualizado '+(dayKey(when)===today?'a las '+time(when):'el '+short(dayKey(when))):'';
@@ -252,7 +276,7 @@ function paint(){
   rows=(items||[]).filter(x=>(tab==='saved'||!x.end||x.end>=today)&&match(x));
   if(tab==='plans') rows.sort((a,b)=>Number(preferred(b))-Number(preferred(a)) ||
     Number(!a.end)-Number(!b.end) || (s.filter==='ending_soon' ? a.end.localeCompare(b.end) :
-    (b.relevance||0)-(a.relevance||0) || Number(a.start>today)-Number(b.start>today) || a.end.localeCompare(b.end)));
+    (b.relevance||0)+2*!!photoURL(b)-(a.relevance||0)-2*!!photoURL(a) || Number(a.start>today)-Number(b.start>today) || a.end.localeCompare(b.end)));
   if(tab==='concerts') rows.sort((a,b)=>(s.filter==='taste'&&b.taste_score-a.taste_score)||a.start.localeCompare(b.start));
   const noun=sections[tab].toLowerCase();
   $('#results').textContent=items?rows.length+' '+(rows.length===1?(tab==='plans'?'plan':noun.slice(0,-1)):noun):'';
@@ -278,6 +302,7 @@ $('#list').addEventListener('toggle',event=>{
 $('#list').onclick=event=>{
   const button=event.target.closest('button');
   if(!button) return;
+  if(button.classList.contains('photo')){enlarge(rows[button.closest('article').dataset.row]);return}
   if(button.id==='more'){
     const firstNew=state.limit;
     state.limit+=24; paint();
@@ -301,7 +326,7 @@ $('#list').onclick=event=>{
     else button.outerHTML=saveButton(x);
   }
 };
-$('#density').onclick=()=>{state.dense=!state.dense;persist(tab+'.dense',state.dense);paint()};
+$('#density').onclick=()=>{state.dense=!state.dense;persist(tab+'.photoList',state.dense);paint()};
 function search(open){
   $('#finder').hidden=!open;
   $('#search').setAttribute('aria-expanded',String(open));
@@ -315,6 +340,7 @@ $('#query').oninput=event=>{state.q=event.target.value;refresh()};
 $('#up').onclick=()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
 addEventListener('scroll',()=>$('#up').hidden=scrollY<600,{passive:true});
 function show(){
+  if(viewer.open) viewer.close();
   if($('#taste').open) $('#taste').close('cancel');
   if(state) state.y=scrollY;
   const route=location.hash.slice(1);
@@ -350,4 +376,12 @@ document.addEventListener('visibilitychange',()=>{
 });
 show();
 ['news','plans','concerts'].forEach(load);
-if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(()=>{});
+if('serviceWorker' in navigator){
+  const sw=navigator.serviceWorker;
+  const updating=!!sw.controller;
+  let refreshing=false;
+  sw.addEventListener('controllerchange',()=>{
+    if(updating && !refreshing){refreshing=true;location.reload()}
+  });
+  sw.register('./sw.js',{updateViaCache:'none'}).catch(()=>{});
+}

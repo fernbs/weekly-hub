@@ -246,24 +246,22 @@ def filter_news(articles: list) -> list:
 # ── Plans scoring ────────────────────────────────────────────────────────────
 def score_event(title: str, description: str = "", category: str = "") -> dict:
     """
-    Relevance of a Madrid plan against PLAN_TOPICS. Title-dominant model:
-    the title counts twice, plus the category and a short lead of the
-    description. Each interest topic that matches adds its weight once.
-    Returns {score, topic, label}.
+    Count each interest once for inclusion. Prefer the public title over
+    incidental mentions in descriptions when choosing the displayed topic.
     """
-    lead = (description or "")[:300]
-    haystack = (" " + _norm(title) + " " + _norm(title) + " " +
-                _norm(category) + " " + _norm(lead) + " ")
-
+    fields = (_norm(title), _norm(category), _norm((description or "")[:300]))
     score = 0
     best_topic = None
-    best_weight = -1
+    best_rank = (0, 0)
     for topic, cfg in PLAN_TOPICS.items():
-        if cfg["_re"].search(haystack):
-            score += cfg["weight"]
-            if cfg["weight"] > best_weight:
-                best_weight = cfg["weight"]
-                best_topic = topic
+        for priority, text in zip((3, 2, 1), fields):
+            if cfg["_re"].search(text):
+                score += cfg["weight"]
+                rank = (priority, cfg["weight"])
+                if rank > best_rank:
+                    best_rank = rank
+                    best_topic = topic
+                break
 
     label = PLAN_TOPICS[best_topic]["label"] if best_topic else ""
     return {"score": score, "topic": best_topic or "", "label": label}
