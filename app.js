@@ -28,7 +28,7 @@ const time = date => date.toLocaleTimeString('es-ES',{timeZone:'Europe/Madrid', 
 const sections = {news:'Noticias', plans:'Planes', concerts:'Conciertos', saved:'Guardados'};
 const hints = {news:'Titular, tema o medio', plans:'Plan, barrio o espacio', concerts:'Artista, sala o género', saved:'Buscar en guardados'};
 const choices = {
-  news:{all:'Todas',details:'Con datos',short:'Breves',es:'Español',en:'Inglés'},
+  news:{all:'Todas',today:'Hoy',details:'Con datos',short:'Breves',es:'Español',en:'Inglés'},
   plans:{all:'Todos',weekend:'Fin de semana',free:'Gratis',new:'Nuevos',ending_soon:'Últimos días',ongoing:'En curso'},
   concerts:{all:'Por fecha',taste:'Por afinidad',weekend:'Fin de semana'},
   saved:{all:'Todo',news:'Noticias',plans:'Planes',concerts:'Conciertos'}
@@ -121,6 +121,7 @@ function match(x){
   const f=state.filter;
   if(f==='all'||f==='taste') return true;
   if(tab==='saved') return f===x.kind;
+  if(f==='today') return x.published && dayKey(new Date(x.published))===today;
   if(tab==='news') return f==='details'?x.datos?.length:f==='short'?!x.datos?.length:x.language===f;
   if(f==='weekend') return weekend(x);
   if(f==='ongoing') return x.start && x.start<=today && x.end>=today;
@@ -159,7 +160,11 @@ function controls(){
     button.className='pill';
     button.textContent=title;
     button.dataset.id=id;
-    button.onclick=()=>{s.filter=id;refresh()};
+    button.onclick=()=>{
+      s.filter=id;
+      if(tab==='news') history.replaceState(null,'',id==='today'?'#news/today':'#news');
+      refresh();
+    };
     select.append(button);
   }
 }
@@ -187,7 +192,7 @@ function story(x,i){
   const count=lines.length;
   return `<article class="news ${cover?'cover':''}" data-row="${i}" lang="${x.language==='en'?'en':'es'}">
     ${cover?img:''}<div class="content">
-      <div class="line"><div class="meta"><span class="num">${String(i+1).padStart(2,'0')}</span><strong>${esc(x.source)}</strong>${when}${x.language==='en'?' · EN':''}</div>${saveButton(x)}</div>
+      <div class="line"><div class="meta"><span class="num">${String(i+1).padStart(2,'0')}</span><strong>${esc(x.source)}</strong>${when}${x.origin==='rss'?' · RSS':''}${x.language==='en'?' · EN':''}</div>${saveButton(x)}</div>
       <div>${cover?'':img}<h2>${link(x.url,esc(x.title))}</h2></div>
       <p class="lead">${esc(x.que_paso)}</p>
       ${facts.length && !state.dense?`<p class="fact">${esc(facts[0])}</p>`:''}
@@ -280,6 +285,7 @@ $('#list').onclick=event=>{
     if(item){item.tabIndex=-1;item.focus({preventScroll:true})}
   }else if(button.id==='reset'){
     if(state.error){load(tab);paint();return}
+    if(tab==='news') history.replaceState(null,'','#news');
     state.q='';state.select='';state.filter='all';$('#query').value='';controls();refresh();
   }else if(button.classList.contains('save')){
     const x=rows[button.closest('article').dataset.row];
@@ -311,7 +317,10 @@ addEventListener('scroll',()=>$('#up').hidden=scrollY<600,{passive:true});
 function show(){
   if($('#taste').open) $('#taste').close('cancel');
   if(state) state.y=scrollY;
-  const key=location.hash.slice(1);
+  const route=location.hash.slice(1);
+  const key=route==='news/today'?'news':route;
+  if(route==='news/today') states.news.filter='today';
+  else if(key==='news' && tab==='news' && states.news.filter==='today') states.news.filter='all';
   tab=Object.hasOwn(sections,key)?key:'news';
   state=states[tab];
   document.body.dataset.view=tab;
