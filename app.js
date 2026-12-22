@@ -143,6 +143,7 @@ async function load(kind){
     s.items=[...new Map(items.map(x=>[x.key,x])).values()];
     if(kind==='news' && s.items.length){
       if(!s.items.some(complete)) s.filter='short';
+      else if(s.filter==='short' && s.items.every(complete)) s.filter='all';
       for(const x of s.items){
         if(saved.has(x.key) && complete(x)) saved.set(x.key,x);
       }
@@ -211,6 +212,7 @@ function controls(){
     select.append(selectBox);
   }
   for(const [id,title] of Object.entries(choices[tab])){
+    if(tab==='news' && id==='short' && !s.items?.some(x=>!complete(x))) continue;
     if(id==='weekend' && s.items && !s.items.some(weekend)) continue;
     const button=document.createElement('button');
     button.className='pill';
