@@ -11,6 +11,10 @@ on:
         type: boolean
         description: Save a draft for review without publishing or sending
         default: false
+      comparison:
+        description: Optional previous News preview run ID from today, for URL comparison only
+        type: string
+        default: ''
       delivery:
         type: boolean
         description: Recover today's unsent edition (Madrid)
@@ -24,6 +28,7 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
+  actions: read
   contents: write
   pages: write
   id-token: write
@@ -49,13 +54,26 @@ jobs:
       - name: Install deps
         if: steps.clock.outputs.mode != 'skip'
         run: pip install feedparser requests python-dateutil beautifulsoup4 pytz
+      - name: Load the reference edition for URL comparison only
+        if: inputs.review && inputs.comparison != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PRIOR: ${{ inputs.comparison }}
+        run: |
+          [[ "$PRIOR" =~ ^[0-9]+$ ]]
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$PRIOR" --jq '[.path,.conclusion,.head_branch,.display_title]|join("|")')" = ".github/workflows/news.yml|success|main|News preview"
+          gh run download "$PRIOR" -n edition -D "$RUNNER_TEMP/reference"
+          echo "REFERENCE_FILE=$RUNNER_TEMP/reference/news.json" >> "$GITHUB_ENV"
       - name: Run news aggregator
         id: collect
         continue-on-error: true
         if: steps.clock.outputs.mode != 'skip'
-        timeout-minutes: 30
+        timeout-minutes: 39
         env:
-          NEWS_BUDGET_SECONDS: '1200'
+          NEWS_BUDGET_SECONDS: '1800'
+          COVERAGE_PATH: coverage.json
+          CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           GROQ_API_KEY:    ${{ secrets.GROQ_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
@@ -74,6 +92,13 @@ jobs:
           name: edition
           path: data/news.json
           retention-days: 1
+      - name: Coverage report
+        if: steps.collect.outcome == 'success' && steps.clock.outputs.mode != 'skip'
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage
+          path: coverage.json
+          retention-days: 2
       - name: Commit data
         if: steps.clock.outputs.mode != 'skip' && !inputs.review
         run: |

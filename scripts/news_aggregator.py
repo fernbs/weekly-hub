@@ -22,6 +22,7 @@ from email.mime.multipart import MIMEMultipart
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 import os
+from pathlib import Path
 import re
 import json
 import html
@@ -262,17 +263,27 @@ def fetch_article_content_and_image(url):
 desk = editor.Editor()
 
 
-def summarize_article(article, fetched=None, recovery=False):
-    title = article["title"]
-    if not editor.eligible(article):
-        return None, ""
-    content, image = ("", "") if os.getenv("RSS_ONLY") else (fetched if fetched is not None else fetch_article_content_and_image(article["url"]))
-    image = image or article.get("rss_image", "")
-    sources = [(origin, evidence.focus(article["url"], editor.passages(title, body))) for origin, body in
-               (("article",content),("rss",article.get("description","")))]
+def material(article, fetched=None):
+    if os.getenv("RSS_ONLY"):
+        content, image = "", ""
+    else:
+        content, image = fetched if fetched is not None else fetch_article_content_and_image(article["url"])
+    sources = [(origin, evidence.focus(article["url"], editor.passages(article["title"], body)))
+               for origin, body in (("article",content),("rss",article.get("description","")))]
     origin, passages = max(sources, key=lambda pair:sum(map(len,pair[1][1:])))
     date = article.get("date")
-    result = desk.write(passages, date.isoformat()+"Z" if date else "", recovery=recovery)
+    return origin, passages, date.isoformat()+"Z" if date else "", image or article.get("rss_image","")
+
+
+def summarize_article(article, fetched=None):
+    if not editor.eligible(article):
+        return None, ""
+    origin, passages, date, image = material(article, fetched)
+    result = desk.write(passages,date)
+    return render_result(article["title"], origin, passages, image, result)
+
+
+def render_result(title, origin, passages, image, result):
     if result == "descartar":
         return None, image
     if isinstance(result,dict):
@@ -476,6 +487,65 @@ def send_email(subject, html_content):
 # ============================================================
 # MAIN
 # ============================================================
+def review_candidates(feed, filename, today):
+    """Refresh same-day URLs for a repeatable comparison. Never load a previous summary."""
+    payload = json.loads(Path(filename).read_text(encoding="utf-8"))
+    zone = ZoneInfo("Europe/Madrid")
+    if datetime.fromisoformat(payload["generated"]).astimezone(zone).date() != today:
+        raise ValueError("Reference edition must be from today")
+    domains = {urlparse(x["url"]).hostname for x in feed}
+    domains.update(urlparse(x["url"]).hostname for x in SOURCES)
+    current = {x["url"]:x for x in feed}
+    selected = {}
+    for previous in payload["articles"][:tp.MAX_ARTICLES]:
+        url = previous["url"]
+        if url in current:
+            selected[url] = current[url]
+            continue
+        parsed = urlparse(url)
+        if parsed.scheme != "https" or parsed.hostname not in domains or parsed.username or parsed.port:
+            continue
+        if not previous.get("published"):
+            continue
+        date = datetime.fromisoformat(previous["published"].replace("Z","+00:00"))
+        if date.astimezone(zone).date()!=today:
+            continue
+        selected[url] = dict(title=previous["title"], url=url, source=previous["source"],
+                             language=previous["language"], description="",rss_image="",
+                             date=date.astimezone(ZoneInfo("UTC")).replace(tzinfo=None))
+    print("Comparison URLs:",len(selected))
+    for art in feed:
+        if len(selected)>=tp.MAX_ARTICLES:
+            break
+        selected.setdefault(art["url"],art)
+    return sorted(selected.values(),key=lambda x:x["date"] or datetime.min,reverse=True)
+
+
+def process_batch(articles):
+    # A slow web page must not consume a model slot. Keep input order for output.
+    with ThreadPoolExecutor(max_workers=5) as pool:
+        sources = list(pool.map(material,articles))
+    print("Models enabled:", [m.name for m in desk.models])
+    outcomes = desk.batch([(passages,date) for _,passages,date,_ in sources])
+    summaries, coverage = [], []
+    for art,(origin,passages,date,image),(result,reason) in zip(articles,sources,outcomes):
+        summary,image_url = render_result(art["title"],origin,passages,image,result)
+        coverage.append({"url":art["url"],"title":art["title"],"source":art["source"],
+                         "status":"complete" if isinstance(result,dict) else reason,
+                         "model":reason if isinstance(result,dict) else "",
+                         "origin":origin, "characters":sum(map(len,passages[1:]))})
+        if summary:
+            summaries.append({
+                "title":art["title"], "url":art["url"], "source":art["source"],
+                "language":art.get("language","es"), "summary":summary, "image_url":image_url,
+                "published":date,
+            })
+    if os.getenv("COVERAGE_PATH"):
+        Path(os.environ["COVERAGE_PATH"]).write_text(json.dumps(coverage,ensure_ascii=False,indent=2),encoding="utf-8")
+    print("Coverage:",Counter(x["status"] for x in coverage))
+    return summaries
+
+
 def main():
     print("=" * 60)
     print("LA GUÍA FERLÍN — NEWS")
@@ -488,48 +558,15 @@ def main():
         raise SystemExit(1)
 
     print("\n[2] Filtering noise (sports/gossip)...")
-    articles = tp.filter_news([x for x in articles if editor.eligible(x)])
+    eligible = [x for x in articles if editor.eligible(x) and not tp.is_news_noise(x["title"],x.get("description",""))]
+    if os.getenv("REFERENCE_FILE") and not os.getenv("RSS_ONLY"):
+        articles = review_candidates(eligible,os.environ["REFERENCE_FILE"],datetime.now(ZoneInfo("Europe/Madrid")).date())
+    else:
+        articles = eligible[:tp.MAX_ARTICLES]
     print(f"Kept {len(articles)} articles")
 
     print("\n[3] Writing three-part briefings...")
-    # Overlap the next few public page reads with generation. Preserve feed order.
-    def fetch(art):
-        return ("","") if os.getenv("RSS_ONLY") else fetch_article_content_and_image(art["url"])
-
-    def pages():
-        with ThreadPoolExecutor(max_workers=3) as executor:
-            pending = [executor.submit(fetch, a) for a in articles[:3]]
-            for i, art in enumerate(articles):
-                page = pending.pop(0).result()
-                if i+3 < len(articles):
-                    pending.append(executor.submit(fetch, articles[i+3]))
-                yield art, page
-
-    results = {}
-    deferred = []
-    def process(i, art, page, recovery=False):
-        summary, image_url = summarize_article(art, page, recovery)
-        if desk.retryable:
-            deferred.append((i, art, page))
-        if not summary:
-            results.pop(i,None)
-            return
-        if recovery and summary["selection"] == "editor":
-            desk.stats["recovered after cooldown"] += 1
-        results[i] = {
-            "title":art["title"], "url":art["url"], "source":art["source"],
-            "language":art.get("language","es"), "summary":summary, "image_url":image_url,
-            "published":art["date"].isoformat()+"Z" if art.get("date") else "",
-        }
-
-    for i, (art, page) in enumerate(pages(), 1):
-        print(f"\n[{i}/{len(articles)}] {art['title'][:65]}")
-        process(i,art,page)
-    for i, art, page in deferred:
-        if not desk.can_resume():
-            break
-        process(i,art,page,True)
-    summaries = [results[i] for i in sorted(results)]
+    summaries = process_batch(articles)
     failed = len(articles)-len(summaries)
 
     full_count = sum(bool(x["summary"]["conclusion"]) for x in summaries)
@@ -545,7 +582,9 @@ def main():
 
 
     print("\n[4] Export JSON...")
-    export_json(summaries)
+    # The digest and site show complete reporting. Keep unresolved links in
+    # coverage.json for inspection. Only a total outage triggers headline mode.
+    export_json([x for x in summaries if x["summary"]["conclusion"]] or summaries)
 
     print("\nDONE")
 

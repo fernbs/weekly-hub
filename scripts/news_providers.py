@@ -25,13 +25,18 @@ def configured():
         for name in dict.fromkeys([os.getenv("NEWS_MODEL") or "openai/gpt-oss-120b",
                                    "qwen/qwen3.8-27b", "openai/gpt-oss-20b"]):
             models.append(Model("groq", name, 3.2 if name.startswith("qwen/") else 6.1, 95))
+    if os.getenv("OPENROUTER_API_KEY", "").strip():
+        models.append(Model("openrouter", "openrouter/free", 3.2, 45))
     if os.getenv("GEMINI_API_KEY", "").strip():
         models.extend([Model("google", "gemini-3.5-flash-lite", 4.2, 175),
                        Model("google", "gemini-3.1-flash-lite", 4.2, 150),
+                       Model("google", "gemini-helium", 12.2, 50),
+                       Model("google", "gemma-4-26b-a4b-it", 6.2, 50),
                        Model("google", "gemma-4-31b-it", 5, 65),
                        Model("google", "gemini-3.8-flash", 12.2, 30)])
-    if os.getenv("OPENROUTER_API_KEY", "").strip():
-        models.append(Model("openrouter", "openrouter/free", 3.2, 45))
+    if (os.getenv("CLOUDFLARE_AI_TOKEN","").strip()
+            and re.fullmatch("[0-9a-fA-F]{32}", os.getenv("CLOUDFLARE_ACCOUNT_ID",""))):
+        models.append(Model("cloudflare","@cf/meta/llama-3.3-70b-instruct-fp8-fast",4,45))
     return models
 
 
@@ -61,11 +66,18 @@ def request(model, prompt, story, schema, timeout):
             key = os.environ["GROQ_API_KEY"]
             data.update(max_completion_tokens=1200,
                         reasoning_effort="none" if model.name.startswith("qwen/") else "low")
-        else:
+        elif model.provider == "cloudflare":
+            account = os.environ["CLOUDFLARE_ACCOUNT_ID"]
+            url = f"https://api.cloudflare.com/client/v4/accounts/{account}/ai/v1/chat/completions"
+            key = os.environ["CLOUDFLARE_AI_TOKEN"]
+            data.update(max_tokens=1100, response_format={"type":"json_schema","json_schema":schema})
+        elif model.provider == "openrouter":
             url = "https://openrouter.ai/api/v1/chat/completions"
             key = os.environ["OPENROUTER_API_KEY"]
             data.update(max_tokens=1450, provider={"require_parameters": True,
                         "max_price": {"prompt": 0, "completion": 0, "request": 0}})
+        else:
+            raise ValueError("Unknown provider")
         headers = {"Authorization": f"Bearer {key.strip()}"}
     return requests.post(url, headers=headers, json=data, timeout=timeout, allow_redirects=False)
 
@@ -110,7 +122,6 @@ def backoff(response, failures):
 
 class Pool:
     def __init__(self):
-        self.retryable = False
         self.models = configured()
         self.ready = dict.fromkeys(self.models, 0)
         self.calls = Counter()
@@ -118,32 +129,12 @@ class Pool:
         self.stats = Counter()
         self.deadline = time.monotonic() + int(os.getenv("NEWS_BUDGET_SECONDS", "1200"))
 
-    def can_resume(self, wait_limit=90):
-        now = time.monotonic()
-        return any(self.calls[m] < m.limit and self.ready[m] <= now + wait_limit
-                   and max(now,self.ready[m]) < self.deadline - 3 for m in self.models)
-
-    def next_model(self, tried, rejected, wait_limit=12):
-        now = time.monotonic()
-        available = [m for m in self.models if self.calls[m] < m.limit
-                     and self.ready[m] < self.deadline - 2 and m not in tried]
-        if not available or now >= self.deadline - 2:
-            return None
-        # A new provider can correct a mistake faster than a repeat from the same model.
-        model = min(available, key=lambda m: (max(now, self.ready[m]), m.provider in rejected))
-        delay = self.ready[model] - now
-        if delay > wait_limit:
-            return None
-        if delay > 0:
-            time.sleep(delay)
-        return model
-
     def send(self, model, prompt, story, schema):
         self.calls[model] += 1
         self.ready[model] = time.monotonic() + model.interval
         try:
             response = request(model, prompt, story, schema,
-                               min(16, max(1, self.deadline - time.monotonic())))
+                               min(35, max(1, self.deadline - time.monotonic())))
         except requests.RequestException:
             self.failures[model] += 1
             self.ready[model] = time.monotonic() + min(600, 40 * 2**min(4,self.failures[model]))

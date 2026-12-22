@@ -220,8 +220,12 @@ class News(unittest.TestCase):
         answer = Mock(status_code=200,json=lambda:{"choices":[{"message":{
             "content":json.dumps(self.response)}}]})
         items = [self.item,dict(self.item,url="https://example.org/2",title="Más salidas hacia el aeropuerto")]
+        clock = [0]
+        def advance(duration):
+            clock[0] += duration
         with patch.dict(os.environ, {"GROQ_API_KEY":"test"},clear=True), \
-             patch.object(news,'desk',editor.Editor()), patch.object(editor.providers.time,"sleep"), \
+             patch.object(editor.providers.time,"monotonic",side_effect=lambda:clock[0]), \
+             patch.object(news,'desk',editor.Editor()), patch.object(editor.providers.time,"sleep",side_effect=advance), \
              patch.object(news,'fetch_articles',return_value=(items,2)), \
              patch.object(news,'fetch_article_content_and_image',return_value=("","")) as get, \
              patch.object(requests,'post',side_effect=[quota,quota,quota,answer,answer]), \
@@ -230,6 +234,44 @@ class News(unittest.TestCase):
             self.assertEqual(news.desk.stats["recovered after cooldown"],2)
             self.assertEqual(get.call_count,2)
             self.assertEqual([x["url"] for x in export.call_args.args[0]], [a["url"] for a in items])
+
+    def test_concurrent_assignments_isolate_articles(self):
+        from threading import Barrier
+        barrier = Barrier(2,timeout=3)
+        def request(model, prompt, story, schema, timeout):
+            barrier.wait()
+            result = "breve" if story["publicado"]=="older" else "descartar"
+            return Mock(status_code=200,json=lambda:{"choices":[{"message":{
+                "content":json.dumps({"tipo":result})}}]})
+        with patch.dict(os.environ, {"GROQ_API_KEY":"test"}, clear=True), \
+             patch.object(editor.providers,"request",side_effect=request):
+            result = editor.Editor().batch([(self.source,"newer"),(self.source,"older")])
+            self.assertEqual([x[0] for x in result],["descartar","breve"])
+
+    def test_reference_never_reuses_previous_copy(self):
+        from tempfile import TemporaryDirectory
+        old = dict(self.item, published="2026-12-22T09:00:00Z", language="es",
+                   conclusion="Old", que_paso="Old", lectura="Old")
+        with TemporaryDirectory() as folder:
+            filename = Path(folder)/"items.json"
+            filename.write_text(json.dumps({"generated":"2026-12-22T12:00:00+01:00",
+                 "articles":[old,dict(old,url="https://invalid-origin.example/a")]}))
+            items = news.review_candidates([dict(self.item,date=None,url="https://example.org/b")],
+                                            filename,datetime(2026,12,22).date())
+            self.assertEqual(len(items),2)
+            self.assertFalse(any("conclusion" in x for x in items))
+            with self.assertRaises(ValueError):
+                news.review_candidates([],filename,datetime(2026,12,23).date())
+
+    def test_optional_workers_api_bound_to_free_account_credentials(self):
+        with patch.dict(os.environ, {"CLOUDFLARE_AI_TOKEN":"test","CLOUDFLARE_ACCOUNT_ID":"a"*32}, clear=True), \
+             patch.object(requests,"post",return_value=Mock(status_code=200,json=lambda:{"choices":[{"message":{
+                  "content":json.dumps(self.response)}}]})) as post:
+            self.assertEqual(editor.Editor().write(self.source,"")["conclusion"],self.end)
+            self.assertTrue(post.call_args.args[0].startswith("https://api.cloudflare.com/"))
+            self.assertEqual(post.call_args.kwargs["json"]["response_format"]["json_schema"],editor.SCHEMA)
+            os.environ["CLOUDFLARE_ACCOUNT_ID"]="invalid-url"
+            self.assertFalse(editor.providers.configured())
 
     def test_proof_keeps_negations_and_signed_values(self):
         text = "La demanda no creció un 12,5 % en mayo, según el operador."
