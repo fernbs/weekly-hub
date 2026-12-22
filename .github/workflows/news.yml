@@ -7,13 +7,17 @@ on:
     - cron: '23 0,1,2,3,4,5,6,7,9,12,15,18,20,22 * * *'
   workflow_dispatch:
     inputs:
+      review:
+        type: boolean
+        description: Save a draft for review without publishing or sending
+        default: false
       delivery:
         type: boolean
         description: Recover today's unsent edition (Madrid)
         default: false
 
 env:
-  DELIVERY: ${{ inputs.delivery && 'true' || 'false' }}
+  DELIVERY: ${{ inputs.delivery && !inputs.review && 'true' || 'false' }}
 
 concurrency:
   group: daily-madrid
@@ -60,8 +64,15 @@ jobs:
       - name: Validate the morning digest without sending
         if: steps.clock.outputs.mode != 'skip'
         run: python -u scripts/morning.py preview
+      - name: Downloadable editorial draft
+        if: inputs.review && steps.clock.outputs.mode == 'preview'
+        uses: actions/upload-artifact@v4
+        with:
+          name: edition
+          path: data/news.json
+          retention-days: 1
       - name: Commit data
-        if: steps.clock.outputs.mode != 'skip'
+        if: steps.clock.outputs.mode != 'skip' && !inputs.review
         run: |
           git config user.email "action@github.com"
           git config user.name  "GitHub Action"
@@ -113,6 +124,6 @@ jobs:
           exit 1
 
   deploy:
-    if: needs.news.outputs.mode != 'skip'
+    if: needs.news.outputs.mode != 'skip' && !inputs.review
     needs: news
     uses: ./.github/workflows/deploy.yml
