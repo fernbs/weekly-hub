@@ -84,7 +84,8 @@ def decode(model, response):
 
 def backoff(response, failures):
     """Respect server delays, including HTTP dates and Google's RetryInfo."""
-    delay = min(600, 15 * (2 ** min(failures - 1, 6)))
+    base = 8 if response.status_code == 503 else 15
+    delay = min(600, base * (2 ** min(failures - 1, 6)))
     retry = response.headers.get("retry-after")
     if retry:
         try:

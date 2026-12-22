@@ -238,6 +238,23 @@ class News(unittest.TestCase):
         self.assertFalse(editor.supported_quote(text.replace("12,5","-12,5"),text))
         self.assertFalse(editor.supported_quote(text.replace("12,5","12.5"),text))
 
+    def test_body_language_independent_of_headline_and_proof(self):
+        for key in ("hecho","lectura","cierre"):
+            data = dict(self.response)
+            data[key] = dict(data[key],texto="The operator will increase the number of departures in June.")
+            with self.assertRaisesRegex(ValueError,"language"):
+                editor.validate(data,self.source)
+        editor.check_language("El estreno de The Lord of the Rings se celebrará en junio.")
+        editor.check_language("La plataforma de vídeo ha presentado una nueva herramienta.")
+        editor.check_language("Llegarán trenes adicionales durante junio.")
+
+    def test_restated_decision_is_not_a_consequence(self):
+        with self.assertRaisesRegex(ValueError,"repeated ending"):
+            editor.check_ending("La Sala de lo Penal ratifica la condena por fraude.",
+                                "La Sala de lo Penal ha confirmado la condena por fraude fiscal.", "")
+        editor.check_ending("La Sala de lo Penal permite presentar un recurso en mayo.",
+                            "La Sala de lo Penal ha confirmado la condena por fraude fiscal.", "")
+
     def test_no_boilerplate_or_other_site(self):
         r = requests.Response()
         r.status_code = 200
