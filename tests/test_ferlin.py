@@ -185,3 +185,21 @@ class Plans(unittest.TestCase):
             events = [{'titulo':'Exposición de fotografía'} for _ in range(3)]
             self.assertEqual(len(AIEnricher().enrich_events(events)),3)
             post.assert_called_once()
+
+
+class LiveChecks(unittest.TestCase):
+    def test_institution_alone_does_not_link_two_live_updates(self):
+        story = {'que_paso':'El Congreso celebra el debate sobre impuestos y pensiones.',
+                 'datos':['El Congreso votará otra propuesta sobre transporte público.',
+                          'El debate sobre los impuestos se reanuda el próximo martes.']}
+        actual = evidence.focus_live_update('https://example.org/live/updates', story)
+        self.assertEqual(actual['datos'],story['datos'][1:])
+        self.assertEqual(evidence.focus_live_update('https://example.org/story', story), story)
+
+    def test_genre_requires_artist_infobox(self):
+        page = """<title>Example (band) - Wikipedia</title>
+          <table class="infobox"><tr><th>Members</th><td>Example</td></tr>
+          <tr><th>Genres</th><td><a href="/genre">Thrash metal</a></td></tr></table>"""
+        self.assertEqual(gigs.wikipedia_genres('Example',page),'Thrash metal')
+        self.assertFalse(gigs.wikipedia_genres('Other',page))
+        self.assertFalse(gigs.wikipedia_genres('Example',page.replace('Members','Tracks')))

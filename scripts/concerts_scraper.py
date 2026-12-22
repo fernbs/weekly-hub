@@ -1242,6 +1242,71 @@ def fetch_genre_wikipedia(artist: str) -> str:
     except Exception:
         return ''
 
+def wikipedia_genres(artist, body):
+    """Match the page and the infobox, never a search snippet or a namesake album."""
+    doc = BeautifulSoup(body, 'lxml')
+    if not doc.title:
+        return ''
+    title = doc.title.get_text(strip=True).split(' - Wikipedia')[0]
+    name = re.sub(r'\s+\((?:[^)]* )?(?:band|musician|singer|group)\)$', '', title, flags=re.I)
+    if '(' in name or name.casefold() != artist.casefold():
+        return ''
+    box = doc.select_one('table.infobox')
+    if not box:
+        return ''
+    headers = {t.get_text(' ',strip=True).casefold() for t in box.select('th')}
+    if not headers.intersection({'members','past members','years active','occupations','occupation'}):
+        return ''
+    for row in box.select('tr'):
+        if not row.th or not row.td or row.th.get_text(strip=True).lower() not in ('genre','genres'):
+            continue
+        for tag in row.td.select('sup, style'):
+            tag.decompose()
+        tags = [a.get_text(strip=True) for a in row.td.select('a[href]')]
+        if not tags:
+            tags = row.td.get_text(' ',strip=True).split(',')
+        tags = [t.strip() for t in tags if re.fullmatch(r'[\w -]{3,30}',t.strip())]
+        return ', '.join(dict.fromkeys(tags[:2]))
+    return ''
+
+
+def fetch_genre_page(artist):
+    path = requests.utils.quote(artist.replace(' ', '_'),safe='.')
+    if not path or path in ('.','..'):
+        return '', ''
+    headers = {'User-Agent':'Ferlin/1.0 (https://github.com/fernbs/weekly-hub)'}
+    for suffix in ('', '_(band)'):
+        time.sleep(1)
+        try:
+            r = requests.get('https://en.wikipedia.org/wiki/'+path+suffix, headers=headers,timeout=6)
+            if r.status_code == 429:
+                break
+            if r.status_code == 200:
+                label = wikipedia_genres(artist,r.content)
+                if label:
+                    return label,r.url
+        except requests.RequestException:
+            break
+    return '', ''
+
+
+def complete_genres(concerts):
+    pages = {}
+    for c in concerts:
+        if c.get('genre'):
+            continue
+        name = re.split(r'\s*[,+]\s*|\s+y\s+', c.get('artist',''))[0].strip()
+        if not name or len(name)>70:
+            continue
+        if name not in pages:
+            pages[name] = fetch_genre_page(name)
+        genre, url = pages[name]
+        if genre:
+            c.update(genre=genre, genre_source='Wikipedia', genre_url=url, taste_score=taste_score(genre))
+            print(name,genre,flush=True)
+    return concerts
+
+
 def fetch_genre_lastfm(artist, key):
     """Use actual artist tags, ignoring places, dates and listener labels."""
     if not key:
@@ -1285,6 +1350,7 @@ def fill_missing_genres(concerts):
                     break
             time.sleep(.35)
         c['genre'], c['genre_source'] = _genre_cache[artist]
+    complete_genres(concerts)
     print('Genres with evidence:', sum(bool(c.get('genre')) for c in concerts))
     return concerts
 
@@ -1402,6 +1468,7 @@ def export_json(concerts: list):
                 'listing_url': c.get('listing_url', ''),
                 'genre':     c.get('genre', ''),
                 'genre_source': c.get('genre_source', ''),
+                'genre_url': c.get('genre_url', ''),
                 'taste_score': c.get('taste_score', 0),
                 'notes':     c.get('notes', ''),
                 'image_url': c.get('image_url', ''),
@@ -1467,7 +1534,7 @@ def main():
     for c in unique:
         c['listing_url'] = listing_urls.get(c['source'], '')
         c['artist'] = clean_artist(c.get('artist', ''))
-        c['lineup'] = clean_artist(c.get('lineup', ''))
+        c['lineup'] = clean_artist(re.sub(r'\s+en\s+[^+]*\bmadrid\b.*$', '', c.get('lineup',''), flags=re.I))
     # Locations, prices and links must come from listings.
     enriched = fill_missing_genres(unique)
     # Order taste-first: preferred subgenres up top, chronological within a tier.

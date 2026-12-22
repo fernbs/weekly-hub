@@ -299,7 +299,7 @@ def summarize_article(article):
             ids = choose_sentences(title, lines)
             if ids:
                 summary = evidence.brief(title, lines, origin, ids)
-            return summary, image
+            return evidence.focus_live_update(article["url"], summary), image
     return None, image
 
 

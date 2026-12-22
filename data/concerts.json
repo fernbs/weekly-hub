@@ -6,7 +6,7 @@
     {
       "source": "Sala Nazca",
       "artist": "Ignite",
-      "lineup": "Ignite en San Sebastián, Oviedo, a Coruña, Jerez, Málaga, Valencia, Madrid y Badalona",
+      "lineup": "Ignite",
       "date_str": "15/01/2027 · Viernes",
       "date_iso": "2027-01-15",
       "venue": "Sala Nazca",
@@ -116,11 +116,12 @@
       "price": "35,00 € (más gastos)",
       "buy_link": "https://www.madnesslive.es/es/conciertos-en-madrid/2002-comprar-entrada-rhapsody-of-fire-serious-black-sumasq-aeon-gods-rock-out-madrid.html",
       "listing_url": "",
-      "genre": "",
-      "genre_source": "",
-      "taste_score": 0,
+      "genre": "Symphonic power metal, neoclassical metal",
+      "genre_source": "Wikipedia",
+      "taste_score": 1,
       "notes": "",
-      "image_url": "https://cdn-images.dzcdn.net/images/artist/adaff1400f67f21aff312198a9b50aea/500x500-000000-80-0-0.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/adaff1400f67f21aff312198a9b50aea/500x500-000000-80-0-0.jpg",
+      "genre_url": "https://en.wikipedia.org/wiki/Rhapsody_of_Fire"
     },
     {
       "source": "MetalCry",
@@ -150,11 +151,12 @@
       "price": "Consultar",
       "buy_link": "https://www.songkick.com/concerts/43518404-muse-at-movistar-arena",
       "listing_url": "",
-      "genre": "",
-      "genre_source": "",
+      "genre": "Alternative rock, progressive rock",
+      "genre_source": "Wikipedia",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://cdn-images.dzcdn.net/images/artist/cd7c5861be0009d3b75d4d3c069317a7/500x500-000000-80-0-0.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/cd7c5861be0009d3b75d4d3c069317a7/500x500-000000-80-0-0.jpg",
+      "genre_url": "https://en.wikipedia.org/wiki/Muse_(band)"
     },
     {
       "source": "MetalCry",
@@ -184,11 +186,12 @@
       "price": "Consultar",
       "buy_link": "https://www.songkick.com/concerts/43463074-muse-at-movistar-arena",
       "listing_url": "",
-      "genre": "",
-      "genre_source": "",
+      "genre": "Alternative rock, progressive rock",
+      "genre_source": "Wikipedia",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://cdn-images.dzcdn.net/images/artist/cd7c5861be0009d3b75d4d3c069317a7/500x500-000000-80-0-0.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/cd7c5861be0009d3b75d4d3c069317a7/500x500-000000-80-0-0.jpg",
+      "genre_url": "https://en.wikipedia.org/wiki/Muse_(band)"
     },
     {
       "source": "TodoHeavyMetal",
@@ -201,11 +204,12 @@
       "price": "Consultar",
       "buy_link": "https://metaltrip.com/orden-ogan-tour/",
       "listing_url": "https://www.todoheavymetal.com/index.php/agenda",
-      "genre": "",
-      "genre_source": "",
-      "taste_score": 0,
+      "genre": "Power metal, folk metal",
+      "genre_source": "Wikipedia",
+      "taste_score": 1,
       "notes": "",
-      "image_url": "https://cdn-images.dzcdn.net/images/artist/99a4a1031faa5fb4dcc2c2293f3c0d69/500x500-000000-80-0-0.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/99a4a1031faa5fb4dcc2c2293f3c0d69/500x500-000000-80-0-0.jpg",
+      "genre_url": "https://en.wikipedia.org/wiki/Orden_Ogan"
     },
     {
       "source": "HellPress",
@@ -218,11 +222,12 @@
       "price": "Consultar",
       "buy_link": "https://metaltrip.com/bullet-for-my-valentine-tour-2/",
       "listing_url": "https://www.hellpress.com/agenda-conciertos/",
-      "genre": "",
-      "genre_source": "",
-      "taste_score": 0,
+      "genre": "Melodic metalcore, heavy metal",
+      "genre_source": "Wikipedia",
+      "taste_score": 2,
       "notes": "",
-      "image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='65' height='65'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23374151'/><stop offset='100%25' stop-color='%231f2937'/></linearGradient></defs><rect width='65' height='65' rx='6' fill='url(%23g)'/><rect width='65' height='65' rx='6' fill='none' stroke='%234b5563' stroke-width='1'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%239ca3af'>BF</text></svg>"
+      "image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='65' height='65'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23374151'/><stop offset='100%25' stop-color='%231f2937'/></linearGradient></defs><rect width='65' height='65' rx='6' fill='url(%23g)'/><rect width='65' height='65' rx='6' fill='none' stroke='%234b5563' stroke-width='1'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%239ca3af'>BF</text></svg>",
+      "genre_url": "https://en.wikipedia.org/wiki/Bullet_for_My_Valentine"
     },
     {
       "source": "MetalCry",
@@ -320,11 +325,12 @@
       "price": "Consultar",
       "buy_link": "",
       "listing_url": "",
-      "genre": "",
-      "genre_source": "",
+      "genre": "Alternative rock, blues rock",
+      "genre_source": "Wikipedia",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://cdn-images.dzcdn.net/images/artist/51facfb92d1fbf39af07230b5edad8b7/500x500-000000-80-0-0.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/51facfb92d1fbf39af07230b5edad8b7/500x500-000000-80-0-0.jpg",
+      "genre_url": "https://en.wikipedia.org/wiki/Dead_Poet_Society"
     },
     {
       "source": "TNT Radio Rock",
@@ -354,11 +360,12 @@
       "price": "35,00 € (más gastos)",
       "buy_link": "https://www.madnesslive.es/es/conciertos-en-madrid/1990-comprar-entrada-udo-striker-madrid.html",
       "listing_url": "",
-      "genre": "",
-      "genre_source": "",
-      "taste_score": 0,
+      "genre": "Heavy metal",
+      "genre_source": "Wikipedia",
+      "taste_score": 1,
       "notes": "",
-      "image_url": "https://cdn-images.dzcdn.net/images/artist/1bc186ac2b76a3db6db9c15cef5e58b8/500x500-000000-80-0-0.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/1bc186ac2b76a3db6db9c15cef5e58b8/500x500-000000-80-0-0.jpg",
+      "genre_url": "https://en.wikipedia.org/wiki/U.D.O."
     },
     {
       "source": "MetalCry",
@@ -388,11 +395,12 @@
       "price": "Consultar",
       "buy_link": "https://us.list-manage.com/r5gKG6PxgHr?e=1841a5de8f&c2id=cbdcb47826566de39a4423fa1e4d7de7",
       "listing_url": "https://www.hellpress.com/agenda-conciertos/",
-      "genre": "",
-      "genre_source": "",
+      "genre": "Progressive metal, Alternative metal",
+      "genre_source": "Wikipedia",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://cdn-images.dzcdn.net/images/artist/3113c3950e71020d0b12c0f156831778/500x500-000000-80-0-0.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/3113c3950e71020d0b12c0f156831778/500x500-000000-80-0-0.jpg",
+      "genre_url": "https://en.wikipedia.org/wiki/Avalanch"
     },
     {
       "source": "Sala Nazca",
@@ -405,11 +413,12 @@
       "price": "Consultar",
       "buy_link": "",
       "listing_url": "https://www.salanazcaconciertos.com/conciertos",
-      "genre": "",
-      "genre_source": "",
-      "taste_score": 0,
+      "genre": "Post-hardcore, noise rock",
+      "genre_source": "Wikipedia",
+      "taste_score": 2,
       "notes": "",
-      "image_url": "https://cdn-images.dzcdn.net/images/artist/bc2bfbe1ef45ed07d0ee61c013a962d4/500x500-000000-80-0-0.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/bc2bfbe1ef45ed07d0ee61c013a962d4/500x500-000000-80-0-0.jpg",
+      "genre_url": "https://en.wikipedia.org/wiki/Show_Me_the_Body"
     },
     {
       "source": "Sala Nazca",
@@ -439,11 +448,12 @@
       "price": "35,00 € (más gastos)",
       "buy_link": "https://www.madnesslive.es/es/conciertos-en-madrid/2075-comprar-entrada-the-ocean-aa-williams-madrid.html",
       "listing_url": "",
-      "genre": "",
-      "genre_source": "",
+      "genre": "Post-metal, progressive metal",
+      "genre_source": "Wikipedia",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://cdn-images.dzcdn.net/images/artist/cec3f1fd643590c93be437903b990068/500x500-000000-80-0-0.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/cec3f1fd643590c93be437903b990068/500x500-000000-80-0-0.jpg",
+      "genre_url": "https://en.wikipedia.org/wiki/The_Ocean_(band)"
     },
     {
       "source": "TodoHeavyMetal",
@@ -456,11 +466,12 @@
       "price": "Consultar",
       "buy_link": "",
       "listing_url": "https://www.todoheavymetal.com/index.php/agenda",
-      "genre": "",
-      "genre_source": "",
-      "taste_score": 0,
+      "genre": "Heavy metal, epic doom metal",
+      "genre_source": "Wikipedia",
+      "taste_score": 2,
       "notes": "",
-      "image_url": "https://cdn-images.dzcdn.net/images/artist/814d660e0f2a69e91c065e9f3167e7b5/500x500-000000-80-0-0.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/814d660e0f2a69e91c065e9f3167e7b5/500x500-000000-80-0-0.jpg",
+      "genre_url": "https://en.wikipedia.org/wiki/Atlantean_Kodex"
     },
     {
       "source": "TodoHeavyMetal",
@@ -490,11 +501,12 @@
       "price": "20,00 € (más gastos)",
       "buy_link": "https://www.madnesslive.es/es/conciertos-en-madrid/1982-comprar-entrada-slift-madrid.html",
       "listing_url": "",
-      "genre": "",
-      "genre_source": "",
-      "taste_score": 0,
+      "genre": "Garage rock, hard rock",
+      "genre_source": "Wikipedia",
+      "taste_score": 1,
       "notes": "",
-      "image_url": "https://cdn-images.dzcdn.net/images/artist/a32aec665e0fd2ce12542858a9f2513f/500x500-000000-80-0-0.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/a32aec665e0fd2ce12542858a9f2513f/500x500-000000-80-0-0.jpg",
+      "genre_url": "https://en.wikipedia.org/wiki/Slift"
     },
     {
       "source": "HellPress",
@@ -507,11 +519,12 @@
       "price": "Consultar",
       "buy_link": "https://metaltrip.com/whitechapel-en-espana/",
       "listing_url": "https://www.hellpress.com/agenda-conciertos/",
-      "genre": "",
-      "genre_source": "",
-      "taste_score": 0,
+      "genre": "Deathcore, death metal",
+      "genre_source": "Wikipedia",
+      "taste_score": 2,
       "notes": "",
-      "image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='65' height='65'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23374151'/><stop offset='100%25' stop-color='%231f2937'/></linearGradient></defs><rect width='65' height='65' rx='6' fill='url(%23g)'/><rect width='65' height='65' rx='6' fill='none' stroke='%234b5563' stroke-width='1'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%239ca3af'>WS</text></svg>"
+      "image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='65' height='65'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23374151'/><stop offset='100%25' stop-color='%231f2937'/></linearGradient></defs><rect width='65' height='65' rx='6' fill='url(%23g)'/><rect width='65' height='65' rx='6' fill='none' stroke='%234b5563' stroke-width='1'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%239ca3af'>WS</text></svg>",
+      "genre_url": "https://en.wikipedia.org/wiki/Whitechapel_(band)"
     },
     {
       "source": "MetalTrip",
@@ -524,11 +537,12 @@
       "price": "Consultar",
       "buy_link": "https://metaltrip.com/toundra-en-madrid-3/",
       "listing_url": "",
-      "genre": "",
-      "genre_source": "",
+      "genre": "Post-rock, instrumental rock",
+      "genre_source": "Wikipedia",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://cdn-images.dzcdn.net/images/artist/45dcaa6311143a69c4e72253e76c93f8/500x500-000000-80-0-0.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/45dcaa6311143a69c4e72253e76c93f8/500x500-000000-80-0-0.jpg",
+      "genre_url": "https://en.wikipedia.org/wiki/Toundra"
     },
     {
       "source": "Sala Nazca",
@@ -558,11 +572,12 @@
       "price": "Consultar",
       "buy_link": "https://metaltrip.com/in-vain-madrid/",
       "listing_url": "https://www.todoheavymetal.com/index.php/agenda",
-      "genre": "",
-      "genre_source": "",
-      "taste_score": 0,
+      "genre": "Progressive metal, melodic death metal",
+      "genre_source": "Wikipedia",
+      "taste_score": 2,
       "notes": "",
-      "image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='65' height='65'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23374151'/><stop offset='100%25' stop-color='%231f2937'/></linearGradient></defs><rect width='65' height='65' rx='6' fill='url(%23g)'/><rect width='65' height='65' rx='6' fill='none' stroke='%234b5563' stroke-width='1'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%239ca3af'>IV</text></svg>"
+      "image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='65' height='65'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23374151'/><stop offset='100%25' stop-color='%231f2937'/></linearGradient></defs><rect width='65' height='65' rx='6' fill='url(%23g)'/><rect width='65' height='65' rx='6' fill='none' stroke='%234b5563' stroke-width='1'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%239ca3af'>IV</text></svg>",
+      "genre_url": "https://en.wikipedia.org/wiki/In_Vain_(band)"
     },
     {
       "source": "MadnessLive",
@@ -575,11 +590,12 @@
       "price": "36,00 € (más gastos)",
       "buy_link": "https://www.madnesslive.es/es/conciertos-en-madrid/1986-comprar-entrada-obscura-pestilence-cryptic-shift-thus-dvrk-madrid.html",
       "listing_url": "",
-      "genre": "",
-      "genre_source": "",
-      "taste_score": 0,
+      "genre": "Technical death metal, progressive metal",
+      "genre_source": "Wikipedia",
+      "taste_score": 2,
       "notes": "",
-      "image_url": "https://cdn-images.dzcdn.net/images/artist/ea4b9d484e74d07b1029d8205ee93da6/500x500-000000-80-0-0.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/ea4b9d484e74d07b1029d8205ee93da6/500x500-000000-80-0-0.jpg",
+      "genre_url": "https://en.wikipedia.org/wiki/Obscura_(band)"
     },
     {
       "source": "MetalTrip",
@@ -626,11 +642,12 @@
       "price": "40,00 € (más gastos)",
       "buy_link": "https://www.madnesslive.es/es/conciertos-en-madrid/1999-comprar-entrada-amorphis-insomnium-unto-others-madrid.html",
       "listing_url": "",
-      "genre": "",
-      "genre_source": "",
-      "taste_score": 0,
+      "genre": "Progressive metal, melodic death metal",
+      "genre_source": "Wikipedia",
+      "taste_score": 2,
       "notes": "",
-      "image_url": "https://cdn-images.dzcdn.net/images/artist/0b8ef7d7ad8280574a8b59918d2f6b6a/500x500-000000-80-0-0.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/0b8ef7d7ad8280574a8b59918d2f6b6a/500x500-000000-80-0-0.jpg",
+      "genre_url": "https://en.wikipedia.org/wiki/Amorphis"
     },
     {
       "source": "HellPress",
@@ -643,11 +660,12 @@
       "price": "Consultar",
       "buy_link": "https://metaltrip.com/eihwar-tour/",
       "listing_url": "https://www.hellpress.com/agenda-conciertos/",
-      "genre": "",
-      "genre_source": "",
+      "genre": "Neo-folk Electronic Tribal",
+      "genre_source": "Wikipedia",
       "taste_score": 0,
       "notes": "",
-      "image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='65' height='65'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23374151'/><stop offset='100%25' stop-color='%231f2937'/></linearGradient></defs><rect width='65' height='65' rx='6' fill='url(%23g)'/><rect width='65' height='65' rx='6' fill='none' stroke='%234b5563' stroke-width='1'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%239ca3af'>EY</text></svg>"
+      "image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='65' height='65'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23374151'/><stop offset='100%25' stop-color='%231f2937'/></linearGradient></defs><rect width='65' height='65' rx='6' fill='url(%23g)'/><rect width='65' height='65' rx='6' fill='none' stroke='%234b5563' stroke-width='1'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%239ca3af'>EY</text></svg>",
+      "genre_url": "https://en.wikipedia.org/wiki/Eihwar"
     },
     {
       "source": "MadnessLive",
@@ -660,11 +678,12 @@
       "price": "35,00 € (más gastos)",
       "buy_link": "https://www.madnesslive.es/es/conciertos-en-madrid/2058-comprar-entrada-frozen-soul-darkest-hour-denial-of-life-dethroned-madrid.html",
       "listing_url": "",
-      "genre": "",
-      "genre_source": "",
-      "taste_score": 0,
+      "genre": "Death metal",
+      "genre_source": "Wikipedia",
+      "taste_score": 2,
       "notes": "",
-      "image_url": "https://cdn-images.dzcdn.net/images/artist/960853db751508333e53f2fe2b8a718c/500x500-000000-80-0-0.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/960853db751508333e53f2fe2b8a718c/500x500-000000-80-0-0.jpg",
+      "genre_url": "https://en.wikipedia.org/wiki/Frozen_Soul"
     },
     {
       "source": "MetalCry",
@@ -711,11 +730,12 @@
       "price": "Consultar",
       "buy_link": "https://mutick.com/e/jared-james-nichols-en-madrid-3",
       "listing_url": "https://www.hellpress.com/agenda-conciertos/",
-      "genre": "",
-      "genre_source": "",
-      "taste_score": 0,
+      "genre": "Hard rock, blues rock",
+      "genre_source": "Wikipedia",
+      "taste_score": 1,
       "notes": "",
-      "image_url": "https://mutick.com/img/eventos/dff9b3b6-3ab0-445e-8145-203c4599fc1a/dff9b3b6-3ab0-445e-8145-203c4599fc1a_cartel.jpg"
+      "image_url": "https://mutick.com/img/eventos/dff9b3b6-3ab0-445e-8145-203c4599fc1a/dff9b3b6-3ab0-445e-8145-203c4599fc1a_cartel.jpg",
+      "genre_url": "https://en.wikipedia.org/wiki/Jared_James_Nichols"
     },
     {
       "source": "TNT Radio Rock",
@@ -745,11 +765,12 @@
       "price": "Consultar",
       "buy_link": "https://metaltrip.com/hamlet-madrid-4/",
       "listing_url": "",
-      "genre": "",
-      "genre_source": "",
+      "genre": "Groove metal, alternative metal",
+      "genre_source": "Wikipedia",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://cdn-images.dzcdn.net/images/artist/d918a706e0570eac5f0eab0d631d3248/500x500-000000-80-0-0.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/d918a706e0570eac5f0eab0d631d3248/500x500-000000-80-0-0.jpg",
+      "genre_url": "https://en.wikipedia.org/wiki/Hamlet_(band)"
     },
     {
       "source": "MetalTrip",
@@ -762,11 +783,12 @@
       "price": "Consultar",
       "buy_link": "https://metaltrip.com/blutengel-gira/",
       "listing_url": "",
-      "genre": "",
-      "genre_source": "",
+      "genre": "Darkwave, futurepop",
+      "genre_source": "Wikipedia",
       "taste_score": 0,
       "notes": "",
-      "image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='65' height='65'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23374151'/><stop offset='100%25' stop-color='%231f2937'/></linearGradient></defs><rect width='65' height='65' rx='6' fill='url(%23g)'/><rect width='65' height='65' rx='6' fill='none' stroke='%234b5563' stroke-width='1'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%239ca3af'>BP</text></svg>"
+      "image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='65' height='65'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23374151'/><stop offset='100%25' stop-color='%231f2937'/></linearGradient></defs><rect width='65' height='65' rx='6' fill='url(%23g)'/><rect width='65' height='65' rx='6' fill='none' stroke='%234b5563' stroke-width='1'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%239ca3af'>BP</text></svg>",
+      "genre_url": "https://en.wikipedia.org/wiki/Blutengel"
     },
     {
       "source": "MetalTrip",
@@ -796,11 +818,12 @@
       "price": "Consultar",
       "buy_link": "https://metaltrip.com/jethro-tull-madrid/",
       "listing_url": "",
-      "genre": "",
-      "genre_source": "",
+      "genre": "Progressive rock, folk rock",
+      "genre_source": "Wikipedia",
       "taste_score": 0,
       "notes": "",
-      "image_url": "https://cdn-images.dzcdn.net/images/artist/61bf9f087ed07bdc4a8e52232af900c4/500x500-000000-80-0-0.jpg"
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/61bf9f087ed07bdc4a8e52232af900c4/500x500-000000-80-0-0.jpg",
+      "genre_url": "https://en.wikipedia.org/wiki/Jethro_Tull_(band)"
     }
   ]
 }

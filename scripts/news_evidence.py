@@ -104,3 +104,15 @@ def brief(title, lines, origin, preferred=None):
         selected.append(s)
     return {"que_paso": selected[0], "datos": selected[1:], "conclusion": "",
             "origin": origin, "selection": "model" if ids else "local"}
+
+
+def focus_live_update(url, summary):
+    """Live pages mix unrelated stories from one desk, date or institution."""
+    if not re.search(r'(?:en[-_]directo|ultima[-_]hora|live[-_/]|liveblog|liveupdates)', url, re.I):
+        return summary
+    shared_context = {'congreso', 'gobierno', 'presidente', 'ministro', 'anunciado',
+                      'declarado', 'última', 'hora', 'actualidad', 'confirmado',
+                      'país', 'explicado', 'directo', 'said', 'today', 'president'}
+    terms = words(summary['que_paso']) - shared_context
+    related = [s for s in summary['datos'] if len(words(s) & terms) >= 2]
+    return dict(summary, datos=related)
