@@ -13,7 +13,7 @@ Tipo noticia solo si hay una novedad verificable y tres ideas distintas. Tipo de
 Para noticia escribe 55-95 palabras en total. Añade a refs de cada bloque los índices que respaldan TODO su contenido, incluidas las cifras.
 hecho: quién hizo qué, cuándo, dónde y datos clave con unidades y periodo. Responde al titular con 1-2 frases.
 lectura: explica el significado concreto de las cifras o los hechos mediante una comparación, diferencia, mecanismo o límite. No inventes causas.
-cierre: UNA frase con una consecuencia ya documentada, próximo paso confirmado, decisión pendiente o límite de la evidencia. Debe añadir información. Nunca predigas ni añadas moralejas. Copia en prueba_cierre entre 5 y 16 palabras consecutivas del pasaje que la justifica, en idioma original.
+cierre: UNA frase con una consecuencia ya documentada, próximo paso confirmado, decisión pendiente o límite de la evidencia. Debe añadir información, sin repetir cifras ni frases anteriores. Nunca predigas ni añadas moralejas. Copia en prueba_cierre entre 5 y 16 palabras consecutivas del pasaje que la justifica, en idioma original.
 Escribe directamente, sin hablar del texto o del medio ni repetir ideas. Conserva atribución, negaciones, tiempos e incertidumbre. No añadas cargos ni cambies su vigencia. No mezcles historias. Copia los números exactamente, incluidos separadores y signos. Sin redondeos, cálculos, etiquetas ni citas literales en los tres textos. Termina cada bloque con punto."""
 
 BLOCKS = ('hecho', 'lectura', 'cierre')
@@ -105,6 +105,11 @@ def validate(raw, source):
         if not roles(text) <= roles(support):
             raise ValueError('unsupported role')
         if name == 'cierre':
+            previous = ' '.join(blocks)
+            # Comparing only whole paragraphs misses a copied last sentence.
+            if (numeric(text) and numeric(text) <= numeric(previous)) or any(
+                    evidence.redundant(text,line) for line in evidence.BOUNDARY.split(previous)):
+                raise ValueError('repeated ending')
             quote = ' '.join(raw['prueba_cierre'].split()).strip('«»"“”').casefold()
             if len(quote.split()) < 4 or quote not in support.casefold():
                 raise ValueError('unsupported ending')

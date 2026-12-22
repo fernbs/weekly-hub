@@ -330,7 +330,7 @@ def generate_email_html(summaries, stats):
         f'Ver todo en la web &#8594;</a></td></tr>'
     ) if hub_url else ""
 
-    full = [x for x in summaries if x["summary"].get("lectura") and x["summary"].get("conclusion")]
+    full = [x for x in summaries if all(x["summary"].get(k) for k in ("que_paso","lectura","conclusion"))]
     summaries = full or summaries
     cards = ""
     included = 0
@@ -482,7 +482,7 @@ def main():
             failed += 1
 
     full_count = sum(bool(x["summary"]["conclusion"]) for x in summaries)
-    print(f"\\n{full_count} briefings, {len(summaries)-full_count} headlines, {failed} omitted")
+    print(f"\n{full_count} briefings, {len(summaries)-full_count} headlines, {failed} omitted")
     if not summaries:
         raise SystemExit("Nothing to publish. Keeping previous edition.")
     print("Published by source:", Counter(x["source"] for x in summaries))

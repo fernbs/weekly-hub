@@ -81,6 +81,12 @@ class News(unittest.TestCase):
             with self.assertRaises(ValueError):
                 editor.validate(self.response,self.source)
 
+    def test_ending_cannot_recycle_the_same_figures(self):
+        self.response['cierre'] = {'texto':'En mayo la línea transportó 80.000 pasajeros al aeropuerto.', 'refs':[1]}
+        self.response['prueba_cierre']='transportó 80.000 viajeros en mayo'
+        with self.assertRaisesRegex(ValueError,'repeated ending'):
+            editor.validate(self.response, self.source)
+
     def test_reject_unsupported_endings(self):
         for quote in ("reforzará", "solo habrá trenes en días festivos"):
             self.response["prueba_cierre"]=quote

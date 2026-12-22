@@ -30,7 +30,7 @@ const time = date => date.toLocaleTimeString('es-ES',{timeZone:'Europe/Madrid', 
 const sections = {news:'Noticias', plans:'Planes', concerts:'Conciertos', saved:'Guardados'};
 const hints = {news:'Titular, tema o medio', plans:'Plan, barrio o espacio', concerts:'Artista, sala o género', saved:'Buscar en guardados'};
 const choices = {
-  news:{all:'Todas',today:'Hoy',details:'Con datos',short:'Breves',es:'Español',en:'Inglés'},
+  news:{all:'Resúmenes',today:'Hoy',short:'Titulares',es:'Fuente en español',en:'Fuente en inglés'},
   plans:{all:'Todos',weekend:'Fin de semana',free:'Gratis',new:'Nuevos',ending_soon:'Últimos días',ongoing:'En curso'},
   concerts:{all:'Por fecha',taste:'Por afinidad',weekend:'Fin de semana'},
   saved:{all:'Todo',news:'Noticias',plans:'Planes',concerts:'Conciertos'}
@@ -141,8 +141,15 @@ async function load(kind){
     const items=kind==='plans' ? ['new','ending_soon','ongoing'].flatMap(b=>(data[b]||[]).map(x=>normalize(kind,x,b)))
       : data[kind==='news'?'articles':'concerts'].map(x=>normalize(kind,x));
     s.items=[...new Map(items.map(x=>[x.key,x])).values()];
+    if(kind==='news' && s.items.length){
+      if(!s.items.some(complete)) s.filter='short';
+      for(const x of s.items){
+        if(saved.has(x.key) && complete(x)) saved.set(x.key,x);
+      }
+    }
   }catch{s.error=true}
   if(tab===kind){controls(); paint()}
+  else if(tab==='saved' && kind==='news') paint();
 }
 function weekend(x){
   if(!x.start) return false;
@@ -159,14 +166,19 @@ function range(x){
   if(x.start<today) return 'Hasta el '+short(x.end);
   return short(x.start)+' – '+short(x.end);
 }
+function complete(x){return Boolean(x.que_paso && x.lectura && x.conclusion)}
 function match(x){
   if(state.select && state.select!==x.category && state.select!==x.source && state.select!==x.date_iso?.slice(0,7)) return false;
-  if(state.q && !fold([x.title,x.source,x.que_paso,...(x.datos||[]),x.artist,x.genre,x.lineup,x.category,x.topic,x.venue,x.address,...(x.bullets||[])].join(' ')).includes(fold(state.q))) return false;
+  if(state.q && !fold([x.title,x.source,x.que_paso,x.lectura,x.conclusion,...(x.datos||[]),x.artist,x.genre,x.lineup,x.category,x.topic,x.venue,x.address,...(x.bullets||[])].join(' ')).includes(fold(state.q))) return false;
   const f=state.filter;
+  if(tab==='news'){
+    if(f==='short') return !complete(x);
+    if(!complete(x)) return false;
+    if(f==='today') return x.published && dayKey(new Date(x.published))===today;
+    return f==='all'||x.language===f;
+  }
   if(f==='all'||f==='taste') return true;
   if(tab==='saved') return f===x.kind;
-  if(f==='today') return x.published && dayKey(new Date(x.published))===today;
-  if(tab==='news') return f==='details'?x.datos?.length:f==='short'?!x.datos?.length:x.language===f;
   if(f==='weekend') return weekend(x);
   if(f==='ongoing') return x.start && x.start<=today && x.end>=today;
   if(f==='free') return /gratis|gratuit|^0\s*€/.test(fold(x.price));
@@ -202,7 +214,7 @@ function controls(){
     if(id==='weekend' && s.items && !s.items.some(weekend)) continue;
     const button=document.createElement('button');
     button.className='pill';
-    button.textContent=title;
+    button.textContent=tab==='news' && id==='short' && s.items ? title+' · '+s.items.filter(x=>!complete(x)).length : title;
     button.dataset.id=id;
     button.onclick=()=>{
       s.filter=id;
@@ -247,24 +259,33 @@ function saveButton(x){
 function details(x,lines,title){
   return lines.length?`<details ${state.expanded.has(x.key)?'open':''}><summary>${title} ${icon('down')}</summary><ul>${lines.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></details>`:'';
 }
+function briefing(x){
+  const sections=[
+    ['Qué ha pasado y los datos',[x.que_paso,...(x.datos||[])].join(' ')],
+    ['Qué dicen esos datos',x.lectura],
+    ['Conclusión',x.conclusion]
+  ];
+  return `<dl class="briefing">${sections.map(([title,text])=>
+    `<div><dt>${title}</dt><dd>${esc(text)}</dd></div>`).join('')}</dl>`;
+}
 function story(x,i){
-  const cover=i===0 && tab==='news' && !state.dense;
+  const full=complete(x);
+  const cover=full && i===0 && tab==='news' && !state.dense;
   const date=x.published && new Date(x.published);
   const when=date ? (dayKey(date)===today ? time(date) : short(dayKey(date))) : '';
-  const facts=x.datos||[];
-  const lines=state.dense?[x.que_paso,...facts]:facts.slice(1);
-  const count=lines.length;
-  return `<article class="news ${cover?'cover':''}" data-row="${i}" lang="${x.language==='en'?'en':'es'}">
+  const summary=full?briefing(x):'';
+  const compact=full && state.dense?`<details ${state.expanded.has(x.key)?'open':''}>
+      <summary>Ver resumen ${icon('down')}</summary>${summary}</details>`:'';
+  return `<article class="news ${cover?'cover':''}" data-row="${i}">
     <div class="visual">
       ${picture(x,i)}
       ${saveButton(x)}
-      <div class="caption"><div class="meta"><strong>${esc(x.source)}</strong>${when}${x.origin==='rss'?' · RSS':''}${x.language==='en'?' · EN':''}</div>
-      <h2>${link(x.url,esc(x.title))}</h2></div>
+      <div class="caption"><div class="meta"><strong>${esc(x.source)}</strong>${when}${x.language==='en'?' · EN':''}</div>
+      <h2 lang="${x.language==='en'?'en':'es'}">${link(x.url,esc(x.title))}</h2></div>
     </div>
     <div class="content">
-      <p class="lead">${esc(x.que_paso)}</p>
-      ${facts.length && !state.dense?`<p class="fact">${esc(facts[0])}</p>`:''}
-      <div class="bottom" lang="es">${details(x,lines,state.dense?'Resumen':count===1?'1 dato más':count+' datos más')}${link(x.url,'Leer original','link')}</div>
+      ${state.dense?'':summary}
+      <div class="bottom">${compact}${link(x.url,'Leer original','link')}</div>
     </div></article>`;
 }
 function venue(x){
@@ -321,13 +342,15 @@ function paint(){
     Number(!a.end)-Number(!b.end) || (s.filter==='ending_soon' ? a.end.localeCompare(b.end) :
     (b.relevance||0)+2*!!photoURL(b)-(a.relevance||0)-2*!!photoURL(a) || Number(a.start>today)-Number(b.start>today) || a.end.localeCompare(b.end)));
   if(tab==='concerts') rows.sort((a,b)=>(s.filter==='taste'&&b.taste_score-a.taste_score)||a.start.localeCompare(b.start));
-  const noun=sections[tab].toLowerCase();
-  $('#results').textContent=items?rows.length+' '+(rows.length===1?(tab==='plans'?'plan':noun.slice(0,-1)):noun):'';
+  const noun=tab==='news'?(s.filter==='short'?'titulares':'resúmenes'):sections[tab].toLowerCase();
+  const singular={news:s.filter==='short'?'titular':'resumen',plans:'plan',concerts:'concierto',saved:'guardado'};
+  $('#results').textContent=items?rows.length+' '+(rows.length===1?singular[tab]:noun):'';
   let html='';
   if(!items || !rows.length){
     const empty=tab==='saved'&&!saved.size;
     const label=s.error?'No hay conexión con la guía':!items?'Cargando…':empty?'Guarda lo que te interesa':'Sin coincidencias';
-    const follow=s.error?'Reintentar':items&&!empty?'Quitar filtros':'';
+    const links=tab==='news' && !s.q && !s.select && s.filter!=='short' && s.items?.some(x=>!complete(x));
+    const follow=s.error?'Reintentar':links?'Ver titulares':items&&!empty?'Quitar filtros':'';
     html=`<div class="empty">${icon(tab)}<h2>${label}</h2>${empty?'Toca el marcador de una tarjeta para volver a verla aquí, en este dispositivo.':''}${follow?`<button class="pill" id="reset">${follow}</button>`:''}</div>`;
   }else{
     html=rows.slice(0,s.limit).map((x,i)=>({news:story,plans:plan,concerts:gig})[x.kind](x,i)).join('');
@@ -354,7 +377,8 @@ $('#list').onclick=event=>{
   }else if(button.id==='reset'){
     if(state.error){load(tab);paint();return}
     if(tab==='news') history.replaceState(null,'','#news');
-    state.q='';state.select='';state.filter='all';$('#query').value='';controls();refresh();
+    const showLinks=tab==='news' && !state.q && !state.select && state.filter!=='short' && state.items?.some(x=>!complete(x));
+    state.q='';state.select='';state.filter=showLinks?'short':'all';$('#query').value='';controls();refresh();
   }else if(button.classList.contains('save')){
     const x=rows[button.closest('article').dataset.row];
     const had=saved.has(x.key);
