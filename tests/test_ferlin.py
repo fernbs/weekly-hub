@@ -173,7 +173,10 @@ class News(unittest.TestCase):
             post.return_value = Mock(status_code=200,json=lambda:{"choices":[{"message":{
                 "content":json.dumps(self.response)}}]})
             self.assertEqual(editor.Editor().write(self.source,"")["conclusion"],self.end)
-            self.assertEqual(post.call_args.kwargs["json"]["model"],"openrouter/free")
+            payload = post.call_args.kwargs["json"]
+            self.assertTrue(all(m.endswith(":free") or m=="openrouter/free" for m in payload["models"]))
+            self.assertEqual(payload["reasoning"]["effort"],"none")
+            self.assertEqual(payload["response_format"]["type"],"json_object")
             self.assertEqual(set(post.call_args.kwargs["json"]["provider"]["max_price"].values()),{0})
 
     def test_corrective_retry_and_distinct_conclusion(self):
@@ -297,6 +300,7 @@ class News(unittest.TestCase):
                                                         {"url":pending["url"],"status":"validation"}]))
             answer = Mock(status_code=200,json=lambda:{"choices":[{"message":{"content":json.dumps(self.response)}}]})
             with patch.dict(os.environ, {"OPENROUTER_API_KEY":"test","COVERAGE_PATH":"report.json"},clear=True), \
+                 patch.object(editor.providers,'free_allowance',return_value=1), \
                  patch.object(news,'desk',editor.Editor()),patch.object(requests,'post',return_value=answer), \
                  patch.object(news,'fetch_article_content_and_image',return_value=("","")) as get:
                 news.retry_pending([self.item,pending],folder)
@@ -304,6 +308,16 @@ class News(unittest.TestCase):
                 stories=json.loads(Path("data/news.json").read_text())["articles"]
                 self.assertEqual(stories[0],fixed)
                 self.assertEqual(stories[1]["conclusion"],self.end)
+
+    def test_allowance_probe_handles_zero_and_missing(self):
+        with patch.dict(os.environ, {"OPENROUTER_API_KEY":"test"},clear=True), \
+             patch.object(requests,"get") as get:
+            get.return_value.status_code=200
+            get.return_value.json.return_value={"data":{"free_model_daily_requests":{"remaining":0}}}
+            self.assertEqual(editor.providers.free_allowance(),0)
+            get.return_value.json.return_value={"data":{}}
+            self.assertIsNone(editor.providers.free_allowance())
+            self.assertFalse(get.call_args.kwargs["allow_redirects"])
 
     def test_proof_keeps_negations_and_signed_values(self):
         text = "La demanda no creció un 12,5 % en mayo, según el operador."

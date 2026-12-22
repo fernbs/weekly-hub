@@ -19,6 +19,23 @@ class Model:
     limit: int
 
 
+ROUTER_MODELS = ("google/gemma-4-31b-it:free", "google/gemma-4-26b-a4b-it:free", "openrouter/free")
+
+
+def free_allowance():
+    """Read only the remaining request count. Never print the API key or response body."""
+    try:
+        response = requests.get("https://openrouter.ai/api/v1/key", timeout=8, allow_redirects=False,
+                                headers={"Authorization": "Bearer "+os.environ["OPENROUTER_API_KEY"].strip()})
+        if response.status_code == 200:
+            remaining = response.json()["data"]["free_model_daily_requests"]["remaining"]
+            if type(remaining) is int and remaining>=0:
+                return remaining
+    except (requests.RequestException, ValueError, KeyError, TypeError):
+        pass
+    return None
+
+
 def configured():
     models = []
     if os.getenv("GROQ_API_KEY", "").strip():
@@ -79,7 +96,10 @@ def request(model, prompt, story, schema, timeout):
             data["messages"][0]["content"] += (
                 '\nResponde únicamente con un objeto JSON según este esquema: '
                 + json.dumps(schema, ensure_ascii=False))
-            data.update(max_tokens=4500, reasoning={"effort":"low","exclude":True},
+            # One zero-price route and one quota across all three choices.
+            del data["model"]
+            data.update(models=list(ROUTER_MODELS), response_format={"type":"json_object"},
+                        max_tokens=2400, reasoning={"effort":"none","exclude":True},
                         provider={"max_price":{"prompt":0, "completion":0, "request":0}})
         else:
             raise ValueError("Unknown provider")

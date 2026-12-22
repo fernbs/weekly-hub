@@ -15,6 +15,10 @@ on:
         description: Reprocess unresolved URLs from the comparison preview
         type: boolean
         default: false
+      only_router:
+        description: Test only free OpenRouter for pending preview URLs
+        type: boolean
+        default: false
       comparison:
         description: Optional previous News preview run ID from today, for URL comparison only
         type: string
@@ -81,6 +85,7 @@ jobs:
         timeout-minutes: 39
         env:
           NEWS_BUDGET_SECONDS: ${{ inputs.review && inputs.retry_pending && '420' || '1800' }}
+          ONLY_ROUTER: ${{ inputs.review && inputs.retry_pending && inputs.only_router && 'true' || 'false' }}
           COVERAGE_PATH: coverage.json
           CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

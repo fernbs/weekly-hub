@@ -33,6 +33,7 @@ from urllib.parse import urlparse
 from concurrent.futures import ThreadPoolExecutor
 import news_evidence as evidence
 import news_editor as editor
+import news_providers as providers
 from bs4 import BeautifulSoup
 
 import taste_profile as tp
@@ -525,7 +526,14 @@ def process_batch(articles):
     # A slow web page must not consume a model slot. Keep input order for output.
     with ThreadPoolExecutor(max_workers=5) as pool:
         sources = list(pool.map(material,articles))
-    print("Models enabled:", [m.name for m in desk.models])
+    for m in desk.models:
+        if m.provider=="openrouter":
+            remaining = providers.free_allowance()
+            print("OpenRouter free requests remaining:",remaining)
+            if remaining is not None:
+                # Reserve any already-spent part of this job's per-provider budget.
+                desk.calls[m] = max(desk.calls[m],m.limit-remaining)
+    print("Models enabled:", [m.name for m in desk.models if desk.calls[m]<m.limit])
     outcomes = desk.batch([(passages,date) for _,passages,date,_ in sources])
     summaries, coverage = [], []
     for art,(origin,passages,date,image),(result,reason) in zip(articles,sources,outcomes):
@@ -564,6 +572,10 @@ def retry_pending(feed, folder):
                x["status"] in ("validation","unavailable","thin input","breve")]
     if pending:
         print("Retry candidates:",len(pending))
+        if os.getenv("ONLY_ROUTER")=="true":
+            desk.models = [m for m in desk.models if m.provider=="openrouter"]
+            if not desk.models:
+                raise RuntimeError("No OpenRouter secret available")
         desk.models.sort(key=lambda m:m.provider!="openrouter")
         summaries = process_batch(pending)
         revisions = json.loads(Path(os.environ["COVERAGE_PATH"]).read_text())
@@ -575,7 +587,8 @@ def retry_pending(feed, folder):
                  language=item["language"],image=item["image_url"],published=item["published"],
                  **{k:s[k] for k in ("origin","que_paso","datos","lectura","conclusion")})
         for row in revisions:
-            by_url[row["url"]] = row
+            if row["status"]!="unavailable":
+                by_url[row["url"]] = row
     if not accepted:
         raise ValueError("Recovery produced no validated summaries")
     original.update(articles=[accepted[url] for url in by_url if url in accepted],
