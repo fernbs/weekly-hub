@@ -13,6 +13,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / 'scripts'), str(ROOT / 'scripts/plans')]
 import news_aggregator as news
 import news_evidence as evidence
+import news_editor as editor
+import json
 import concerts_scraper as gigs
 import taste_profile as tp
 from src.scraper import EventScraper
@@ -30,51 +32,116 @@ class News(unittest.TestCase):
         'La revisión del plan de contingencia costará 25 millones de euros.',
     ]
 
-    def test_only_source_text_even_if_ranker_invents_roles(self):
-        for ids in ([0, 0, False, -1, 200, 'El expresidente Trump'], {'ids': 'bad'}, None):
-            s = evidence.brief(self.title, self.sentences, 'article', ids)
-            lines = [s['que_paso'], *s['datos']]
-            self.assertTrue(set(lines) <= set(self.sentences))
-            self.assertEqual(len(lines), len(set(lines)))
-            self.assertEqual(s['conclusion'], '')
+    def setUp(self):
+        self.source = ["Más viajeros en la línea del aeropuerto",
+                       "La línea al aeropuerto transportó 80.000 viajeros en mayo, un 20% más que hace un año.",
+                       "La demanda creció en hora punta, mientras que los viajes nocturnos apenas variaron.",
+                       "El operador reforzará las salidas matinales a partir de junio."]
+        self.fact = "La línea del aeropuerto llevó a 80.000 viajeros en mayo. La cifra subió un 20% interanual."
+        self.reading = "El aumento se concentró en hora punta y apenas se notó en los trenes nocturnos."
+        self.end = "En junio el operador añadirá salidas por la mañana."
+        self.response = {"tipo":"noticia","prueba_cierre":"reforzará las salidas matinales a partir de junio", "hecho":{"texto":self.fact,"refs":[1]},
+                         "lectura":{"texto":self.reading,"refs":[2]},
+                         "cierre":{"texto":self.end,"refs":[3]}}
+        self.item = dict(url="https://example.org/a",title=self.source[0],
+                         description="\n".join(self.source[1:]),source="Medio")
 
-    def test_live_feed_number_alone_is_not_evidence(self):
-        title = 'El pleno debate el impuesto a la banca'
-        lines = ['La comisión abre el debate sobre la prórroga del impuesto a la banca.',
-                 'La tarifa de los autobuses se reducirá el martes un 25%.',
-                 'Los bancos abonarían el impuesto durante otros dos años.']
-        self.assertEqual(evidence.brief(title, lines, 'article', [0,1,2])['datos'],[lines[2]])
+    def test_three_distinct_parts_in_web_and_mail(self):
+        model = Mock(status_code=200,json=lambda:{"choices":[{"message":{
+            "content":json.dumps(self.response)}}]})
+        with patch.dict(os.environ, GROQ_API_KEY="test",RSS_ONLY=""), \
+             patch.object(news,'desk',editor.Editor()), patch.object(requests,'post',return_value=model), \
+             patch.object(news,'fetch_article_content_and_image',return_value=('','')):
+            s, _ = news.summarize_article(self.item)
+        self.assertEqual(" ".join([s["que_paso"],*s["datos"]]), self.fact)
+        self.assertEqual((s['lectura'],s['conclusion']),(self.reading,self.end))
+        html = news.generate_email_html([dict(self.item, summary=s)],{"summarized":1})
+        expected=["Qué ha pasado y los datos",self.fact,"Qué dicen esos datos",self.reading,"Conclusión",self.end]
+        self.assertEqual([html.index(t) for t in expected],sorted(html.index(t) for t in expected))
+        self.assertNotIn("Extracto del medio",html)
 
-    def test_historical_roles_and_negation_survive(self):
-        text = 'En 2019, la entonces presidenta del consejo no aprobó la venta de la fábrica.'
-        self.assertEqual(evidence.candidates('El consejo debate la venta', text), [text])
+    def test_unjustified_numbers_percentages_and_roles(self):
+        for bad in ("La cifra del aeropuerto creció un 80% el mes pasado.",
+                    "El presidente del Gobierno anunció nuevas medidas para la línea del aeropuerto.",
+                    "En la línea del aeropuerto viajaron 80.000% más personas en mayo.",
+                    "El aeropuerto registró una reducción del -20% interanual."):
+            self.response["hecho"]["texto"]=bad
+            with self.assertRaises(ValueError):
+                editor.validate(self.response,self.source)
+
+    def test_preserve_office_at_the_time_without_special_cases(self):
+        self.source[1] = "La presidenta de la entidad presentó el balance del aeropuerto."
+        self.response['hecho']['texto'] = "La expresidenta de la entidad presentó el balance del aeropuerto."
+        with self.assertRaisesRegex(ValueError,"role"):
+            editor.validate(self.response,self.source)
+
+    def test_references_are_local_to_each_claim(self):
+        for ids in ([],[True],[77],[-1],[2],["1"]):
+            self.response['hecho']['refs'] = ids
+            with self.assertRaises(ValueError):
+                editor.validate(self.response,self.source)
+
+    def test_reject_unsupported_endings(self):
+        for quote in ("reforzará", "solo habrá trenes en días festivos"):
+            self.response["prueba_cierre"]=quote
+            with self.assertRaisesRegex(ValueError,"unsupported ending"):
+                editor.validate(self.response,self.source)
+
+    def test_no_invented_prediction(self):
+        self.response["cierre"]["texto"]="La medida podría llevar a la desaparición del tren nocturno."
+        with self.assertRaisesRegex(ValueError,"forecast"):
+            editor.validate(self.response,self.source)
+
+    def test_empty_repeated_or_meta_conclusion(self):
+        for text in ("",self.reading,"La noticia recoge los datos del aeropuerto de mayo.",
+                     "El artículo explica el crecimiento de los viajeros.",
+                     "La información disponible no especifica la cifra final."):
+            self.response['cierre']['texto']=text
+            with self.assertRaises(ValueError):
+                editor.validate(self.response,self.source)
 
     def test_metacommentary_ads_and_truncation(self):
-        for s in ('El artículo describe los datos sobre el plan de Groenlandia.',
-                  'The article contains the latest figures on hiring.',
-                  'Suscríbete para conocer la respuesta de los líderes de Groenlandia.',
-                  'Las autoridades locales de Groenlandia dijeron el pasado martes que…'):
-            self.assertFalse(evidence.candidates(self.title, s))
+        for text in ('El artículo describe los datos sobre el plan de Groenlandia.',
+                     'The article contains the latest figures on hiring.',
+                     'Suscríbete para conocer la respuesta de los líderes de Groenlandia.',
+                     'Las autoridades locales de Groenlandia dijeron el pasado martes que…'):
+            self.assertEqual(editor.passages(self.title,text),[self.title])
 
-    def test_blocked_page_uses_only_same_feed(self):
+    def test_blocked_page_is_link_only_on_thin_evidence(self):
         item = {'title': self.title, 'url': 'https://example.org/a', 'description': self.sentences[0]}
         with patch.object(requests, 'get', side_effect=requests.HTTPError('403')) as get:
             s, _ = news.summarize_article(item)
-            self.assertEqual((s['origin'], s['datos'], s['que_paso']), ('rss', [], item['description']))
+            self.assertEqual((s['origin'],s['selection'],s['que_paso']), ('rss','link',''))
             get.assert_called_once()
             item['description'] = self.title
             self.assertIsNone(news.summarize_article(item)[0])
 
-    def test_quota_or_malformed_json_does_not_remove_article(self):
-        item = {'title': self.title, 'url': 'https://example.org/a'}
+    def test_quota_or_malformed_json_does_not_make_fake_analysis(self):
         for status in (200, 400, 429, 503):
-            with patch.dict(os.environ, GROQ_API_KEY='test'), patch.object(news, '_disabled', False), \
-                 patch.object(news, '_next_call', 0), patch.object(news, '_rank_calls', 0), \
-                 patch.object(news, 'fetch_article_content_and_image', return_value=(' '.join(self.sentences), '')), \
-                 patch.object(requests, 'post', return_value=Mock(status_code=status, headers={}, json=lambda: {})):
-                s, _ = news.summarize_article(item)
-                self.assertEqual(s['selection'], 'local')
-                self.assertTrue(s['datos'])
+            with patch.dict(os.environ, GROQ_API_KEY='test',RSS_ONLY=''), \
+                 patch.object(news,'desk',editor.Editor()),patch.object(editor.time,'sleep'), \
+                 patch.object(news,'fetch_article_content_and_image',return_value=('','')), \
+                 patch.object(requests,'post',return_value=Mock(status_code=status,headers={},json=lambda:{})):
+                s, _ = news.summarize_article(self.item)
+                self.assertEqual(s['selection'],'link')
+                self.assertFalse(s['lectura'] or s['conclusion'] or s['que_paso'])
+
+    def test_opinion_and_promotional_urls(self):
+        for section in ('opinion','shopping','promociones'):
+            item = dict(self.item,url='https://example.org/'+section+'/a')
+            with patch.object(news,'fetch_article_content_and_image') as fetch:
+                self.assertIsNone(news.summarize_article(item)[0])
+                fetch.assert_not_called()
+
+    def test_mail_omits_links_when_briefings_are_available(self):
+        full = dict(self.item,summary=editor.validate(self.response,self.source))
+        link = dict(self.item,title='Un titular sin contexto',summary={'que_paso':''})
+        html = news.generate_email_html([link,full],{})
+        self.assertNotIn(link["title"],html)
+        self.assertIn(self.end,html)
+        fallback=news.generate_email_html([link],{})
+        self.assertIn("Solo titulares",fallback)
+        self.assertNotIn("Conclusión",fallback)
 
     def test_no_boilerplate_or_other_site(self):
         r = requests.Response()
@@ -216,12 +283,12 @@ class Plans(unittest.TestCase):
 
 class LiveChecks(unittest.TestCase):
     def test_institution_alone_does_not_link_two_live_updates(self):
-        story = {'que_paso':'El Congreso celebra el debate sobre impuestos y pensiones.',
-                 'datos':['El Congreso votará otra propuesta sobre transporte público.',
-                          'El debate sobre los impuestos se reanuda el próximo martes.']}
-        actual = evidence.focus_live_update('https://example.org/live/updates', story)
-        self.assertEqual(actual['datos'],story['datos'][1:])
-        self.assertEqual(evidence.focus_live_update('https://example.org/story', story), story)
+        story = ["El Congreso celebra el debate sobre impuestos y pensiones.",
+                 "El Congreso votará otra propuesta sobre transporte público.",
+                 "El debate sobre los impuestos se reanuda el próximo martes."]
+        actual = evidence.focus("https://example.org/live/updates", story)
+        self.assertEqual(actual,[story[0],story[2]])
+        self.assertEqual(evidence.focus("https://example.org/story",story),story)
 
     def test_genre_requires_artist_infobox(self):
         page = """<title>Example (band) - Wikipedia</title>

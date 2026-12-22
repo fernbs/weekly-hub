@@ -237,11 +237,11 @@ desk = editor.Editor()
 
 def summarize_article(article):
     title = article["title"]
-    if editor.BAD_SECTION.search(article["url"]) or evidence.NOISE.search(title):
+    if not editor.eligible(article):
         return None, ""
     content, image = ("", "") if os.getenv("RSS_ONLY") else fetch_article_content_and_image(article["url"])
     image = image or article.get("rss_image", "")
-    sources = [(origin, editor.passages(title, body)) for origin, body in
+    sources = [(origin, evidence.focus(article["url"], editor.passages(title, body))) for origin, body in
                (("article",content),("rss",article.get("description","")))]
     origin, passages = max(sources, key=lambda pair:sum(map(len,pair[1][1:])))
     date = article.get("date")
@@ -251,7 +251,8 @@ def summarize_article(article):
     if isinstance(result,dict):
         return dict(result, origin=origin, selection="editor"), image
     # Keep useful links without presenting incomplete extracts as reporting.
-    if len(passages)>1 and evidence.words(title) & evidence.words(" ".join(passages[1:])):
+    if (len(passages)>1 and evidence.words(title) & evidence.words(" ".join(passages[1:]))
+            and any(not evidence.redundant(title,p) for p in passages[1:])):
         return dict(que_paso="", datos=[], lectura="", conclusion="",
                     origin=origin, selection="link"), image
     return None, image
@@ -306,7 +307,7 @@ _C = {
 def _summary_html(s):
     if not (s.get("lectura") and s.get("conclusion")):
         return ""
-    rows = (("Qué ha pasado y los datos", s["que_paso"], "sky"),
+    rows = (("Qué ha pasado y los datos", " ".join([s["que_paso"], *s.get("datos",[])]), "sky"),
             ("Qué dicen esos datos", s["lectura"], "green"),
             ("Conclusión", s["conclusion"], "amber"))
     return "".join(
@@ -372,7 +373,7 @@ def generate_email_html(summaries, stats):
         included += 1
 
     section = "Lo relevante de hoy" if full else "Solo titulares · Ver las noticias en el medio original"
-    unit = "resúmenes" if full else "titulares"
+    unit = ("resumen" if included==1 else "resúmenes") if full else ("titular" if included==1 else "titulares")
     no_news = f'<p style="color:{c["mute"]};text-align:center;padding:40px;font-family:Arial,Helvetica,sans-serif;">Sin noticias relevantes hoy.</p>'
 
     return (
@@ -460,10 +461,10 @@ def main():
         raise SystemExit(1)
 
     print("\n[2] Filtering noise (sports/gossip)...")
-    articles = tp.filter_news([x for x in articles if not editor.BAD_SECTION.search(x["url"])])
+    articles = tp.filter_news([x for x in articles if editor.eligible(x)])
     print(f"Kept {len(articles)} articles")
 
-    print("\n[3] Selecting evidence...")
+    print("\n[3] Writing three-part briefings...")
     summaries, failed = [], 0
     for i, art in enumerate(articles, 1):
         print(f"\n[{i}/{len(articles)}] {art['title'][:65]}")
@@ -480,15 +481,16 @@ def main():
         else:
             failed += 1
 
-    print(f"\nSummarised {len(summaries)}/{len(articles)} ({failed} failed)")
+    full_count = sum(bool(x["summary"]["conclusion"]) for x in summaries)
+    print(f"\\n{full_count} briefings, {len(summaries)-full_count} headlines, {failed} omitted")
     if not summaries:
         raise SystemExit("Nothing to publish. Keeping previous edition.")
     print("Published by source:", Counter(x["source"] for x in summaries))
     print("Origins:", Counter(x["summary"]["origin"] for x in summaries))
     print("Selection:", Counter(x["summary"]["selection"] for x in summaries))
     print("Editor:", desk.stats)
-    if len(summaries) < 70:
-        print("::warning::Fewer than 70 usable stories. Check source coverage.")
+    if full_count < len(summaries) / 2:
+        print("::warning::Fewer than half the items have full briefings. Check model and source coverage.")
 
 
     print("\n[4] Export JSON...")

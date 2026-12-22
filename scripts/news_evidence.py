@@ -1,4 +1,4 @@
-"""Select complete sentences from one publisher. Model output is never displayed."""
+"""Source cleaning and similarity checks for the news editor."""
 import re
 from difflib import SequenceMatcher
 
@@ -14,10 +14,6 @@ NOISE = re.compile(
     r"(?:the|this) (?:article|story|headline|video|piece)\b|in this (?:report|post)|"
     r"you need to know|todo lo que debes saber)\b|https?://|\.{3}|…", re.I)
 BOUNDARY = re.compile(r'(?<=[.!?])\s+(?=[¿¡«“"A-ZÁÉÍÓÚÑ0-9])|\n+')
-ABBR = re.compile(r'\b(?:[A-Z]|Sr|Sra|Srta|Mr|Mrs|Ms|Dr|Dra|Prof|EE|UU|U\.S|U\.K|St)\.$')
-DEPENDENT = re.compile(r'^(?:[¿¡]|(?:este|esta|esto|ello|él|ella|ellos|ellas|también|'
-                       r'además|así|pero|aquell[ao]s?|por (?:un|otro) lado|sin embargo|it|he|she|they|this|that|'
-                       r'these|those|however|but|and)\b)', re.I)
 
 
 def words(s):
@@ -39,80 +35,12 @@ def redundant(a, b):
     return bool(x and y and len(x & y) / len(x | y) > .72)
 
 
-def candidates(title, text):
-    """Preserve qualifiers, dates, roles, negations and attribution verbatim."""
-    parts = []
-    for part in BOUNDARY.split(text):
-        if parts and ABBR.search(parts[-1]):
-            parts[-1] += " " + part
-        else:
-            parts.append(part.strip())
-    result = []
-    for s in parts:
-        if not (35 <= len(s) <= 360 and 7 <= len(s.split()) <= 58):
-            continue
-        if NOISE.search(s) or not s.endswith(('.', '!', '»', '”', '"')) or s.startswith(('»','”')):
-            continue
-        if s.count('«') != s.count('»') or s.count('“') != s.count('”') or s.count('"') % 2:
-            continue
-        if redundant(title, s) or s in result:
-            continue
-        result.append(s)
-        if len(result) == 22:
-            break
-    return result
-
-
-def rank(title, lines):
-    terms = words(title)
-    def score(i):
-        s = lines[i]
-        overlap = len(terms & words(s))
-        return (min(3, overlap) + 2 * bool(re.search(r'\d', s))
-                + 2 * bool(re.search(r'[%€$]|\b(?:millones|billion|million|miles)\b', s))
-                + 2 / (i + 1) - 4 * bool(DEPENDENT.match(s)))
-    return sorted(range(len(lines)), key=score, reverse=True)
-
-
-def brief(title, lines, origin, preferred=None):
-    if not lines:
-        return None
-    local = rank(title, lines)
-    ids = preferred if isinstance(preferred, list) else []
-    ids = [i for i in ids if type(i) is int and 0 <= i < len(lines)]
-    # An unrelated body (login wall, recommendations, site footer) must not
-    # become a briefing. Prefer an independent lead near the start.
-    terms = words(title)
-    leads = [i for i in range(min(5, len(lines)))
-             if not DEPENDENT.match(lines[i]) and (not terms or terms & words(lines[i]))]
-    if not leads:
-        return None
-    lead = next((i for i in ids if i in leads), max(leads, key=lambda i: (
-        min(len(terms & words(lines[i])), 3) + 1.5 / (i + 1))))
-    selected = [lines[lead]]
-    # A number on its own often comes from a different update in a live blog.
-    focus = {word for word in terms | words(lines[lead]) if not word.isdecimal()}
-    for i in dict.fromkeys(ids + local):
-        s = lines[i]
-        if len(selected) >= 4:
-            break
-        if (DEPENDENT.match(s) or any(redundant(s, prev) for prev in selected)
-                or sum(len(x.split()) for x in selected) + len(s.split()) > 108):
-            continue
-        if not words(s) & focus:
-            continue
-        selected.append(s)
-    return {"que_paso": selected[0], "datos": selected[1:], "conclusion": "",
-            "origin": origin, "selection": "model" if ids else "local"}
-
-
-def focus_live_update(url, summary):
-    """Live pages mix unrelated stories from one desk, date or institution."""
+def focus(url, passages):
+    """Keep live feeds on a single subject before sending any text to the editor."""
     if not re.search(r'(?:en[-_]directo|ultima[-_]hora|live[-_/]|liveblog|liveupdates)', url, re.I):
-        return summary
-    shared_context = {'congreso', 'gobierno', 'presidente', 'ministro', 'anunciado',
-                      'declarado', 'última', 'hora', 'actualidad', 'confirmado',
-                      'país', 'explicado', 'directo', 'said', 'today', 'president'}
-    terms = words(summary['que_paso']) - shared_context
-    related = [s for s in summary['datos'] if len(words(s) & terms) >= 2]
-    return dict(summary, datos=related)
+        return passages
+    shared = {'congreso', 'gobierno', 'presidente', 'ministro', 'anunciado',
+              'declarado', 'última', 'hora', 'actualidad', 'confirmado',
+              'país', 'explicado', 'directo', 'said', 'today', 'president'}
+    terms = words(passages[0]) - shared
+    return passages[:1] + [s for s in passages[1:] if len((words(s)-shared) & terms)>=2]
