@@ -154,7 +154,7 @@ PLAN_TOPICS = {
         "keywords": [
             "ruta guiada", "ruta historica", "ruta tematica", "paseo historico",
             "paseo cultural", "tour guiado", "senderismo", "naturaleza",
-            "itinerario guiado", "visita nocturna guiada",
+            "itinerario guiado", "visita nocturna guiada", "visita guiada",
         ],
     },
     "gastronomy": {

@@ -521,6 +521,32 @@ class Plans(unittest.TestCase):
         self.assertTrue(filt._should_include_keywords({'titulo':'Espacio de arte catalán', '_relevance':4},4))
         self.assertFalse(filt._should_include_keywords({'titulo':'El musical de España', '_relevance':4},4))
 
+    def test_distinct_sessions_and_city_films(self):
+        from src.normalizer import EventNormalizer
+        from src.deduplicator import EventDeduplicator
+        row = {'@type':'Madrid/ProgramacionDestacadaAgendaCultura','dtstart':'2040-01-03 17:00:00',
+               'dtend':'2040-01-03','link':'https://www.madrid.es/film',
+               'event-location':'Cineteca Madrid','title':'Cine de invierno'}
+        rows = [row,dict(row,dtstart='2040-01-03 19:00:00'),
+                dict(row,dtstart='2040-01-04',dtend='2040-01-04'),row]
+        events = EventNormalizer().normalize_events(self.scraper._municipal_events(rows))
+        dedup = EventDeduplicator.__new__(EventDeduplicator)
+        dedup.history = {}
+        kept = dedup.deduplicate(events)
+        self.assertEqual(len(kept),3)
+        self.assertEqual(kept[0]['categoria'],'Cine')
+        self.assertEqual(_serialize_event(kept[1],'new')['time'],'19:00')
+        self.assertGreaterEqual(tp.score_event('Visita guiada a un jardín')['score'],tp.PLAN_MIN_SCORE)
+
+    def test_outage_only_restores_recent_unexpired_plans(self):
+        from src.deduplicator import EventDeduplicator
+        d = EventDeduplicator.__new__(EventDeduplicator)
+        now = datetime.fromisoformat("2027-01-01T10:00:00+01:00")
+        item = dict(url_fuente="city",fecha_fin="03/01/2027",_extracted_at=now.isoformat())
+        d.history = {1:item,2:dict(item,fecha_fin="31/12/2026"),3:dict(item,url_fuente="other"),
+                     4:dict(item,_extracted_at=(now-timedelta(days=3)).isoformat())}
+        self.assertEqual(list(d.recent_fallback([{"url":"city"}],now)),[item])
+
     def test_city_venue_and_audience(self):
         row = {'@type':'Madrid/Exposiciones','dtstart':'2027-01-03','dtend':'2027-01-05',
                'link':'https://www.madrid.es/arte','event-location':'Museo','title':'Arte','free':1}

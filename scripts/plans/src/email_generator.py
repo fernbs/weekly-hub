@@ -453,6 +453,7 @@ def _serialize_event(e: dict, section: str) -> dict:
         'date_start':      e.get('fecha_inicio_es') or date_start_raw,
         'date_end':        e.get('fecha_fin_es')    or date_end_raw,
         'date_start_raw':  date_start_raw,
+        'time':            e.get('hora', ''),
         'date_end_raw':    date_end_raw,
         'venue':           e.get('venue', ''),
         'source':          e.get('fuente', ''),

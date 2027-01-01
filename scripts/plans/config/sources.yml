@@ -5,13 +5,16 @@ sources:
 
   # ── WORKING: link_selector (card-based listings) ──────────────────────────
 
-  # HoyMadrid: 900+ events/week. Cards are <a href="/planes/..."> directly.
+  # HoyMadrid: combine multiple listings. Cards are <a href="/planes/..."> directly.
   # Fixed: was using article/post selectors that matched nothing.
   - name: "HoyMadrid"
     url: "https://www.hoymadrid.app/que-hacer-esta-semana-en-madrid"
     type: "static"
     link_selector: "a[href*='/planes/']"
     max_links: 150
+    extra_listings:
+      - "https://www.hoymadrid.app/que-hacer-este-fin-de-semana-en-madrid/"
+      - "https://www.hoymadrid.app/que-hacer-la-proxima-semana-en-madrid/"
 
   # EsMadrid Exposiciones: events are <li> items with <a href="/agenda/..."> links.
   # Fixed: was using article.event/.event-item selectors that matched nothing.
@@ -24,6 +27,8 @@ sources:
   # EsMadrid Eventos: same structure as Exposiciones.
   - name: "EsMadrid Eventos"
     url: "https://www.esmadrid.com/agenda-eventos-madrid"
+    extra_listings:
+      - "https://www.esmadrid.com/agenda-de-eventos/que-hacer-este-fin-semana-en-madrid"
     type: "static"
     link_selector: "a[href*='/agenda/']"
     max_links: 80

@@ -4,7 +4,7 @@ from src.utils import setup_logging, load_json, save_json
 logger = setup_logging("deduplicator")
 
 CATEGORY_PREFIXES = [
-    'exposición:', 'museo:', 'evento:', 'teatro:', 'cine:', 'taller:',
+    'exposición:', 'exposición. ', 'museo:', 'evento:', 'teatro:', 'cine:', 'taller:',
     'festival:', 'experiencia:', 'gastronomía:', 'ruta:', 'mercado:', 'concierto:'
 ]
 
@@ -31,6 +31,11 @@ def _completeness_score(event: dict) -> int:
     return score
 
 
+def different_session(a, b):
+    # A title can be repeated at another venue or on a different day.
+    return any(a.get(k) and b.get(k) and a[k] != b[k] for k in ("fecha_inicio", "hora", "venue"))
+
+
 class EventDeduplicator:
     def __init__(self):
         self.history_file = "data/events.json"
@@ -42,8 +47,6 @@ class EventDeduplicator:
         logger.info(f"Deduplicando {len(events)} eventos...")
         deduplicated = []
         seen_ids = set()
-        # Map clean_title -> index in deduplicated list (for replacing with better version)
-        seen_titles = {}
         new_count = 0
         ongoing_count = 0
         duplicates_count = 0
@@ -52,7 +55,7 @@ class EventDeduplicator:
             event_id = event.get('id')
 
             # Skip exact ID duplicate
-            if event_id in seen_ids:
+            if event_id and event_id in seen_ids:
                 duplicates_count += 1
                 continue
 
@@ -60,9 +63,12 @@ class EventDeduplicator:
 
             # Check for fuzzy duplicate within this batch
             dup_key = None
-            for seen_title in seen_titles:
-                prev = deduplicated[seen_titles[seen_title]]
-                if prev.get('venue') and event.get('venue') and prev['venue'] != event['venue']:
+            for idx, prev in enumerate(deduplicated):
+                if different_session(prev, event):
+                    continue
+                seen_title = _clean_title(prev['titulo'])
+                if (prev.get('fuente') == event.get('fuente') == 'Ayuntamiento de Madrid'
+                        and prev.get('enlace') != event.get('enlace') and seen_title != titulo_clean):
                     continue
                 is_fuzzy = fuzz.ratio(titulo_clean, seen_title) >= 85
                 is_substring = (
@@ -70,12 +76,12 @@ class EventDeduplicator:
                     (titulo_clean in seen_title or seen_title in titulo_clean)
                 )
                 if is_fuzzy or is_substring:
-                    dup_key = seen_title
+                    dup_key = idx
                     break
 
             if dup_key is not None:
                 # Keep the most complete version
-                existing_idx = seen_titles[dup_key]
+                existing_idx = dup_key
                 existing = deduplicated[existing_idx]
                 if _completeness_score(event) > _completeness_score(existing):
                     # Replace with the better version, preserving status fields
@@ -107,7 +113,6 @@ class EventDeduplicator:
             if '_first_seen' not in event:
                 event['_first_seen'] = event.get('_extracted_at')
 
-            seen_titles[titulo_clean] = len(deduplicated)
             deduplicated.append(event)
             seen_ids.add(event_id)
 
@@ -118,18 +123,18 @@ class EventDeduplicator:
 
     def _is_new_event(self, event: dict) -> tuple:
         # 1. By ID
-        if event.get('id') in self.history:
+        if event.get('id') in self.history and not different_session(self.history[event['id']], event):
             return False, self.history[event['id']]
         # 2. By exact URL
         url = event.get('enlace')
         if url:
             for h in self.history.values():
-                if h.get('enlace') == url and _clean_title(h.get('titulo', '')) == _clean_title(event.get('titulo', '')):
+                if not different_session(h, event) and h.get('enlace') == url and _clean_title(h.get('titulo', '')) == _clean_title(event.get('titulo', '')):
                     return False, h
         # 3. Fuzzy title match
         title_clean = _clean_title(event.get('titulo', ''))
         for h in self.history.values():
-            if h.get('venue') and event.get('venue') and h['venue'] != event['venue']:
+            if different_session(h, event):
                 continue
             h_clean = _clean_title(h.get('titulo', ''))
             if fuzz.ratio(title_clean, h_clean) >= 90:
@@ -138,6 +143,24 @@ class EventDeduplicator:
                 if title_clean in h_clean or h_clean in title_clean:
                     return False, h
         return True, None
+
+    def recent_fallback(self, failures, now):
+        """Only reuse dated listings from a failed source, for at most two days."""
+        from datetime import datetime, timedelta
+        from src.normalizer import _parse_display_date
+        urls = {x["url"] for x in failures}
+        for item in self.history.values():
+            if item.get("url_fuente") not in urls:
+                continue
+            end = _parse_display_date(item.get("fecha_fin") or item.get("fecha_inicio"))
+            if not end or end.date() < now.date():
+                continue
+            try:
+                seen = datetime.fromisoformat(item["_extracted_at"])
+                if timedelta(0) <= now-seen <= timedelta(hours=48):
+                    yield dict(item)
+            except (KeyError, TypeError, ValueError):
+                continue
 
     def update_history(self, events: list):
         for event in events:

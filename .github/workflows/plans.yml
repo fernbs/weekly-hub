@@ -1,9 +1,13 @@
-name: Plans (weekly)
+name: Plans (daily)
 
 on:
   schedule:
-    - cron: '0 5 * * 1'   # Monday 07:00 CEST
+    - cron: '17 9 * * *'   # After the Madrid newsletter
   workflow_dispatch:
+
+concurrency:
+  group: madrid-plans
+  cancel-in-progress: false
 
 permissions:
   contents: write

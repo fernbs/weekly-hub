@@ -147,6 +147,7 @@ class EventNormalizer:
             'descripcion': descripcion,
             'precio': precio,
             'fecha_inicio': fecha_inicio,
+            'hora': event.get('hora', ''),
             'fecha_fin': fecha_fin,
             'enlace': event.get('enlace', ''),
             'fuente': fuente,
@@ -159,4 +160,6 @@ class EventNormalizer:
 
     def _generate_id(self, event: dict) -> str:
         text = f"{event['titulo']}|{event.get('enlace', '')}".lower()
+        if event.get("fecha_inicio"):
+            text += "|" + event["fecha_inicio"] + "|" + event.get("hora", "")
         return hashlib.md5(text.encode()).hexdigest()[:16]

@@ -1,4 +1,5 @@
 import time
+from html import unescape
 import re
 import requests
 from urllib.parse import urlparse
@@ -79,6 +80,9 @@ class EventScraper:
         for source in self.sources:
             try:
                 events = self.scrape_source(source)
+                if not events:
+                    logger.warning(f"Sin resultados en {source['name']}")
+                    self.failed_sources.append(dict(name=source['name'],url=source['url'],error='Sin resultados'))
                 for event in events:
                     event['fuente'] = source['name']
                     event['url_fuente'] = source['url']
@@ -131,13 +135,19 @@ class EventScraper:
         if link_selector:
             event_links = []
             seen_links = set()
-            for link_el in soup.select(link_selector):
-                href = normalize_url(link_el.get('href', ''), url)
-                if (href and href != url
-                        and href not in self.visited_urls
-                        and href not in seen_links):
-                    seen_links.add(href)
-                    event_links.append(href)
+            for listing in [url, *source.get('extra_listings', [])]:
+                try:
+                    page = soup if listing == url else BeautifulSoup(self._fetch_static(listing) or '', 'lxml')
+                except Exception as exc:
+                    logger.warning(f"No se pudo leer {listing}: {exc}")
+                    continue
+                for link_el in page.select(link_selector):
+                    href = normalize_url(link_el.get('href', ''), listing)
+                    if (href and href != listing
+                            and href not in self.visited_urls
+                            and href not in seen_links):
+                        seen_links.add(href)
+                        event_links.append(href)
             logger.info(f"  Direct links encontrados: {len(event_links)} (link_selector)")
         else:
             container_selector = selectors.get('container', 'article')
@@ -186,12 +196,21 @@ class EventScraper:
             'CineActividadesAudiovisuales': 'Cine', 'ExcursionesItinerariosVisitas': 'Ruta',
             'ConferenciasColoquios': 'Conferencia', 'ActividadesCalleArteUrbano': 'Arte urbano',
             'ItinerariosOtrasActividadesAmbientales': 'Ruta',
+            'ProgramacionDestacadaAgendaCultura': 'Evento', '1ciudad21distritos': 'Evento',
+            'CongresosJornadas': 'Conferencia', 'Ferias': 'Feria',
+            'ComediaMonologo': 'Teatro', 'Historia': 'Historia',
+            'Literatura': 'Literatura', 'ClubesLectura': 'Literatura',
+            'RecitalesPresentacionesActosLiterarios': 'Literatura',
         }
         events = []
         for row in rows:
             kind = (row.get('@type') or '').split('/')[-1]
             category = categories.get(kind)
-            if not category or re.search(r'niños|familias|jovenes', row.get('audience') or '', re.I):
+            if category == 'Evento':
+                venue = row.get('event-location') or ''
+                if re.search(r'\b(?:cineteca|filmoteca)\b', venue, re.I):
+                    category = 'Cine'
+            if not category or re.search(r'niños|familias|j[oó]venes', row.get('audience') or '', re.I):
                 continue
             start = self._iso_to_display(row.get('dtstart'))
             end = self._iso_to_display(row.get('dtend'))
@@ -199,8 +218,10 @@ class EventScraper:
             link = row.get('link') or ''
             if not (start and venue and row.get('title') and link.startswith(('https://', 'http://'))):
                 continue
+            hour = re.search(r'[ T]([0-2]\d:[0-5]\d)', row.get('dtstart') or '')
             events.append({
-                'titulo': row['title'], 'categoria': category,
+                'hora': hour[1] if hour and hour[1] != '00:00' and start == end else '',
+                'titulo': unescape(row['title']), 'categoria': category,
                 'descripcion': clean_text(BeautifulSoup(row.get('description') or '', 'html.parser').get_text(' ')),
                 'precio': 'Gratis' if str(row.get('free')) == '1' else clean_text(row.get('price')),
                 'fecha_inicio': start, 'fecha_fin': end or '', 'venue': venue,

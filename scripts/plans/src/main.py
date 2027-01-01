@@ -33,6 +33,10 @@ def main():
 
         logger.info("\n[4/7] DEDUPLICACION")
         deduplicator = EventDeduplicator()
+        fallback = list(deduplicator.recent_fallback(scraper.get_failed_sources(), get_madrid_now()))
+        if fallback:
+            logger.warning(f"Recuperando {len(fallback)} planes recientes de fuentes sin respuesta")
+            filtered.extend(event_filter.filter_events(fallback))
         deduplicated = deduplicator.deduplicate(filtered)
 
         logger.info("\n[5/7] ENRIQUECIMIENTO CON AI")
