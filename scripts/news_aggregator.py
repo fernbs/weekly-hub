@@ -331,6 +331,8 @@ def material(article, fetched=None):
     sources = [(origin, evidence.focus(article["url"], editor.passages(article["title"], body)))
                for origin, body in (("article",content),("rss",article.get("description","")))]
     origin, passages = max(sources, key=lambda pair:sum(map(len,pair[1][1:])))
+    if article.get("source") == MUSIC:
+        passages = passages[:1] + [sentence for part in passages[1:] for sentence in evidence.BOUNDARY.split(part)]
     date = article.get("date")
     return origin, passages, date.isoformat()+"Z" if date else "", image or article.get("rss_image","")
 
@@ -608,6 +610,7 @@ def process_batch(articles):
         coverage.append({"url":art["url"],"title":art["title"],"source":art["source"],
                          "status":"complete" if isinstance(result,dict) else reason,
                          "model":reason if isinstance(result,dict) else "",
+                         **({"music_rules":editor.MUSIC_RULES} if art["source"]==MUSIC else {}),
                          "origin":origin, "published":date, "characters":sum(map(len,passages[1:]))})
         if summary:
             summaries.append({
@@ -636,6 +639,14 @@ def retry_pending(feed, folder):
         raise ValueError("Coverage does not match the edition")
     # Use current RSS metadata, without assigning today's date to undated records.
     current = {x["url"]:x for x in feed}
+    # Revalidate a draft produced by an older editor only in manual preview.
+    # A scheduled recovery must always preserve all accepted summaries.
+    if os.getenv("REVIEW_DRAFT") == "true":
+        for row in coverage:
+            if (row.get("source")==MUSIC and row.get("music_rules")!=editor.MUSIC_RULES
+                    and row["url"] in current and row["url"] in accepted):
+                del accepted[row["url"]]
+                row.update(status="validation",model="")
     pending = [current[x["url"]] for x in coverage if x["url"] in current and
                (x["status"] in ("validation","unavailable","thin input","breve")
                 or (x["status"]=="descartar" and x.get("source")==MUSIC))]

@@ -36,6 +36,14 @@ class Coverage(unittest.TestCase):
                 self.assertIn("paged=2",get.call_args_list[1].args[0])
                 self.assertEqual(len({x.link for x in rows}),len(rows))
 
+    def test_music_rejects_unmentioned_companies_and_promotion(self):
+        story = ["A band releases two songs", "The songs are available through Red Horizon."]
+        editor.check_music("La banda publicó los temas con Red Horizon.",story)
+        with self.assertRaisesRegex(ValueError,"unsupported name"):
+            editor.check_music("La empresa Blue Sea decidirá si amplía el catálogo.",story)
+        with self.assertRaisesRegex(ValueError,"music wording"):
+            editor.check_music("Los fans podrán disfrutar de la actuación.",story)
+
     def test_music_fairness_and_live_recordings(self):
         base = dict(title="Band announces tour after boxing injury",url="https://www.theprp.com/live-video/",source="The PRP")
         self.assertTrue(news.eligible_news(base))
