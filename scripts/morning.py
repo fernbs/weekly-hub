@@ -1,5 +1,5 @@
 """Madrid newsletter delivery. The edition and the send receipt are independent."""
-from datetime import datetime
+from datetime import datetime, timedelta
 import json
 from pathlib import Path
 import os
@@ -63,7 +63,7 @@ def gate():
     with open(os.environ["GITHUB_OUTPUT"], "a") as out:
         print(f"mode={mode}", file=out)
     if mode == "morning":
-        wait_until(target(start, 5, 30))
+        wait_until(target(start, 5, 0))
         # Leave time for a second pass even when GitHub starts late.
         first_seconds = max(180, min(1800, int(target(start, 6, 32).timestamp() - now().timestamp())))
         with open(os.environ["GITHUB_OUTPUT"], "a") as out:
@@ -89,27 +89,73 @@ def verified_gain(first, candidate, report, day):
     return len(refreshed) - len(saved)
 
 
-def recover():
-    """Run the same retry engine in isolation, bounded by the Madrid send window."""
+# All Madrid times. Each slot is a checkpoint, not a separate Actions trigger.
+SLOTS = ((5,15), (5,30), (5,45), (6,0), (6,15), (6,30), (6,42))
+MIN_SECONDS = 180
+
+
+def recovery_window(start, rehearsal):
+    if rehearsal:
+        # Exercise the same recovery pipeline without waiting for tomorrow.
+        return [start, start], start + timedelta(minutes=16)
+    return [target(start,h,m) for h,m in SLOTS], target(start,6,50)
+
+
+def recover(rehearsal=False):
+    """Retry in one runner. Coalesce missed slots and never block the send window."""
     start = now()
     day = start.date()
-    if not authorized() or RECEIPT.read_text().strip()==day.isoformat():
+    if rehearsal:
+        if authorized() or os.getenv("GITHUB_EVENT_NAME") != "workflow_dispatch":
+            raise ValueError("Rehearsal is preview-only")
+    elif not authorized() or RECEIPT.read_text().strip()==day.isoformat():
         print("No recovery due")
         return
-    cutoff = target(start, 6, 45)
+    slots, cutoff = recovery_window(start, rehearsal)
     if start >= cutoff:
         print("Late start, prioritizing first edition")
         return
     first = json.loads(EDITION.read_text())
     if not first["articles"] or datetime.fromisoformat(first["generated"]).astimezone(MADRID).date()!=day:
         raise ValueError("Missing or stale initial edition")
-    wait_until(target(start, 6, 10))
-    remaining = int(cutoff.timestamp() - now().timestamp())
-    if remaining < 120:
-        print("Insufficient time before publication, keeping first edition")
-        return
+    initial = sum(bool(x.get("conclusion")) for x in first["articles"])
+    completed = 0
+    while slots:
+        slot = slots.pop(0)
+        if not rehearsal:
+            wait_until(slot)
+        current = now()
+        if current.date() != day:
+            break
+        # If a late start took us past several windows, run just one now.
+        while not rehearsal and slots and slots[0] <= current:
+            slot = slots.pop(0)
+        limit = slots[0] if slots and not rehearsal else cutoff
+        remaining = int((limit-current).total_seconds())
+        if remaining < MIN_SECONDS:
+            continue
+        seconds = min(remaining, 480 if rehearsal else 900)
+        number = completed + 1
+        print(f"Recovery {number} at {current.isoformat()}, {seconds}s available", flush=True)
+        try:
+            gain = recover_once(day, cutoff, seconds, number, final=not slots)
+        except (OSError, ValueError, KeyError, TypeError, subprocess.SubprocessError) as exc:
+            print(f"::warning::Recovery {number} failed ({type(exc).__name__}). Keeping last edition.")
+            if rehearsal:
+                raise
+            continue
+        completed += 1
+        print(f"Recovery {number}: +{gain} validated briefings")
+    total = sum(bool(x.get("conclusion")) for x in json.loads(EDITION.read_text())["articles"])
+    print(f"Recovery complete: {completed} passes, {initial} -> {total} briefings")
+    if rehearsal and completed != 2:
+        raise RuntimeError("Incomplete rehearsal")
+
+
+def recover_once(day, cutoff, remaining, number, final):
     # The child can write only its staged edition. A timeout, a partial write
     # or a provider failure cannot corrupt the first pass.
+    first = json.loads(EDITION.read_text())
     with tempfile.TemporaryDirectory(dir=EDITION.parent) as tmp:
         work = Path(tmp).resolve()
         source = work / "reference"
@@ -119,19 +165,27 @@ def recover():
         shutil.copyfile(COVERAGE, source / "coverage.json")
         env = dict(os.environ, RETRY_FOLDER=str(source), COVERAGE_PATH="coverage.json",
                    ONLY_ROUTER="false", INCLUDE_FRESH="true",
-                   NEWS_BUDGET_SECONDS=str(min(1800, remaining-75)))
+                   REVIEW_DRAFT="false", MORNING_ROUND=str(number),
+                   FINAL_ROUND="true" if final else "false",
+                   NEWS_BUDGET_SECONDS=str(remaining-75))
         script = Path(__file__).resolve().with_name("news_aggregator.py")
         subprocess.run([sys.executable, "-u", str(script)], cwd=work, env=env,
                        timeout=remaining, check=True)
         updated = work / "data/news.json"
         report = work / "coverage.json"
         gain = verified_gain(first, json.loads(updated.read_text()), json.loads(report.read_text()), day)
-        if gain and now() < cutoff:
-            report.replace(COVERAGE)
-            updated.replace(EDITION)
-            print(f"Recovered {gain} additional briefings before publication")
-        else:
-            print("Keeping first edition")
+        if now() >= cutoff:
+            return 0
+        # Retain new pending URLs even when the editor added no summaries.
+        # If promotion fails, put the original report back beside its edition.
+        report.replace(COVERAGE)
+        if gain:
+            try:
+                updated.replace(EDITION)
+            except OSError:
+                (source / "coverage.json").replace(COVERAGE)
+                raise
+        return gain
 
 
 def deliver(preview=False):
@@ -168,4 +222,4 @@ def deliver(preview=False):
 
 
 if __name__ == "__main__":
-    {"head_start": head_start, "gate": gate, "recover": recover, "deliver": deliver, "preview": lambda: deliver(True)}[sys.argv[1]]()
+    {"head_start": head_start, "gate": gate, "recover": recover, "rehearse": lambda: recover(True), "deliver": deliver, "preview": lambda: deliver(True)}[sys.argv[1]]()

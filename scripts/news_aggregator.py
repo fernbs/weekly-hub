@@ -644,6 +644,21 @@ def restore_music_links(current, coverage):
                             date=stamp.astimezone(ZoneInfo("UTC")).replace(tzinfo=None))
 
 
+def should_retry(row, number, final):
+    status = row["status"]
+    if status == "complete":
+        return False
+    if row.get("source") == MUSIC:
+        return True
+    if status in ("unavailable","validation"):
+        return True
+    # Give short stories time to develop. Do not spend the same free requests
+    # on unchanged snippets at every check. Always recheck at the end.
+    if status in ("thin input","breve"):
+        return final or number in (0,1,3,5)
+    return False
+
+
 def retry_pending(feed, folder):
     """Retry unresolved links without overwriting accepted stories."""
     folder = Path(folder)
@@ -671,9 +686,10 @@ def retry_pending(feed, folder):
             if outdated or not editor.fits_source(accepted[url],row["characters"]):
                 del accepted[url]
                 row.update(status="validation",model="")
-    pending = [current[x["url"]] for x in coverage if x["url"] in current and
-               (x["status"] in ("validation","unavailable","thin input","breve")
-                or (x["status"]=="descartar" and x.get("source")==MUSIC))]
+    round_number = int(os.getenv("MORNING_ROUND", "0"))
+    final = os.getenv("FINAL_ROUND") == "true"
+    pending = [current[x["url"]] for x in coverage if x["url"] in current
+               and should_retry(x, round_number, final)]
     fresh = []
     if os.getenv("INCLUDE_FRESH")=="true":
         # A fast publisher must not set the watermark for slower feeds.
@@ -685,10 +701,11 @@ def retry_pending(feed, folder):
                 date = stamp.astimezone(ZoneInfo("UTC")).replace(tzinfo=None)
                 latest[name] = max(date, latest.get(name,datetime.min))
         fresh = [x for x in feed if x["url"] not in by_url and x.get("date")
-                 and (x["date"]>latest.get(x["source"],datetime.min) or x["source"]==MUSIC)
+                 and (round_number or x["date"]>latest.get(x["source"],datetime.min) or x["source"]==MUSIC)
                  and not any(same_story(x,row) for row in coverage)]
         print("Fresh candidates:",len(fresh))
-        pending.extend(fresh)
+        # On the clock, give new arrivals the first turn for each source.
+        pending = fresh + pending if round_number else pending + fresh
     if pending:
         print("Retry candidates:",len(pending))
         if os.getenv("ONLY_ROUTER")=="true":

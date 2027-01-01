@@ -4,12 +4,16 @@ run-name: ${{ (github.event_name == 'schedule' || inputs.delivery) && 'Madrid mo
 on:
   schedule:
     # Multiple chances to start despite queue delays. morning.py handles DST.
-    - cron: '23 0,1,2,3,4,5,6,7,9,12,15,18,20,22 * * *'
+    - cron: '23 0,1,2,3,4,5,6,7,9,12,15,18,20,22,23 * * *'
   workflow_dispatch:
     inputs:
       review:
         type: boolean
         description: Save a draft for review without publishing or sending
+        default: false
+      rehearse:
+        description: Run two extra automatic recovery passes on a preview, with no email or publication
+        type: boolean
         default: false
       retry_pending:
         description: Reprocess unresolved URLs from the comparison preview
@@ -29,7 +33,7 @@ on:
         default: false
 
 env:
-  DELIVERY: ${{ inputs.delivery && !inputs.review && 'true' || 'false' }}
+  DELIVERY: ${{ inputs.delivery && !inputs.review && !inputs.rehearse && 'true' || 'false' }}
 
 concurrency:
   group: daily-madrid
@@ -73,6 +77,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Require preview mode for rehearsals
+        if: inputs.rehearse && !inputs.review
+        run: exit 1
       - name: Check edition and Madrid clock
         id: clock
         run: python -u scripts/morning.py gate
@@ -116,17 +123,17 @@ jobs:
         if: steps.collect.outcome == 'failure'
         timeout-minutes: 7
         run: RSS_ONLY=1 COVERAGE_PATH=coverage.json python -u scripts/news_aggregator.py
-      - name: Recover pending stories and collect new arrivals before 06:45 Madrid
-        if: steps.clock.outputs.mode == 'morning'
-        continue-on-error: true
-        timeout-minutes: 80
+      - name: Collect new arrivals and retry pending summaries until 06:50 Madrid
+        if: steps.clock.outputs.mode == 'morning' || (inputs.review && inputs.rehearse)
+        continue-on-error: ${{ steps.clock.outputs.mode == 'morning' }}
+        timeout-minutes: 115
         env:
           CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-        run: python -u scripts/morning.py recover
+        run: python -u scripts/morning.py ${{ inputs.review && inputs.rehearse && 'rehearse' || 'recover' }}
       - name: Validate the morning digest without sending
         if: steps.clock.outputs.mode != 'skip'
         run: python -u scripts/morning.py preview
@@ -165,7 +172,7 @@ jobs:
     needs: news
     if: needs.news.outputs.mode == 'morning'
     runs-on: ubuntu-latest
-    timeout-minutes: 130
+    timeout-minutes: 150
     permissions:
       contents: write
     steps:

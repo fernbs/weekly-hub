@@ -48,6 +48,15 @@ class Coverage(unittest.TestCase):
         self.assertEqual(list(current),[row["url"]])
         self.assertEqual(current[row["url"]]["date"],datetime(2027,1,1,4,30))
 
+    def test_rounds_skip_completed_stories_and_space_out_thin_retries(self):
+        for number in range(1,8):
+            final = number == 7
+            self.assertFalse(news.should_retry(dict(status="complete",source="The PRP"),number,final))
+            self.assertTrue(news.should_retry(dict(status="unavailable"),number,final))
+            self.assertTrue(news.should_retry(dict(status="breve",source="The PRP"),number,final))
+            self.assertEqual(news.should_retry(dict(status="thin input"),number,final),number%2==1)
+            self.assertFalse(news.should_retry(dict(status="descartar"),number,final))
+
     def test_short_sources_cannot_be_padded(self):
         story = dict(title="Trenes",que_paso="Nuevos horarios.",lectura="Cambian los transbordos.",
                      conclusion="Las frecuencias aumentan a partir de junio.")
