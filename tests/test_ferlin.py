@@ -62,6 +62,16 @@ class Coverage(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"music wording"):
             editor.check_music("Los fans podrán disfrutar de la actuación.",story)
 
+    def test_music_gets_two_editorial_decisions_even_after_a_timeout(self):
+        models = [editor.providers.Model("test",str(i),0,1) for i in range(3)]
+        with patch.object(editor.providers, "configured",return_value=models):
+            desk = editor.Editor()
+        with patch.object(desk,"send",side_effect=[None,{},{}]) as send, \
+             patch.object(desk,"_accept",side_effect=["breve",{"conclusion":"Cierre."}]):
+            result = desk.batch([(["Nuevo disco","Contenido musical "*20],"","The PRP")])
+        self.assertEqual(send.call_count,3)
+        self.assertEqual(result[0][0]["conclusion"],"Cierre.")
+
     def test_music_fairness_and_live_recordings(self):
         base = dict(title="Band announces tour after boxing injury",url="https://www.theprp.com/live-video/",source="The PRP")
         self.assertTrue(news.eligible_news(base))

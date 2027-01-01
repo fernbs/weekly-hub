@@ -666,7 +666,8 @@ def retry_pending(feed, folder):
             url = row["url"]
             if url not in accepted:
                 continue
-            outdated = row.get("source")==MUSIC and row.get("music_rules")!=editor.MUSIC_RULES
+            outdated = row.get("source")==MUSIC and (
+                row.get("music_rules")!=editor.MUSIC_RULES or editor.MUSIC_FILLER.search(accepted[url]["conclusion"]))
             if outdated or not editor.fits_source(accepted[url],row["characters"]):
                 del accepted[url]
                 row.update(status="validation",model="")
