@@ -199,6 +199,12 @@ def check_music(text, source):
             raise ValueError('unsupported name')
 
 
+def fits_source(briefing, body_size):
+    """A headline and short teaser must not be expanded into a longer story."""
+    parts = [briefing["que_paso"], *briefing.get("datos",[]), briefing["lectura"], briefing["conclusion"]]
+    return len(" ".join(parts)) <= body_size + len(briefing["title"])
+
+
 def validate(raw, source, music=False):
     """Require traceable support, distinct blocks and exact numbers, including percentages."""
     if not isinstance(raw,dict) or raw.get('tipo') not in ('noticia','breve','descartar'):
@@ -243,7 +249,10 @@ def validate(raw, source, music=False):
         raise ValueError('thin evidence')
     if not 36 <= sum(len(s.split()) for s in blocks) <= 145:
         raise ValueError('size')
-    return dict(first_block(blocks[0]), lectura=blocks[1], conclusion=blocks[2])
+    result = dict(first_block(blocks[0]), lectura=blocks[1], conclusion=blocks[2])
+    if not fits_source(dict(result,title=source[0]),sum(map(len,source[1:]))):
+        raise ValueError("expanded teaser")
+    return result
 
 
 def first_block(text):
@@ -257,6 +266,7 @@ def first_block(text):
 REPAIR = {
     "unsupported name": "Usa solo nombres que aparecen en los pasajes. No infieras marcas, promotores, discográficas o colaboradores.",
     "music wording": "Escribe frases naturales en español, sin anglicismos ni mensajes publicitarios. Cierra con otro dato real del pasaje.",
+    "expanded teaser": "Acorta el total a 36-45 palabras y no superes los caracteres del original. Omite inferencias. Si faltan hechos, usa breve.",
     "empty response": "Devuelve únicamente el JSON, sin razonamiento.",
     "truncated": "Responde de forma concisa en JSON sin razonamiento.",
     "malformed JSON": "Sigue el esquema JSON sin Markdown.",
@@ -326,6 +336,8 @@ class Editor(providers.Pool):
                 continue
             story = {"publicado":date, "pasajes":dict(enumerate(source)),
                      "idioma_de_hecho_lectura_y_cierre":"español de España, también para artículos en inglés"}
+            if sum(map(len,source)) < 600:
+                story["extension"] = f"Texto corto. Usa 36-50 palabras. Máximo {sum(map(len,source))} caracteres en los tres bloques juntos."
             if metadata and metadata[0] == "The PRP":
                 story["seccion"] = "música"
             queue.append(Assignment(i,source,story))

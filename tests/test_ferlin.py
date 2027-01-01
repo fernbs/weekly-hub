@@ -36,6 +36,12 @@ class Coverage(unittest.TestCase):
                 self.assertIn("paged=2",get.call_args_list[1].args[0])
                 self.assertEqual(len({x.link for x in rows}),len(rows))
 
+    def test_short_sources_cannot_be_padded(self):
+        story = dict(title="Trenes",que_paso="Nuevos horarios.",lectura="Cambian los transbordos.",
+                     conclusion="Las frecuencias aumentan a partir de junio.")
+        self.assertTrue(editor.fits_source(story,100))
+        self.assertFalse(editor.fits_source(story,45))
+
     def test_music_rejects_unmentioned_companies_and_promotion(self):
         story = ["A band releases two songs", "The songs are available through Red Horizon."]
         editor.check_music("La banda publicó los temas con Red Horizon.",story)

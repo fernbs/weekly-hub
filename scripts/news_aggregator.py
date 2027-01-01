@@ -643,9 +643,12 @@ def retry_pending(feed, folder):
     # A scheduled recovery must always preserve all accepted summaries.
     if os.getenv("REVIEW_DRAFT") == "true":
         for row in coverage:
-            if (row.get("source")==MUSIC and row.get("music_rules")!=editor.MUSIC_RULES
-                    and row["url"] in current and row["url"] in accepted):
-                del accepted[row["url"]]
+            url = row["url"]
+            if url not in accepted:
+                continue
+            outdated = row.get("source")==MUSIC and row.get("music_rules")!=editor.MUSIC_RULES
+            if outdated or not editor.fits_source(accepted[url],row["characters"]):
+                del accepted[url]
                 row.update(status="validation",model="")
     pending = [current[x["url"]] for x in coverage if x["url"] in current and
                (x["status"] in ("validation","unavailable","thin input","breve")
