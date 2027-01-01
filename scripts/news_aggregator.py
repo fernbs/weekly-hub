@@ -44,7 +44,7 @@ import taste_profile as tp
 # ============================================================
 SOURCES = [
     # Metal / music
-    {"url": "https://www.theprp.com/feed",                                        "name": "The PRP",                    "lang": "en"},
+    {"url": "https://www.theprp.com/feed/",                                        "name": "The PRP",                    "lang": "en"},
     # General news (English)
     {"url": "https://www.nytimes.com/services/xml/rss/nyt/HomePage.xml",          "name": "New York Times",             "lang": "en"},
     {"url": "https://www.nytimes.com/services/xml/rss/nyt/Science.xml",           "name": "NYT Science",                "lang": "en"},
@@ -151,7 +151,13 @@ def feed_entries(src, headers, cutoff):
     seen = set()
     for page in range(1, 7 if src["name"] == MUSIC else 2):
         url = src["url"] if page == 1 else src["url"].rstrip("/") + f"/?paged={page}"
-        resp = requests.get(url, headers=headers, timeout=15)
+        try:
+            resp = requests.get(url, headers=headers, timeout=15)
+        except (requests.Timeout,requests.ConnectionError):
+            if src["name"] != MUSIC:
+                raise
+            print(f"Retrying {MUSIC} page {page} after connection failure")
+            resp = requests.get(url, headers=headers, timeout=20)
         resp.raise_for_status()
         fresh = False
         for entry in feedparser.parse(resp.content).entries:
@@ -625,6 +631,19 @@ def process_batch(articles):
     return sorted(summaries, key=lambda x:x["published"], reverse=True)
 
 
+def restore_music_links(current, coverage):
+    """Retry dated publisher links from this edition even if the feed rolled over."""
+    for row in coverage:
+        url = row["url"]
+        if (row.get("source") != MUSIC or url in current or not row.get("published")
+                or not re.fullmatch(r"https://www\.theprp\.com/\d{4}/\d\d/\d\d/[^?#]+",url)):
+            continue
+        stamp = datetime.fromisoformat(row["published"].replace("Z","+00:00"))
+        current[url] = dict(title=row["title"], url=url, source=MUSIC, language="en",
+                            description="",rss_image="",
+                            date=stamp.astimezone(ZoneInfo("UTC")).replace(tzinfo=None))
+
+
 def retry_pending(feed, folder):
     """Retry unresolved links without overwriting accepted stories."""
     folder = Path(folder)
@@ -639,6 +658,7 @@ def retry_pending(feed, folder):
         raise ValueError("Coverage does not match the edition")
     # Use current RSS metadata, without assigning today's date to undated records.
     current = {x["url"]:x for x in feed}
+    restore_music_links(current, coverage)
     # Revalidate a draft produced by an older editor only in manual preview.
     # A scheduled recovery must always preserve all accepted summaries.
     if os.getenv("REVIEW_DRAFT") == "true":

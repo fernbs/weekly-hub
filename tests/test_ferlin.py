@@ -36,6 +36,18 @@ class Coverage(unittest.TestCase):
                 self.assertIn("paged=2",get.call_args_list[1].args[0])
                 self.assertEqual(len({x.link for x in rows}),len(rows))
 
+    def test_prp_survives_timeout_and_rollover(self):
+        src = dict(name="The PRP",url="https://www.theprp.com/feed/")
+        with patch.object(requests,'get',side_effect=[requests.Timeout(),Mock(content=b"<rss/>")]) as get:
+            self.assertEqual(list(news.feed_entries(src,{},datetime(2027,1,1))),[])
+            self.assertEqual(get.call_count,2)
+        row = dict(url="https://www.theprp.com/2027/01/01/news/example/", title="New album",
+                   source="The PRP", published="2027-01-01T04:30:00Z")
+        current = {}
+        news.restore_music_links(current,[row,dict(row,url="https://www.theprp.com.evil.test/2027/01/01/news/")])
+        self.assertEqual(list(current),[row["url"]])
+        self.assertEqual(current[row["url"]]["date"],datetime(2027,1,1,4,30))
+
     def test_short_sources_cannot_be_padded(self):
         story = dict(title="Trenes",que_paso="Nuevos horarios.",lectura="Cambian los transbordos.",
                      conclusion="Las frecuencias aumentan a partir de junio.")
