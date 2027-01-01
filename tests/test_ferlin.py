@@ -40,6 +40,8 @@ class Coverage(unittest.TestCase):
         base = dict(title="Band announces tour after boxing injury",url="https://www.theprp.com/live-video/",source="The PRP")
         self.assertTrue(news.eligible_news(base))
         self.assertFalse(news.eligible_news(dict(base,source="General")))
+        self.assertFalse(news.eligible_news(dict(base,title="Band promo code")))
+        self.assertEqual(len(tp.filter_news([dict(base,url=str(i)) for i in range(150)])),150)
         body = [base["title"],"The concerts begin in Madrid."]
         self.assertEqual(evidence.focus(base["url"],body),body)
         self.assertEqual(len(news.remove_duplicates([base,dict(base,title=base["title"].replace("Band","Other"),url="other")])),2)
@@ -389,6 +391,14 @@ class News(unittest.TestCase):
         editor.check_language("El estreno de The Lord of the Rings se celebrará en junio.")
         editor.check_language("La plataforma de vídeo ha presentado una nueva herramienta.")
         editor.check_language("Llegarán trenes adicionales durante junio.")
+
+    def test_music_reaches_email_even_if_oldest(self):
+        story = dict(self.item, summary=dict(que_paso=self.fact,lectura=self.reading,conclusion=self.end))
+        music = dict(story,source="The PRP",title="Metal music news")
+        html = news.generate_email_html([story]*100+[music],{})
+        self.assertIn('#news/theprp',html)
+        self.assertIn('Metal music news',html)
+        self.assertLess(len(html.encode()),102400)
 
     def test_restated_decision_is_not_a_consequence(self):
         with self.assertRaisesRegex(ValueError,"repeated ending"):

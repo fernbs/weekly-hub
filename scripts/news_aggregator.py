@@ -105,8 +105,8 @@ def same_story(a, b):
 
 
 def eligible_news(article):
-    return editor.eligible(article) and (article["source"] == MUSIC or
-        not tp.is_news_noise(article["title"], article.get("description", "")))
+    return editor.eligible(article) and not tp.is_news_noise(
+        article["title"], article.get("description", ""), article.get("source", ""))
 
 
 def processing_order(articles):
@@ -174,7 +174,7 @@ def fetch_articles():
                "Accept": "application/rss+xml, application/xml, text/xml, */*"}
 
     for src in SOURCES:
-        feed_url, source_name, lang = src["url"], src["name"], src["lang"]
+        source_name, lang = src["name"], src["lang"]
         print(f"Fetching: {source_name}")
         try:
             for entry in feed_entries(src, headers, cutoff):
@@ -304,7 +304,8 @@ def fetch_article_content_and_image(url):
             if music:
                 # Keep the first dates in tour lists without folding the entire
                 # itinerary into one paragraph too large for the evidence check.
-                t = re.sub(r" +([,.;:!?])", r"\1", t)
+                if t.startswith("A post shared by "):
+                    continue
                 if len(t) > 800 and p.find("br"):
                     t = " | ".join(x.strip() for x in re.split(r"<br\s*/?>", str(p))[:8])
                     t = clean_html(t)
@@ -415,7 +416,8 @@ def _summary_html(s):
 
 def generate_email_html(summaries, stats):
     now = datetime.now(ZoneInfo("Europe/Madrid"))
-    hub_url = html.escape(os.getenv("HUB_URL") or "https://fernbs.github.io/weekly-hub/#news")
+    base_url = (os.getenv("HUB_URL") or "https://fernbs.github.io/weekly-hub/").split("#")[0]
+    hub_url = html.escape(base_url + "#news")
     date_es = now.strftime("%d/%m/%Y")
     c = _C
 
@@ -429,6 +431,13 @@ def generate_email_html(summaries, stats):
         f'{link_title} &#8594;</a></td></tr>'
     ) if hub_url else ""
 
+    music_count = sum(x["source"] == MUSIC for x in full)
+    if music_count:
+        hub_btn += (
+            f'<tr><td style="background:{c["surf2"]};padding:0 12px 12px;text-align:center;">'
+            f'<a href="{hub_url}/theprp" style="color:{c["sky"]};font:600 14px Arial,sans-serif;">'
+            f'The PRP · {music_count} en esta edición &#8594;</a></td></tr>'
+        )
     summaries = digest_order(full or summaries)
     cards = ""
     included = 0
@@ -557,7 +566,7 @@ def review_candidates(feed, filename, today):
     domains.update(urlparse(x["url"]).hostname for x in SOURCES)
     current = {x["url"]:x for x in feed}
     selected = {}
-    for previous in payload["articles"][:tp.MAX_ARTICLES]:
+    for previous in payload["articles"]:
         url = previous["url"]
         if url in current:
             selected[url] = current[url]
@@ -575,8 +584,6 @@ def review_candidates(feed, filename, today):
                              date=date.astimezone(ZoneInfo("UTC")).replace(tzinfo=None))
     print("Comparison URLs:",len(selected))
     for art in feed:
-        if len(selected)>=tp.MAX_ARTICLES:
-            break
         selected.setdefault(art["url"],art)
     return sorted(selected.values(),key=lambda x:x["date"] or datetime.min,reverse=True)
 
@@ -634,11 +641,16 @@ def retry_pending(feed, folder):
                 or (x["status"]=="descartar" and x.get("source")==MUSIC))]
     fresh = []
     if os.getenv("INCLUDE_FRESH")=="true":
-        # Listings may lag behind the latest timestamp from another publisher.
-        dates = [x["published"] for x in coverage if x.get("published")]
-        since = datetime.fromisoformat(max(dates) if dates else original["generated"])
-        since = since.astimezone(ZoneInfo("UTC")).replace(tzinfo=None)
-        fresh = [x for x in feed if x["url"] not in by_url and x.get("date") and (x["date"]>since or x["source"]==MUSIC)
+        # A fast publisher must not set the watermark for slower feeds.
+        latest = {}
+        for row in coverage:
+            if row.get("published"):
+                name = row.get("source", "")
+                stamp = datetime.fromisoformat(row["published"].replace("Z","+00:00"))
+                date = stamp.astimezone(ZoneInfo("UTC")).replace(tzinfo=None)
+                latest[name] = max(date, latest.get(name,datetime.min))
+        fresh = [x for x in feed if x["url"] not in by_url and x.get("date")
+                 and (x["date"]>latest.get(x["source"],datetime.min) or x["source"]==MUSIC)
                  and not any(same_story(x,row) for row in coverage)]
         print("Fresh candidates:",len(fresh))
         pending.extend(fresh)

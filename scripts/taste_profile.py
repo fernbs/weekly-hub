@@ -49,9 +49,6 @@ NEGATIVE = {
     },
 }
 
-# How many news articles to keep at most (see filter_news below).
-MAX_ARTICLES = 130
-
 # ── Plans profile ────────────────────────────────────────────────────────────
 # Weighted interest topics tuned for Madrid leisure listings (Spanish event
 # text, culture-heavy). Used to score/rank the weekly plans so they match
@@ -221,7 +218,7 @@ for _cfg in PLAN_TOPICS.values():
     _cfg["_re"] = _compile(_cfg["keywords"])
 
 
-def is_news_noise(title: str, description: str = "") -> bool:
+def is_news_noise(title: str, description: str = "", source: str = "") -> bool:
     """
     True if the title/description trips a NEGATIVE keyword (sports or
     gossip) — the only thing that excludes a news article. News is full
@@ -230,17 +227,17 @@ def is_news_noise(title: str, description: str = "") -> bool:
     """
     lead = (description or "")[:200]
     haystack = " " + _norm(title) + " " + _norm(title) + " " + _norm(lead) + " "
-    return any(cfg["_re"].search(haystack) for cfg in NEGATIVE.values())
+    # A band member's injury or a festival at a stadium can mention a sport.
+    return any(cfg["_re"].search(haystack) for kind,cfg in NEGATIVE.items()
+               if not (source == "The PRP" and kind == "sports"))
 
 
 def filter_news(articles: list) -> list:
     """
-    Drop pure noise (sports/gossip) and cap volume at MAX_ARTICLES. Keeps
-    the original chronological order (most recent first, from
-    fetch_articles) — no relevance ranking, no topic classification.
+    Keep every eligible source in the time window, in feed order.
     """
-    kept = [a for a in articles if not is_news_noise(a.get("title", ""), a.get("description", ""))]
-    return kept[:MAX_ARTICLES]
+    return [a for a in articles if not is_news_noise(
+        a.get("title", ""), a.get("description", ""), a.get("source", ""))]
 
 
 # ── Plans scoring ────────────────────────────────────────────────────────────

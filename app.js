@@ -30,7 +30,7 @@ const time = date => date.toLocaleTimeString('es-ES',{timeZone:'Europe/Madrid', 
 const sections = {news:'Noticias', plans:'Planes', concerts:'Conciertos', saved:'Guardados'};
 const hints = {news:'Titular, tema o medio', plans:'Plan, barrio o espacio', concerts:'Artista, sala o género', saved:'Buscar en guardados'};
 const choices = {
-  news:{all:'Resúmenes',today:'Hoy',short:'Titulares',es:'Fuente en español',en:'Fuente en inglés'},
+  news:{all:'Resúmenes',theprp:'The PRP',today:'Hoy',short:'Titulares',es:'Fuente en español',en:'Fuente en inglés'},
   plans:{all:'Todos',weekend:'Fin de semana',free:'Gratis',new:'Nuevos',ending_soon:'Últimos días',ongoing:'En curso'},
   concerts:{all:'Por fecha',taste:'Por afinidad',weekend:'Fin de semana'},
   saved:{all:'Todo',news:'Noticias',plans:'Planes',concerts:'Conciertos'}
@@ -140,6 +140,7 @@ async function load(kind){
     s.generated=new Date(data.generated.replace(/(\.\d{3})\d+/,'$1')+(/(?:Z|[+-]\d\d:\d\d)$/.test(data.generated)?'':'Z'));
     const items=kind==='plans' ? ['new','ending_soon','ongoing'].flatMap(b=>(data[b]||[]).map(x=>normalize(kind,x,b)))
       : data[kind==='news'?'articles':'concerts'].map(x=>normalize(kind,x));
+    s.loaded=Date.now();
     s.items=[...new Map(items.map(x=>[x.key,x])).values()];
     if(kind==='news' && s.items.length){
       if(!s.items.some(complete)) s.filter='short';
@@ -175,6 +176,7 @@ function match(x){
   if(tab==='news'){
     if(f==='short') return !complete(x);
     if(!complete(x)) return false;
+    if(f==='theprp') return x.source==='The PRP';
     if(f==='today') return x.published && dayKey(new Date(x.published))===today;
     return f==='all'||x.language===f;
   }
@@ -208,7 +210,15 @@ function controls(){
     }
     selectBox.value=s.select;
     selectBox.classList.toggle('chosen',!!s.select);
-    selectBox.onchange=()=>{s.select=selectBox.value;selectBox.classList.toggle('chosen',!!s.select);refresh()};
+    selectBox.onchange=()=>{
+      s.select=selectBox.value;
+      if(tab==='news' && s.filter==='theprp'){
+        s.filter='all';
+        history.replaceState(null,'','#news');
+      }
+      selectBox.classList.toggle('chosen',!!s.select);
+      refresh();
+    };
     select.append(selectBox);
   }
   for(const [id,title] of Object.entries(choices[tab])){
@@ -217,13 +227,30 @@ function controls(){
     const button=document.createElement('button');
     button.className='pill';
     button.textContent=tab==='news' && id==='short' && s.items ? title+' · '+s.items.filter(x=>!complete(x)).length : title;
+    if(id==='theprp'){
+      const count=s.items?.filter(x=>x.source==='The PRP' && complete(x)).length;
+      if(!count && s.filter!==id) continue;
+      button.textContent=title+' · '+(count||0);
+    }
     button.dataset.id=id;
     button.onclick=()=>{
       s.filter=id;
-      if(tab==='news') history.replaceState(null,'',id==='today'?'#news/today':'#news');
+      if(tab==='news'){
+        if(id==='theprp'){
+          s.select='';
+          const media=select.querySelector('select');
+          if(media){media.value='';media.classList.remove('chosen')}
+        }
+        history.replaceState(null,'',['today','theprp'].includes(id)?'#news/'+id:'#news');
+      }
       refresh();
     };
     select.append(button);
+  }
+  if(tab==='news' && select.querySelector('[data-id="theprp"]')){
+    // Keep the shortcut visible without horizontal scrolling on a phone.
+    const media=select.querySelector('select');
+    if(media) select.querySelector('[data-id="theprp"]').after(media);
   }
 }
 function refresh(){state.limit=24;paint()}
@@ -303,7 +330,7 @@ function plan(x,i){
       <div class="caption"><div class="label">${esc(x.category||'Madrid')}${x.price && x.price!=='Consultar'?`<span class="price">${esc(x.price)}</span>`:''}</div>
       <h2>${link(x.url,esc(x.title))}</h2></div></div>
     <div class="content">
-    <p class="range">${icon('calendar')}${esc(range(x))}</p>${venue(x)}
+    <p class="range">${icon('calendar')}${esc(range(x))}${x.time?' · '+esc(x.time):''}</p>${venue(x)}
     ${lines.length?`<p class="lead">${esc(lines[0])}</p>`:''}
     <div class="meta">${preferred(x)?'<strong>Para ti</strong>':''}${esc([x.topic && x.topic!==x.category?x.topic:"",x.source].filter(Boolean).join(" · "))}</div>
     <div class="bottom">${details(x,state.dense?lines:lines.slice(1),'Detalles')}${link(x.url,'Ver plan','link')}</div>
@@ -414,9 +441,13 @@ function show(){
   if($('#taste').open) $('#taste').close('cancel');
   if(state) state.y=scrollY;
   const route=location.hash.slice(1);
-  const key=route==='news/today'?'news':route;
-  if(route==='news/today') states.news.filter='today';
-  else if(key==='news' && tab==='news' && states.news.filter==='today') states.news.filter='all';
+  const newsFilter=/^news\/(today|theprp)$/.exec(route)?.[1];
+  const key=newsFilter?'news':route;
+  if(newsFilter){
+    states.news.filter=newsFilter;
+    states.news.select='';
+    states.news.y=0;
+  }else if(key==='news' && ['today','theprp'].includes(states.news.filter)) states.news.filter='all';
   tab=Object.hasOwn(sections,key)?key:'news';
   state=states[tab];
   document.body.dataset.view=tab;
@@ -442,6 +473,10 @@ document.addEventListener('visibilitychange',()=>{
   if(!document.hidden && today!==dayKey(new Date())){
     today=dayKey(new Date());
     show();['news','plans','concerts'].forEach(load);
+  }else if(!document.hidden){
+    for(const kind of ['news','plans','concerts']){
+      if(Date.now()-(states[kind].loaded||0)>300000) load(kind);
+    }
   }
 });
 show();
