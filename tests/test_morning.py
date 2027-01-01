@@ -47,6 +47,18 @@ class Morning(unittest.TestCase):
             self.assertEqual(morning.action(start, None), 'morning')
             self.assertEqual(morning.target(start).astimezone(start.tzinfo).hour, utc)
 
+    def test_overnight_trigger_survives_until_news_runner(self):
+        for day in ("2027-01-01", "2026-03-29", "2026-10-25"):
+            self.clock = datetime.fromisoformat(day+"T00:42:00").replace(tzinfo=morning.MADRID)
+            morning.head_start()
+            self.assertEqual(self.clock.strftime("%H:%M"), "03:00")
+            morning.gate()
+            self.assertEqual(self.clock.strftime("%H:%M"), "05:30")
+        self.clock = self.clock.replace(hour=0)
+        morning.RECEIPT.write_text(self.clock.date().isoformat())
+        morning.head_start()
+        self.assertEqual(self.clock.hour, 0)
+
     def test_gate_and_duplicate(self):
         self.clock=self.clock.replace(hour=3)
         morning.gate()

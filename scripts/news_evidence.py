@@ -37,6 +37,9 @@ def redundant(a, b):
 
 def focus(url, passages):
     """Keep live feeds on a single subject before sending any text to the editor."""
+    # "live-video" in a music slug is a concert recording, not live coverage.
+    if url.startswith(("https://www.theprp.com/", "https://theprp.com/")):
+        return passages
     if not re.search(r'(?:en[-_]directo|ultima[-_]hora|live[-_/]|liveblog|liveupdates)', url, re.I):
         return passages
     shared = {'congreso', 'gobierno', 'presidente', 'ministro', 'anunciado',

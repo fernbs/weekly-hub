@@ -23,6 +23,34 @@ from src.ai_enricher import AIEnricher
 from src.email_generator import _serialize_event, match_photos
 
 
+class Coverage(unittest.TestCase):
+    def test_prp_pages_stop_at_old_or_repeated_links(self):
+        def feed(link, day):
+            return Mock(content=f"""<rss version="2.0"><channel><item><link>https://www.theprp.com/{link}</link>
+                <pubDate>{day} Jan 2027 02:40:00 GMT</pubDate></item></channel></rss>""".encode())
+        src = dict(name="The PRP",url="https://www.theprp.com/feed")
+        for end in (feed("two",1),feed("older",1)):
+            with patch.object(requests, "get", side_effect=[feed("one",2),feed("two",2),end]) as get:
+                rows = list(news.feed_entries(src,{},datetime(2027,1,2)))
+                self.assertEqual(get.call_count,3)
+                self.assertIn("paged=2",get.call_args_list[1].args[0])
+                self.assertEqual(len({x.link for x in rows}),len(rows))
+
+    def test_music_fairness_and_live_recordings(self):
+        base = dict(title="Band announces tour after boxing injury",url="https://www.theprp.com/live-video/",source="The PRP")
+        self.assertTrue(news.eligible_news(base))
+        self.assertFalse(news.eligible_news(dict(base,source="General")))
+        body = [base["title"],"The concerts begin in Madrid."]
+        self.assertEqual(evidence.focus(base["url"],body),body)
+        self.assertEqual(len(news.remove_duplicates([base,dict(base,title=base["title"].replace("Band","Other"),url="other")])),2)
+        others = [dict(source="Press",i=i) for i in range(160)]
+        other = dict(source="Science")
+        order = news.processing_order(others+[other,base])
+        self.assertEqual(order[:3],[base,others[0],other])
+        self.assertEqual(len(order),162)
+        self.assertEqual(news.digest_order(others+[base])[3],base)
+
+
 class News(unittest.TestCase):
     title = 'El plan de Groenlandia ante las amenazas de Trump'
     sentences = [

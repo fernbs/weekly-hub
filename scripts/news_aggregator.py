@@ -5,7 +5,7 @@ news_aggregator.py — La Guía Ferlín daily news.
 Pipeline:
   1. Read RSS feeds (clean source names, correct encoding).
   2. Deduplicate by title.
-  3. Drop pure noise (sports/gossip) and cap volume — full coverage of the
+  3. Drop pure noise (sports/gossip) — full coverage of the
      SOURCES list otherwise, no personal-interest topic filtering.
   4. Fetch full article text (BeautifulSoup, not regex) + og:image.
   5. Write sourced Spanish briefings. Keep links separate when evidence is thin.
@@ -94,10 +94,41 @@ def similar(a, b):
     return SequenceMatcher(None, a.lower(), b.lower()).ratio()
 
 
+MUSIC = "The PRP"
+
+
+def same_story(a, b):
+    # Similar tour or release headlines can concern different bands.
+    if MUSIC in (a.get("source"), b.get("source")):
+        return a["title"].casefold() == b["title"].casefold()
+    return similar(a["title"], b["title"]) > 0.72
+
+
+def eligible_news(article):
+    return editor.eligible(article) and (article["source"] == MUSIC or
+        not tp.is_news_noise(article["title"], article.get("description", "")))
+
+
+def processing_order(articles):
+    # Request priority is independent of the order readers see.
+    counts = Counter()
+    def rank(article):
+        name = article["source"]
+        counts[name] += 1
+        return 0 if name == MUSIC else counts[name]
+    return sorted(articles, key=rank)
+
+
+def digest_order(items):
+    music = [x for x in items if x["source"] == MUSIC]
+    others = [x for x in items if x["source"] != MUSIC]
+    return others[:3] + music + others[3:]
+
+
 def remove_duplicates(articles):
     unique = []
     for article in articles:
-        if not any(article["url"] == u["url"] or similar(article["title"], u["title"]) > 0.72 for u in unique):
+        if not any(article["url"] == u["url"] or same_story(article, u) for u in unique):
             unique.append(article)
     return unique
 
@@ -116,6 +147,26 @@ def _decode(resp):
 # ============================================================
 # RSS
 # ============================================================
+def feed_entries(src, headers, cutoff):
+    seen = set()
+    for page in range(1, 7 if src["name"] == MUSIC else 2):
+        url = src["url"] if page == 1 else src["url"].rstrip("/") + f"/?paged={page}"
+        resp = requests.get(url, headers=headers, timeout=15)
+        resp.raise_for_status()
+        fresh = False
+        for entry in feedparser.parse(resp.content).entries:
+            link = entry.get("link")
+            if not link or link in seen:
+                continue
+            seen.add(link)
+            stamp = entry.get("published_parsed") or entry.get("updated_parsed")
+            if stamp and datetime(*stamp[:6]) >= cutoff:
+                fresh = True
+            yield entry
+        if not fresh:
+            break
+
+
 def fetch_articles():
     all_articles = []
     cutoff = datetime.utcnow() - timedelta(hours=HOURS_BACK)
@@ -126,11 +177,7 @@ def fetch_articles():
         feed_url, source_name, lang = src["url"], src["name"], src["lang"]
         print(f"Fetching: {source_name}")
         try:
-            resp = requests.get(feed_url, headers=headers, timeout=15)
-            resp.raise_for_status()
-            feed = feedparser.parse(resp.content)
-
-            for entry in feed.entries:
+            for entry in feed_entries(src, headers, cutoff):
                 pub_date = None
                 if getattr(entry, "published_parsed", None):
                     pub_date = datetime(*entry.published_parsed[:6])
@@ -246,10 +293,21 @@ def fetch_article_content_and_image(url):
         for extra in root.select("aside, .related, .recommended, .newsletter, .comments, .advertisement"):
             extra.decompose()
         parts = []
+        music = urlparse(url).hostname in ("www.theprp.com", "theprp.com")
+        if music:
+            for embed in root.select(".instagram-media, .twitter-tweet, .tiktok-embed"):
+                embed.decompose()
         for p in root.find_all("p"):
-            if p.find_parent(["figure", "blockquote", "aside"]):
+            if p.find_parent(["figure", "aside"]) or (not music and p.find_parent("blockquote")):
                 continue
             t = clean_html(p.get_text(" ", strip=True))
+            if music:
+                # Keep the first dates in tour lists without folding the entire
+                # itinerary into one paragraph too large for the evidence check.
+                t = re.sub(r" +([,.;:!?])", r"\1", t)
+                if len(t) > 800 and p.find("br"):
+                    t = " | ".join(x.strip() for x in re.split(r"<br\s*/?>", str(p))[:8])
+                    t = clean_html(t)
             # Skip short/boilerplate lines (cookie notices, share prompts...).
             if len(t) > 34 and not re.search(r"(cookie|newsletter|suscr|subscribe|©|\bshare\b)", t, re.I):
                 parts.append(t)
@@ -371,7 +429,7 @@ def generate_email_html(summaries, stats):
         f'{link_title} &#8594;</a></td></tr>'
     ) if hub_url else ""
 
-    summaries = full or summaries
+    summaries = digest_order(full or summaries)
     cards = ""
     included = 0
     for i, item in enumerate(summaries, 1):
@@ -524,6 +582,7 @@ def review_candidates(feed, filename, today):
 
 
 def process_batch(articles):
+    articles = processing_order(articles)
     # A slow web page must not consume a model slot. Keep input order for output.
     with ThreadPoolExecutor(max_workers=5) as pool:
         sources = list(pool.map(material,articles))
@@ -535,7 +594,7 @@ def process_batch(articles):
                 # Reserve any already-spent part of this job's per-provider budget.
                 desk.calls[m] = max(desk.calls[m],m.limit-remaining)
     print("Models enabled:", [m.name for m in desk.models if desk.calls[m]<m.limit])
-    outcomes = desk.batch([(passages,date) for _,passages,date,_ in sources])
+    outcomes = desk.batch([(passages,date,art["source"]) for art,(_,passages,date,_) in zip(articles,sources)])
     summaries, coverage = [], []
     for art,(origin,passages,date,image),(result,reason) in zip(articles,sources,outcomes):
         summary,image_url = render_result(art["title"],origin,passages,image,result)
@@ -552,7 +611,8 @@ def process_batch(articles):
     if os.getenv("COVERAGE_PATH"):
         Path(os.environ["COVERAGE_PATH"]).write_text(json.dumps(coverage,ensure_ascii=False,indent=2),encoding="utf-8")
     print("Coverage:",Counter(x["status"] for x in coverage))
-    return summaries
+    print("The PRP:",Counter(x["status"] for x in coverage if x["source"] == MUSIC))
+    return sorted(summaries, key=lambda x:x["published"], reverse=True)
 
 
 def retry_pending(feed, folder):
@@ -570,17 +630,16 @@ def retry_pending(feed, folder):
     # Use current RSS metadata, without assigning today's date to undated records.
     current = {x["url"]:x for x in feed}
     pending = [current[x["url"]] for x in coverage if x["url"] in current and
-               x["status"] in ("validation","unavailable","thin input","breve")]
+               (x["status"] in ("validation","unavailable","thin input","breve")
+                or (x["status"]=="descartar" and x.get("source")==MUSIC))]
     fresh = []
     if os.getenv("INCLUDE_FRESH")=="true":
-        # Priority goes to unresolved stories. Only add genuinely newer RSS
-        # entries, not older stories that missed the initial volume cap.
+        # Listings may lag behind the latest timestamp from another publisher.
         dates = [x["published"] for x in coverage if x.get("published")]
         since = datetime.fromisoformat(max(dates) if dates else original["generated"])
         since = since.astimezone(ZoneInfo("UTC")).replace(tzinfo=None)
-        fresh = [x for x in feed if x["url"] not in by_url and x.get("date") and x["date"]>since
-                 and not any(similar(x["title"],row["title"])>0.72 for row in coverage)]
-        fresh = fresh[:max(0,tp.MAX_ARTICLES-len(pending))]
+        fresh = [x for x in feed if x["url"] not in by_url and x.get("date") and (x["date"]>since or x["source"]==MUSIC)
+                 and not any(same_story(x,row) for row in coverage)]
         print("Fresh candidates:",len(fresh))
         pending.extend(fresh)
     if pending:
@@ -606,7 +665,11 @@ def retry_pending(feed, folder):
         by_url = {**{x["url"]:by_url[x["url"]] for x in fresh}, **by_url}
     if not accepted:
         raise ValueError("Recovery produced no validated summaries")
-    original.update(articles=[accepted[url] for url in by_url if url in accepted],
+    ordered = [accepted[url] for url in by_url if url in accepted]
+    if all(x.get("published") for x in ordered):
+        ordered.sort(key=lambda x:x["published"], reverse=True)
+    print("Final sources:", Counter(x["source"] for x in ordered))
+    original.update(articles=ordered,
                     generated=datetime.now(zone).isoformat(), count=len(accepted))
     Path("data/news.json").write_text(json.dumps(original,ensure_ascii=False,indent=2))
     Path(os.environ["COVERAGE_PATH"]).write_text(json.dumps(list(by_url.values()),ensure_ascii=False,indent=2))
@@ -626,13 +689,15 @@ def main():
         raise SystemExit(1)
 
     print("\n[2] Filtering noise (sports/gossip)...")
-    eligible = [x for x in articles if editor.eligible(x) and not tp.is_news_noise(x["title"],x.get("description",""))]
+    eligible = [x for x in articles if eligible_news(x)]
+    print("Unique by source:", Counter(x["source"] for x in articles))
+    print("Eligible by source:", Counter(x["source"] for x in eligible))
     if os.getenv("RETRY_FOLDER") and not os.getenv("RSS_ONLY"):
         return retry_pending(eligible,os.environ["RETRY_FOLDER"])
     if os.getenv("REFERENCE_FILE") and not os.getenv("RSS_ONLY"):
         articles = review_candidates(eligible,os.environ["REFERENCE_FILE"],datetime.now(ZoneInfo("Europe/Madrid")).date())
     else:
-        articles = eligible[:tp.MAX_ARTICLES]
+        articles = eligible
     print(f"Kept {len(articles)} articles")
 
     print("\n[3] Writing three-part briefings...")
@@ -643,7 +708,7 @@ def main():
     print(f"\n{full_count} briefings, {len(summaries)-full_count} headlines, {failed} omitted")
     if not summaries:
         raise SystemExit("Nothing to publish. Keeping previous edition.")
-    print("Published by source:", Counter(x["source"] for x in summaries))
+    print("Published by source:", Counter(x["source"] for x in summaries if x["summary"]["conclusion"]))
     print("Origins:", Counter(x["summary"]["origin"] for x in summaries))
     print("Selection:", Counter(x["summary"]["selection"] for x in summaries))
     print("Editor:", desk.stats)

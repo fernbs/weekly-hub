@@ -49,6 +49,13 @@ def authorized():
         and os.environ.get("DELIVERY") == "true")
 
 
+def head_start():
+    """Split overnight waiting across runners, including the 25-hour autumn day."""
+    start = now()
+    if authorized() and RECEIPT.read_text().strip() != start.date().isoformat():
+        wait_until(target(start, 3, 0))
+
+
 def gate():
     start = now()
     mode = action(start, RECEIPT.read_text().strip(), manual=not authorized())
@@ -161,4 +168,4 @@ def deliver(preview=False):
 
 
 if __name__ == "__main__":
-    {"gate": gate, "recover": recover, "deliver": deliver, "preview": lambda: deliver(True)}[sys.argv[1]]()
+    {"head_start": head_start, "gate": gate, "recover": recover, "deliver": deliver, "preview": lambda: deliver(True)}[sys.argv[1]]()

@@ -42,7 +42,24 @@ permissions:
   id-token: write
 
 jobs:
+  head_start:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 275
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            state
+            scripts/morning.py
+          sparse-checkout-cone-mode: false
+      - run: python3 -u scripts/morning.py head_start
+
   news:
+    needs: head_start
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 355
