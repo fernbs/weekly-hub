@@ -62,6 +62,14 @@ class Coverage(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"music wording"):
             editor.check_music("Los fans podrán disfrutar de la actuación.",story)
 
+    def test_translated_places_need_source_evidence(self):
+        story = ["A tour across East Germany and New Zealand."]
+        editor.check_music("El grupo actuó en Alemania Oriental y Nueva Zelanda.", story)
+        with self.assertRaisesRegex(ValueError,"unsupported name"):
+            editor.check_music("El grupo actuó en Alemania Occidental.",story)
+        with self.assertRaisesRegex(ValueError,"unsupported name"):
+            editor.check_music("El grupo actuó en Nueva York.",story)
+
     def test_music_gets_two_editorial_decisions_even_after_a_timeout(self):
         models = [editor.providers.Model("test",str(i),0,1) for i in range(3)]
         with patch.object(editor.providers, "configured",return_value=models):

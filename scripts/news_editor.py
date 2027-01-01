@@ -186,6 +186,34 @@ MUSIC_FILLER = re.compile(
     r"se desconocen (?:los )?detalles|no hay fecha|aún sin fecha)\b", re.I)
 
 
+# Common translated place names in English-language tour and interview reports.
+# Only allow the Spanish form if the corresponding English name is in evidence.
+PLACE_NAMES = {
+    "Estados Unidos": ("United States","U.S.","USA","U.S.A."),
+    "Reino Unido": ("United Kingdom","UK","U.K."),
+    "Unión Europea": ("European Union","EU"),
+    "Unión Soviética": ("Soviet Union","USSR"),
+    "Alemania Oriental": ("East Germany",), "Alemania Occidental": ("West Germany",),
+    "Berlín Occidental": ("West Berlin",), "Berlín Oriental": ("East Berlin",),
+    "Nueva York": ("New York","NYC"), "Nueva Jersey": ("New Jersey",),
+    "Nueva Orleans": ("New Orleans",), "Nueva Zelanda": ("New Zealand",),
+    "Países Bajos": ("Netherlands",), "República Checa": ("Czech Republic","Czechia"),
+    "Corea del Sur": ("South Korea",), "América Latina": ("Latin America",),
+    "América del Norte": ("North America",), "América del Sur": ("South America",),
+}
+
+
+def original_names(text, original):
+    for translated, names in PLACE_NAMES.items():
+        if translated not in text:
+            continue
+        for name in names:
+            if re.search(r"(?<!\w)" + re.escape(name.casefold()) + r"(?!\w)",original):
+                text = text.replace(translated, name)
+                break
+    return text
+
+
 def check_music(text, source):
     if MUSIC_FILLER.search(text):
         raise ValueError('music wording')
@@ -195,13 +223,9 @@ def check_music(text, source):
         raise ValueError('music wording')
     # Unmentioned people, labels and companies cannot supply a consequence.
     original = normalized_quote(" ".join(source))
-    for name in NAME.findall(text):
+    for name in NAME.findall(original_names(text,original)):
         name = re.sub(r"^(?:El|La|Los|Las|En|Desde|Hasta|Según|Para|Tras|Por|Con|Sin|Al|Un|Una) ", "", name)
         if " " not in name or normalized_quote(name) in original:
-            continue
-        if name == "Estados Unidos" and re.search(r"united states|u\.s\.|\busa\b", original):
-            continue
-        if name == "Reino Unido" and re.search(r"united kingdom|\buk\b", original):
             continue
         if any(word.casefold() not in original for word in name.split()):
             raise ValueError('unsupported name')
