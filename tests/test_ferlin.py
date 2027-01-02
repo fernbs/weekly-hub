@@ -89,6 +89,14 @@ class Coverage(unittest.TestCase):
         self.assertEqual(send.call_count,3)
         self.assertEqual(result[0][0]["conclusion"],"Cierre.")
 
+    def test_band_names_do_not_turn_music_coverage_into_gossip(self):
+        for title in ("The Smashing Pumpkins played 1979 with My Chemical Romance’s Frank Iero",
+                      "Royal Blood premiere new single", "A festival lineup with Royal Blood"):
+            self.assertFalse(tp.is_news_noise(title, title, "The PRP"))
+        self.assertTrue(tp.is_news_noise("Celebrity romance rumours", "", "The PRP"))
+        self.assertTrue(tp.is_news_noise("Royal wedding on tour", "", "General"))
+        self.assertTrue(tp.is_news_noise("Royal Blood tour promo code", "", "The PRP"))
+
     def test_music_fairness_and_live_recordings(self):
         base = dict(title="Band announces tour after boxing injury",url="https://www.theprp.com/live-video/",source="The PRP")
         self.assertTrue(news.eligible_news(base))
@@ -449,7 +457,8 @@ class News(unittest.TestCase):
         story = dict(self.item, summary=dict(que_paso=self.fact,lectura=self.reading,conclusion=self.end))
         music = dict(story,source="The PRP",title="Metal music news")
         html = news.generate_email_html([story]*100+[music],{})
-        self.assertIn('#news/theprp',html)
+        self.assertNotIn('#news/theprp',html)
+        self.assertIn('#news',html)
         self.assertIn('Metal music news',html)
         self.assertLess(len(html.encode()),102400)
 

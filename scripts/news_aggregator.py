@@ -439,13 +439,6 @@ def generate_email_html(summaries, stats):
         f'{link_title} &#8594;</a></td></tr>'
     ) if hub_url else ""
 
-    music_count = sum(x["source"] == MUSIC for x in full)
-    if music_count:
-        hub_btn += (
-            f'<tr><td style="background:{c["surf2"]};padding:0 12px 12px;text-align:center;">'
-            f'<a href="{hub_url}/theprp" style="color:{c["sky"]};font:600 14px Arial,sans-serif;">'
-            f'The PRP · {music_count} en esta edición &#8594;</a></td></tr>'
-        )
     summaries = digest_order(full or summaries)
     cards = ""
     included = 0

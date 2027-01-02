@@ -218,6 +218,14 @@ for _cfg in PLAN_TOPICS.values():
     _cfg["_re"] = _compile(_cfg["keywords"])
 
 
+# Names of acts or releases can contain words like "Romance" or "Royal".
+# Look for a performance or release in the headline, never the boilerplate.
+_MUSIC_REPORT = re.compile(
+    r"\b(?:played|performed|performs|covers?|debut(?:s|ed)?|premiere[sd]?|"
+    r"releases?|released|tour(?:s|ing)?|concerts?|festivals?|album[s]?|singles?|"
+    r"music video|live video|live set|on stage|lineup)\b", re.I)
+
+
 def is_news_noise(title: str, description: str = "", source: str = "") -> bool:
     """
     True if the title/description trips a NEGATIVE keyword (sports or
@@ -226,10 +234,12 @@ def is_news_noise(title: str, description: str = "", source: str = "") -> bool:
     personal-interest filter: no topic scoring, no topic labelling.
     """
     lead = (description or "")[:200]
-    haystack = " " + _norm(title) + " " + _norm(title) + " " + _norm(lead) + " "
-    # A band member's injury or a festival at a stadium can mention a sport.
-    return any(cfg["_re"].search(haystack) for kind,cfg in NEGATIVE.items()
-               if not (source == "The PRP" and kind == "sports"))
+    haystack = _norm(title) + " " + _norm(lead)
+    if NEGATIVE["commercial"]["_re"].search(haystack):
+        return True
+    if source == "The PRP":
+        return not _MUSIC_REPORT.search(title) and bool(NEGATIVE["gossip"]["_re"].search(haystack))
+    return any(NEGATIVE[k]["_re"].search(haystack) for k in ("sports", "gossip"))
 
 
 def filter_news(articles: list) -> list:

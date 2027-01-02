@@ -30,7 +30,7 @@ const time = date => date.toLocaleTimeString('es-ES',{timeZone:'Europe/Madrid', 
 const sections = {news:'Noticias', plans:'Planes', concerts:'Conciertos', saved:'Guardados'};
 const hints = {news:'Titular, tema o medio', plans:'Plan, barrio o espacio', concerts:'Artista, sala o género', saved:'Buscar en guardados'};
 const choices = {
-  news:{all:'Resúmenes',theprp:'The PRP',today:'Hoy',short:'Titulares',es:'Fuente en español',en:'Fuente en inglés'},
+  news:{all:'Resúmenes',today:'Hoy',short:'Titulares',es:'Fuente en español',en:'Fuente en inglés'},
   plans:{all:'Todos',weekend:'Fin de semana',free:'Gratis',new:'Nuevos',ending_soon:'Últimos días',ongoing:'En curso'},
   concerts:{all:'Por fecha',taste:'Por afinidad',weekend:'Fin de semana'},
   saved:{all:'Todo',news:'Noticias',plans:'Planes',concerts:'Conciertos'}
@@ -176,7 +176,6 @@ function match(x){
   if(tab==='news'){
     if(f==='short') return !complete(x);
     if(!complete(x)) return false;
-    if(f==='theprp') return x.source==='The PRP';
     if(f==='today') return x.published && dayKey(new Date(x.published))===today;
     return f==='all'||x.language===f;
   }
@@ -208,14 +207,11 @@ function controls(){
     for(const v of [...new Set(values.filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es'))){
       selectBox.add(new Option(tab==='concerts'?pretty(parsed(v+'-01'),{month:'long',year:'numeric'}):v,v));
     }
+    if(tab==='news' && s.select && !values.includes(s.select)) s.select='';
     selectBox.value=s.select;
     selectBox.classList.toggle('chosen',!!s.select);
     selectBox.onchange=()=>{
       s.select=selectBox.value;
-      if(tab==='news' && s.filter==='theprp'){
-        s.filter='all';
-        history.replaceState(null,'','#news');
-      }
       selectBox.classList.toggle('chosen',!!s.select);
       refresh();
     };
@@ -227,30 +223,13 @@ function controls(){
     const button=document.createElement('button');
     button.className='pill';
     button.textContent=tab==='news' && id==='short' && s.items ? title+' · '+s.items.filter(x=>!complete(x)).length : title;
-    if(id==='theprp'){
-      const count=s.items?.filter(x=>x.source==='The PRP' && complete(x)).length;
-      if(!count && s.filter!==id) continue;
-      button.textContent=title+' · '+(count||0);
-    }
     button.dataset.id=id;
     button.onclick=()=>{
       s.filter=id;
-      if(tab==='news'){
-        if(id==='theprp'){
-          s.select='';
-          const media=select.querySelector('select');
-          if(media){media.value='';media.classList.remove('chosen')}
-        }
-        history.replaceState(null,'',['today','theprp'].includes(id)?'#news/'+id:'#news');
-      }
+      if(tab==='news') history.replaceState(null,'',id==='today'?'#news/today':'#news');
       refresh();
     };
     select.append(button);
-  }
-  if(tab==='news' && select.querySelector('[data-id="theprp"]')){
-    // Keep the shortcut visible without horizontal scrolling on a phone.
-    const media=select.querySelector('select');
-    if(media) select.querySelector('[data-id="theprp"]').after(media);
   }
 }
 function refresh(){state.limit=24;paint()}
@@ -441,13 +420,15 @@ function show(){
   if($('#taste').open) $('#taste').close('cancel');
   if(state) state.y=scrollY;
   const route=location.hash.slice(1);
-  const newsFilter=/^news\/(today|theprp)$/.exec(route)?.[1];
-  const key=newsFilter?'news':route;
-  if(newsFilter){
-    states.news.filter=newsFilter;
-    states.news.select='';
+  // Translate links in earlier emails to the regular media selector.
+  const legacy=route==='news/theprp';
+  const key=route==='news/today'||legacy?'news':route;
+  if(route==='news/today'||legacy){
+    if(legacy) history.replaceState(null,'','#news');
+    states.news.filter=legacy?'all':'today';
+    states.news.select=legacy?'The PRP':'';
     states.news.y=0;
-  }else if(key==='news' && ['today','theprp'].includes(states.news.filter)) states.news.filter='all';
+  }else if(key==='news' && states.news.filter==='today') states.news.filter='all';
   tab=Object.hasOwn(sections,key)?key:'news';
   state=states[tab];
   document.body.dataset.view=tab;
