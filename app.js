@@ -125,6 +125,11 @@ document.addEventListener('keydown',event=>{
 for(const id of ['search','close','up']) $('#'+id).innerHTML=icon(id);
 
 function normalize(kind,item,bucket=''){
+  // The original edition can predate the correction of the agency's feed labels.
+  if(kind==='news' && item.source?.startsWith('Europa Press ')){
+    const section = /^https:\/\/www\.europapress\.es\/(nacional|internacional)\//.exec(item.url)?.[1];
+    if(section) item={...item,source:'Europa Press '+section[0].toUpperCase()+section.slice(1)};
+  }
   const start = iso(item.date_iso || item.date_start_raw);
   const end = iso(item.date_end_raw) || start;
   const key = kind+'|'+(kind==='concerts' ? [start,fold(item.artist),fold(item.venue)].join('|') : (item.url || item.title)+(kind==='plans'?'|'+fold(item.title):'')+(start?'|'+start:''));

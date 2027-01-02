@@ -154,12 +154,13 @@ def _decode(resp):
 # ============================================================
 def supplemental_entries(payload, cutoff):
     """Only public RSS excerpts for unavailable publishers, in a review job."""
-    allowed = {x["name"]:x for x in SOURCES if x["name"] in ("The Guardian AI","Hipertextual")}
+    allowed = {x["name"]:x for x in SOURCES if x.get("listing") or x["name"] in ("The Guardian AI","Hipertextual")}
     for row in json.loads(payload):
         src = allowed[row["source"]]
         parsed = urlparse(row["url"])
         if (parsed.scheme!="https" or parsed.netloc!=urlparse(src["url"]).netloc
-                or not parsed.path.startswith("/") or not row["title"]):
+                or not parsed.path.startswith("/") or not row["title"]
+                or (src.get("listing") and not parsed.path.startswith(urlparse(src["url"]).path))):
             raise ValueError("Invalid publisher link")
         date = datetime.fromisoformat(row["date"])
         if cutoff <= date <= datetime.utcnow():
@@ -287,9 +288,15 @@ def fetch_articles():
         except Exception as e:
             print(f"  Error fetching {source_name}: {e}")
 
-    if os.getenv("AUDIT_SENT") == "true" and os.getenv("GITHUB_EVENT_PATH"):
+    if (os.getenv("AUDIT_SENT") == "true" or os.getenv("REVIEW_DRAFT") == "true") and os.getenv("GITHUB_EVENT_PATH"):
         inputs = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text()).get("inputs",{})
-        all_articles.extend(supplemental_entries(inputs.get("rss_snapshot") or "[]",cutoff))
+        live = {x["url"]:x for x in all_articles}
+        for entry in supplemental_entries(inputs.get("rss_snapshot") or "[]",cutoff):
+            match = live.get(entry["url"])
+            if not match:
+                all_articles.append(entry)
+            elif not match["description"]:
+                match["description"] = entry["description"]
     all_articles.sort(key=lambda x: x["date"] or datetime.min, reverse=True)
     unique = remove_duplicates(all_articles)
     print(f"\nTotal: {len(all_articles)} -> unique: {len(unique)}")
@@ -772,9 +779,13 @@ def retry_pending(feed, folder):
     if os.getenv("INCLUDE_FRESH")=="true":
         # A fast publisher must not set the watermark for slower feeds.
         latest = {}
+        sections = {x["name"]:x["url"] for x in SOURCES if x.get("listing")}
         for row in coverage:
             if row.get("published"):
                 name = row.get("source", "")
+                # Earlier editions used the science and tech labels for other feeds.
+                if name in sections and not row["url"].startswith(sections[name]):
+                    continue
                 stamp = datetime.fromisoformat(row["published"].replace("Z","+00:00"))
                 date = stamp.astimezone(ZoneInfo("UTC")).replace(tzinfo=None)
                 latest[name] = max(date, latest.get(name,datetime.min))

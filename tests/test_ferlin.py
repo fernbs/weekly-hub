@@ -141,6 +141,14 @@ class Coverage(unittest.TestCase):
         with self.assertRaises(ValueError):
             list(news.supplemental_entries(json.dumps([data]),datetime(2025,1,1)))
 
+    def test_supplemental_section_must_match(self):
+        data=dict(source="Europa Press Ciencia",title="Un avance importante",date="2025-01-01T04:30:00",
+                  description="La investigación continúa.",url="https://www.europapress.es/ciencia/noticia-a.html")
+        self.assertEqual(len(list(news.supplemental_entries(json.dumps([data]),datetime(2025,1,1)))),1)
+        data["url"]="https://www.europapress.es/nacional/noticia-b.html"
+        with self.assertRaises(ValueError):
+            list(news.supplemental_entries(json.dumps([data]),datetime(2025,1,1)))
+
     def test_music_fairness_and_live_recordings(self):
         base = dict(title="Band announces tour after boxing injury",url="https://www.theprp.com/live-video/",source="The PRP")
         self.assertTrue(news.eligible_news(base))
