@@ -1,0 +1,31 @@
+name: Test public news feeds
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  feeds:
+    if: github.ref == 'refs/heads/main' && !github.event.repository.private
+    runs-on: macos-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install feedparser requests python-dateutil beautifulsoup4 pytz
+      - name: Check public feed availability without editing or sending
+        run: |
+          PYTHONPATH=scripts python -u - <<'PY'
+          import news_aggregator as news
+          from collections import Counter
+          news.SOURCES = [x for x in news.SOURCES if x["name"] in ("The Guardian AI","The PRP","Hipertextual","New York Times") or x.get("listing")]
+          news.SOURCES.extend(dict(x, name=x["name"]+" RSS",url="https://www.europapress.es/rss/rss.aspx?ch="+ch,listing=False) for x,ch in zip([s for s in news.SOURCES if s.get("listing")],["298","564"]))
+          articles,_ = news.fetch_articles()
+          print(Counter(x["source"] for x in articles))
+          for src in news.SOURCES:
+              a = next((x for x in articles if x["source"]==src["name"]),None)
+              if a:
+                  print(src["name"],"description",len(a["description"]),"public text",len(news.fetch_article_content_and_image(a["url"])[0]))
+          PY
