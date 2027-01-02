@@ -56,8 +56,8 @@ SOURCES = [
     {"url": "https://maldita.es/feed/",                                           "name": "Maldita.es",                 "lang": "es"},
     {"url": "https://www.europapress.es/rss/rss.aspx?ch=66", "name": "Europa Press Nacional", "lang": "es"},
     {"url": "https://www.europapress.es/rss/rss.aspx?ch=69", "name": "Europa Press Internacional", "lang": "es"},
-    {"url": "https://www.europapress.es/ciencia/", "name": "Europa Press Ciencia", "lang": "es", "listing": True},
-    {"url": "https://www.europapress.es/portaltic/", "name": "Europa Press Tecnología", "lang": "es", "listing": True},
+    {"url": "https://www.europapress.es/ciencia/", "name": "Europa Press Ciencia", "lang": "es", "listing": True, "channel": "298"},
+    {"url": "https://www.europapress.es/portaltic/", "name": "Europa Press Tecnología", "lang": "es", "listing": True, "channel": "564"},
     # AI / tech Spanish
     {"url": "https://www.robotitus.com/feed/",                                    "name": "Robotitus",                  "lang": "es"},
     {"url": "https://www.xataka.com/index.xml",                                   "name": "Xataka",                     "lang": "es"},
@@ -152,9 +152,36 @@ def _decode(resp):
 # ============================================================
 # RSS
 # ============================================================
+def cached_entries(src, url):
+    """Public feed only. Ignore undated entries and links outside the publisher."""
+    response = requests.get("https://api.rss2json.com/v1/api.json",params={"rss_url":url},timeout=7)
+    response.raise_for_status()
+    data = response.json()
+    if data.get("status") != "ok" or data.get("feed",{}).get("url") != url:
+        raise ValueError("No matching RSS feed")
+    for item in data["items"][:10]:
+        try:
+            link = urlparse(item["link"])
+            base = urlparse(src["url"])
+            if (link.scheme != "https" or link.netloc != base.netloc or not link.path.startswith("/")
+                    or (src.get("listing") and not link.path.startswith(base.path))):
+                continue
+            stamp = datetime.strptime(item["pubDate"],"%Y-%m-%d %H:%M:%S")
+            entry = feedparser.FeedParserDict(title=item["title"],link=item["link"],
+                       summary=item.get("description",""),content=[{"value":item.get("content","")}],
+                       published_parsed=stamp.timetuple())
+            enclosure = item.get("enclosure") or {}
+            image = item.get("thumbnail") or (enclosure.get("link") if isinstance(enclosure,dict) else "")
+            if image and image.startswith("https://"):
+                entry.media_thumbnail = [{"url":image}]
+            yield entry
+        except (ValueError,TypeError,KeyError,AttributeError):
+            continue
+
+
 def supplemental_entries(payload, cutoff):
-    """Only public RSS excerpts for unavailable publishers, in a review job."""
-    allowed = {x["name"]:x for x in SOURCES if x.get("listing") or x["name"] in ("The Guardian AI","Hipertextual")}
+    """Only dated excerpts from the five approved public sources."""
+    allowed = {x["name"]:x for x in SOURCES if x.get("listing") or x["name"] in ("The Guardian AI","Hipertextual",MUSIC)}
     for row in json.loads(payload):
         src = allowed[row["source"]]
         parsed = urlparse(row["url"])
@@ -162,6 +189,8 @@ def supplemental_entries(payload, cutoff):
                 or not parsed.path.startswith("/") or not row["title"]
                 or (src.get("listing") and not parsed.path.startswith(urlparse(src["url"]).path))):
             raise ValueError("Invalid publisher link")
+        if src["name"]==MUSIC and not re.fullmatch(r"/\d{4}/\d\d/\d\d/[^?#]+",parsed.path):
+            raise ValueError("Invalid music link")
         date = datetime.fromisoformat(row["date"])
         if cutoff <= date <= datetime.utcnow():
             yield dict(source=src["name"],language=src["lang"],url=row["url"],date=date,
@@ -193,18 +222,40 @@ def section_entries(src, page):
 
 
 def feed_entries(src, headers, cutoff):
+    url = src["url"]
     if src.get("listing"):
-        resp = requests.get(src["url"],headers={"User-Agent":UA},timeout=15)
-        resp.raise_for_status()
-        page = BeautifulSoup(_decode(resp),"html.parser")
-        yield from section_entries(src,page)
-        rss = page.select_one('link[type="application/rss+xml"][href]')
-        if not rss:
+        # A section page and its official feed can fail independently.
+        url = "https://www.europapress.es/rss/rss.aspx?ch="+src["channel"]
+        try:
+            resp = requests.get(src["url"],headers={"User-Agent":UA},timeout=10)
+            resp.raise_for_status()
+            page = BeautifulSoup(_decode(resp),"html.parser")
+            yield from section_entries(src,page)
+        except requests.RequestException as exc:
+            print("Unavailable section",src["name"],type(exc).__name__)
+    fresh = False
+    try:
+        for entry in direct_entries(dict(src,url=url),headers,cutoff):
+            stamp = entry.get("published_parsed") or entry.get("updated_parsed")
+            if stamp and datetime(*stamp[:6]) >= cutoff:
+                fresh = True
+            yield entry
+    except requests.RequestException as exc:
+        print("Unavailable feed",src["name"],type(exc).__name__)
+        fresh = False
+    if not fresh and (src.get("listing") or src["name"] in ("The Guardian AI","Hipertextual",MUSIC)):
+        # No reader credentials or article URLs are sent to the aggregator.
+        if not os.getenv("PUBLIC_FEED_BACKUP"):
             return
-        feed_url = urljoin(src["url"],rss["href"])
-        if not re.fullmatch(r"https://www\.europapress\.es/rss/rss\.aspx\?ch=\d+",feed_url):
-            return
-        src = dict(src,url=feed_url)
+        try:
+            cached = list(cached_entries(src,url))
+            print("Public RSS backup",src["name"],len(cached))
+            yield from cached
+        except (requests.RequestException,ValueError,TypeError,KeyError,AttributeError) as exc:
+            print("RSS backup unavailable",src["name"],type(exc).__name__)
+
+
+def direct_entries(src, headers, cutoff):
     seen = set()
     for page in range(1, 7 if src["name"] == MUSIC else 2):
         url = src["url"] if page == 1 else src["url"].rstrip("/") + f"/?paged={page}"
@@ -288,15 +339,34 @@ def fetch_articles():
         except Exception as e:
             print(f"  Error fetching {source_name}: {e}")
 
+    payloads = []
     if (os.getenv("AUDIT_SENT") == "true" or os.getenv("REVIEW_DRAFT") == "true") and os.getenv("GITHUB_EVENT_PATH"):
         inputs = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text()).get("inputs",{})
-        live = {x["url"]:x for x in all_articles}
-        for entry in supplemental_entries(inputs.get("rss_snapshot") or "[]",cutoff):
-            match = live.get(entry["url"])
-            if not match:
-                all_articles.append(entry)
-            elif not match["description"]:
-                match["description"] = entry["description"]
+        payloads.append(inputs.get("rss_snapshot") or "[]")
+    folder = os.getenv("MORNING_FEEDS")
+    if folder:
+        for path in sorted(Path(folder).glob("*.json")):
+            try:
+                payloads.append(path.read_text(encoding="utf-8"))
+            except (OSError,ValueError):
+                print("Unreadable optional feed")
+    for payload in payloads:
+        try:
+            additions = list(supplemental_entries(payload,cutoff))
+            print("Supplemental feeds",Counter(x["source"] for x in additions))
+            all_articles.extend(additions)
+        except (ValueError,TypeError,KeyError,AttributeError):
+            print("Rejected invalid optional feed")
+    # Prefer the original metadata, retaining useful text even when the
+    # publisher listing appeared before its own RSS entry.
+    live = {}
+    for item in all_articles:
+        match = live.setdefault(item["url"],item)
+        if len(item["description"])>len(match["description"]):
+            match["description"] = item["description"]
+        if not match.get("rss_image"):
+            match["rss_image"] = item.get("rss_image","")
+    all_articles = list(live.values())
     all_articles.sort(key=lambda x: x["date"] or datetime.min, reverse=True)
     unique = remove_duplicates(all_articles)
     print(f"\nTotal: {len(all_articles)} -> unique: {len(unique)}")

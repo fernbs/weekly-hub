@@ -1,12 +1,19 @@
-name: Test public news feeds
-on: workflow_dispatch
+name: Public feed backup
+run-name: ${{ inputs.rss_snapshot && 'Madrid public feeds' || 'Cloud feed check' }}
+on:
+  workflow_dispatch:
+    inputs:
+      rss_snapshot:
+        type: string
+        description: Optional dated excerpts from the local public RSS reader
+        default: ''
 permissions:
   contents: read
 jobs:
   feeds:
     if: github.ref == 'refs/heads/main' && !github.event.repository.private
-    runs-on: macos-latest
-    timeout-minutes: 6
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
         with:
@@ -15,17 +22,34 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install feedparser requests python-dateutil beautifulsoup4 pytz
-      - name: Check public feed availability without editing or sending
+      - name: Validate dated public entries or test the cloud reader
+        env:
+          PUBLIC_FEED_BACKUP: '1'
+          PYTHONPATH: scripts
         run: |
-          PYTHONPATH=scripts python -u - <<'PY'
+          python -u - <<'PY'
           import news_aggregator as news
+          import os,json
+          from pathlib import Path
           from collections import Counter
-          news.SOURCES = [x for x in news.SOURCES if x["name"] in ("The Guardian AI","The PRP","Hipertextual","New York Times") or x.get("listing")]
-          news.SOURCES.extend(dict(x, name=x["name"]+" RSS",url="https://www.europapress.es/rss/rss.aspx?ch="+ch,listing=False) for x,ch in zip([s for s in news.SOURCES if s.get("listing")],["298","564"]))
-          articles,_ = news.fetch_articles()
-          print(Counter(x["source"] for x in articles))
-          for src in news.SOURCES:
-              a = next((x for x in articles if x["source"]==src["name"]),None)
-              if a:
-                  print(src["name"],"description",len(a["description"]),"public text",len(news.fetch_article_content_and_image(a["url"])[0]))
+          raw = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())["inputs"].get("rss_snapshot")
+          if raw:
+              rows = list(news.supplemental_entries(raw,news.datetime.utcnow()-news.timedelta(hours=news.HOURS_BACK)))
+              if not rows:
+                  raise SystemExit("No current public news")
+              print("Dated local feeds",Counter(x["source"] for x in rows))
+              keys = ("url","title","description","source")
+              data = [dict({k:x[k] for k in keys},date=x["date"].isoformat()) for x in rows]
+              Path("feeds.json").write_text(json.dumps(data,ensure_ascii=False))
+          else:
+              news.SOURCES = [x for x in news.SOURCES if x["name"] in ("The Guardian AI","The PRP","Hipertextual") or x.get("listing")]
+              articles,_ = news.fetch_articles()
+              print("Dated cloud feeds",Counter(x["source"] for x in articles if x["date"]))
           PY
+      - uses: actions/upload-artifact@v4
+        if: inputs.rss_snapshot != ''
+        with:
+          name: public-feeds
+          path: feeds.json
+          retention-days: 1
+          if-no-files-found: error
