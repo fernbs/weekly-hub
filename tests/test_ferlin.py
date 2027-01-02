@@ -97,6 +97,37 @@ class Coverage(unittest.TestCase):
         self.assertTrue(tp.is_news_noise("Royal wedding on tour", "", "General"))
         self.assertTrue(tp.is_news_noise("Royal Blood tour promo code", "", "The PRP"))
 
+    def test_incidental_keywords_and_ellipsis(self):
+        for title,lead in [("Una cerveza desaparecida", "La famosa marca cambia su receta"),
+                           ("Cómo cambió la industria","El torneo de tenis fue escenario del anuncio"),
+                           ("Los datos… y su contexto", "Una celebridad habló del estudio")]:
+            self.assertTrue(news.eligible_news(dict(url="https://elpais.com/economia/a",source="El País",
+                                                    title=title,description=lead)))
+        for title in ("La NBA celebra la final", "La boda de un famoso", "Nueva lotería", "El romance del verano"):
+            self.assertTrue(tp.is_news_noise(title))
+        self.assertTrue(tp.is_news_noise("Nuevas tarifas","Código descuento para tu compra"))
+        self.assertFalse(news.same_story(dict(title="Science | The Universe | Episode 51"),
+                                         dict(title="Science | The Universe | Episode 52")))
+
+    def test_review_eligible_rejections_only_once_in_morning(self):
+        row = dict(status="descartar",source="BBC Mundo",characters=1000)
+        self.assertEqual([i for i in range(1,8) if news.should_retry(row,i,i==7)],[2])
+
+    def test_recover_rotated_links_and_validate_public_feed_domain(self):
+        row = dict(url="https://elpais.com/economia/a",title="Una nueva ley",status="breve",
+                   source="El País",published="2027-01-02T03:00:00Z")
+        current={}
+        news.restore_missing(current,[row,dict(row,url="https://fake.example/a"),
+                            dict(row,url="https://elpais.com/opinion/test")])
+        self.assertEqual(list(current),[row["url"]])
+        data=dict(source="The Guardian AI",title="Tech news",date="2025-01-01T04:30:00",
+                  description="A research team announced a new result.",url="https://www.theguardian.com/tech/a")
+        self.assertEqual(len(list(news.supplemental_entries(json.dumps([data]),datetime(2025,1,1)))),1)
+        self.assertFalse(list(news.supplemental_entries(json.dumps([data]),datetime(2025,1,2))))
+        data["url"]="https://www.theguardian.com@other.example/a"
+        with self.assertRaises(ValueError):
+            list(news.supplemental_entries(json.dumps([data]),datetime(2025,1,1)))
+
     def test_music_fairness_and_live_recordings(self):
         base = dict(title="Band announces tour after boxing injury",url="https://www.theprp.com/live-video/",source="The PRP")
         self.assertTrue(news.eligible_news(base))

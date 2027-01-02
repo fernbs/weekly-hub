@@ -24,7 +24,11 @@ on:
         type: boolean
         default: false
       comparison:
-        description: Optional previous News preview run ID from today, for URL comparison only
+        description: Same-day preview or successful morning run ID for a recovery preview
+        type: string
+        default: ''
+      rss_snapshot:
+        description: Optional public RSS fallback for a morning recovery preview
         type: string
         default: ''
       delivery:
@@ -86,7 +90,7 @@ jobs:
       - name: Install deps
         if: steps.clock.outputs.mode != 'skip'
         run: pip install feedparser requests python-dateutil beautifulsoup4 pytz
-      - name: Load the reference edition for URL comparison only
+      - name: Load the verified same-day edition for review
         if: inputs.review && inputs.comparison != ''
         env:
           GH_TOKEN: ${{ github.token }}
@@ -94,8 +98,16 @@ jobs:
           RETRY: ${{ inputs.retry_pending }}
         run: |
           [[ "$PRIOR" =~ ^[0-9]+$ ]]
-          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$PRIOR" --jq '[.path,.conclusion,.head_branch,.display_title]|join("|")')" = ".github/workflows/news.yml|success|main|News preview"
-          gh run download "$PRIOR" -n edition -D "$RUNNER_TEMP/reference"
+          prior_meta=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$PRIOR" --jq '[.path,.conclusion,.head_branch,.display_title]|join("|")')
+          if [[ "$prior_meta" == ".github/workflows/news.yml|success|main|Madrid morning delivery" && "$RETRY" == true ]]; then
+            test "$(cat state/mail-date.txt)" = "$(TZ=Europe/Madrid date +%F)"
+            mkdir -p "$RUNNER_TEMP/reference"
+            cp data/news.json "$RUNNER_TEMP/reference/news.json"
+            echo "AUDIT_SENT=true" >> "$GITHUB_ENV"
+          else
+            test "$prior_meta" = ".github/workflows/news.yml|success|main|News preview"
+            gh run download "$PRIOR" -n edition -D "$RUNNER_TEMP/reference"
+          fi
           if [[ "$RETRY" == true ]]; then
             gh run download "$PRIOR" -n coverage -D "$RUNNER_TEMP/reference"
             echo "RETRY_FOLDER=$RUNNER_TEMP/reference" >> "$GITHUB_ENV"
@@ -104,11 +116,11 @@ jobs:
           fi
       - name: Run news aggregator
         id: collect
-        continue-on-error: true
+        continue-on-error: ${{ !inputs.review }}
         if: steps.clock.outputs.mode != 'skip'
         timeout-minutes: 39
         env:
-          NEWS_BUDGET_SECONDS: ${{ steps.clock.outputs.first_seconds || (inputs.review && inputs.retry_pending && '420' || '1800') }}
+          NEWS_BUDGET_SECONDS: ${{ steps.clock.outputs.first_seconds || (inputs.review && inputs.retry_pending && '900' || '1800') }}
           REVIEW_DRAFT: ${{ inputs.review && inputs.retry_pending && 'true' || 'false' }}
           INCLUDE_FRESH: ${{ inputs.review && inputs.retry_pending && !inputs.only_router && 'true' || 'false' }}
           ONLY_ROUTER: ${{ inputs.review && inputs.retry_pending && inputs.only_router && 'true' || 'false' }}

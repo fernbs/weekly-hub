@@ -233,13 +233,25 @@ def is_news_noise(title: str, description: str = "", source: str = "") -> bool:
     coverage of the SOURCES list in news_aggregator.py, not a
     personal-interest filter: no topic scoring, no topic labelling.
     """
-    lead = (description or "")[:200]
-    haystack = _norm(title) + " " + _norm(lead)
-    if NEGATIVE["commercial"]["_re"].search(haystack):
+    headline = _norm(title)
+    lead = _norm((description or "")[:200])
+    if NEGATIVE["commercial"]["_re"].search(headline+" "+lead):
         return True
-    if source == "The PRP":
-        return not _MUSIC_REPORT.search(title) and bool(NEGATIVE["gossip"]["_re"].search(haystack))
-    return any(NEGATIVE[k]["_re"].search(haystack) for k in ("sports", "gossip"))
+    # General publishers often mention an athlete, celebrity or a famous
+    # product in passing. A lead alone cannot establish the subject.
+    if source != "The PRP" and NEGATIVE["sports"]["_re"].search(headline):
+        return True
+    if not NEGATIVE["gossip"]["_re"].search(headline):
+        return False
+    if _MUSIC_REPORT.search(headline) and (source=="The PRP" or re.search(
+            r"\b(?:live|band|gig|guitar|record|singer|music|festival|album|concert|song)\b",headline)):
+        return False
+    # Generic adjectives and proper names need corroboration. Keep explicit
+    # tabloid categories and personal-life stories excluded.
+    context = re.sub(r"\b(?:famos[ao]s?|royal|celebridad(?:es)?|celebrity)\b", "", headline)
+    return bool(NEGATIVE["gossip"]["_re"].search(context) or re.search(
+        r"\b(?:wedding|dating|divorce|affair|royals?|pareja|boda|separacion|divorcio|novi[ao])\b",
+        context+" "+lead))
 
 
 def filter_news(articles: list) -> list:

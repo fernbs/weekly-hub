@@ -101,6 +101,9 @@ def same_story(a, b):
     # Similar tour or release headlines can concern different bands.
     if MUSIC in (a.get("source"), b.get("source")):
         return a["title"].casefold() == b["title"].casefold()
+    episodes = [re.search(r"\bep(?:isode|isodio)?\.?\s*(\d+)\b", x["title"], re.I) for x in (a,b)]
+    if all(episodes) and episodes[0][1] != episodes[1][1]:
+        return False
     return similar(a["title"], b["title"]) > 0.72
 
 
@@ -147,6 +150,22 @@ def _decode(resp):
 # ============================================================
 # RSS
 # ============================================================
+def supplemental_entries(payload, cutoff):
+    """Only public RSS excerpts for unavailable publishers, in a review job."""
+    allowed = {x["name"]:x for x in SOURCES if x["name"] in ("The Guardian AI","Hipertextual")}
+    for row in json.loads(payload):
+        src = allowed[row["source"]]
+        parsed = urlparse(row["url"])
+        if (parsed.scheme!="https" or parsed.netloc!=urlparse(src["url"]).netloc
+                or not parsed.path.startswith("/") or not row["title"]):
+            raise ValueError("Invalid publisher link")
+        date = datetime.fromisoformat(row["date"])
+        if cutoff <= date <= datetime.utcnow():
+            yield dict(source=src["name"],language=src["lang"],url=row["url"],date=date,
+                       title=clean_html(row["title"]),description=clean_html(row["description"])[:1200],
+                       rss_image="")
+
+
 def feed_entries(src, headers, cutoff):
     seen = set()
     for page in range(1, 7 if src["name"] == MUSIC else 2):
@@ -231,6 +250,9 @@ def fetch_articles():
         except Exception as e:
             print(f"  Error fetching {source_name}: {e}")
 
+    if os.getenv("AUDIT_SENT") == "true" and os.getenv("GITHUB_EVENT_PATH"):
+        inputs = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text()).get("inputs",{})
+        all_articles.extend(supplemental_entries(inputs.get("rss_snapshot") or "[]",cutoff))
     all_articles.sort(key=lambda x: x["date"] or datetime.min, reverse=True)
     unique = remove_duplicates(all_articles)
     print(f"\nTotal: {len(all_articles)} -> unique: {len(unique)}")
@@ -637,12 +659,34 @@ def restore_music_links(current, coverage):
                             date=stamp.astimezone(ZoneInfo("UTC")).replace(tzinfo=None))
 
 
+def restore_missing(current, coverage):
+    """Reuse previously attempted public article URLs after a feed rotates."""
+    sources = {x["name"]:x for x in SOURCES}
+    aliases = {"El País":{"elpais.com","cincodias.elpais.com"}, "BBC Mundo":{"www.bbc.com"}}
+    for row in coverage:
+        src = sources.get(row.get("source"))
+        url = row["url"]
+        if not src or url in current or not row.get("published") or row["status"]=="complete":
+            continue
+        parsed = urlparse(url)
+        if parsed.scheme!="https" or parsed.netloc not in aliases.get(src["name"],{urlparse(src["url"]).netloc}):
+            continue
+        date = datetime.fromisoformat(row["published"].replace("Z","+00:00"))
+        article = dict(title=row["title"],url=url,source=src["name"],language=src["lang"],
+                       description="",rss_image="",date=date.astimezone(ZoneInfo("UTC")).replace(tzinfo=None))
+        if eligible_news(article):
+            current[url] = article
+
+
 def should_retry(row, number, final):
     status = row["status"]
     if status == "complete":
         return False
     if row.get("source") == MUSIC:
         return True
+    if status == "descartar":
+        # One independent review per edition, preserving explicit section exclusions.
+        return number == 2 and row.get("characters",0) >= 180
     if status in ("unavailable","validation"):
         return True
     # Give short stories time to develop. Do not spend the same free requests
@@ -666,10 +710,13 @@ def retry_pending(feed, folder):
         raise ValueError("Coverage does not match the edition")
     # Use current RSS metadata, without assigning today's date to undated records.
     current = {x["url"]:x for x in feed}
+    audit = os.getenv("AUDIT_SENT") == "true"
     restore_music_links(current, coverage)
+    if audit or os.getenv("MORNING_ROUND"):
+        restore_missing(current, coverage)
     # Revalidate a draft produced by an older editor only in manual preview.
     # A scheduled recovery must always preserve all accepted summaries.
-    if os.getenv("REVIEW_DRAFT") == "true":
+    if not audit and os.getenv("REVIEW_DRAFT") == "true":
         for row in coverage:
             url = row["url"]
             if url not in accepted:
@@ -682,7 +729,8 @@ def retry_pending(feed, folder):
     round_number = int(os.getenv("MORNING_ROUND", "0"))
     final = os.getenv("FINAL_ROUND") == "true"
     pending = [current[x["url"]] for x in coverage if x["url"] in current
-               and should_retry(x, round_number, final)]
+               and (should_retry(x, round_number, final) or
+                    (audit and not round_number and x["status"]=="descartar"))]
     fresh = []
     if os.getenv("INCLUDE_FRESH")=="true":
         # A fast publisher must not set the watermark for slower feeds.
@@ -694,11 +742,11 @@ def retry_pending(feed, folder):
                 date = stamp.astimezone(ZoneInfo("UTC")).replace(tzinfo=None)
                 latest[name] = max(date, latest.get(name,datetime.min))
         fresh = [x for x in feed if x["url"] not in by_url and x.get("date")
-                 and (round_number or x["date"]>latest.get(x["source"],datetime.min) or x["source"]==MUSIC)
+                 and (audit or round_number or x["date"]>latest.get(x["source"],datetime.min) or x["source"]==MUSIC)
                  and not any(same_story(x,row) for row in coverage)]
         print("Fresh candidates:",len(fresh))
         # On the clock, give new arrivals the first turn for each source.
-        pending = fresh + pending if round_number else pending + fresh
+        pending = fresh + pending if round_number or audit else pending + fresh
     if pending:
         print("Retry candidates:",len(pending))
         if os.getenv("ONLY_ROUTER")=="true":
@@ -728,6 +776,9 @@ def retry_pending(feed, folder):
     print("Final sources:", Counter(x["source"] for x in ordered))
     original.update(articles=ordered,
                     generated=datetime.now(zone).isoformat(), count=len(accepted))
+    if audit:
+        from morning import verified_gain
+        verified_gain(json.loads((folder/"news.json").read_text()), original, list(by_url.values()), datetime.now(zone).date())
     Path("data/news.json").write_text(json.dumps(original,ensure_ascii=False,indent=2))
     Path(os.environ["COVERAGE_PATH"]).write_text(json.dumps(list(by_url.values()),ensure_ascii=False,indent=2))
     print("Final coverage:",Counter(x["status"] for x in by_url.values()))
