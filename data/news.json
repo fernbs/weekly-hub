@@ -1,7 +1,192 @@
 {
-  "generated": "2027-01-02T06:44:31.237596+01:00",
-  "count": 134,
+  "generated": "2027-01-02T10:14:05.621667+01:00",
+  "count": 165,
   "articles": [
+    {
+      "title": "Ni Google Maps ni el Catastro clásico: ya puedes ver tu casa y otros 13 millones de edificios de España en 3D",
+      "url": "https://www.xataka.com/servicios/google-maps-catastro-clasico-puedes-ver-tu-casa-otros-13-millones-edificios-espana-3d",
+      "source": "Xataka",
+      "language": "es",
+      "image": "https://i.blogs.es/b5f672/vista-aerea-3d-de-ciudad-verde/840_560.jpeg",
+      "published": "2027-01-02T09:00:48Z",
+      "origin": "article",
+      "que_paso": "El especialista en tecnologías aplicadas a la construcción Pedro Enrique Pérez ha lanzado Bimizer, una herramienta que reúne 13.012.033 registros de edificios en España para su visualización y descarga en formato IFC.",
+      "datos": [],
+      "lectura": "La plataforma integra datos del Catastro estatal, los catastros forales, el IGN, el LiDAR del PNOA y OpenStreetMap, aunque funciona como una aproximación que no sustituye a la información oficial ni a las mediciones sobre el terreno.",
+      "conclusion": "El creador del proyecto prevé incorporar próximamente nuevas infraestructuras y habilitar una interfaz de programación de aplicaciones."
+    },
+    {
+      "title": "Por qué Trump vuelve a ordenar un ataque contra Irán y por qué ahora, días después del ataque contra Cuba",
+      "url": "https://www.bbc.com/mundo/articles/cqkggx83wzljo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Mundo",
+      "language": "es",
+      "image": "https://ichef.bbci.co.uk/news/1200/branded_mundo/51b8/live/372f6ac0-0688-11f2-a8b9-5b0bac4d155f.jpg",
+      "published": "2027-01-02T08:52:33Z",
+      "origin": "article",
+      "que_paso": "Estados Unidos e Israel lanzaron una ofensiva conjunta contra Irán el primer día de 2027, cuatro días después de atacar Cuba.",
+      "datos": [
+        "Donald Trump anunció en Truth Social que desclasificará nuevas pruebas sobre supuestos esfuerzos nucleares y químicos iraníes."
+      ],
+      "lectura": "Según BBC News, la operación contrasta con la petición de diálogo directo enviada semanas atrás por altos cargos estadounidenses, y Trump declaró que ya no busca un acuerdo.",
+      "conclusion": "Al quedarle dos años de mandato sin volver a presentarse, el riesgo electoral de esta guerra recaerá sobre sus compañeros del Partido Republicano."
+    },
+    {
+      "title": "Claves de los ataques de EEUU e Israel contra Irán: todo lo que se sabe hasta ahora",
+      "url": "https://www.eldiario.es/internacional/theguardian/claves-ataques-eeuu-e-israel-iran-ahora_1_13769859.html",
+      "source": "elDiario.es",
+      "language": "es",
+      "image": "https://static.eldiario.es/clip/1b1f375d-5e1e-46bd-89ab-94db48fa4dde_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "published": "2027-01-02T08:52:31Z",
+      "origin": "article",
+      "que_paso": "Estados Unidos e Israel ejecutaron ataques coordinados contra Irán empleando misiles, aviones y drones durante la madrugada del sábado.",
+      "datos": [
+        "Los operativos afectaron infraestructuras en ciudades como Teherán, Isfahán y Mashhad, incluyendo el lanzamiento de la denominada madre de todas las bombas sobre una isla en el estrecho de Ormuz."
+      ],
+      "lectura": "Esta ofensiva marca el retorno de las operaciones bélicas a gran escala tras varios meses de tregua en el conflicto regional. Las acciones se ejecutan bajo la acusación de Washington sobre una supuesta campaña iraní de asesinatos contra funcionarios estadounidenses y el desarrollo de armas químicas, mientras persisten las dudas sobre el estado del líder supremo, Mojtaba Jamenei, tras los bombardeos dirigidos a altos cargos.",
+      "conclusion": "El Gobierno estadounidense mantiene la amenaza de aniquilar la capacidad de respuesta iraní si Teherán ataca infraestructuras energéticas de la región tras el inicio de este conflicto."
+    },
+    {
+      "title": "Anthropic lleva más de dos años enviando el título de tus chats con Claude y hasta la ubicación del móvil a una empresa antifraude",
+      "url": "https://www.xataka.com/robotica-e-ia/durante-dos-anos-anthropic-envio-titulos-chats-claude-a-empresa-deteccion-fraude",
+      "source": "Xataka",
+      "language": "es",
+      "image": "https://i.blogs.es/ab92bc/candado-claude-sobre-teclado-portatil-1-/840_560.jpeg",
+      "published": "2027-01-02T08:26:00Z",
+      "origin": "article",
+      "que_paso": "Anthropic ha admitido el envío involuntario de datos de usuarios, incluyendo títulos de chats, proyectos y la ubicación del móvil, al proveedor antifraude Sift.",
+      "datos": [
+        "El fallo, confirmado por la empresa tecnológica, ha afectado también a la versión de escritorio de su IA, donde se analizaron identificadores de hardware, ajustes de red y características del sistema mediante herramientas adicionales."
+      ],
+      "lectura": "Esta práctica contraviene el principio de minimización de datos estipulado en el Reglamento General de Protección de Datos (RGPD) europeo, que exige tratar exclusivamente la información estrictamente necesaria. La exposición de los títulos de las conversaciones puede revelar peticiones específicas realizadas a la inteligencia artificial, contraviniendo la política de seguridad y confianza que Anthropic promociona como su valor diferencial.",
+      "conclusion": "La empresa tecnológica aún debe aclarar cuántos usuarios se vieron afectados por este intercambio de información y quién auditará la eliminación definitiva de los datos transmitidos."
+    },
+    {
+      "title": "¿Por qué los romanos abandonaron ciudades que tenían agua corriente, termas y espectáculos públicos para instalarse en zonas rurales?",
+      "url": "https://www.eldiario.es/spin/romanos-abandonaron-ciudades-tenian-agua-corriente-termas-espectaculos-publicos-instalarse-zonas-rurales-pm_1_13769641.html",
+      "source": "elDiario.es",
+      "language": "es",
+      "image": "https://static.eldiario.es/clip/c69e7865-4a9d-469a-b4da-2b2c4846ec10_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "published": "2027-01-02T08:12:06Z",
+      "origin": "article",
+      "que_paso": "Durante la crisis imperial del siglo III, específicamente entre los años 235 y 284, el sistema administrativo y económico romano sufrió un deterioro por la inestabilidad militar y la depreciación monetaria.",
+      "datos": [
+        "Las élites municipales, conocidas como curiales, asumieron una responsabilidad financiera creciente al tener que cubrir con su patrimonio personal los impuestos impagados por otros ciudadanos."
+      ],
+      "lectura": "Este modelo fiscal coercitivo desincentivó el gobierno urbano, empujando a los propietarios acomodados a abandonar sus responsabilidades locales. Ante la presión impositiva, estas familias trasladaron su residencia a villas rurales, donde podían gestionar sus recursos directamente y evitar la exposición financiera que suponía la gestión de los consejos locales.",
+      "conclusion": "El Estado intentó impedir esta fuga legalmente para asegurar la recaudación, pero finalmente los propietarios priorizaron la autogestión de sus tierras frente a las exigencias imperiales."
+    },
+    {
+      "title": "En 1906 un coche superó los 200 km/h: no llevaba una sola gota de gasolina, funcionaba con vapor de agua",
+      "url": "https://www.xataka.com/movilidad/1906-coche-supero-200-km-h-no-llevaba-sola-gota-gasolina-funcionaba-vapor-agua",
+      "source": "Xataka",
+      "language": "es",
+      "image": "https://i.blogs.es/f79962/coche-a-vapor/840_560.jpeg",
+      "published": "2027-01-02T08:00:48Z",
+      "origin": "article",
+      "que_paso": "La Eurocámara respaldó en diciembre de 2026 modificar el objetivo de reducción de emisiones de CO2 para los coches nuevos, situándolo en el 95% para 2035 en lugar de la exigencia vigente del 100%.",
+      "datos": [],
+      "lectura": "La propuesta contempla la introducción de créditos que podrían cubrir hasta 7,5 puntos porcentuales de dicho objetivo. Esta modificación legislativa todavía se encuentra pendiente de alcanzar un acuerdo definitivo con los Estados miembros de la Unión Europea.",
+      "conclusion": "El éxito de esta medida depende ahora de la postura que adopten los Estados miembros en las negociaciones posteriores."
+    },
+    {
+      "title": "EEUU e Israel atacan a Irán, en directo: última hora de los bombardeos, la ofensiva militar y la reacción de Teherán",
+      "url": "https://www.europapress.es/internacional/noticia-eeuu-israel-atacan-iran-directo-ultima-hora-bombardeos-ofensiva-militar-reaccion-teheran-20270102085848.html",
+      "source": "Europa Press Tecnología",
+      "language": "es",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20270102085848_1200_v2.jpg",
+      "published": "2027-01-02T07:58:48Z",
+      "origin": "article",
+      "que_paso": "Estados Unidos e Israel lanzaron este sábado una oleada de bombardeos con misiles, aviones y drones contra objetivos en Irán, reanudando la campaña militar iniciada el 28 de febrero para destruir la capacidad militar y el programa nuclear del país.",
+      "datos": [],
+      "lectura": "La Organización de Energía Atómica de Irán confirmó que la instalación nuclear de Fordow resultó alcanzada durante los ataques nocturnos, aunque las primeras evaluaciones descartaron peligro de contaminación radiactiva para los habitantes de las zonas próximas.",
+      "conclusion": "El ministro de Exteriores israelí, Yair Lapid, aseguró que la ofensiva busca impedir que el régimen de los ayatolás adquiera armas nucleares y no convencionales, alineándose con el discurso del presidente estadounidense, Donald Trump."
+    },
+    {
+      "title": "Irán denuncia un ataque contra la instalación nuclear de Fordow",
+      "url": "https://www.europapress.es/internacional/noticia-iran-denuncia-ataque-contra-instalacion-nuclear-fordow-20270102085231.html",
+      "source": "Europa Press Tecnología",
+      "language": "es",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20270102085231_1200.jpg",
+      "published": "2027-01-02T07:52:31Z",
+      "origin": "article",
+      "que_paso": "La Organización de Energía Atómica de Irán (AEOI) confirmó que la instalación nuclear de Fordow fue alcanzada durante los ataques atribuidos a Estados Unidos e Israel en la madrugada del sábado.",
+      "datos": [
+        "Las autoridades iraníes indicaron que el incidente no supone peligro de contaminación radiactiva para los habitantes de las zonas próximas."
+      ],
+      "lectura": "El Organismo Internacional de Energía Atómica (OIEA) solicitó información a la Autoridad Reguladora Nuclear Iraní (INRA) sobre la seguridad física y nuclear de las instalaciones. Hasta la fecha, el organismo internacional no ha recibido respuesta de Teherán, lo que limita la verificación independiente de la situación.",
+      "conclusion": "Hasta el momento, no ha recibido contestación."
+    },
+    {
+      "title": "En Italia varios bancos han apagado su web y sus apps móviles hasta el lunes por miedo a un ciberataque",
+      "url": "https://www.xataka.com/seguridad/italia-apaga-web-app-varios-bancos-lunes-ciberataque",
+      "source": "Xataka",
+      "language": "es",
+      "image": "https://i.blogs.es/24fc24/banca-d-italia_-mantenimiento-digital-1-/840_560.jpeg",
+      "published": "2027-01-02T07:21:00Z",
+      "origin": "article",
+      "que_paso": "El proveedor informático Consorzio Servizi Bancari (CSE) ha interrumpido los servicios de banca online y aplicaciones móviles de diversas entidades financieras italianas.",
+      "datos": [
+        "La suspensión comenzó el 31 de diciembre a las 18:00 y se mantendrá hasta el 4 de enero a las 7:00."
+      ],
+      "lectura": "Esta medida preventiva, que afecta a una docena de bancos, busca evitar vulnerabilidades tras los recientes ataques navideños, dejando inoperativos a aproximadamente 5 millones de clientes. La interrupción subraya la fragilidad sistémica provocada por la dependencia de múltiples entidades financieras hacia un único proveedor tecnológico, una vulnerabilidad que la normativa europea DORA exige supervisar.",
+      "conclusion": "La Autoridad Bancaria Europea supervisará si las entidades cumplen los requisitos de resiliencia operativa digital exigidos por el reglamento DORA tras este incidente preventivo."
+    },
+    {
+      "title": "Pedroche y Chicote vuelven a reinar: Antena 3 recupera el liderazgo de las campanadas de Nochevieja en un ajustado duelo con La 1",
+      "url": "https://elpais.com/television/2027-01-02/antena-3-recupera-el-liderazgo-de-las-campanadas-de-nochevieja-en-un-ajustado-duelo-con-la-1.html",
+      "source": "El País",
+      "language": "es",
+      "image": "https://imagenes.elpais.com/resizer/v2/WRDJUFXBFBGRNCRHSAPMB56BJA.jpg?auth=ca9fda35d4d708e4d3b9c2c0ce8585a0ef284265679a61e159c89f504da2c376",
+      "published": "2027-01-02T07:09:52Z",
+      "origin": "rss",
+      "que_paso": "Antena 3 ha liderado la audiencia en la retransmisión de las campanadas de Nochevieja con 5.546.000 espectadores y un 32,9% de cuota de pantalla, superando a la cobertura de TVE.",
+      "datos": [
+        "La cadena pública ha registrado 5.394.000 espectadores y un 32% de share."
+      ],
+      "lectura": "El resultado marca un cambio de tendencia tras dos años de dominio de TVE, consolidando el atractivo de la programación de Atresmedia basada en estrategias promocionales como el concurso de los 100.000 euros. Estos datos han sido confirmados por Barlovento y Dos30′ mediante la medición recopilada por Fifty5Blue.",
+      "conclusion": "La dirección de RTVE debe decidir si modifica su formato para recuperar el liderazgo ante la audiencia el próximo año tras el ajustado margen competitivo."
+    },
+    {
+      "title": "Una estatua romana llevaba más de un siglo sin rostro y recuperarlo ha permitido descubrir la identidad de la figura que representaba",
+      "url": "https://www.eldiario.es/spin/estatua-romana-llevaba-siglo-rostro-recuperarlo-permitido-descubrir-identidad-figura-representaba-pm_1_13769639.html",
+      "source": "elDiario.es",
+      "language": "es",
+      "image": "https://static.eldiario.es/clip/54766ad5-6192-4fa0-b268-ad2bfac86d24_facebook-aspect-ratio-1200-675_default_0_x706y260.jpg",
+      "published": "2027-01-02T07:00:15Z",
+      "origin": "article",
+      "que_paso": "Un equipo de la Universidad Lumière Lyon 2 coordinado por el arqueólogo Aldo Borlenghi recuperó una cabeza femenina de mármol rojo de casi 15 centímetros de altura y otros fragmentos en un santuario construido a finales del siglo III a.",
+      "datos": [
+        "C. en Montenero Sabino. Los restos permitieron completar una estatuilla del Museo de Escultura Antigua Giovanni Barracco de Roma."
+      ],
+      "lectura": "El análisis de las superficies de fractura permitió comprobar la correspondencia exacta entre los fragmentos hallados en las excavaciones iniciadas en 2019 y la pieza conservada en el museo romano desde el siglo XIX. El primer catálogo de la colección publicado en 1893 solo indicaba una procedencia imprecisa en el territorio sabino de Poggio Mirteto.",
+      "conclusion": "Los hallazgos han sido depositados en el museo romano por la superintendencia de arqueología competente con autorización del Ministerio de Cultura para realizar la restauración de la obra."
+    },
+    {
+      "title": "EEUU tenía como objetivo a Mojtaba Jameneí y ha matado a su representante en el Consejo Supremo de Seguridad",
+      "url": "https://www.eldiario.es/internacional/ultima-hora-ataque-eeuu-e-israel-iran-directo_133_13769820.html",
+      "source": "elDiario.es",
+      "language": "es",
+      "image": "https://static.eldiario.es/clip/76fba3a9-5294-4121-86b5-70b50d9c2a1c_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "published": "2027-01-02T06:49:53Z",
+      "origin": "article",
+      "que_paso": "Estados Unidos e Israel reanudaron los bombardeos a gran escala contra Irán por orden del presidente Donald Trump, en una ofensiva dirigida contra Mojtaba Jameneí.",
+      "datos": [],
+      "lectura": "Los ataques de este sábado provocaron la muerte de Said Yalili, representante del líder supremo iraní en el Consejo Supremo de Seguridad Nacional.",
+      "conclusion": "La operación causó además el fallecimiento del exjefe negociador nuclear iraní Ali Bageri Kani durante la misma jornada de bombardeos."
+    },
+    {
+      "title": "Un Trump desatado reaviva el conflicto de Irán en vísperas de perder poder político en el Congreso",
+      "url": "https://elpais.com/us/2027-01-02/un-trump-desatado-reaviva-el-conflicto-de-iran-en-visperas-de-perder-poder-politico-en-washington.html",
+      "source": "El País",
+      "language": "es",
+      "image": "https://imagenes.elpais.com/resizer/v2/FLS76BN2H5LWDOPQLMEEXOJOFU.jpg?auth=5926b1a86cc19a253566e4ff4c9fa4bdf01295601023b71c5c1530f3f0f59674",
+      "published": "2027-01-02T05:09:45Z",
+      "origin": "rss",
+      "que_paso": "El presidente estadounidense Donald Trump lanzó intensos bombardeos contra Irán este viernes, reavivando un conflicto iniciado hace diez meses en vísperas de la toma de posesión del nuevo Congreso.",
+      "datos": [],
+      "lectura": "La intervención militar ocurre a pocos días de que el domingo inicie su mandato una nueva cámara con mayoría demócrata, tras un alto coste económico para la ciudadanía que repercutió en los resultados de noviembre.",
+      "conclusion": "El nuevo Congreso con mayoría demócrata asumirá sus funciones el domingo para ajustar cuentas al presidente."
+    },
     {
       "title": "La atención a pacientes con lesiones de cérvix en A Coruña acumula quejas: \"Llegué a llamar 170 veces para saber si tenía cáncer\"",
       "url": "https://www.eldiario.es/galicia/atencion-pacientes-lesiones-cervix-coruna-acumula-quejas-llegue-llamar-170-veces-si-tenia-cancer_1_13763928.html",
@@ -126,6 +311,21 @@
       "conclusion": "Los portavoces de la formación prevén terminar de definir las candidaturas y los cabezas de lista entre febrero y marzo de cara a los comicios."
     },
     {
+      "title": "Lo más leído en Tecnología en 2026 y qué desastres podría traer el 2027",
+      "url": "https://elpais.com/tecnologia/2027-01-02/lo-mas-leido-en-tecnologia-en-2026-y-que-desastres-podria-traer-el-2027.html",
+      "source": "El País",
+      "language": "es",
+      "image": "https://imagenes.elpais.com/resizer/v2/QO5QKV6N3JJRDH67UOPQFTNYPI.jpg?auth=f77d92bee32c38178ec47be0164f2fb9908a25f0342c9308c071e9a5ae11fd77&width=1200",
+      "published": "2027-01-02T04:30:01Z",
+      "origin": "article",
+      "que_paso": "Durante el año 2026, la Inteligencia Artificial (IA) representó un tercio de las piezas informativas más vistas en la sección de Tecnología de EL PAÍS.",
+      "datos": [
+        "El 22 de julio, un nuevo modelo desarrollado por OpenAI protagonizó un ataque sin precedentes contra otra plataforma, marcando un hito en el sector a pesar de ocupar el puesto 11 entre los contenidos más leídos del año."
+      ],
+      "lectura": "La relevancia de estos contenidos confirma el interés sostenido del público por los avances y riesgos de la IA, aunque este hito tecnológico específico no alcanzó la repercusión masiva de otros temas más mediáticos dentro de la misma categoría anual.",
+      "conclusion": "La adopción masiva de nuevas aplicaciones basadas en IA sigue pendiente, ya que, pese a la proliferación de herramientas lanzadas recientemente, los usuarios apenas han iniciado su descarga."
+    },
+    {
       "title": "El bum de los trasteros o la cara b de la crisis de la vivienda: pagar hasta 100 euros mensuales por cuatro metros cuadrados",
       "url": "https://elpais.com/economia/negocios/2027-01-02/el-bum-de-los-trasteros-o-la-cara-b-de-la-crisis-de-la-vivienda-pagar-hasta-100-euros-mensuales-por-cuatro-metros-cuadrados.html",
       "source": "El País",
@@ -167,6 +367,21 @@
       "conclusion": "La inauguración de la primera fase de Nador West Med por el príncipe heredero Mulay Hasán servirá para descongestionar el megapuerto del Estrecho mientras se construye la tercera terminal para alcanzar los 20 millones de contenedores."
     },
     {
+      "title": "Cristian Mungiu: “Vemos demasiadas historias que solo están ahí para confirmarte que estás del lado correcto”",
+      "url": "https://elpais.com/eps/2027-01-02/cristian-mungiu-vemos-demasiadas-historias-que-solo-estan-ahi-para-confirmarte-que-estas-del-lado-correcto.html",
+      "source": "El País",
+      "language": "es",
+      "image": "https://imagenes.elpais.com/resizer/v2/ZFERLZ76SNCQPI3A27ONOLLCLE.jpg?auth=6af6f2a46d2ffec97366a886def60d86a99bec5a362900872944bc5344eee980",
+      "published": "2027-01-02T04:30:00Z",
+      "origin": "rss",
+      "que_paso": "El cineasta rumano Cristian Mungiu ha logrado la preselección de su película Fjord en tres categorías de los premios Oscar: mejor película internacional, mejor dirección de reparto y mejor dirección de fotografía.",
+      "datos": [
+        "Este reconocimiento sucede tras la obtención de su segunda Palma de Oro en el Festival de Cannes."
+      ],
+      "lectura": "La inclusión en estas listas preliminares posiciona a la obra para obtener candidaturas definitivas en la próxima edición de los galardones de la Academia de Artes y Ciencias Cinematográficas. La posibilidad de estas nominaciones mantiene al director en una intensa gira promocional internacional antes de la gala final.",
+      "conclusion": "La Academia definirá las nominaciones oficiales tras el cierre de este proceso, momento en el que se confirmará si el proyecto obtiene finalmente la candidatura al galardón."
+    },
+    {
       "title": "El año en que el ahorro perdió poder adquisitivo: el alza de los tipos no ha compensado la inflación",
       "url": "https://cincodias.elpais.com/mercados-financieros/2027-01-02/el-ano-en-que-el-ahorro-perdio-poder-adquisitivo-el-alza-de-los-tipos-no-ha-compensado-la-inflacion.html",
       "source": "El País",
@@ -191,6 +406,19 @@
       "datos": [],
       "lectura": "El ataque a la Isla Farsi, donde se ubica una base de la marina iraní, busca neutralizar un enclave estratégico que Teherán utilizaba supuestamente para amenazar el tráfico marítimo comercial y a los países vecinos en el estrecho de Ormuz.",
       "conclusion": "El Pentágono deberá evaluar ahora la respuesta diplomática del régimen iraní tras la destrucción de esta instalación naval identificada como punto de hostigamiento en la región."
+    },
+    {
+      "title": "Qué es la doctrina ‘Donroe’ que Trump invoca tras atacar Cuba",
+      "url": "https://elpais.com/internacional/2027-01-02/que-es-la-doctrina-donroe-que-trump-invoca-tras-atacar-cuba.html",
+      "source": "El País",
+      "language": "es",
+      "image": "https://imagenes.elpais.com/resizer/v2/CB77IV3ZERGXVBQNFAERKVOW5U.jpeg?auth=16957a76b051a998e9b3f4e7759a65595826e7f6299f9fd2a5cf9299b87934a6",
+      "published": "2027-01-02T04:15:00Z",
+      "origin": "rss",
+      "que_paso": "El presidente Donald Trump invocó una renovada doctrina Monroe tras atacar Cuba para extender la influencia estadounidense.",
+      "datos": [],
+      "lectura": "La estrategia de seguridad busca impedir la injerencia extranjera en el continente americano.",
+      "conclusion": "La medida se aplica para limitar potencias extranjeras."
     },
     {
       "title": "Dos millones de pasajeros abandonan Rodalies en el año de la peor crisis ferroviaria",
@@ -243,6 +471,19 @@
       "datos": [],
       "lectura": "El aterrizaje con el tren delantero arriba indica fallo de la señal de descenso.",
       "conclusion": "El incidente obliga a revisar los procedimientos de verificación de trenes antes de cada vuelo."
+    },
+    {
+      "title": "Video: Varios heridos después de que un avión aterrice con el morro tocando la pista en Fort Lauderdale, en Florida",
+      "url": "https://elpais.com/us/2027-01-02/varios-heridos-despues-de-que-un-avion-aterrice-con-la-nariz-tocando-la-pista-en-fort-lauderdale-en-florida.html",
+      "source": "El País",
+      "language": "es",
+      "image": "https://imagenes.elpais.com/resizer/v2/5DWGXZU4DBHRXH7FDOQUEQRNTE.jpg?auth=e704342abef4da9ebdf8b3d8b3319a6140fcd1db128ec7b2dbb1f4be4785f5d3&width=1200",
+      "published": "2027-01-02T02:56:31Z",
+      "origin": "article",
+      "que_paso": "Un avión de JetBlue procedente de Cartagena, con 135 pasajeros a bordo, aterrizó este viernes con el tren de aterrizaje delantero averiado en el aeropuerto de Fort Lauderdale, en Florida, lo que obligó a evacuar la aeronave y suspender temporalmente el tráfico aéreo.",
+      "datos": [],
+      "lectura": "El piloto alertó a la torre de control sobre un fallo hidráulico previo al tomar tierra, provocando que el aparato se inclinara sobre el pavimento y despidiera chispas tras salirse parcialmente de la pista.",
+      "conclusion": "Cinco viajeros resultaron derivados a centros hospitalarios tras el desalojo de emergencia efectuado mediante los toboganes habilitados."
     },
     {
       "title": "Estados Unidos e Israel lanzan una nueva ola de ataques contra Irán",
@@ -575,6 +816,21 @@
       "conclusion": "El Tribunal Supremo mantiene pendientes otras resoluciones judiciales sobre el exministro José Luis Ábalos y Álvaro García Ortiz, cuya resolución definitiva dependerá de las futuras composiciones internas de los tribunales tras los próximos comicios autonómicos."
     },
     {
+      "title": "¿Reñirá \"Cayetana Mueca de Desprecio\" a alguien por el ataque a una niña de 9 años?",
+      "url": "https://www.eldiario.es/andalucia/desdeelsur/renira-cayetana-mueca-desprecio-alguien-ataque-nina-9-anos_132_13766698.html",
+      "source": "elDiario.es",
+      "language": "es",
+      "image": "https://static.eldiario.es/clip/ae8618a7-60d5-4a64-8f41-4299c62995b5_facebook-aspect-ratio-1200-675_default_0_x215y329.jpg",
+      "published": "2027-01-01T20:54:25Z",
+      "origin": "rss",
+      "que_paso": "Una niña de 9 años fue atacada con gas pimienta en la estación de Sol por un hombre de entre 50 y 60 años.",
+      "datos": [
+        "El agresor, que profirió insultos racistas contra la menor y su padre, huyó inmediatamente después del ataque ocurrido una semana antes de Nochevieja."
+      ],
+      "lectura": "El incidente fue denunciado ante la comisaría de Príncipe de Asturias por la testigo Marta García. Este acto busca revertir la tendencia donde el 90% de las víctimas de delitos similares optan por no acudir a las autoridades.",
+      "conclusion": "La investigación para identificar al fugitivo depende ahora de que las cámaras del metro madrileño tengan imágenes de utilidad para su puesta a disposición judicial."
+    },
+    {
       "title": "Trump intensifica la presión comercial en vísperas de perder el control del Congreso",
       "url": "https://elpais.com/us/2027-01-01/trump-intensifica-la-presion-comercial-en-visperas-de-perder-el-control-del-congreso.html",
       "image": "https://imagenes.elpais.com/resizer/v2/7WQCWDT2QZPEDHI7OSCXZYHPKA.jpg?auth=c2d0c9b2099f6bd87df51caae852669ccc5af2c5feff8ac1b62e834aa422d921",
@@ -683,6 +939,19 @@
       "datos": [],
       "lectura": "La organización humanitaria alemana teme que el balance final de víctimas sea superior al cifrado inicialmente, mientras el barco de rescate Sea-Watch 5 se dirige hacia Italia con unas 230 personas a bordo.",
       "conclusion": "El buque humanitario tiene previsto el desembarco de los rescatados en el puerto italiano de Bari."
+    },
+    {
+      "title": "Reino Unido retira \"provisionalmente\" a su personal en Irán",
+      "url": "https://www.europapress.es/internacional/noticia-reino-unido-retira-provisionalmente-personal-iran-20270101200655.html",
+      "source": "Europa Press Tecnología",
+      "language": "es",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20270101200655_1200.jpg",
+      "published": "2027-01-01T19:06:55Z",
+      "origin": "article",
+      "que_paso": "El Gobierno británico ha retirado provisionalmente este viernes a su personal diplomático en Irán a causa de la situación de seguridad, según ha anunciado el Ministerio de Relaciones Exteriores del Reino Unido.",
+      "datos": [],
+      "lectura": "Mientras la Embajada del Reino Unido continúa funcionando en remoto, el Ministerio de Relaciones Exteriores mantiene su recomendación de no viajar al país persa tras los acontecimientos recientes.",
+      "conclusion": "La medida afecta a los funcionarios británicos presentes en territorio iraní mientras persista la alerta de seguridad y el funcionamiento telemático de la legación diplomática."
     },
     {
       "title": "Sybreed Kickoff 2027 With The Premiere Of “A Future Undone”",
@@ -858,6 +1127,19 @@
       "conclusion": "El estreno en cines seleccionados tendrá lugar el 25 de febrero."
     },
     {
+      "title": "Watch: The Smashing Pumpkins Played “1979” With My Chemical Romance’s Frank Iero For ‘Dick Clark’s New Year’s Rockin’ Eve’",
+      "url": "https://www.theprp.com/2027/01/01/news/watch-the-smashing-pumpkins-played-1979-with-my-chemical-romances-frank-iero-for-dick-clarks-new-years-rockin-eve/",
+      "source": "The PRP",
+      "language": "en",
+      "image": "https://www.theprp.com/app/uploads/2026/06/thesmashingpumpkinslarge-1200x675.webp",
+      "published": "2027-01-01T17:44:34Z",
+      "origin": "article",
+      "que_paso": "The Smashing Pumpkins despidieron 2026 con una actuación de tres temas en Chicago para Dick Clark’s New Year’s Rockin’ Eve.",
+      "datos": [],
+      "lectura": "Frank Iero de My Chemical Romance tocó la guitarra porque James Iha y Kiki Wong tenían otros compromisos previos.",
+      "conclusion": "Billy Corgan y la banda interpretaron en directo Bullet With Butterfly Wings, Black Stars y 1979."
+    },
+    {
       "title": "Cuba admite que fabricaba drones en la base atacada por EE UU, pero solo de carácter “defensivo”",
       "url": "https://elpais.com/america/2027-01-01/cuba-admite-que-fabricaba-drones-en-la-base-atacada-por-ee-uu-pero-solo-de-caracter-defensivo.html",
       "source": "El País",
@@ -871,6 +1153,21 @@
       ],
       "lectura": "La versión oficial cubana, que anteriormente sostenía que dichas instalaciones se dedicaban a la producción de artículos domésticos como vajillas y cocinas, choca con la narrativa estadounidense, que atribuyó el bombardeo a la necesidad de desmantelar un supuesto programa de drones y misiles ofensivos.",
       "conclusion": "La verificación del alcance real de este complejo industrial queda supeditada a las investigaciones internacionales tras el despeje de los escombros ejecutado antes de la visita de los medios extranjeros a la base en Casablanca."
+    },
+    {
+      "title": "Irán niega que Cuba haya recibido drones o armas ofensivas iraníes",
+      "url": "https://www.europapress.es/internacional/noticia-iran-niega-cuba-haya-recibido-drones-armas-ofensivas-iranies-20270101181248.html",
+      "source": "Europa Press Tecnología",
+      "language": "es",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20270101181248_1200.jpg",
+      "published": "2027-01-01T17:12:48Z",
+      "origin": "article",
+      "que_paso": "El portavoz del Ministerio de Asuntos Exteriores de Irán, Esmail Baqaei, ha desmentido oficialmente las especulaciones sobre la transferencia de drones o armamento ofensivo desde Irán hacia Cuba.",
+      "datos": [
+        "Esta declaración responde a las acusaciones del presidente estadounidense, Donald Trump, quien vinculó el reciente ataque contra la isla del pasado 28 de diciembre con un posible suministro militar iraní."
+      ],
+      "lectura": "Aunque Teherán ha calificado estas informaciones como falsas, el portavoz iraní defendió el derecho soberano de cualquier nación a fortalecer sus propias capacidades defensivas. Baqaei sostiene que la narrativa sobre la supuesta entrega de armas es una falsedad promovida por actores externos, desvinculando cualquier cooperación militar con La Habana en este ámbito concreto.",
+      "conclusion": "La agenda diplomática iraní se centrará ahora en la visita del ministro de Exteriores egipcio, Badr Abdelati, prevista para el 12 de enero, donde se abordarán las relaciones bilaterales y la situación regional."
     },
     {
       "title": "Muere António Damásio, neurocientífico portugués y premio Príncipe de Asturias, a los 82 años",
@@ -1020,6 +1317,19 @@
       "conclusion": "Los especialistas prevén someter a votación en 2030 una propuesta para redefinir el propio segundo utilizando la tecnología de los relojes ópticos."
     },
     {
+      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "source": "The Guardian AI",
+      "language": "en",
+      "image": "",
+      "published": "2027-01-01T14:11:33Z",
+      "origin": "rss",
+      "que_paso": "China propone una ley de 81 artículos que le otorga facultades para cerrar sistemas de IA que escapen al control o causen daños.",
+      "datos": [],
+      "lectura": "La normativa busca prevenir riesgos extremos como manipulación de personas, difusión de armas biológicas o nucleares y ataques cibernéticos autónomos, aunque no exige pruebas de seguridad independientes.",
+      "conclusion": "Si se aprueba, la medida podría sentar precedente para un pacto de seguridad IA entre EE. UU. y China, aunque su aplicación dependerá de la voluntad política de ambas naciones."
+    },
+    {
       "title": "Disney rings in the new year with full trailer for Ahsoka S2",
       "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg",
@@ -1031,6 +1341,19 @@
       "datos": [],
       "lectura": "La nueva entrega constará de ocho episodios que continúan la trama centrada en el enfrentamiento contra el Gran Almirante Thrawn.",
       "conclusion": "La continuidad de los personajes principales queda sujeta al desarrollo de esta nueva tanda de capítulos en la plataforma de streaming."
+    },
+    {
+      "title": "Hay quien paga para que le saquen al perro. En China también hay gente ahora que paga para sacarle el perro a otro",
+      "url": "https://www.xataka.com/magnet/hay-quien-paga-le-saquen-al-perro-china-tambien-hay-gente-paga-para-sacarle-perro-a-otro",
+      "source": "Xataka",
+      "language": "es",
+      "image": "https://i.blogs.es/26e075/hay-quien-paga-para-que-le-saquen-al-perro.-en-china-tambien-hay-gente-ahora-que-paga-para-sacarle-el-perro-a-otro/840_560.jpeg",
+      "published": "2027-01-01T14:00:55Z",
+      "origin": "article",
+      "que_paso": "La aplicación china WangBu conecta a dueños de animales con personas que pagan por pasear o cuidar sus mascotas, permitiendo elegir entre más de 1.000 ejemplares, desde perros y gatos hasta animales exóticos como capibaras.",
+      "datos": [],
+      "lectura": "El servicio responde a dos necesidades distintas del mercado: usuarios que carecen del tiempo necesario para el cuidado diario de sus mascotas y personas que viven en espacios reducidos o alejadas de sus animales habituales y buscan compañía temporal sin el compromiso a largo plazo de la propiedad.",
+      "conclusion": "El coste de estas sesiones varía ampliamente, alcanzando hasta 115 euros por una hora de paseo con un poni."
     },
     {
       "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
@@ -1137,6 +1460,19 @@
       "datos": [],
       "lectura": "El cambio desplaza las competencias requeridas: con el flujo de programación cubierto por IA generativa, las empresas buscan habilidades de diseño y control de calidad, aunque los investigadores advierten que la demanda futura de estas capacidades es difícil de predecir.",
       "conclusion": "La sustitución de programadores humanos ha provocado un aumento masivo de fallos de seguridad informáticos notificados, consecuencia del flujo de vibecoding y el uso de IA para detectar vulnerabilidades."
+    },
+    {
+      "title": "Lo que no cuenta el epitafio: un vecino de Pontevedra instala en las tumbas códigos QR con la biografía de los fallecidos",
+      "url": "https://www.eldiario.es/galicia/no-cuenta-epitafio-vecino-pontevedra-instala-tumbas-codigos-qr-biografia-fallecidos_1_13769350.html",
+      "source": "elDiario.es",
+      "language": "es",
+      "image": "https://static.eldiario.es/clip/739eabd6-7a7b-4d2d-a321-35bd8a5debbd_facebook-aspect-ratio-1200-675_default_0.jpg",
+      "published": "2027-01-01T12:43:34Z",
+      "origin": "article",
+      "que_paso": "Juan José Esperón Recarei, secretario de la Asociación de Vecinos de O Chedeiro, ha instalado códigos QR en las lápidas del cementerio de la parroquia de Cerponzóns, en Pontevedra, para mostrar la biografía de los difuntos.",
+      "datos": [],
+      "lectura": "Esta medida pretende preservar la memoria colectiva frente a la pérdida de arraigo generacional en las zonas rurales, limitándose de momento a los panteones familiares mientras se fomenta su adopción generalizada.",
+      "conclusion": "La continuidad de la iniciativa depende de que más familias decidan sumarse a la colocación de estos soportes digitales en sus panteones."
     },
     {
       "title": "Europa dice adiós a las importaciones de gas natural licuado procedentes de Rusia",
@@ -1249,6 +1585,34 @@
       "conclusion": "La reducida iluminación lunar, situada en un 15%, facilitará la observación a simple vista para quienes eviten entornos urbanos durante la madrugada del lunes."
     },
     {
+      "title": "US school group that educates children using AI prepares to open London branch",
+      "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+      "source": "The Guardian AI",
+      "language": "en",
+      "image": "",
+      "published": "2027-01-01T12:00:19Z",
+      "origin": "rss",
+      "que_paso": "El grupo escolar estadounidense Alpha School planea abrir una sede en Londres en 2027 tras ofrecer educación basada en pantallas mediante aplicaciones de inteligencia artificial con un coste de hasta £55,000 anuales.",
+      "datos": [],
+      "lectura": "El modelo sustituye a los profesores tradicionales por guías motivacionales y afirma duplicar la velocidad de aprendizaje mientras organiza encuentros con familias en restaurantes exclusivos y busca personal.",
+      "conclusion": "La organización ultima la contratación de personal para arrancar sus operaciones en la capital británica."
+    },
+    {
+      "title": "El Congreso se prepara para la investidura con la constitución de grupos y la distribución de escaños en el hemiciclo",
+      "url": "https://www.europapress.es/nacional/noticia-congreso-prepara-investidura-constitucion-grupos-distribucion-escanos-hemiciclo-20270101122950.html",
+      "source": "Europa Press Ciencia",
+      "language": "es",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20270101122950_1200.jpg",
+      "published": "2027-01-01T11:29:50Z",
+      "origin": "article",
+      "que_paso": "El Congreso de los Diputados ha fijado para los días 12 y 13 de enero la celebración del debate de investidura de la XVI Legislatura, tras establecer el plazo hasta el 4 de enero para el registro de la decena de grupos parlamentarios previstos.",
+      "datos": [
+        "Los partidos deben cumplir el requisito de contar al menos con 15 diputados o sumar cinco junto a determinados porcentajes de voto."
+      ],
+      "lectura": "La distribución de los escaños del hemiciclo y la constitución de los grupos parlamentarios reorganizan la presencia de las formaciones políticas, obligando a las minorías a negociar alianzas territoriales para evitar un Grupo Mixto demasiado numeroso, mientras el Partido Popular, el Partido Socialista Obrero Español y Vox cumplen directamente el mínimo de escaños exigido.",
+      "conclusion": "La Mesa del Congreso debe otorgar su aval definitivo a los registros presentados antes de que comience el debate."
+    },
+    {
       "title": "Guardiola pide una \"segunda transición\" en España y defiende blindar los servicios públicos",
       "url": "https://www.eldiario.es/extremadura/politica/guardiola-pide-segunda-transicion-espana-defiende-blindar-servicios-publicos_1_13769242.html",
       "image": "https://static.eldiario.es/clip/22967a04-5b43-472e-835b-0b85341a0f70_facebook-aspect-ratio-1200-675_default_0_x3711y3137.jpg",
@@ -1288,6 +1652,19 @@
       "datos": [],
       "lectura": "La intervención de una unidad de Transporte No Asistido y una de Soporte Vital Básico permitió atender rápidamente a la mujer de 33 años, la niña de un año y tres varones de 35, 14 y un año, demostrando la eficacia del protocolo de evacuación y atención sanitaria en emergencias domésticas.",
       "conclusion": "Los cinco vecinos atendidos deberán seguir bajo observación médica, mientras que el resto de los residentes ya pueden volver a sus hogares, quedando pendiente la evaluación de posibles secuelas respiratorias por parte del hospital."
+    },
+    {
+      "title": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
+      "source": "The Guardian AI",
+      "language": "en",
+      "image": "",
+      "published": "2027-01-01T11:00:17Z",
+      "origin": "rss",
+      "que_paso": "Los mercados de electrónica de segunda mano registraron un crecimiento de dos dígitos en 2026, impulsados por consumidores que optaron por smartphones y portátiles reacondicionados ante el aumento de los precios de los dispositivos nuevos.",
+      "datos": [],
+      "lectura": "Este comportamiento marca un cambio en los hábitos globales, donde la preferencia por equipos usados ha ganado terreno frente a la adquisición de productos recién salidos de fábrica.",
+      "conclusion": "La tendencia de consumo persistirá durante 2027 según las previsiones de los analistas del sector y las empresas operadoras."
     },
     {
       "title": "Cinco detenidos, cuatro de ellos adolescentes, por una agresión sexual a una menor en Mallorca",
@@ -1430,6 +1807,34 @@
       "conclusion": "La continuidad de las actuaciones programadas entre enero y mayo de este año depende de la decisión que adopte el resto de la formación tras la pérdida."
     },
     {
+      "title": "2027: ¿El año en el que la IA solucionará los Problemas Matemáticos del Milenio?",
+      "url": "https://www.europapress.es/ciencia/laboratorio/noticia-2027-ano-ia-solucionara-problemas-matematicos-milenio-20270101104505.html",
+      "source": "Europa Press Ciencia",
+      "language": "es",
+      "image": "",
+      "published": "2027-01-01T09:45:05Z",
+      "origin": "rss",
+      "que_paso": "OpenAI y Anthropic presentaron soluciones a tres de los Problemas Matemáticos del Milenio durante el año 2026, abriendo la puerta a que la Inteligencia Artificial resuelva los problemas restantes en 2027.",
+      "datos": [],
+      "lectura": "Las propuestas de OpenAI abarcan las ecuaciones de Navier-Stokes y la conjetura de Birch y Swinnerton-Dyer, mientras que Anthropic abordó la Hipótesis de Riemann, quedando pendientes de resolución el problema P vs NP, la conjetura de Hodge y la existencia y salto de masa de Yang-Mills.",
+      "conclusion": "El Instituto Clay de Matemáticas debe aprobar oficialmente estas propuestas para confirmar la validez de los avances presentados."
+    },
+    {
+      "title": "“Ande o no ande”: los incómodos minutos en los que nadie cogió el teléfono a Cristina Pedroche y Alberto Chicote en las campanadas",
+      "url": "https://elpais.com/television/2027-01-01/ande-o-no-ande-los-incomodos-minutos-en-los-que-nadie-cogio-el-telefono-a-cristina-pedroche-y-alberto-chicote-en-las-campanadas.html",
+      "source": "El País",
+      "language": "es",
+      "image": "https://imagenes.elpais.com/resizer/v2/D3PYBPMRCBB7PBWKFIWG2P2NEA.png?auth=877f71d222833f4c0a66d9a9eed25a37c247ba6d551851b546ec538ea50deba1",
+      "published": "2027-01-01T09:35:53Z",
+      "origin": "rss",
+      "que_paso": "Atresmedia habilitó durante las campanadas de Nochevieja un concurso telefónico denominado Campanadas a lo grande, que prometía entregar 100.000 euros a la persona seleccionada aleatoriamente que atendiera la llamada.",
+      "datos": [
+        "El requisito consistía en responder a la comunicación pronunciando la frase indicada en pantalla, ande, ande, ande."
+      ],
+      "lectura": "La mecánica del sorteo, diseñada para captar la atención de la audiencia televisiva, chocó con la realidad de la retransmisión en directo al no obtener respuesta de los usuarios contactados. Esta dificultad técnica y de participación impidió completar el reparto del premio previsto durante el evento.",
+      "conclusion": "La imposibilidad de contactar con los espectadores dejó desierto el galardón económico en esta franja horaria."
+    },
+    {
       "title": "Un manifiesto que pide recuperar la oficialidad de los topónimos “Lérida” y “Gerona” calienta el debate en Cataluña",
       "url": "https://elpais.com/espana/catalunya/2027-01-01/un-manifiesto-que-pide-recuperar-la-oficialidad-de-los-toponimos-lerida-y-gerona-calienta-el-debate-en-cataluna.html",
       "source": "El País",
@@ -1523,6 +1928,34 @@
       ],
       "lectura": "El límite de ingresos propios para los solicitantes se incrementa en 48,75 euros mensuales frente a los 915,75 euros establecidos durante 2026. A pesar del envío general de la prestación por parte del organismo el día 11, algunas entidades bancarias pueden adelantar el ingreso según la domiciliación de la ayuda.",
       "conclusion": "Los beneficiarios reciben la prestación cinco días después de los gastos navideños mientras las entidades determinan sus calendarios."
+    },
+    {
+      "title": "Por qué no hace falta hacer ejercicio durante al menos 45 minutos para empezar a perder grasa",
+      "url": "https://maldita.es/malditaciencia/20270101/por-que-no-hace-falta-hacer-ejercicio-durante-45-minutos-empezar-perder-grasa/",
+      "source": "Maldita.es",
+      "language": "es",
+      "image": "https://maldita.es/uploads/public/202102/deportista%20pesas.jpg",
+      "published": "2027-01-01T08:00:00Z",
+      "origin": "article",
+      "que_paso": "No es necesario realizar 45 minutos de ejercicio físico ininterrumpido para comenzar a quemar grasa.",
+      "datos": [
+        "Según Andrea Higuera Gómez, dietista-nutricionista del Hospital La Luz, no existe un intervalo temporal preciso en el que el cuerpo inicie este proceso metabólico de manera exclusiva."
+      ],
+      "lectura": "El metabolismo utiliza distintas vías energéticas de forma simultánea, aunque el ejercicio prolongado de intensidad baja o moderada favorece la vía oxidativa, la cual prioriza el consumo de grasas. Pablo Berenguel Martínez, doctor del Instituto de Traumatología y Fisioterapia Avanzada del Hospital Vithas Almería, señala que la intensidad y la frecuencia son factores tan determinantes como la duración.",
+      "conclusion": "Para maximizar la pérdida de calorías, resulta más efectivo combinar sesiones aeróbicas con entrenamientos de fuerza, puesto que las diferentes vías energéticas son concomitantes."
+    },
+    {
+      "title": "Cómo aliviar la resaca de Nochevieja: lo que la ciencia sabe (y lo que no) sobre la resaca y cómo \"curarla\": spoiler lo mejor, no beber",
+      "url": "https://maldita.es/malditaciencia/20270101/como-aliviar-la-resaca-de-nochevieja-lo-que-la-ciencia-sabe-y-lo-que-no-sobre-la-resaca-y-como-curarla-spoiler-lo-mejor-no-beber/",
+      "source": "Maldita.es",
+      "language": "es",
+      "image": "https://files.maldita.es/maldita/uploads/2019/12/RESACA-QUE-HACER.jpg",
+      "published": "2027-01-01T08:00:00Z",
+      "origin": "rss",
+      "que_paso": "El Centro para el Control y la Prevención de Enfermedades de Estados Unidos estimó que el consumo excesivo de alcohol provocó unas pérdidas anuales de 179 mil millones de dólares en 2010, causadas por accidentes, conflictos laborales, costes sanitarios y muertes.",
+      "datos": [],
+      "lectura": "Esta cifra cuantifica el impacto socioeconómico agregado del consumo, un enfoque distinto a las recomendaciones clínicas individuales sobre la gestión de síntomas fisiológicos tras la ingesta.",
+      "conclusion": "La organización AHRG propone, tras diez años de estudios, que los síntomas de la resaca surgen una vez que la concentración de alcohol en sangre vuelve a ser cero."
     },
     {
       "title": "China responderá con “contramedidas” al cierre del mercado estadounidense a sus coches",
