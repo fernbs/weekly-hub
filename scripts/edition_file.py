@@ -35,7 +35,7 @@ def pdf(stories,day):
             def block(text,bold,pt,color,space):
                 style = ParagraphStyle("block",fontName="Bold" if bold else "Body",
                                        fontSize=pt,leading=pt*1.35,textColor=color)
-                para = Paragraph(escape(text),style)
+                para = Paragraph(escape(text.replace("\u2011","-")),style)
                 return para,para.wrap(width,h)[1],space
             blocks = [block(story["title"],True,size+4,ink,19)]
             for label,content in parts(story):
@@ -47,6 +47,8 @@ def pdf(stories,day):
         ref = f"article{i}"
         canvas.bookmarkPage(ref)
         canvas.addOutlineEntry(f'{i} · {story["title"]}',ref)
+        canvas.setFillColor("#FFFFFF")
+        canvas.rect(0,0,w,h,fill=1,stroke=0)
         canvas.setFillColor(ink)
         canvas.rect(0,h-40,w,40,fill=1,stroke=0)
         canvas.setFillColor("#FFFFFF")

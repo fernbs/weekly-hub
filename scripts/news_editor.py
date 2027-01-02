@@ -373,6 +373,10 @@ class Editor(providers.Pool):
                      "idioma_de_hecho_lectura_y_cierre":"español de España, también para artículos en inglés"}
             if sum(map(len,source)) < 600:
                 story["extension"] = f"Texto corto. Usa 36-50 palabras. Máximo {sum(map(len,source))} caracteres en los tres bloques juntos."
+            if metadata and metadata[0] in ("New York Times","NYT Science","NYT Tech"):
+                story["contexto"] = ("Tras la entradilla puede aparecer un pie de foto. No deduzcas la fecha, "
+                    "el cargo actual, la causa ni la consecuencia del hecho por una imagen de contexto. "
+                    "Si faltan datos explícitos, usa breve.")
             if metadata and metadata[0] == "The PRP":
                 story["seccion"] = "música"
             queue.append(Assignment(i,source,story))

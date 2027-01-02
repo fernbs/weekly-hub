@@ -153,6 +153,28 @@ def _decode(resp):
 # ============================================================
 # RSS
 # ============================================================
+def rss_text(entry, source):
+    lead = max((clean_html(entry.get(field) or "")
+                for field in ("summary","description","subtitle")),key=len)
+    for part in entry.get("content", []):
+        content = BeautifulSoup(part.get("value", ""), "html.parser")
+        paragraphs = content.find_all("p")
+        body = "\n".join(clean_html(p.get_text(" ",strip=True)) for p in paragraphs) if paragraphs else clean_html(content.get_text(" ",strip=True))
+        body = re.sub(r" +([,.;:!?])",r"\1",body)
+        # feedparser maps NYT media:description to a plain text content entry.
+        # It is a caption, never a replacement for the publisher's article lead.
+        if (source in ("New York Times","NYT Science","NYT Tech")
+                and entry.get("media_content") and part.get("type")=="text/plain"):
+            topic = evidence.words(entry.get("title","")+" "+lead)
+            if (lead and len(body)>=55 and not evidence.redundant(lead,body)
+                    and topic & evidence.words(body)
+                    and not re.search(r"\b(?:file photo|archive|illustration|undated|stock photo)\b",body,re.I)):
+                lead += "\n"+body
+        elif len(body)>len(lead):
+            lead = body
+    return lead
+
+
 def cached_entries(src, url):
     """Public feed only. Ignore undated entries and links outside the publisher."""
     response = requests.get("https://api.rss2json.com/v1/api.json",params={"rss_url":url},timeout=7)
@@ -301,16 +323,7 @@ def fetch_articles():
                 if pub_date and (pub_date < cutoff or pub_date > datetime.utcnow() + timedelta(minutes=15)):
                     continue
 
-                description = max((clean_html(entry.get(field) or "")
-                                   for field in ("summary","description","subtitle")), key=len)
-
-                # Prefer the publisher's full RSS text when the web page is blocked.
-                for part in entry.get("content", []):
-                    content = BeautifulSoup(part.get("value", ""), "html.parser")
-                    paragraphs = content.find_all("p")
-                    body = "\n".join(clean_html(p.get_text(" ", strip=True)) for p in paragraphs) if paragraphs else clean_html(content.get_text(" ",strip=True))
-                    if len(body) > len(description):
-                        description = re.sub(r" +([,.;:!?])", r"\1", body)
+                description = rss_text(entry,source_name)
                 rss_image = ""
                 if getattr(entry, "media_thumbnail", None):
                     rss_image = entry.media_thumbnail[0].get("url", "")
