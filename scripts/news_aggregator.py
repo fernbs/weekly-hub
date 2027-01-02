@@ -29,7 +29,7 @@ import html
 from difflib import SequenceMatcher
 
 from collections import Counter
-from urllib.parse import urlparse
+from urllib.parse import urlparse, urljoin
 from concurrent.futures import ThreadPoolExecutor
 import news_evidence as evidence
 import news_editor as editor
@@ -54,8 +54,10 @@ SOURCES = [
     {"url": "https://feeds.bbci.co.uk/mundo/rss.xml",                             "name": "BBC Mundo",                  "lang": "es"},
     {"url": "https://www.eldiario.es/rss/",                                       "name": "elDiario.es",                "lang": "es"},
     {"url": "https://maldita.es/feed/",                                           "name": "Maldita.es",                 "lang": "es"},
-    {"url": "https://www.europapress.es/rss/rss.aspx?ch=66",                      "name": "Europa Press Ciencia",       "lang": "es"},
-    {"url": "https://www.europapress.es/rss/rss.aspx?ch=69",                      "name": "Europa Press Tecnología",    "lang": "es"},
+    {"url": "https://www.europapress.es/rss/rss.aspx?ch=66", "name": "Europa Press Nacional", "lang": "es"},
+    {"url": "https://www.europapress.es/rss/rss.aspx?ch=69", "name": "Europa Press Internacional", "lang": "es"},
+    {"url": "https://www.europapress.es/ciencia/", "name": "Europa Press Ciencia", "lang": "es", "listing": True},
+    {"url": "https://www.europapress.es/portaltic/", "name": "Europa Press Tecnología", "lang": "es", "listing": True},
     # AI / tech Spanish
     {"url": "https://www.robotitus.com/feed/",                                    "name": "Robotitus",                  "lang": "es"},
     {"url": "https://www.xataka.com/index.xml",                                   "name": "Xataka",                     "lang": "es"},
@@ -166,7 +168,42 @@ def supplemental_entries(payload, cutoff):
                        rss_image="")
 
 
+def section_entries(src, page):
+    """Include new section stories even if the corresponding RSS has gone stale."""
+    base = urlparse(src["url"])
+    seen = set()
+    for anchor in page.select('a[href*="noticia-"]'):
+        link = urljoin(src["url"],anchor["href"])
+        parsed = urlparse(link)
+        if (parsed.scheme != "https" or parsed.netloc != base.netloc or
+                not parsed.path.startswith(base.path) or parsed.path in seen):
+            continue
+        stamp = re.search(r"-(\d{14})\.html$",parsed.path)
+        title = clean_html(anchor.get("title") or anchor.get_text(" ",strip=True))
+        if not stamp or len(title)<20:
+            continue
+        try:
+            local = datetime.strptime(stamp[1],"%Y%m%d%H%M%S").replace(tzinfo=ZoneInfo("Europe/Madrid"))
+        except ValueError:
+            continue
+        seen.add(parsed.path)
+        yield feedparser.FeedParserDict(title=title,link=parsed._replace(query="",fragment="").geturl(),
+                                        published_parsed=local.utctimetuple())
+
+
 def feed_entries(src, headers, cutoff):
+    if src.get("listing"):
+        resp = requests.get(src["url"],headers={"User-Agent":UA},timeout=15)
+        resp.raise_for_status()
+        page = BeautifulSoup(_decode(resp),"html.parser")
+        yield from section_entries(src,page)
+        rss = page.select_one('link[type="application/rss+xml"][href]')
+        if not rss:
+            return
+        feed_url = urljoin(src["url"],rss["href"])
+        if not re.fullmatch(r"https://www\.europapress\.es/rss/rss\.aspx\?ch=\d+",feed_url):
+            return
+        src = dict(src,url=feed_url)
     seen = set()
     for page in range(1, 7 if src["name"] == MUSIC else 2):
         url = src["url"] if page == 1 else src["url"].rstrip("/") + f"/?paged={page}"

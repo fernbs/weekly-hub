@@ -97,6 +97,19 @@ class Coverage(unittest.TestCase):
         self.assertTrue(tp.is_news_noise("Royal wedding on tour", "", "General"))
         self.assertTrue(tp.is_news_noise("Royal Blood tour promo code", "", "The PRP"))
 
+    def test_agency_section_and_timestamp(self):
+        src=next(x for x in news.SOURCES if x["name"]=="Europa Press Ciencia")
+        page=BeautifulSoup("""
+            <a href="/ciencia/lab/noticia-foto-20270101104505.html"><img></a>
+            <a href="/ciencia/lab/noticia-foto-20270101104505.html">Nuevo hallazgo de investigadores</a>
+            <a href="/ciencia/lab/noticia-foto-20270101104505.html?amp">Nuevo hallazgo de investigadores</a>
+            <a href="/deportes/noticia-foto-20270101104505.html">La final del campeonato</a>
+            <a href="https://otro.es/ciencia/noticia-foto-20270101104505.html">Fuera de la agencia original</a>
+            ""","html.parser")
+        entries=list(news.section_entries(src,page))
+        self.assertEqual(len(entries),1)
+        self.assertEqual(entries[0].published_parsed[:6],(2027,1,1,9,45,5))
+
     def test_incidental_keywords_and_ellipsis(self):
         for title,lead in [("Una cerveza desaparecida", "La famosa marca cambia su receta"),
                            ("Cómo cambió la industria","El torneo de tenis fue escenario del anuncio"),
