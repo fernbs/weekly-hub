@@ -18,6 +18,7 @@ import requests
 import smtplib
 import ssl
 from email.mime.text import MIMEText
+from email.mime.application import MIMEApplication
 from email.mime.multipart import MIMEMultipart
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
@@ -616,7 +617,11 @@ def generate_email_html(summaries, stats):
         cards += card
         included += 1
 
-    section = "Lo relevante de hoy" if full else "Solo titulares · Ver las noticias en el medio original"
+    if full and stats.get("file"):
+        label = "PDF" if stats["file"].endswith(".pdf") else "archivo de texto"
+        section = f"Edición completa · {len(full)} resúmenes en el {label} adjunto"
+    else:
+        section = "Lo relevante de hoy" if full else "Solo titulares · Ver las noticias en el medio original"
     unit = ("resumen" if included==1 else "resúmenes") if full else ("titular" if included==1 else "titulares")
     no_news = f'<p style="color:{c["mute"]};text-align:center;padding:40px;font-family:Arial,Helvetica,sans-serif;">Sin noticias relevantes hoy.</p>'
 
@@ -661,16 +666,22 @@ def generate_email_html(summaries, stats):
     )
 
 
-def send_email(subject, html_content):
+def send_email(subject, html_content, attachment=None):
     sender = os.getenv("GMAIL_EMAIL")
     password = os.getenv("GMAIL_PASSWORD")
     recipient = os.getenv("RECIPIENT_EMAIL")
     if not all([sender, password, recipient]):
         print("Missing Gmail credentials — skipping email")
         return False
-    msg = MIMEMultipart("alternative")
+    msg = MIMEMultipart("mixed")
     msg["From"], msg["To"], msg["Subject"] = sender, recipient, subject
     msg.attach(MIMEText(html_content, "html", "utf-8"))
+    if attachment:
+        filename,content = attachment
+        part = (MIMEApplication(content,_subtype="pdf") if filename.endswith(".pdf")
+                else MIMEText(content.decode("utf-8"),"plain","utf-8"))
+        part.add_header("Content-Disposition","attachment",filename=filename)
+        msg.attach(part)
     try:
         context = ssl.create_default_context()
         server = smtplib.SMTP_SSL("smtp.gmail.com", 465, context=context, timeout=30)

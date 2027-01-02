@@ -101,6 +101,45 @@ def recovery_window(start, rehearsal):
     return [target(start,h,m) for h,m in SLOTS], target(start,6,50)
 
 
+def sync_feeds():
+    """Fetch only today's successful main-branch reader jobs. A slow Mac never gates delivery."""
+    folder = os.getenv("MORNING_FEEDS")
+    if not folder or not os.getenv("GH_TOKEN"):
+        return
+    root = Path(folder)
+    env = {k:os.environ[k] for k in ("PATH","HOME","GH_TOKEN") if k in os.environ}
+    def github(*args):
+        return subprocess.check_output(["gh","run",*args,"--repo","fernbs/weekly-hub"],
+                                       env=env,timeout=8,text=True,stderr=subprocess.DEVNULL)
+    try:
+        root.mkdir(exist_ok=True,parents=True)
+        checks = json.loads(github("list","--workflow","feed-check.yml","--branch","main",
+                         "--event","workflow_dispatch","--status","success","--limit","8",
+                         "--json","databaseId,displayTitle,createdAt"))
+        today = now().date()
+        for row in checks:
+            if row["displayTitle"]!="Madrid public feeds":
+                continue
+            if datetime.fromisoformat(row["createdAt"].replace("Z","+00:00")).astimezone(MADRID).date()!=today:
+                continue
+            run_id = str(int(row["databaseId"]))
+            dest = root / (run_id+".json")
+            if dest.exists():
+                break
+            with tempfile.TemporaryDirectory(dir=root) as work:
+                github("download",run_id,"-n","public-feeds","-D",work)
+                source = Path(work)/"feeds.json"
+                if source.is_symlink() or source.stat().st_size>100000:
+                    raise ValueError("Invalid public feed size")
+                if not isinstance(json.loads(source.read_text()),list):
+                    raise ValueError("Invalid feed format")
+                source.replace(dest)
+                print("Loaded local public feeds",run_id,flush=True)
+            break
+    except (OSError,ValueError,TypeError,KeyError,subprocess.SubprocessError) as exc:
+        print("Optional feed not available",type(exc).__name__,flush=True)
+
+
 def recover(rehearsal=False):
     """Retry in one runner. Coalesce missed slots and never block the send window."""
     start = now()
@@ -131,6 +170,9 @@ def recover(rehearsal=False):
         while not rehearsal and slots and slots[0] <= current:
             slot = slots.pop(0)
         limit = slots[0] if slots and not rehearsal else cutoff
+        if not rehearsal and (completed == 0 or current >= target(current,6,15)):
+            sync_feeds()
+            current = now()
         remaining = int((limit-current).total_seconds())
         if remaining < MIN_SECONDS:
             continue
@@ -168,6 +210,7 @@ def recover_once(day, cutoff, remaining, number, final):
                    REVIEW_DRAFT="false", MORNING_ROUND=str(number),
                    FINAL_ROUND="true" if final else "false",
                    NEWS_BUDGET_SECONDS=str(remaining-75))
+        env.pop("GH_TOKEN",None)
         script = Path(__file__).resolve().with_name("news_aggregator.py")
         subprocess.run([sys.executable, "-u", str(script)], cwd=work, env=env,
                        timeout=remaining, check=True)
@@ -200,7 +243,11 @@ def deliver(preview=False):
     if not data["articles"] or generated.date() != start.date():
         raise SystemExit("Missing or stale morning edition")
     articles = [dict(x, summary=x, image_url=x.get("image")) for x in data["articles"]]
-    body = generate_email_html(articles, {"summarized": len(articles)})
+    from edition_file import attachment
+    file = attachment(data["articles"],start.date())
+    if file:
+        print(f"Full edition {file[0]} ({len(file[1])} bytes)")
+    body = generate_email_html(articles, {"summarized": len(articles),"file":file[0] if file else ""})
     print(f"Prepared {len(articles)} stories, {len(body.encode())} bytes")
     if preview:
         return
@@ -214,7 +261,7 @@ def deliver(preview=False):
         current = now()
         if current < deadline or current.date() != start.date():
             raise SystemExit("Clock or edition date changed")
-        if send_email(f"La Guía Ferlín · {deadline:%d/%m/%Y}", body):
+        if send_email(f"La Guía Ferlín · {deadline:%d/%m/%Y}", body, file):
             RECEIPT.write_text(day + "\n")
             print(f"SMTP accepted {now().isoformat()}")
             return
@@ -222,4 +269,4 @@ def deliver(preview=False):
 
 
 if __name__ == "__main__":
-    {"head_start": head_start, "gate": gate, "recover": recover, "rehearse": lambda: recover(True), "deliver": deliver, "preview": lambda: deliver(True)}[sys.argv[1]]()
+    {"feeds": sync_feeds, "head_start": head_start, "gate": gate, "recover": recover, "rehearse": lambda: recover(True), "deliver": deliver, "preview": lambda: deliver(True)}[sys.argv[1]]()
